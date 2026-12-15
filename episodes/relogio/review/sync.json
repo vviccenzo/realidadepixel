@@ -1,0 +1,461 @@
+[
+{
+"t": 0,
+"type": "thunk",
+"what": "title",
+"onset": 0.101,
+"dt_ms": 101,
+"peak_over_bg": 0.83,
+"ok": false
+},
+{
+"t": 0,
+"type": "whoosh",
+"what": "move",
+"onset": 0.101,
+"dt_ms": 101,
+"peak_over_bg": 0.83,
+"ok": false
+},
+{
+"t": 4.8,
+"type": "charge",
+"what": "charge",
+"onset": 4.896,
+"dt_ms": 96,
+"peak_over_bg": 2.79,
+"ok": false
+},
+{
+"t": 6.667,
+"type": "zap",
+"what": "press",
+"onset": 6.667,
+"dt_ms": 0,
+"peak_over_bg": 16.36,
+"ok": true
+},
+{
+"t": 9.333,
+"type": "thunk",
+"what": "chapter 1",
+"onset": 9.333,
+"dt_ms": 0,
+"peak_over_bg": 6.27,
+"ok": true
+},
+{
+"t": 12,
+"type": "blip",
+"what": "label GIGANTE DE CRISTAL",
+"onset": 12.0,
+"dt_ms": 0,
+"peak_over_bg": 11.37,
+"ok": true
+},
+{
+"t": 13.333,
+"type": "blip",
+"what": "info",
+"onset": 13.333,
+"dt_ms": 0,
+"peak_over_bg": 11.31,
+"ok": true
+},
+{
+"t": 19.733,
+"type": "rise",
+"what": "back to human",
+"onset": 19.739,
+"dt_ms": 6,
+"peak_over_bg": 3.21,
+"ok": true
+},
+{
+"t": 21.333,
+"type": "whoosh",
+"what": "cut",
+"onset": 21.333,
+"dt_ms": 0,
+"peak_over_bg": 6.29,
+"ok": true
+},
+{
+"t": 22.667,
+"type": "thunk",
+"what": "chapter 2",
+"onset": 22.667,
+"dt_ms": 0,
+"peak_over_bg": 7.2,
+"ok": true
+},
+{
+"t": 25.333,
+"type": "blip",
+"what": "label BATERIA",
+"onset": 25.333,
+"dt_ms": 0,
+"peak_over_bg": 13.46,
+"ok": true
+},
+{
+"t": 25.333,
+"type": "flow",
+"what": "flow batt",
+"onset": 25.333,
+"dt_ms": 0,
+"peak_over_bg": 13.46,
+"ok": true
+},
+{
+"t": 26.667,
+"type": "whoosh",
+"what": "move",
+"onset": 26.667,
+"dt_ms": 0,
+"peak_over_bg": 8.41,
+"ok": true
+},
+{
+"t": 28,
+"type": "blip",
+"what": "label PLACA",
+"onset": 28.0,
+"dt_ms": 0,
+"peak_over_bg": 12.02,
+"ok": true
+},
+{
+"t": 29.333,
+"type": "flow",
+"what": "flow signal",
+"onset": 29.333,
+"dt_ms": 0,
+"peak_over_bg": 12.66,
+"ok": true
+},
+{
+"t": 30.667,
+"type": "blip",
+"what": "label ANTENA",
+"onset": 30.667,
+"dt_ms": 0,
+"peak_over_bg": 8.37,
+"ok": true
+},
+{
+"t": 32,
+"type": "blip",
+"what": "info",
+"onset": 32.0,
+"dt_ms": 0,
+"peak_over_bg": 7.31,
+"ok": true
+},
+{
+"t": 40,
+"type": "powerdown",
+"what": "1x->4x",
+"onset": 40.0,
+"dt_ms": 0,
+"peak_over_bg": 6.96,
+"ok": true
+},
+{
+"t": 40,
+"type": "whoosh",
+"what": "cut",
+"onset": 40.0,
+"dt_ms": 0,
+"peak_over_bg": 6.96,
+"ok": true
+},
+{
+"t": 41.333,
+"type": "thunk",
+"what": "chapter 3",
+"onset": 41.328,
+"dt_ms": -5,
+"peak_over_bg": 7.43,
+"ok": true
+},
+{
+"t": 42.667,
+"type": "whoosh",
+"what": "cut",
+"onset": 42.667,
+"dt_ms": 0,
+"peak_over_bg": 7.19,
+"ok": true
+},
+{
+"t": 44,
+"type": "blip",
+"what": "label NÚCLEO",
+"onset": 44.0,
+"dt_ms": 0,
+"peak_over_bg": 10.85,
+"ok": true
+},
+{
+"t": 45.333,
+"type": "blip",
+"what": "label DNA",
+"onset": 45.333,
+"dt_ms": 0,
+"peak_over_bg": 10.06,
+"ok": true
+},
+{
+"t": 46.667,
+"type": "flow",
+"what": "flow mrna",
+"onset": 46.667,
+"dt_ms": 0,
+"peak_over_bg": 6.14,
+"ok": true
+},
+{
+"t": 46.667,
+"type": "powerdown",
+"what": "4x->32x",
+"onset": 46.667,
+"dt_ms": 0,
+"peak_over_bg": 6.14,
+"ok": true
+},
+{
+"t": 50.667,
+"type": "blip",
+"what": "label RIBOSSOMOS",
+"onset": 50.667,
+"dt_ms": 0,
+"peak_over_bg": 6.99,
+"ok": true
+},
+{
+"t": 50.667,
+"type": "powerdown",
+"what": "32x->64x",
+"onset": 50.667,
+"dt_ms": 0,
+"peak_over_bg": 6.99,
+"ok": true
+},
+{
+"t": 52,
+"type": "flow",
+"what": "flow atp1",
+"onset": 51.995,
+"dt_ms": -5,
+"peak_over_bg": 9.36,
+"ok": true
+},
+{
+"t": 52,
+"type": "flow",
+"what": "flow atp2",
+"onset": 51.995,
+"dt_ms": -5,
+"peak_over_bg": 9.36,
+"ok": true
+},
+{
+"t": 53.333,
+"type": "blip",
+"what": "label MITOCÔNDRIA",
+"onset": 53.328,
+"dt_ms": -5,
+"peak_over_bg": 10.72,
+"ok": true
+},
+{
+"t": 54.667,
+"type": "flow",
+"what": "flow protein",
+"onset": 54.661,
+"dt_ms": -6,
+"peak_over_bg": 15.81,
+"ok": true
+},
+{
+"t": 56,
+"type": "blip",
+"what": "info",
+"onset": 56.0,
+"dt_ms": 0,
+"peak_over_bg": 13.5,
+"ok": true
+},
+{
+"t": 64,
+"type": "rise",
+"what": "64x->1x",
+"onset": 64.0,
+"dt_ms": 0,
+"peak_over_bg": 4.77,
+"ok": true
+},
+{
+"t": 64,
+"type": "whoosh",
+"what": "cut",
+"onset": 64.0,
+"dt_ms": 0,
+"peak_over_bg": 4.77,
+"ok": true
+},
+{
+"t": 65.333,
+"type": "blip",
+"what": "info",
+"onset": 65.328,
+"dt_ms": -5,
+"peak_over_bg": 6.75,
+"ok": true
+},
+{
+"t": 65.333,
+"type": "thunk",
+"what": "chapter 4",
+"onset": 65.328,
+"dt_ms": -5,
+"peak_over_bg": 6.75,
+"ok": true
+},
+{
+"t": 74.667,
+"type": "blip",
+"what": "info",
+"onset": 74.667,
+"dt_ms": 0,
+"peak_over_bg": 14.72,
+"ok": true
+},
+{
+"t": 82.667,
+"type": "whoosh",
+"what": "cut",
+"onset": 82.667,
+"dt_ms": 0,
+"peak_over_bg": 17.64,
+"ok": true
+},
+{
+"t": 84,
+"type": "thunk",
+"what": "chapter 5",
+"onset": 83.995,
+"dt_ms": -5,
+"peak_over_bg": 16.67,
+"ok": true
+},
+{
+"t": 101.333,
+"type": "whoosh",
+"what": "cut",
+"onset": 101.333,
+"dt_ms": 0,
+"peak_over_bg": 19.63,
+"ok": true
+},
+{
+"t": 102.667,
+"type": "stamp",
+"what": "verdict",
+"onset": 102.661,
+"dt_ms": -6,
+"peak_over_bg": 24.31,
+"ok": true
+},
+{
+"t": 102.667,
+"type": "thunk",
+"what": "chapter 6",
+"onset": 102.661,
+"dt_ms": -6,
+"peak_over_bg": 24.31,
+"ok": true
+},
+{
+"t": 109.333,
+"type": "blip",
+"what": "info",
+"onset": 109.333,
+"dt_ms": 0,
+"peak_over_bg": 10.59,
+"ok": true
+},
+{
+"t": 1.333,
+"type": "texto",
+"what": "sub PEDE 3.000X",
+"onset": 1.333,
+"dt_ms": 0,
+"peak_over_bg": 16.15,
+"ok": true
+},
+{
+"t": 26.667,
+"type": "texto",
+"what": "node 7.800 J NA BATERIA",
+"onset": 26.667,
+"dt_ms": 0,
+"peak_over_bg": 8.41,
+"ok": true
+},
+{
+"t": 52.0,
+"type": "texto",
+"what": "node ribo",
+"onset": 51.995,
+"dt_ms": -5,
+"peak_over_bg": 9.36,
+"ok": true
+},
+{
+"t": 65.333,
+"type": "texto",
+"what": "node body",
+"onset": 65.328,
+"dt_ms": -5,
+"peak_over_bg": 6.75,
+"ok": true
+},
+{
+"t": 87.5,
+"type": "texto",
+"what": "~3.000X (aprox., medir)",
+"onset": 87.52,
+"dt_ms": 20,
+"peak_over_bg": 2.48,
+"ok": true
+},
+{
+"t": 89.333,
+"type": "texto",
+"what": "compare gasolina",
+"onset": 89.328,
+"dt_ms": -5,
+"peak_over_bg": 16.83,
+"ok": true
+},
+{
+"t": 104.0,
+"type": "texto",
+"what": "FALTA ~3.000X (aprox.)",
+"onset": 103.995,
+"dt_ms": -5,
+"peak_over_bg": 20.0,
+"ok": true
+},
+{
+"t": 105.5,
+"type": "texto",
+"what": "E O CALOR (aprox.)",
+"onset": 105.499,
+"dt_ms": -1,
+"peak_over_bg": 1.89,
+"ok": true
+}
+]

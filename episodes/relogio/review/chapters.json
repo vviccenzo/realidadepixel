@@ -1,0 +1,71 @@
+{
+ "source": "out.mp4",
+ "duration_s": 120.0,
+ "fps": 30,
+ "method": "frame-diff scene cuts (108x192 gray, 30 fps) + red banner-badge detector (crop 80x60 @ 20,200)",
+ "chapters": [
+  {
+   "index": "0",
+   "title": "Gancho: UM RELÓGIO QUE TE VIRA ALIENÍGENA?",
+   "start": 0.0,
+   "end": 6.4,
+   "length": 6.4,
+   "banner_on": null,
+   "boundary_evidence": "cut 6.40 (diff 32.1)"
+  },
+  {
+   "index": "1",
+   "title": "COMO É NA FICÇÃO?",
+   "start": 6.4,
+   "end": 21.33,
+   "length": 14.93,
+   "banner_on": 9.4,
+   "boundary_evidence": "cut 21.33 (diff 70.4)"
+  },
+  {
+   "index": "2",
+   "title": "DE ONDE VIRIA?",
+   "start": 21.33,
+   "end": 40.0,
+   "length": 18.67,
+   "banner_on": 22.73,
+   "boundary_evidence": "banner off 39.97; slow-mo starts ~40; dive cut 42.67"
+  },
+  {
+   "index": "3",
+   "title": "O QUE TERIA DE MUDAR?",
+   "start": 40.0,
+   "end": 64.0,
+   "length": 24.0,
+   "banner_on": 41.4,
+   "boundary_evidence": "cut 64.00 (diff 110.4)"
+  },
+  {
+   "index": "4",
+   "title": "QUANTO SE PERDE?",
+   "start": 64.0,
+   "end": 82.63,
+   "length": 18.63,
+   "banner_on": 65.4,
+   "boundary_evidence": "banner off 82.63; chart cut 84.0"
+  },
+  {
+   "index": "5",
+   "title": "QUANTO FALTA?",
+   "start": 82.63,
+   "end": 101.3,
+   "length": 18.67,
+   "banner_on": 84.07,
+   "boundary_evidence": "banner off 101.30; cut 101.3"
+  },
+  {
+   "index": "6",
+   "title": "FUNCIONA?",
+   "start": 101.3,
+   "end": 120.0,
+   "length": 18.7,
+   "banner_on": 102.7,
+   "boundary_evidence": "end of file 120.00"
+  }
+ ]
+}

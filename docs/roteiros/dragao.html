@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roteiro: virar dragão</title>
+<meta name="claude:search" content="Roteiro e storyboard animado de um episódio vertical em pixel art sobre a física de um humano virar um dragão gigante. Mostra a linha do tempo de 45 segundos, cada quadro com prévia animada, textos de tela, sons e narração sugerida, além das contas e do plano de produção. Parece um storyboard de animação.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0a18;--bg2:#14112b;--bg3:#1f1a3d;--ink:#f2e6c4;--dim:#c9c0f0;--gold:#f0b93a;--teal:#5fe0c8;--red:#ff8a6b;--line:#2d2552}
+:root[data-theme=light]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Pixelify Sans",system-ui,sans-serif;line-height:1.05;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+canvas{image-rendering:pixelated;display:block;width:100%;height:auto;background:#0b0a18;border:3px solid var(--line)}
+a{color:var(--teal)}
+p{max-width:70ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--bg2)}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,300px);gap:clamp(20px,4vw,56px);align-items:center}
+.top h1{font-size:clamp(34px,5vw,52px)}
+.top p{color:var(--dim)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
+.facts div{background:var(--bg3);padding:12px}
+.facts b{display:block;font-family:"Pixelify Sans",system-ui;font-size:26px;color:var(--gold)}
+.note{margin-top:14px;font-size:15px;color:var(--dim)}
+@media(max-width:760px){.top .wrap{grid-template-columns:minmax(0,1fr)}.top canvas{max-width:260px}.facts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band top">
+<div class="wrap">
+<div>
+<h1>Roteiro: e se você virasse um dragão gigante?</h1>
+<p>É o primeiro episódio no formato novo: Gancho, Pergunta, Fábrica, Escada, Conta do Dia a Dia, Veredito do Watt e Loop. Dura 45 s. O dragão tem design original, sem nada de One Piece: escamas de cobre, crista de cristal verde-água, quatro patas curtas e sem bigodes.</p>
+<div class="facts">
+<div><b>4,7 t → 10.000 t</b>a massa que precisa surgir</div>
+<div><b>9 × 10²³ J</b>pra criar essa massa (E = mc²)</div>
+<div><b>~1.500 anos</b>de toda a energia da humanidade</div>
+</div>
+<p class="note">Suposição: um dragão "pequeno" de 200 m × 8 m. O mangá não dá medida oficial, e estimativas de fãs chegam a 4 km.</p>
+</div>
+<figure style="margin:0"><video src="teste-gancho.mp4" autoplay loop muted playsinline controls style="width:100%;display:block;border:3px solid var(--gold);image-rendering:pixelated"></video><figcaption style="font-size:14px;color:var(--dim);margin-top:6px">Teste renderizado no motor real (6 s, com som): transformação, dragão sobre a cidade e a queda.</figcaption></figure>
+</div>
+</header>
+
+<style>
+.tl{display:flex;gap:3px;margin-top:18px}
+.tl a{display:flex;flex-direction:column;justify-content:center;padding:8px;color:#0b0a18;font-weight:700;line-height:1.15;font-size:14px;text-decoration:none;min-height:60px}
+.tl small{font-weight:400}
+@media(max-width:900px){.tl{flex-wrap:wrap}.tl a{flex:1 1 30%!important}}
+</style>
+<section class="band">
+<div class="wrap">
+<h2 style="font-size:clamp(28px,3.4vw,40px)">Linha do tempo</h2>
+<div class="tl" id="tl"></div>
+</div>
+</section>
+
+<style>
+.beat{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:22px;padding-block:22px;border-top:3px solid var(--line)}
+.beat h3{font-size:28px;color:var(--gold)}
+.beat .t{color:var(--teal);font-weight:700;margin:4px 0 10px}
+.beat dl{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:6px 14px;margin:0}
+.beat dt{color:var(--dim)}
+.beat dd{margin:0}
+.beat q{color:var(--ink);font-style:italic}
+.badge{font-family:"Pixelify Sans",system-ui;font-size:14px;margin-top:6px;color:var(--dim)}.badge.real{color:var(--gold)}
+.tags span{display:inline-block;background:var(--bg3);padding:2px 8px;margin:0 6px 6px 0;font-family:"Pixelify Sans",system-ui;font-size:15px}
+@media(max-width:620px){.beat{grid-template-columns:minmax(0,1fr)}.beat canvas{max-width:220px}.beat dl{grid-template-columns:minmax(0,1fr)}.beat dt{margin-top:6px}}
+</style>
+<section class="band" style="background:var(--bg2)">
+<div class="wrap">
+<h2 style="font-size:clamp(28px,3.4vw,40px)">Quadro a quadro</h2>
+<p style="color:var(--dim)">O gancho já está renderizado no motor real. Os outros quadros ainda são rascunhos que mostram só a ideia e o ritmo; no vídeo eles saem com o mesmo acabamento do teste. A narração é opcional: o texto está pronto pra sua voz ou pra uma voz sintética.</p>
+<div id="beats"></div>
+</div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.two ul{padding-left:1.2em;margin:10px 0 0}
+.two li{margin:4px 0}
+.calc{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}
+.calc td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.calc td:last-child{color:var(--dim)}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band">
+<div class="wrap two">
+<div>
+<h2 style="font-size:30px">Como vou produzir</h2>
+<ul>
+<li><b>Dragão 3D novo:</b> corpo de serpente feito de anéis que ondulam, cabeça com focinho curto, crista de cristal, quatro patas curtas e escamas de cobre com contorno. Original.</li>
+<li><b>Transformação:</b> o protagonista incha e se alonga em segmentos, com um brilho verde-água, em 1 segundo.</li>
+<li><b>Cidade ao fundo:</b> prédios simples em pixel pra dar escala de 200 m.</li>
+<li><b>Fábrica:</b> reaproveita o motor 2D com três painéis: redemoinho de massa, cubo crescendo e silhuetas de voo.</li>
+<li><b>Escada e Conta:</b> quadros novos e reutilizáveis nos próximos episódios.</li>
+<li><b>Watt:</b> mascote novo, um medidor com olhos cujo ponteiro estoura. Fica pra série.</li>
+<li><b>Som:</b> chiptune como sempre, um "plim" fixo no veredito e um estalo de osso.</li>
+</ul>
+<p class="note">Tempo estimado: modelagem e quadros de teste primeiro, depois um render de ~70 s. Te mando os quadros de teste antes do vídeo final.</p>
+</div>
+<div>
+<h2 style="font-size:30px">Contas e fontes</h2>
+<table class="calc">
+<tr><td>Humano de 7,1 m</td><td>70 kg × (7,1/1,75)³ ≈ 4,7 t</td></tr>
+<tr><td>Dragão 200 m × 8 m</td><td>~10.000 m³ ≈ 10.000 t</td></tr>
+<tr><td>Energia pra criar a massa</td><td>E = mc² ≈ 9 × 10²³ J</td></tr>
+<tr><td>Humanidade em 1 ano</td><td>~6 × 10²⁰ J → ~1.450 anos</td></tr>
+<tr><td>Bomba de Hiroshima</td><td>~6,3 × 10¹³ J → 14 bilhões delas</td></tr>
+<tr><td>Chuveiro de 5.500 W</td><td>5 trilhões de anos ligado (376X a idade do universo)</td></tr>
+<tr><td>Escala 28X</td><td>peso ×22.000, área dos ossos ×800, esforço ×28</td></tr>
+<tr><td>Maior voador real</td><td>Quetzalcoatlus, 10–11 m de envergadura; decolar limita a ~12 m</td></tr>
+</table>
+<p class="note">Fontes: <a href="https://onepiece.fandom.com/wiki/Uo_Uo_no_Mi,_Model:_Seiryu">wiki One Piece (o que a fruta faz)</a> · <a href="https://www.cbc.ca/radio/quirks/quirks-quarks-for-feb-7-2015-1.2948142/maximum-pterosaur-1.2948213">CBC, limite de tamanho dos pterossauros</a> · <a href="https://en.wikipedia.org/wiki/Quetzalcoatlus">Quetzalcoatlus</a>. No vídeo não aparecem o nome do personagem, o nome da fruta nem o visual do anime.</p>
+</div>
+</div>
+</section>
+
+<script>
+{
+const P={ink:['#0b0a18','#14112b','#1f1a3d','#2d2552'],lav:['#463a7a','#8b7fd0','#c9c0f0'],skin:['#5a2e22','#8f4c33','#c27a55','#e8a77c','#ffd3ad'],hair:['#1a1214','#3a2620','#5e3d2e','#87593f'],blue:['#13234f','#1f3f8f','#2f62d6','#6fb4ff','#bfe3ff'],gold:['#5e3a10','#a8741c','#f0b93a','#ffe14d','#fff3a8'],red:['#4a0f1f','#93303b','#d93a3a','#ff8a6b','#ffd0bd'],bone:['#6e6248','#c9b88f','#f2e6c4','#fff8e7'],teal:['#0f3b40','#1f7f7a','#2fa898','#5fe0c8','#b5fff0'],metal:['#2b2e40','#3f4359','#5e6384','#a3a8c3','#e6e8f2'],green:['#0d2a1e','#1d7a46','#59ff8a']};
+const W=180,H=320,fr=(t,a)=>((t%a)+a)%a,cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const R=(c,x,y,w,h,col)=>{c.fillStyle=col;c.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h))};
+const D=(c,x,y,r,col)=>{c.fillStyle=col;c.beginPath();c.arc(Math.round(x),Math.round(y),Math.max(0.5,r),0,7);c.fill()};
+const T=(c,s,x,y,col,sz=10,al='left')=>{c.font=`700 ${sz}px "Pixelify Sans",monospace`;c.textAlign=al;c.fillStyle=P.ink[0];for(const[dx,dy]of[[-1,0],[1,0],[0,-1],[0,1]])c.fillText(s,x+dx,y+dy);c.fillStyle=col;c.fillText(s,x,y)};
+function hero(c,x,y,s=1){R(c,x-3*s,y-26*s,7*s,7*s,P.skin[3]);R(c,x-4*s,y-28*s,9*s,3*s,P.hair[2]);R(c,x-1*s,y-31*s,2*s,3*s,P.hair[2]);R(c,x-1*s,y-23*s,2*s,2*s,P.teal[3]);R(c,x-4*s,y-19*s,9*s,2*s,P.red[2]);R(c,x-4*s,y-17*s,9*s,9*s,P.blue[2]);R(c,x-4*s,y-8*s,4*s,8*s,P.ink[2]);R(c,x+1*s,y-8*s,4*s,8*s,P.ink[2]);R(c,x-4*s,y,4*s,2*s,P.bone[2]);R(c,x+1*s,y,4*s,2*s,P.bone[2])}
+function city(c,base=270){R(c,0,0,W,H,P.ink[1]);for(let i=0;i<40;i++)R(c,(i*47)%W,(i*29)%160,1,1,P.lav[1]);const b=[[0,60],[22,90],[40,50],[58,120],[80,70],[100,140],[124,80],[146,110],[164,60]];for(const[x,h]of b){R(c,x,base-h,20,h,P.ink[3]);for(let y=base-h+6;y<base-4;y+=10)for(let xx=x+4;xx<x+18;xx+=6)R(c,xx,y,2,3,(xx+y)%3?P.gold[2]:P.ink[2])}R(c,0,base,W,H-base,P.hair[1])}
+// original dragon: chain of copper rings with a teal crystal crest
+function dragon(c,t,k,ox,oy,fall=0){const n=Math.floor(34*k);let pts=[];for(let i=0;i<n;i++){const u=i/34,x=ox+Math.sin(u*7+t*2)*38*k-u*20,y=oy+u*170*k+fall*u*u*80+Math.cos(u*5+t*1.5)*10;pts.push([x,y,(1-u*0.6)*9*k+1])}
+ for(let i=pts.length-1;i>=0;i--){const[x,y,r]=pts[i];D(c,x,y,r+1,P.gold[0]);D(c,x,y,r,i%2?P.gold[1]:P.gold[2]);D(c,x-r*0.3,y-r*0.3,r*0.45,P.gold[3]);if(i%3===0)R(c,x-1,y-r-3,3,4,P.teal[3])}
+ if(n>4){const[x,y,r]=pts[0];D(c,x+4,y-2,r*1.25,P.gold[2]);R(c,x+r,y-2,r*1.1,r*0.8,P.gold[1]);R(c,x+r*1.6,y-2,3,2,P.ink[0]);R(c,x,y-r*1.3-6,2,6,P.teal[4]);R(c,x+5,y-r*1.3-5,2,5,P.teal[4]);R(c,x+r*0.5,y-r*0.5,3,3,P.bone[3]);R(c,x+r*0.5+1,y-r*0.5+1,1,1,P.ink[0]);
+  for(const j of[8,18])if(pts[j]){const[a,b,rr]=pts[j];R(c,a-rr,b+rr-2,2,6,P.gold[0]);R(c,a+rr-2,b+rr-2,2,6,P.gold[0])}}}
+function watt(c,x,y,t,ang,broke){R(c,x-34,y-30,68,52,P.metal[2]);R(c,x-32,y-28,64,48,P.bone[2]);c.strokeStyle=P.ink[2];c.lineWidth=2;c.beginPath();c.arc(x,y+6,22,Math.PI,0);c.stroke();R(c,x+12,y-18,10,4,P.red[2]);
+ const a=Math.PI+ang;if(!broke){c.strokeStyle=P.red[2];c.lineWidth=3;c.beginPath();c.moveTo(x,y+6);c.lineTo(x+Math.cos(a)*20,y+6+Math.sin(a)*20);c.stroke()}else{R(c,x+28,y-36+fr(t*40,6),8,3,P.red[2])}
+ D(c,x,y+6,3,P.ink[0]);R(c,x-16,y+24,6,8,P.metal[1]);R(c,x+10,y+24,6,8,P.metal[1]);D(c,x-12,y-12,4,P.bone[3]);D(c,x+12,y-12,4,P.bone[3]);D(c,x-12+(broke?0:1),y-12,2,P.ink[0]);D(c,x+12+(broke?0:1),y-12,2,P.ink[0]);if(broke){R(c,x-6,y+16,12,2,P.ink[0])}}
+
+const S={
+gancho(c,t){const tt=fr(t,6);city(c);
+ if(tt<1.2){hero(c,90,268,1.4);if(tt>0.6){D(c,96,236,3+Math.sin(t*20),P.teal[3]);T(c,'TOCA A ESCAMA',90,40,P.teal[3],10,'center')}}
+ else if(tt<3.4){const k=cl((tt-1.2)/0.9);c.globalAlpha=1;dragon(c,t,k,100,70);if(k<1)D(c,90,240,30*(1-k)+4,P.teal[4]);T(c,'DRAGÃO DE 200 M',90,36,P.gold[3],11,'center')}
+ else{const f=cl((tt-3.4)/1.6);dragon(c,t,1,100,70+f*60,f);T(c,'1 SEGUNDO DEPOIS',8,20,P.bone[3],10);if(f>0.4){T(c,'CRACK',120,200,P.red[3],14,'center');for(let i=0;i<6;i++)R(c,90+i*12,268-Math.abs(Math.sin(t*9+i))*8,6,3,P.metal[3])}}},
+pergunta(c,t){city(c);hero(c,90,268,1.6);const s='DÁ PRA VIRAR UM',s2='DRAGÃO DE VERDADE?',n=Math.floor(fr(t*16,60));T(c,s.slice(0,n),90,110,P.bone[3],13,'center');T(c,s2.slice(0,Math.max(0,n-s.length)),90,128,P.gold[3],13,'center')},
+massa(c,t){R(c,0,0,W,H,P.ink[1]);const cx=90,cy=150;for(let i=0;i<90;i++){const ph=fr(t*0.5+i/90,1),a=i*2.4+t*2,r=110*(1-ph);D(c,cx+Math.cos(a)*r,cy+Math.sin(a)*r*0.7,1+ph*1.5,i%3?P.blue[3]:P.metal[3])}
+ const m=Math.round(4.7*Math.pow(10000/4.7,cl(fr(t,5)/4)));D(c,cx,cy,10+18*cl(fr(t,5)/4),P.gold[2]);T(c,m.toLocaleString('pt-BR')+' T',cx,cy+60,P.gold[3],14,'center');T(c,'DE ONDE VEM A MASSA?',cx,30,P.bone[3],10,'center');T(c,'= 1.500 ANOS DE ENERGIA',cx,290,P.red[3],10,'center');T(c,'DA HUMANIDADE',cx,304,P.red[3],10,'center')},
+ossos(c,t){R(c,0,0,W,H,P.ink[1]);const k=1+27*cl(fr(t,5)/3.5),s=Math.round(4*Math.sqrt(k)*1.6),x=90-s/2,y=190-s;R(c,x,y,s,s,P.bone[2]);R(c,x+s,y-s*0.3,s*0.3,s,P.bone[1]);R(c,x+s*0.3,y-s*0.3,s,s*0.3,P.bone[3]);
+ T(c,'TAMANHO ×'+Math.round(k),90,230,P.bone[3],11,'center');T(c,'ÁREA ×'+Math.round(k*k).toLocaleString('pt-BR'),90,248,P.teal[3],11,'center');T(c,'PESO ×'+Math.round(k*k*k).toLocaleString('pt-BR'),90,266,P.red[3],11,'center');
+ if(fr(t,5)>3.6){c.strokeStyle=P.ink[0];c.lineWidth=2;c.beginPath();c.moveTo(x+s*0.2,y);c.lineTo(x+s*0.5,y+s*0.5);c.lineTo(x+s*0.35,y+s);c.stroke();T(c,'OSSO QUEBRA',90,40,P.red[3],12,'center')}},
+voo(c,t){R(c,0,0,W,H,P.blue[1]);for(let i=0;i<5;i++)R(c,(i*61+t*8)%W,30+i*18,30,6,P.blue[3]);
+ const qx=40,qy=120,f=Math.sin(t*6)*6;c.fillStyle=P.hair[2];c.beginPath();c.moveTo(qx-26,qy+f);c.lineTo(qx,qy-4);c.lineTo(qx+26,qy+f);c.lineTo(qx,qy+4);c.fill();R(c,qx-2,qy-10,4,14,P.hair[3]);T(c,'MAIOR VOADOR',qx,150,P.bone[3],9,'center');T(c,'11 M',qx,162,P.gold[3],10,'center');
+ dragon(c,t,0.75,150,170);T(c,'200 M, SEM ASAS',120,300,P.red[3],10,'center')},
+escada(c,t){R(c,0,0,W,H,P.ink[1]);const it=[['VOCÊ (1 DIA)','8 MJ'],['HIROSHIMA','63 TJ'],['MAIOR BOMBA','210 PJ'],['HUMANIDADE','1 ANO'],['DRAGÃO','900.000 EJ']],step=Math.min(4,Math.floor(fr(t,7)/1.2));
+ for(let i=0;i<5;i++){const x=6+i*34,h=26+i*58,y=H-14-h,on=i<=step;R(c,x,y,32,h,on?(i===4?P.red[2]:P.teal[2]):P.ink[3]);if(on){c.save();c.translate(x+21,y+6);c.rotate(Math.PI/2);T(c,it[i][0],0,0,P.ink[0],9);c.restore();T(c,it[i][1],x+16,y-5-(i%2)*10,P.bone[2],7,'center')}}
+ hero(c,6+step*34+16,H-14-(26+step*58)-2,1);T(c,'CADA DEGRAU ~×1.000',90,24,P.gold[3],10,'center')},
+conta(c,t){R(c,0,0,W,H,P.blue[0]);R(c,70,60,40,10,P.metal[3]);R(c,86,40,8,22,P.metal[2]);for(let i=0;i<18;i++)R(c,72+(i*7)%36,74+fr(t*2+i/18,1)*120,2,5,P.blue[3]);
+ const y=Math.floor(5.18e12*cl(fr(t,6)/5));T(c,'1 CHUVEIRO LIGADO',90,230,P.bone[3],11,'center');T(c,(y/1e12).toFixed(2).replace('.',',')+' TRILHÕES',90,252,P.gold[3],13,'center');T(c,'DE ANOS',90,268,P.gold[3],11,'center');T(c,'= 376× A IDADE DO UNIVERSO',90,296,P.teal[3],9,'center')},
+veredito(c,t){R(c,0,0,W,H,P.ink[1]);const tt=fr(t,5),ang=cl(tt/2)*Math.PI*1.15;watt(c,90,150,t,Math.min(ang,Math.PI),tt>2);if(tt>2){T(c,'IMPOSSÍVEL',90,230,P.red[3],16,'center');T(c,'O PROBLEMA É A MASSA',90,252,P.bone[3],10,'center')}T(c,'WATT MEDE',90,40,P.lav[2],11,'center')},
+loop(c,t){city(c);hero(c,90,268,1.6);T(c,'E SE FOSSE VOCÊ?',90,120,P.bone[3],13,'center');if(fr(t,3)>1.6)D(c,98,226,3+Math.sin(t*20),P.teal[3]);T(c,'(VOLTA AO COMEÇO)',90,300,P.lav[1],9,'center')}
+};
+
+const BEATS=[
+ ['gancho','Gancho','0–3 s','#ff8a6b','Ele toca uma escama brilhante no chão. Em 1 s, o corpo incha e se alonga num dragão de 200 m sobre a cidade. Corta pra "1 SEGUNDO DEPOIS": o dragão despenca, os ossos estalam e ele cai.',['DRAGÃO DE 200 M','CRACK'],'Brilho subindo, rugido grave, estalo de osso','Um toque e você vira um dragão de 200 metros. Um segundo depois...'],
+ ['pergunta','Pergunta','3–5 s','#f2e6c4','Volta pro protagonista humano. A pergunta é digitada na tela, e é o único texto longo do vídeo.',['DÁ PRA VIRAR UM DRAGÃO DE VERDADE?'],'Blip de máquina de escrever','Dá pra virar um dragão de verdade?'],
+ ['massa','Fábrica 1: massa','5–10 s','#f0b93a','Um redemoinho puxa ar, água e terra pro corpo. O contador vai de 4,7 t a 10.000 t e mostra que criar essa massa custa 1.500 anos de toda a energia da humanidade.',['4,7 T','10.000 T','1.500 ANOS'],'Vento girando, contador tic-tic','Você pesa umas 5 toneladas. O dragão, 10 mil. Essa massa precisa vir de algum lugar.'],
+ ['ossos','Fábrica 2: ossos','10–15 s','#f0b93a','Um cubo de osso cresce 28X. A área sobe ×800 e o peso ×22.000; no fim, a rachadura.',['ÁREA ×800','PESO ×22.000','OSSO QUEBRA'],'Rangido e estalo','Crescer 28 vezes multiplica o peso por 22 mil, mas o osso só engrossa 800 vezes.'],
+ ['voo','Fábrica 3: voo','15–20 s','#f0b93a','À esquerda, o maior voador que já existiu, com 11 m. À direita, o dragão de 200 m sem asas, que nem sai do chão.',['MAIOR VOADOR: 11 M','SEM ASAS'],'Vento, batida de asa','O maior bicho que já voou tinha 11 metros de asa. Decolar era o limite.'],
+ ['escada','Escada','20–28 s','#5fe0c8','O protagonista sobe degraus de energia: a comida de 1 dia, Hiroshima, a maior bomba, 1 ano da humanidade... e o último degrau, o dragão, sobe pra fora da tela.',['VOCÊ: 8 MJ/DIA','DRAGÃO: 900.000 EJ'],'Um tom mais agudo a cada degrau','Cada degrau é mil vezes o anterior. O dragão não cabe na escada.'],
+ ['conta','Conta do Dia a Dia','28–33 s','#6fb4ff','Um chuveiro elétrico ligado e um contador de anos que dispara: 5 trilhões de anos, 376X a idade do universo.',['1 CHUVEIRO','5 TRILHÕES DE ANOS'],'Água correndo, contador','É o mesmo que deixar um chuveiro ligado por 5 trilhões de anos.'],
+ ['veredito','Veredito do Watt','33–41 s','#c9c0f0','Estreia o Watt, um medidor com olhos. O ponteiro sobe, estoura, e a mola salta. Veredito: impossível, e o problema é a massa.',['IMPOSSÍVEL','O PROBLEMA É A MASSA'],'O "plim" do veredito, sempre igual em todos os episódios','Veredito: impossível. E o maior problema nem é voar, é a massa.'],
+ ['loop','Loop','41–45 s','#ff8a6b','O protagonista olha pra câmera com a escama brilhando no chão, o mesmo plano do começo. O vídeo emenda sozinho.',['E SE FOSSE VOCÊ?'],'A música volta pro primeiro compasso','E se fosse você?'],
+];
+const W8=[3,2,5,5,5,8,5,8,4];
+document.getElementById('tl').innerHTML=BEATS.map((b,i)=>`<a href="#b-${b[0]}" style="flex:${W8[i]};background:${b[3]}">${b[1]}<small>${b[2]}</small></a>`).join('');
+document.getElementById('beats').innerHTML=BEATS.map(b=>`<article class="beat" id="b-${b[0]}">${b[0]==='gancho'?'<div><video src="teste-gancho.mp4" autoplay loop muted playsinline style="width:100%;display:block;border:3px solid var(--gold)"></video><div class="badge real">Render real</div></div>':`<div><canvas data-k="${b[0]}" width="180" height="320" role="img" aria-label="Prévia: ${b[1]}"></canvas><div class="badge">Rascunho</div></div>`}<div><h3>${b[1]}</h3><div class="t">${b[2]}</div><dl><dt>O que acontece</dt><dd>${b[4]}</dd><dt>Texto na tela</dt><dd class="tags">${b[5].map(x=>`<span>${x}</span>`).join('')}</dd><dt>Som</dt><dd>${b[6]}</dd><dt>Narração (opcional)</dt><dd><q>${b[7]}</q></dd></dl></div></article>`).join('');
+
+const cv=[...document.querySelectorAll('canvas[data-k]')].map(el=>{const c=el.getContext('2d');c.imageSmoothingEnabled=false;return[c,el.dataset.k,el]});
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches,vis=new Set(cv.map(x=>x[2]));
+const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting)vis.add(e.target);else vis.delete(e.target)}});cv.forEach(x=>io.observe(x[2]));
+function frame(ms){const t=still?2.6:ms/1000;for(const[c,k,el]of cv){if(!still&&!vis.has(el))continue;try{S[k](c,t)}catch(e){}}if(!still)requestAnimationFrame(frame)}
+(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(()=>requestAnimationFrame(frame));
+}
+</script>
+</body>
+</html>

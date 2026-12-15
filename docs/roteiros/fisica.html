@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roteiro: física do pulo na Unity</title>
+<style>
+  :root { --ink:#0b0a18; --bg:#14112b; --bg2:#1f1a3d; --lav:#8b7fd0; --lavl:#c9c0f0; --cream:#f2e6c4; --gold:#f0b93a; --teal:#5fe0c8; --red:#ff8a6b; --blue:#6fb4ff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--cream); font: 16px/1.55 ui-monospace, "Cascadia Code", Menlo, Consolas, monospace; }
+  main { max-width: 900px; margin: 0 auto; padding: 32px 20px 80px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; color: #fff8e7; }
+  h2 { font-size: 20px; margin: 48px 0 12px; color: var(--gold); border-bottom: 2px solid var(--bg2); padding-bottom: 6px; }
+  h3 { font-size: 17px; margin: 0 0 6px; color: #fff8e7; }
+  p { margin: 0 0 12px; }
+  .lead { color: var(--lavl); max-width: 70ch; }
+  .facts { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0; }
+  .fact { background: var(--bg2); border: 1px solid #2d2552; padding: 10px 14px; border-radius: 4px; }
+  .fact b { display: block; color: var(--gold); font-size: 18px; }
+  .fact span { color: var(--lavl); font-size: 13px; }
+  .timeline { display: flex; height: 34px; border-radius: 4px; overflow: hidden; margin: 10px 0 6px; font-size: 11px; }
+  .timeline div { display: flex; align-items: center; justify-content: center; color: var(--ink); font-weight: 700; white-space: nowrap; overflow: hidden; }
+  .tl-legend { color: var(--lavl); font-size: 13px; }
+  .beat { display: grid; grid-template-columns: 200px 1fr; gap: 20px; background: var(--bg2); border: 1px solid #2d2552; border-radius: 6px; padding: 16px; margin: 14px 0; }
+  .beat canvas { width: 200px; height: 356px; image-rendering: pixelated; background: var(--ink); border-radius: 4px; display: block; }
+  .time { color: var(--teal); font-size: 13px; }
+  .screen { color: #fff8e7; background: var(--ink); border-left: 3px solid var(--gold); padding: 6px 10px; margin: 8px 0; font-size: 14px; }
+  .vo { color: var(--lavl); font-size: 14px; }
+  .vo b { color: var(--lavl); }
+  pre { background: var(--ink); border: 1px solid #2d2552; border-radius: 6px; padding: 14px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+  .k { color: #c792ea; } .t { color: var(--teal); } .s { color: #c3e88d; } .c { color: #6e6a99; } .n { color: var(--gold); } .f { color: var(--blue); }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid #2d2552; vertical-align: top; }
+  th { color: var(--gold); font-weight: 600; }
+  ul { padding-left: 20px; } li { margin: 4px 0; }
+  .note { color: var(--lavl); font-size: 14px; }
+  @media (max-width: 620px) { .beat { grid-template-columns: 1fr; } .beat canvas { margin: 0 auto; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>E se você soubesse programar a física de um jogo?</h1>
+  <p class="lead">Primeiro episódio da série gamedev: o pulo. O vídeo começa com uma história dentro de um jogo de plataforma, mostra a física que está por trás e termina com o código pronto pra colar na Unity. Vertical, em pixel art, com o mesmo personagem do canal.</p>
+  <div class="facts">
+    <div class="fact"><b>~2:30</b><span>duração</span></div>
+    <div class="fact"><b>1080×1920</b><span>vertical, 30 fps</span></div>
+    <div class="fact"><b>Unity 6</b><span>C# real na tela</span></div>
+    <div class="fact"><b>v = √(2gh)</b><span>a conta do episódio</span></div>
+  </div>
+
+  <h2>Linha do tempo</h2>
+  <div class="timeline">
+    <div style="flex:8;background:#f0b93a">GANCHO</div>
+    <div style="flex:22;background:#ff8a6b">HISTÓRIA</div>
+    <div style="flex:25;background:#5fe0c8">GRAVIDADE</div>
+    <div style="flex:20;background:#6fb4ff">LOOP</div>
+    <div style="flex:15;background:#c9c0f0">CONTA</div>
+    <div style="flex:15;background:#8b7fd0">UNITY</div>
+    <div style="flex:30;background:#c792ea">CÓDIGO</div>
+    <div style="flex:15;background:#59ff8a">FEEL</div>
+  </div>
+  <p class="tl-legend">0:00 → 2:30. Cada bloco tem a duração proporcional ao tempo de tela.</p>
+
+  <h2>Quadro a quadro</h2>
+  <p class="note">As prévias abaixo são rascunhos animados pra mostrar a ideia e o ritmo. No vídeo final elas saem no motor da série, com o personagem e a trilha chiptune. A narração é opcional: o texto em lilás serve pra sua voz ou pra uma voz sintética; sem voz, o vídeo se sustenta só com os textos de tela.</p>
+
+  <div class="beat"><canvas data-scene="hook" width="90" height="160"></canvas><div>
+    <span class="time">0:00 – 0:08 · GANCHO</span><h3>O pulo que não dá certo</h3>
+    <p>Fase de plataforma à noite. O personagem corre, pula um abismo... e cai. Rebobina e ele acerta o mesmo pulo, perfeito.</p>
+    <div class="screen">E SE VOCÊ SOUBESSE PROGRAMAR A FÍSICA DE UM JOGO?</div>
+    <p class="vo"><b>Voz:</b> "Todo jogo de plataforma vive ou morre por um único botão: pular."</p>
+  </div></div>
+
+  <div class="beat"><canvas data-scene="story" width="90" height="160"></canvas><div>
+    <span class="time">0:08 – 0:30 · A HISTÓRIA NO JOGO</span><h3>Três pulos, três jogos diferentes</h3>
+    <p>O herói precisa atravessar até o baú. Tentativa 1: pulo de lua, flutua e demora a descer. Tentativa 2: pulo de tijolo, sobe e despenca sem graça. Tentativa 3: o pulo certo. Mesmo personagem, só os números mudam.</p>
+    <div class="screen">PULO DE LUA · PULO DE TIJOLO · PULO CERTO</div>
+    <p class="vo"><b>Voz:</b> "A diferença entre esses três não é a arte. É física. E dá pra controlar."</p>
+  </div></div>
+
+  <div class="beat"><canvas data-scene="gravity" width="90" height="160"></canvas><div>
+    <span class="time">0:30 – 0:55 · COMO A FÍSICA FUNCIONA</span><h3>Gravidade não puxa a posição, ela muda a velocidade</h3>
+    <p>Rastro de pontos a cada 0,1 s mostrando a parábola. Uma seta de velocidade em cada ponto: grande pra cima, encolhendo, zero no topo, crescendo pra baixo. O espaçamento entre os pontos conta a história sozinho.</p>
+    <div class="screen">GRAVIDADE = −9,8 m/s A CADA SEGUNDO</div>
+    <p class="vo"><b>Voz:</b> "A cada segundo, a gravidade tira 9,8 metros por segundo da sua velocidade pra cima. Por isso o pulo é uma curva, não um triângulo."</p>
+  </div></div>
+
+  <div class="beat"><canvas data-scene="loop" width="90" height="160"></canvas><div>
+    <span class="time">0:55 – 1:15 · O LOOP DO JOGO</span><h3>O jogo calcula isso 50 vezes por segundo</h3>
+    <p>A curva vira escadinha: cada degrau é um passo do FixedUpdate. As duas linhas que fazem toda a física acendem a cada passo.</p>
+    <div class="screen">v = v + g·dt<br>y = y + v·dt<br>dt = 0,02 s (50X POR SEGUNDO)</div>
+    <p class="vo"><b>Voz:</b> "O motor não resolve equação nenhuma. Ele só repete duas somas, cinquenta vezes por segundo."</p>
+  </div></div>
+
+  <div class="beat"><canvas data-scene="formula" width="90" height="160"></canvas><div>
+    <span class="time">1:15 – 1:30 · A CONTA</span><h3>Comece pela altura, não pela força</h3>
+    <p>O personagem pula até uma régua de 3 m. Em vez de chutar valores, a gente escolhe a altura e a física dá a velocidade.</p>
+    <div class="screen">v = √(2 · g · h)<br>√(2 · 9,8 · 3) = 7,7 m/s<br>CHEGA NO TOPO EM 0,78 s</div>
+    <p class="vo"><b>Voz:</b> "Quer pular três metros? Então você sai do chão a 7,7 metros por segundo. Nem mais, nem menos."</p>
+  </div></div>
+
+  <div class="beat"><canvas data-scene="unity" width="90" height="160"></canvas><div>
+    <span class="time">1:30 – 1:45 · NA UNITY</span><h3>Três peças no personagem</h3>
+    <p>Painel no estilo do Inspector, em pixel art: Rigidbody 2D (Gravity Scale 1), Box Collider 2D, e um objeto vazio no pé chamado GroundCheck. O chão fica na layer "Ground".</p>
+    <div class="screen">RIGIDBODY 2D · BOX COLLIDER 2D · GROUNDCHECK</div>
+  </div></div>
+
+  <div class="beat"><canvas data-scene="code" width="90" height="160"></canvas><div>
+    <span class="time">1:45 – 2:15 · O CÓDIGO</span><h3>O script inteiro, linha por linha</h3>
+    <p>O código aparece em blocos, com a linha da vez acesa e o efeito dela acontecendo no personagem ao lado: checa o chão, calcula a velocidade, pula. O arquivo completo vai junto no post (e no repositório) pra pessoa copiar.</p>
+    <div class="screen">rb.linearVelocity = new Vector2(x, √(2gh))</div>
+  </div></div>
+
+  <div class="beat"><canvas data-scene="feel" width="90" height="160"></canvas><div>
+    <span class="time">2:15 – 2:30 · GAME FEEL + CHAMADA</span><h3>Os dois truques que todo jogo bom usa</h3>
+    <p>Cair 2,5X mais rápido do que sobe, e pulo curto quando solta o botão cedo. Antes/depois lado a lado. Fecha com o herói chegando no baú.</p>
+    <div class="screen">PRÓXIMO: COLISÃO? ATRITO? PROJÉTIL? COMENTA</div>
+  </div></div>
+
+  <h2>O código que vai na tela</h2>
+  <p>Escrito pra Unity 6, que trocou <code>velocity</code> por <code>linearVelocity</code> no Rigidbody2D, e pro Input System, que é o padrão dos projetos novos. Em versões antigas da Unity, troque <code>linearVelocity</code> por <code>velocity</code>.</p>
+<pre><span class="k">using</span> UnityEngine;
+<span class="k">using</span> UnityEngine.InputSystem;
+
+[<span class="t">RequireComponent</span>(<span class="k">typeof</span>(<span class="t">Rigidbody2D</span>))]
+<span class="k">public class</span> <span class="t">PlayerJump</span> : <span class="t">MonoBehaviour</span>
+{
+    [<span class="t">SerializeField</span>] <span class="k">float</span> jumpHeight = <span class="n">3f</span>;          <span class="c">// altura do pulo, em metros</span>
+    [<span class="t">SerializeField</span>] <span class="k">float</span> fallMultiplier = <span class="n">2.5f</span>;     <span class="c">// cai mais rápido do que sobe</span>
+    [<span class="t">SerializeField</span>] <span class="k">float</span> lowJumpMultiplier = <span class="n">2f</span>;   <span class="c">// pulo curto ao soltar o botão</span>
+    [<span class="t">SerializeField</span>] <span class="t">Transform</span> groundCheck;
+    [<span class="t">SerializeField</span>] <span class="t">LayerMask</span> groundLayer;
+
+    <span class="t">Rigidbody2D</span> rb;
+    <span class="k">bool</span> jumpPressed, jumpHeld;
+
+    <span class="k">void</span> <span class="f">Awake</span>() => rb = <span class="f">GetComponent</span>&lt;<span class="t">Rigidbody2D</span>&gt;();
+
+    <span class="k">void</span> <span class="f">Update</span>()   <span class="c">// lê o teclado a cada quadro</span>
+    {
+        <span class="k">var</span> kb = <span class="t">Keyboard</span>.current;
+        <span class="k">if</span> (kb == <span class="k">null</span>) <span class="k">return</span>;
+        <span class="k">if</span> (kb.spaceKey.wasPressedThisFrame) jumpPressed = <span class="k">true</span>;
+        jumpHeld = kb.spaceKey.isPressed;
+    }
+
+    <span class="k">void</span> <span class="f">FixedUpdate</span>()   <span class="c">// física: 50 vezes por segundo</span>
+    {
+        <span class="k">bool</span> grounded = <span class="t">Physics2D</span>.<span class="f">OverlapCircle</span>(groundCheck.position, <span class="n">0.1f</span>, groundLayer);
+        <span class="k">float</span> g = <span class="t">Physics2D</span>.gravity.y * rb.gravityScale;   <span class="c">// -9,8 por padrão</span>
+        <span class="t">Vector2</span> v = rb.linearVelocity;
+
+        <span class="k">if</span> (jumpPressed &amp;&amp; grounded)
+            v.y = <span class="t">Mathf</span>.<span class="f">Sqrt</span>(<span class="n">2f</span> * -g * jumpHeight);   <span class="c">// v = √(2gh)</span>
+        jumpPressed = <span class="k">false</span>;
+
+        <span class="k">if</span> (v.y &lt; <span class="n">0</span>)                      <span class="c">// caindo: gravidade extra</span>
+            v.y += g * (fallMultiplier - <span class="n">1f</span>) * <span class="t">Time</span>.fixedDeltaTime;
+        <span class="k">else if</span> (v.y &gt; <span class="n">0</span> &amp;&amp; !jumpHeld)    <span class="c">// soltou cedo: pulo curto</span>
+            v.y += g * (lowJumpMultiplier - <span class="n">1f</span>) * <span class="t">Time</span>.fixedDeltaTime;
+
+        rb.linearVelocity = v;
+    }
+}</pre>
+  <ul class="note">
+    <li>O teclado é lido no <code>Update</code> e a física roda no <code>FixedUpdate</code>, por isso o aperto fica guardado em <code>jumpPressed</code> até o próximo passo de física.</li>
+    <li>A gravidade extra só entra na descida, então a altura máxima continua sendo exatamente <code>jumpHeight</code> quando o botão fica apertado.</li>
+    <li>Ainda não testei esse script dentro de um projeto Unity. Antes do vídeo final, vale rodar numa cena vazia pra confirmar.</li>
+  </ul>
+
+  <h2>Contas e fontes</h2>
+  <table>
+    <tr><th>O que</th><th>Valor</th><th>Conta</th></tr>
+    <tr><td>Gravidade padrão 2D da Unity</td><td>(0, −9,8)</td><td>Physics2D.gravity, documentação da Unity</td></tr>
+    <tr><td>Velocidade pra pular 3 m</td><td>7,7 m/s</td><td>√(2 · 9,8 · 3)</td></tr>
+    <tr><td>Tempo até o topo</td><td>0,78 s</td><td>v ÷ g = 7,7 ÷ 9,8</td></tr>
+    <tr><td>Passo da física</td><td>0,02 s (50 Hz)</td><td>Fixed Timestep padrão da Unity</td></tr>
+    <tr><td>Queda com fallMultiplier 2,5</td><td>~1,6X mais rápida</td><td>tempo ∝ 1/√g → 1/√2,5</td></tr>
+  </table>
+  <p class="note">Fontes: <a style="color:var(--teal)" href="https://docs.unity3d.com/ScriptReference/Rigidbody2D-linearVelocity.html">Rigidbody2D.linearVelocity</a> · <a style="color:var(--teal)" href="https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/physics2d/gravity">Physics2D.gravity</a> · <a style="color:var(--teal)" href="https://discussions.unity.com/t/anybody-faced-this-error-when-installing-cinemachine-in-unity-6/1532601">renomeação na 6000.0.11</a></p>
+
+  <h2>Como vou produzir</h2>
+  <ul>
+    <li><b>Mundo do jogo:</b> fase de plataforma 2D em pixel art, vista de lado, com o mesmo personagem do canal desenhado como sprite. A física das prévias roda de verdade, com o mesmo passo de 0,02 s do código.</li>
+    <li><b>Diagramas:</b> rastro de pontos, setas de velocidade e a escadinha saem da própria simulação, então batem com os números da tela.</li>
+    <li><b>Código:</b> fonte pixel monoespaçada, destaque de sintaxe nas cores da paleta, linha ativa acesa em sincronia com o personagem.</li>
+    <li><b>Som:</b> chiptune da série, "pulo" 8-bit, tique a cada passo de física no trecho do loop.</li>
+  </ul>
+</main>
+<script>
+// ---- tiny pixel renderer for the previews (90x160, scaled up) ----
+const PAL = { ink:'#0b0a18', bg:'#14112b', bg2:'#1f1a3d', lav:'#8b7fd0', lavl:'#c9c0f0', cream:'#f2e6c4', white:'#fff8e7', gold:'#f0b93a', teal:'#5fe0c8', red:'#ff8a6b', blue:'#6fb4ff', skin:'#e8a77c', hair:'#87593f', shirt:'#6fb4ff', brick:'#5e3d2e', grass:'#1d7a46', code:'#c792ea' };
+const FONT = {}; // 3x5 digits/letters
+const G = 'A:010101111101101|B:110101110101110|C:011100100100011|D:110101101101110|E:111100110100111|F:111100110100100|G:011100101101011|H:101101111101101|I:111010010010111|J:001001001101010|K:101101110101101|L:100100100100111|M:101111111101101|N:110101101101101|O:010101101101010|P:110101110100100|Q:010101101110011|R:110101110101101|S:011100010001110|T:111010010010010|U:101101101101111|V:101101101101010|W:101101111111101|X:101101010101101|Y:101101010010010|Z:111001010100111|0:111101101101111|1:010110010010111|2:110001010100111|3:110001010001110|4:101101111001001|5:111100110001110|6:011100111101111|7:111001010010010|8:111101111101111|9:111101111001110|.:000000000000010|,:000000000010100|=:000111000111000|+:000010111010000|-:000000111000000|?:110001010000010|!:010010010000010|(:010100100100010|):010001001001010|/:001001010100100|:000010000010000|·:000000010000000|√:001001010110010|²:110010100111000';
+G.split('|').forEach(e => { const [k, v] = [e[0], e.slice(2)]; FONT[k] = v; });
+function txt(c, s, x, y, col, sc = 1) { c.fillStyle = col; let cx = x; for (const ch of s.toUpperCase()) { const g = FONT[ch]; if (g) for (let i = 0; i < 15; i++) if (g[i] === '1') c.fillRect(cx + (i % 3) * sc, y + Math.floor(i / 3) * sc, sc, sc); cx += 4 * sc; } }
+function tw(s, sc = 1) { return s.length * 4 * sc - sc; }
+function ctxt(c, s, y, col, sc = 1) { const x = Math.round(45 - tw(s, sc) / 2); c.fillStyle = PAL.ink; for (const [dx, dy] of [[-1,0],[1,0],[0,-1],[0,1]]) txt(c, s, x + dx, y + dy, PAL.ink, sc); txt(c, s, x, y, col, sc); }
+function R(c, x, y, w, h, col) { c.fillStyle = col; c.fillRect(Math.round(x), Math.round(y), Math.round(w), Math.round(h)); }
+function hero(c, x, y, air) {   // 7x12 sprite, feet at (x, y)
+  R(c, x - 3, y - 12, 6, 5, PAL.skin); R(c, x - 3, y - 13, 6, 2, PAL.hair); R(c, x + 1, y - 10, 1, 1, PAL.ink);
+  R(c, x - 3, y - 7, 6, 4, PAL.shirt); R(c, x - 3, y - 3, 6, 3, '#1f1a3d');
+  if (air) { R(c, x - 4, y - 7, 1, 3, PAL.skin); R(c, x + 3, y - 8, 1, 3, PAL.skin); } else { R(c, x - 4, y - 6, 1, 3, PAL.skin); R(c, x + 3, y - 6, 1, 3, PAL.skin); }
+}
+function sky(c) { R(c, 0, 0, 90, 160, PAL.bg); for (let i = 0; i < 26; i++) R(c, (i * 37) % 90, (i * 53) % 110, 1, 1, i % 3 ? PAL.lav : PAL.lavl); R(c, 64, 14, 10, 10, PAL.cream); }
+function ground(c, x0, x1, y) { R(c, x0, y, x1 - x0, 160 - y, PAL.brick); R(c, x0, y, x1 - x0, 2, PAL.grass); for (let x = x0; x < x1; x += 6) R(c, x, y + 6 + (x % 12 ? 0 : 4), 4, 1, '#3a2620'); }
+// physics, same as the script: step 0.02 s
+function simJump(h, g, fallMul, frames) { let y = 0, v = Math.sqrt(2 * g * h); const out = []; for (let i = 0; i < frames; i++) { out.push(y); const gg = v < 0 ? g * fallMul : g; v -= gg * 0.02; y += v * 0.02; if (y < 0) { y = 0; v = 0; } } return out; }
+const PX = 9;   // pixels per metre in the previews
+const scenes = {
+  hook(c, t) { sky(c); ground(c, 0, 34, 120); ground(c, 58, 90, 120); R(c, 76, 108, 9, 12, PAL.gold); R(c, 76, 112, 9, 1, PAL.brick);
+    const T = t % 6, fail = T < 2.6, k = fail ? T : T - 3;
+    if (T >= 2.6 && T < 3) { for (let y = 0; y < 160; y += 3) R(c, 0, y, 90, 1, 'rgba(201,192,240,.25)'); ctxt(c, '<<', 60, PAL.white, 3); }
+    else { const tj = Math.max(0, k - 0.5), x = 10 + Math.min(k, 0.5) * 30 + tj * (fail ? 18 : 30); let y = 120;
+      if (tj > 0) { const h = fail ? 1.2 : 2.4, v = Math.sqrt(2 * 9.8 * h); y = 120 - (v * tj - 4.9 * tj * tj) * PX; }
+      if (!fail && x > 62 && y > 120) y = 120; hero(c, Math.min(x, 72), Math.min(y, 170), tj > 0 && y < 120);
+      if (fail && y > 150) ctxt(c, 'X', 128, PAL.red, 3); }
+    ctxt(c, 'E SE VOCE SOUBESSE', 34, PAL.white); ctxt(c, 'PROGRAMAR A FISICA', 42, PAL.white); ctxt(c, 'DE UM JOGO?', 52, PAL.gold, 2); },
+  story(c, t) { sky(c); const rows = [['LUA', 3, 2.0, 1], ['TIJOLO', 1.2, 30, 1], ['CERTO', 2.4, 9.8, 2.5]];
+    rows.forEach(([name, h, g, fm], i) => { const y0 = 52 + i * 46; R(c, 0, y0, 90, 1, PAL.bg2); ground(c, 0, 90, y0); txt(c, name, 3, y0 + 4, i === 2 ? PAL.gold : PAL.lavl);
+      const tr = simJump(h, g, fm, 400), T = (t * 50) % 200 | 0, yy = tr[Math.min(T, 399)] * PX; for (let k = 0; k < T; k += 4) R(c, 20 + k * 0.3, y0 - tr[k] * PX, 1, 1, PAL.lav); hero(c, 20 + T * 0.3, y0 - yy, yy > 0); }); },
+  gravity(c, t) { sky(c); ground(c, 0, 90, 136); const v0 = Math.sqrt(2 * 9.8 * 3), T = (t % 2.2);
+    for (let k = 0; k <= 16; k++) { const tt = k * 0.1; if (tt > T) break; const x = 10 + tt * 45, y = 136 - (v0 * tt - 4.9 * tt * tt) * 12, vy = v0 - 9.8 * tt; if (y > 136) break; R(c, x, y, 2, 2, PAL.gold); const L = Math.round(vy * 2.2); R(c, x, Math.min(y, y - L), 1, Math.abs(L), vy > 0 ? PAL.teal : PAL.red); }
+    ctxt(c, 'GRAVIDADE', 30, PAL.white, 1); ctxt(c, '-9.8 M/S', 40, PAL.red, 2); ctxt(c, 'A CADA SEGUNDO', 54, PAL.white); },
+  loop(c, t) { sky(c); ground(c, 0, 90, 136); const v0 = Math.sqrt(2 * 9.8 * 3), n = Math.floor((t * 12) % 90); let y = 0, v = v0;
+    for (let i = 0; i < n; i++) { const y1 = y + v * 0.02; v -= 9.8 * 0.02; const px = 6 + i, py = 136 - Math.max(0, y1) * 12; R(c, px, py, 1, 136 - py, i === n - 1 ? PAL.gold : PAL.bg2); R(c, px, py, 1, 1, PAL.teal); y = y1; if (y < 0) break; }
+    const hl = Math.floor(t * 4) % 2; ctxt(c, 'V = V + G.DT', 24, hl ? PAL.gold : PAL.white); ctxt(c, 'Y = Y + V.DT', 32, hl ? PAL.white : PAL.gold); ctxt(c, '50X POR SEGUNDO', 46, PAL.teal); },
+  formula(c, t) { sky(c); ground(c, 0, 90, 136); for (let m = 0; m <= 3; m++) { R(c, 70, 136 - m * 27, 8, 1, PAL.cream); txt(c, m + 'M', 80, 134 - m * 27, PAL.cream); } R(c, 73, 55, 1, 81, PAL.cream);
+    const T = t % 2.4, v0 = Math.sqrt(2 * 9.8 * 3), y = Math.max(0, v0 * T - 4.9 * T * T); hero(c, 45, 136 - y * 27, y > 0);
+    ctxt(c, 'V = √(2GH)', 18, PAL.gold, 1); ctxt(c, '√(2.9.8.3)', 28, PAL.white); ctxt(c, '7.7 M/S', 38, PAL.teal, 2); },
+  unity(c, t) { R(c, 0, 0, 90, 160, '#1f1a3d'); R(c, 4, 20, 82, 120, PAL.ink); txt(c, 'INSPECTOR', 8, 24, PAL.lavl);
+    const rows = [['RIGIDBODY 2D', PAL.gold], ['GRAVITY 1', PAL.white], ['BOX COLLIDER', PAL.gold], ['GROUNDCHECK', PAL.gold], ['LAYER GROUND', PAL.white], ['PLAYERJUMP', PAL.teal]];
+    rows.forEach(([s, col], i) => { if (t % 4 > i * 0.5) { R(c, 8, 36 + i * 16, 74, 12, PAL.bg2); R(c, 8, 36 + i * 16, 2, 12, col); txt(c, s, 13, 39 + i * 16, col); } }); },
+  code(c, t) { R(c, 0, 0, 90, 160, PAL.ink); const L = ['IF (PULOU E NO CHAO)', '  V.Y = √(2.G.H)', 'IF (V.Y < 0)', '  V.Y += G.1.5.DT', 'ELSE IF (SOLTOU)', '  V.Y += G.1.DT'];
+    const cur = Math.floor(t * 1.2) % L.length; L.forEach((s, i) => { if (i === cur) R(c, 0, 18 + i * 10, 90, 9, PAL.bg2); txt(c, s, 3, 20 + i * 10, i === cur ? PAL.gold : (s.startsWith('IF') || s.startsWith('ELSE') ? PAL.code : PAL.white)); });
+    ground(c, 0, 90, 140); const T = t % 2, v0 = Math.sqrt(2 * 9.8 * 1.8), y = Math.max(0, v0 * T - 4.9 * T * T * (T > v0 / 9.8 ? 2.5 : 1)); hero(c, 45, 140 - y * 12, y > 0); },
+  feel(c, t) { sky(c); [['SEM', 1], ['COM', 2.5]].forEach(([s, fm], i) => { const y0 = 70 + i * 60; ground(c, 0, 90, y0); txt(c, s, 3, y0 + 4, i ? PAL.gold : PAL.lavl); const tr = simJump(2.4, 9.8, fm, 300), T = (t * 50) % 150 | 0; for (let k = 0; k < T; k += 3) R(c, 20 + k * 0.4, y0 - tr[k] * PX, 1, 1, i ? PAL.gold : PAL.lav); hero(c, 20 + T * 0.4, y0 - tr[T] * PX, tr[T] > 0); });
+    ctxt(c, 'CAI 2.5X MAIS', 20, PAL.white); ctxt(c, 'FORTE', 28, PAL.gold); },
+};
+const cvs = [...document.querySelectorAll('canvas[data-scene]')].map(el => ({ el, c: el.getContext('2d'), f: scenes[el.dataset.scene] }));
+const t0 = performance.now();
+function frame(now) { const t = (now - t0) / 1000; for (const { c, f } of cvs) { c.imageSmoothingEnabled = false; f(c, t); } requestAnimationFrame(frame); }
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

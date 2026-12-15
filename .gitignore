@@ -1,0 +1,14 @@
+node_modules/
+episodes/*/bundle.js
+episodes/*/out.mp4
+episodes/*/out.tmp.mp4
+episodes/*/soundtrack.wav
+episodes/*/parts/
+episodes/*/stills/
+episodes/*/assets/
+episodes/*/review/frames/
+tools/*/bundle.js
+*.log
+.DS_Store
+Thumbs.db
+_sync/

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formatos realidadepixel</title>
+<meta name="claude:search" content="Formato organizado e quadro de ideias de formato de animação para uma série de vídeos verticais em pixel art sobre ficção científica na vida real. Seis conceitos, cada um com uma prévia animada em pixel art, a estrutura de um episódio, o que reaproveita do motor e uma comparação. Parecido com um pitch de formato ou um moodboard de série.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0a18;--bg2:#14112b;--bg3:#1f1a3d;--ink:#f2e6c4;--dim:#c9c0f0;--gold:#f0b93a;--teal:#5fe0c8;--red:#ff8a6b;--line:#2d2552}
+:root[data-theme=light]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Pixelify Sans",system-ui,sans-serif;line-height:1.05;margin:0;color:var(--ink)}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+canvas{image-rendering:pixelated;image-rendering:crisp-edges;display:block;width:100%;height:auto;background:#0b0a18}
+a{color:var(--teal)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--bg2);border-bottom:4px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px)}
+.hero p{max-width:60ch;color:var(--dim);margin:14px 0 0}
+.hero .pick{margin-top:22px;padding:16px 18px;background:var(--bg3);color:var(--ink)}
+.hero .pick b{color:var(--gold)}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.strip canvas{border:3px solid var(--line)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero">
+<div class="wrap">
+<div>
+<h1>O formato da série: um episódio, cinco quadros fixos</h1>
+<p>Os seis formatos abaixo não competem entre si: cada um vira um quadro com nome, sempre na mesma ordem. A pessoa aprende a "ler" a série e passa a esperar cada parte, e os temas mudam por dentro.</p>
+<div class="pick">Ordem fixa: <b>Gancho</b>, <b>Fábrica</b> (como funcionaria), <b>Escada</b> (quanto pede), <b>Conta do Dia a Dia</b> (em coisas de casa) e <b>Veredito do Watt</b>. A cada quatro episódios, um quadro especial (Tribunal, Nota Fiscal ou Mana em kW) entra no lugar da Fábrica.</div>
+</div>
+<div class="strip" aria-label="Prévia dos três formatos recomendados">
+<canvas id="h1" width="180" height="320" role="img" aria-label="Fábrica do corpo vista de cima"></canvas>
+<canvas id="h2" width="180" height="320" role="img" aria-label="Escada de potência"></canvas>
+<canvas id="h3" width="180" height="320" role="img" aria-label="Chuveiros caindo numa pilha"></canvas>
+</div>
+</div>
+</header>
+
+
+<style>
+.tl{display:flex;margin-top:22px;height:64px;gap:3px}
+.tl div{display:flex;flex-direction:column;justify-content:center;padding:6px 8px;color:#0b0a18;font-weight:700;line-height:1.15;font-size:14px;overflow:hidden}
+.tl small{font-weight:400;font-size:13px}
+.beats{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.beats div{background:var(--bg2);padding:14px 16px}
+.beats h3{font-size:20px;margin-bottom:4px}
+.rules{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px;margin-top:18px}
+.rules div{border-top:3px solid var(--teal);padding-top:10px}
+.rules b{display:block;font-family:"Pixelify Sans",system-ui,sans-serif;font-size:19px;color:var(--teal);margin-bottom:4px;font-weight:700}
+.src{font-size:14px;color:var(--dim);margin-top:18px}
+@media(max-width:900px){.tl{height:auto;flex-wrap:wrap}.tl div{flex:1 1 30%!important;min-height:52px}}
+</style>
+<section class="band sec">
+<div class="wrap">
+<h2>O episódio padrão (45 s)</h2>
+<p>Planeje o gancho e o veredito primeiro e use o meio como ponte entre os dois. O último plano repete o primeiro, para o vídeo emendar sozinho quando recomeça.</p>
+<div class="tl" id="tl"></div>
+<div class="beats" id="beats"></div>
+<h2 style="margin-top:44px">O que a pesquisa diz e como vira regra</h2>
+<div class="rules" id="rules"></div>
+<p class="src">Fontes: princípios de Mayer (<a href="https://medicine.nus.edu.sg/medixperience/scholarly-article/mayers-12-principles-of-multimedia-instruction/">resumo NUS</a>, <a href="https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf">Mayer, UCSB</a>) · <a href="https://kurzgesagt.org/youtube/">processo da Kurzgesagt</a> · <a href="https://vidiq.com/blog/post/double-youtube-watch-time-looping-shorts">vidIQ sobre loops</a> · <a href="https://www.opus.pro/blog/ideal-youtube-shorts-length-format-retention">OpusClip sobre gancho e final</a> · <a href="https://kineclip.com/blog/how-to-end-a-short-video-payoff-loop-cta-2026/">Kineclip sobre finais</a> · <a href="https://bugnet.io/blog/how-to-make-pixel-art-that-reads-clearly">legibilidade em pixel art</a>. Os números de retenção nos primeiros segundos vêm de blogs do setor; trate como ordem de grandeza, não como medida exata.</p>
+</div>
+</section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:22px;margin-top:24px}
+.card{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:18px;background:var(--bg2);padding:16px}
+.card h3{font-size:26px;color:var(--gold)}
+.card .tag{color:var(--teal);font-weight:700;margin:6px 0 10px}
+.card ol{margin:8px 0 0;padding-left:1.2em}
+.card li{margin:2px 0}
+.card .meta{margin-top:12px;font-size:15px;color:var(--dim)}
+.card .meta b{color:var(--ink)}
+.sec h2{font-size:clamp(28px,3.4vw,40px)}
+.sec>p{color:var(--dim);max-width:70ch}
+@media(max-width:520px){.card{grid-template-columns:minmax(0,1fr)}.card canvas{max-width:200px}}
+</style>
+<section class="band sec">
+<div class="wrap">
+<h2>Os quadros</h2>
+<p>Fábrica, Escada e Conta são fixos; Tribunal, Nota Fiscal e Mana em kW revezam como quadro especial. Cada prévia roda com a paleta fixa de 48 cores da série. Os números das prévias são do episódio do raio pelas mãos: 3.000 kW pedidos contra ~2 kW do corpo.</p>
+<div class="cards" id="cards"></div>
+</div>
+</section>
+
+<style>
+.cmp{margin-top:20px;display:grid;gap:14px}
+.row{display:grid;grid-template-columns:minmax(0,190px) repeat(4,minmax(0,1fr));gap:10px;align-items:center}
+.row .n{font-family:"Pixelify Sans",system-ui,sans-serif;font-size:18px}
+.bar{height:14px;background:var(--bg3)}
+.bar i{display:block;height:100%;background:var(--teal)}
+.bar.e i{background:var(--red)}
+.hd{color:var(--dim);font-size:14px}
+@media(max-width:700px){.row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.row .n{grid-column:1/-1}.hd{display:none}}
+</style>
+<section class="band sec" style="background:var(--bg2)">
+<div class="wrap">
+<h2>Comparação</h2>
+<p>Notas de 1 a 5 na minha avaliação. A barra vermelha é o esforço de produção: quanto menor, mais rápido sai um episódio.</p>
+<div class="cmp" id="cmp">
+<div class="row hd"><span></span><span>Originalidade</span><span>Clareza didática</span><span>Gancho</span><span>Esforço por episódio</span></div>
+</div>
+</div>
+</section>
+
+<style>
+.sig{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px;margin-top:20px}
+.sig div{background:var(--bg3);padding:16px}
+.sig h3{font-size:20px;color:var(--teal);margin-bottom:6px}
+</style>
+<section class="band sec">
+<div class="wrap">
+<h2>Assinaturas que dá para ter em qualquer formato</h2>
+<p>São elementos que se repetem todo episódio e fazem a pessoa reconhecer a série em 1 segundo, sem depender do formato escolhido.</p>
+<div class="sig">
+<div><h3>Watt, o medidor</h3>Um mascote original: um medidor de energia com olhos, que aparece no canto e reage ao número. O ponteiro bate no fim e quebra quando a ficção pede demais.</div>
+<div><h3>O "plim" do veredito</h3>Um som curto e sempre igual na hora do número. Na décima vez, o público já sabe que o número vai aparecer.</div>
+<div><h3>Unidade da semana</h3>Todo episódio traduz o número principal em uma coisa brasileira: chuveiros, botijões, bananas, ônibus. Dá para os comentários sugerirem a próxima.</div>
+<div><h3>Placa de tomada</h3>A transição própria da série: em vez do zoom pixelado, a câmera entra por uma tomada e sai dentro do corpo. Combina com "energia" e é só de vocês.</div>
+<div><h3>Pergunta fixa no fim</h3>"E se fosse você?": o personagem olha para a câmera e mostra quantos de você precisaria para fazer aquilo. Rende comentário e compartilhamento.</div>
+</div>
+</div>
+</section>
+
+<script>
+{
+const P={ink:['#0b0a18','#14112b','#1f1a3d','#2d2552'],lav:['#463a7a','#8b7fd0','#c9c0f0'],skin:['#5a2e22','#8f4c33','#c27a55','#e8a77c','#ffd3ad'],hair:['#1a1214','#3a2620','#5e3d2e','#87593f'],blue:['#13234f','#1f3f8f','#2f62d6','#6fb4ff','#bfe3ff'],gold:['#5e3a10','#a8741c','#f0b93a','#ffe14d','#fff3a8'],red:['#4a0f1f','#93303b','#d93a3a','#ff8a6b','#ffd0bd'],bone:['#6e6248','#c9b88f','#f2e6c4','#fff8e7'],teal:['#0f3b40','#1f7f7a','#2fa898','#5fe0c8','#b5fff0'],metal:['#2b2e40','#3f4359','#5e6384','#a3a8c3','#e6e8f2'],green:['#0d2a1e','#1d7a46','#59ff8a']};
+const W=180,H=320;
+const R=(c,x,y,w,h,col)=>{c.fillStyle=col;c.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h))};
+const T=(c,s,x,y,col,sz=10,al='left')=>{c.font=`700 ${sz}px "Pixelify Sans",monospace`;c.textAlign=al;c.fillStyle=P.ink[0];for(const[dx,dy]of[[-1,0],[1,0],[0,-1],[0,1]])c.fillText(s,x+dx,y+dy);c.fillStyle=col;c.fillText(s,x,y)};
+const fr=(t,a)=>((t%a)+a)%a;
+// a small person sprite (original, generic)
+function guy(c,x,y,arm=0,col=P.teal[3]){R(c,x-3,y-22,6,6,P.skin[3]);R(c,x-3,y-24,6,2,P.hair[2]);R(c,x-4,y-16,8,9,col);R(c,x-4,y-7,3,8,P.blue[2]);R(c,x+1,y-7,3,8,P.blue[2]);R(c,x-4,y,3,2,P.red[2]);R(c,x+1,y,3,2,P.red[2]);if(arm)R(c,x+4,y-15,8,3,P.skin[3]);else R(c,x+4,y-15,2,7,P.skin[3])}
+
+const scenes={
+// 1. body factory, top-down tycoon view
+fabrica(c,t){R(c,0,0,W,H,P.hair[1]);
+ for(let y=0;y<H;y+=16)for(let x=0;x<W;x+=16)R(c,x,y,15,15,(x+y)%32?P.hair[1]:P.hair[2]);
+ const alarm=fr(t,8)>5;
+ R(c,14,30,60,48,P.gold[2]);R(c,14,30,60,6,P.gold[3]);T(c,'GORDURA',44,62,P.ink[0],10,'center');
+ for(let i=0;i<3;i++){const x=24+i*52,y=200;R(c,x,y,34,30,alarm?P.red[3]:P.red[2]);R(c,x+12,y-14,8,14,P.metal[2]);
+  for(let k=0;k<4;k++){const ph=fr(t*0.8+k*0.25+i*0.1,1);c.globalAlpha=1-ph;R(c,x+14+Math.sin(k+t*2)*4,y-16-ph*26,6,6,alarm?P.red[3]:P.metal[3]);c.globalAlpha=1}}
+ T(c,'MITOCÔNDRIAS',90,250,P.bone[2],10,'center');
+ R(c,40,78,8,122,P.metal[1]);R(c,40,190,120,8,P.metal[1]);
+ for(let i=0;i<14;i++){const u=fr(t*0.25+i/14,1);let x,y;if(u<0.5){x=41;y=80+u*2*112}else{x=42+(u-0.5)*2*112;y=191}R(c,x,y,6,6,P.gold[3])}
+ R(c,40,270,100,34,P.red[1]);for(let i=0;i<10;i++)R(c,44+i*10,274+Math.abs(Math.sin(t*6+i))*3,6,24,P.red[3]);T(c,'MÚSCULO',90,316,P.bone[2],10,'center');
+ R(c,110,24,60,40,P.ink[1]);T(c,'PEDIDO',140,38,P.dim||P.lav[2],9,'center');T(c,'3.000 KW',140,54,alarm?P.red[3]:P.gold[3],11,'center');
+ if(alarm){R(c,0,0,W,4,P.red[2]);R(c,0,H-4,W,4,P.red[2])}},
+// 2. power ladder: each step is x10
+escada(c,t){R(c,0,0,W,H,P.ink[1]);const items=['LÂMPADA','TV','MICRO-ONDAS','2 CHUVEIROS','CARRO','TREM','RAIO'],vals=['10 W','100 W','1 KW','10 KW','100 KW','1.000 KW','3.000 KW'],lg=[1,2,3,4,5,6,6.48];
+ const hv=l=>22+38*(l-1),step=Math.min(6,Math.floor(fr(t,8)/1.0));
+ for(let i=0;i<7;i++){const x=4+i*25,h=hv(lg[i]),y=H-16-h,on=i<=step;R(c,x,y,23,h,on?(i===6?P.red[2]:P.teal[2]):P.ink[3]);R(c,x,y,23,3,on?(i===6?P.red[3]:P.teal[3]):P.ink[3]);
+  if(on){c.save();c.translate(x+16,y+8);c.rotate(Math.PI/2);T(c,items[i],0,0,P.ink[0],9);c.restore();T(c,vals[i],x+11,y-6-(i%2)*10,P.bone[2],7,'center')}}
+ const gx=4+step*25+11,gy=H-16-hv(lg[step]);guy(c,gx,gy-2,step===6&&fr(t*4,1)>0.5);
+ const by=H-16-hv(Math.log10(2000));R(c,0,by,W,2,P.gold[3]);T(c,'SEU CORPO: 2 KW',6,by-6,P.gold[3],9)},
+// 3. everyday unit: showers piling up
+conta(c,t){R(c,0,0,W,H,P.blue[0]);const n=Math.floor(fr(t,8)/8*120);
+ for(let i=0;i<n;i++){const col=i%12,row=Math.floor(i/12),x=6+col*14,y=H-26-row*14;R(c,x,y,12,10,P.metal[3]);R(c,x+2,y+10,8,2,P.metal[2]);for(let k=0;k<3;k++)R(c,x+2+k*3,y+12+fr(t*3+i,1)*0,1,2,P.blue[3])}
+ const shown=Math.round(n/120*545);T(c,shown+' CHUVEIROS',90,40,P.bone[3],14,'center');T(c,'LIGADOS AO MESMO TEMPO',90,58,P.blue[3],9,'center');T(c,'= 1 RAIO DE 1 SEGUNDO',90,74,P.gold[3],9,'center')},
+// 4. RPG battle menu: mana in kW
+rpg(c,t){R(c,0,0,W,H,P.green[0]);R(c,0,150,W,30,P.hair[2]);guy(c,40,176,fr(t,4)>2);
+ R(c,120,140,40,36,P.metal[2]);R(c,124,136,30,8,P.metal[3]);
+ R(c,6,200,W-12,112,P.ink[0]);R(c,8,202,W-16,108,P.ink[2]);
+ const sel=fr(t,4)>1.2;T(c,'ATAQUES',16,218,P.bone[2],10);T(c,(sel?'> ':'  ')+'RAIO   3.000 KW',16,236,sel?P.gold[3]:P.bone[1],10);T(c,'  SOCO       1 KW',16,252,P.bone[1],10);
+ T(c,'MANA',16,276,P.lav[2],9);R(c,50,270,110,8,P.ink[3]);R(c,50,270,110*(2/3000)*40,8,P.blue[3]);T(c,'2 KW',150,290,P.blue[3],9,'right');
+ if(fr(t,4)>2.4){R(c,20,90,140,26,P.red[1]);T(c,'MANA INSUFICIENTE',90,107,P.bone[3],10,'center')}},
+// 5. receipt of the impossible
+nota(c,t){R(c,0,0,W,H,P.ink[2]);R(c,20,0,140,22,P.metal[1]);R(c,30,18,120,4,P.ink[0]);
+ const lines=[['ESTOURAR PEDRA','3 MJ'],['MÚSCULO 25%','12 MJ'],['CALOR','9 MJ'],['TEMPO','1 S'],['---',''],['TOTAL','3.000 KW'],['SEU LIMITE','2 KW']];
+ const k=Math.min(lines.length,Math.floor(fr(t,8)/0.7)),hh=30+k*20;R(c,30,22,120,hh,P.bone[3]);
+ for(let i=0;i<k;i++){const[a,b]=lines[i];c.font='700 9px "Pixelify Sans",monospace';c.fillStyle=P.ink[0];c.textAlign='left';c.fillText(a,36,40+i*20);c.textAlign='right';c.fillText(b,144,40+i*20)}
+ for(let x=30;x<150;x+=6)R(c,x,22+hh,3,3,P.bone[3]);
+ if(k===lines.length){c.save();c.translate(90,22+hh+30);c.rotate(-0.2);R(c,-52,-14,104,28,P.red[2]);T(c,'RECUSADO',0,6,P.bone[3],14,'center');c.restore()}},
+// 6. physics court
+tribunal(c,t){R(c,0,0,W,H,P.hair[1]);R(c,0,60,W,70,P.hair[2]);R(c,40,70,100,50,P.hair[3]);
+ R(c,84,46,12,14,P.skin[3]);R(c,80,58,20,14,P.ink[0]);const g=Math.abs(Math.sin(t*3))*10;R(c,110,48-g,14,6,P.hair[0]);R(c,116,54-g,2,10,P.hair[0]);
+ T(c,'FÍSICA',90,134,P.bone[2],10,'center');guy(c,40,214);T(c,'RÉU: O RAIO',40,232,P.gold[3],8,'center');
+ R(c,118,190,16,24,P.gold[3]);T(c,'ATP',126,232,P.gold[3],8,'center');
+ R(c,8,244,W-16,68,P.ink[0]);R(c,10,246,W-20,64,P.bone[3]);const s='"EU SÓ TENHO 25 KJ NO CORPO TODO."',n=Math.floor(fr(t*14,s.length+20));
+ c.font='700 9px "Pixelify Sans",monospace';c.fillStyle=P.ink[0];c.textAlign='left';const sh=s.slice(0,n);c.fillText(sh.slice(0,26),16,266);c.fillText(sh.slice(26),16,282);T(c,'ATP:',16,300,P.red[2],8)}
+};
+
+const F=[
+ {k:'fabrica',name:'A Fábrica do Corpo',tag:'O corpo visto de cima, como um jogo de construir fábrica.',
+  beats:['Gancho: chega um "pedido" na fábrica, como "3.000 kW em 1 segundo".','Mapa vivo: armazém de gordura, esteiras de sangue, usinas de mitocôndria, linha de músculos.','A fábrica tenta: esteiras aceleram, usinas soltam fumaça.','Gargalo: uma peça trava, e esse é o número.','Sobrecarga: alarmes, fogo, a fábrica "cozinha".','Fim: relatório do turno e quanto faltou.'],
+  reuse:'motor 2D do corte de pele, paleta, rótulos e som',risk:'mapa novo para órgãos diferentes; vale montar uma biblioteca de prédios',s:[5,5,4,3]},
+ {k:'escada',name:'Escada de Potência',tag:'Cada degrau é 10X o anterior, com uma coisa conhecida em cima, e uma linha dourada marca o seu corpo.',
+  beats:['Gancho: o personagem tenta o poder e não acontece nada.','Ele sobe degraus: lâmpada (10 W), TV, micro-ondas, 2 chuveiros, carro, trem (1.000 kW).','A linha dourada do corpo (~2 kW) fica lá embaixo, entre o micro-ondas e os chuveiros.','A escada continua até o poder pedido, e a câmera sobe junto.','Número: quantos degraus faltam.'],
+  reuse:'gráfico de escada do episódio do relógio, personagem 3D',risk:'fica repetitivo se usado sozinho; melhor como momento do número',s:[4,5,4,2]},
+ {k:'conta',name:'Conta do Dia a Dia',tag:'Todo número vira uma coisa brasileira empilhada na tela.',
+  beats:['Gancho: "um raio pelas mãos gasta quanto?"','A conta aparece em coisas: 545 chuveiros ligados, 27 bananas por segundo.','As coisas caem e se empilham até cobrir a tela.','Comparação final: a pilha do pedido contra a pilha do corpo.'],
+  reuse:'só 2D, rápido de produzir',risk:'sozinho é raso; ótimo como camada em cima de outro formato',s:[4,4,5,1]},
+ {k:'rpg',name:'Mana em kW',tag:'Uma batalha de RPG em que a barra de mana mede energia de verdade.',
+  beats:['Gancho: tela de batalha, o herói escolhe "RAIO".','"Mana insuficiente": a barra de mana é a potência real do corpo.','Menu de status: HP vira temperatura, mana vira ATP e a velocidade da mana é o limite em kW.','O herói tenta itens: banana, café, gordura. Cada um mostra o que muda.','Final: "fuja" ou "chame 1.500 amigos".'],
+  reuse:'personagem, fonte pixel, UI de menus nova',risk:'é paródia de jogo genérico; não pode imitar nenhum jogo específico',s:[4,4,5,3]},
+ {k:'nota',name:'Nota Fiscal do Impossível',tag:'O poder vira uma conta impressa linha a linha.',
+  beats:['Gancho: a impressora começa a cuspir papel.','Cada passo do poder é um item da nota, com o custo em energia.','Perdas e calor aparecem como "taxas".','Total, depois "seu limite", e o cartão é RECUSADO.','Fim: o recibo cai no chão ao lado do personagem.'],
+  reuse:'2D simples e 3D só no começo e no fim',risk:'pouca ação; depende de bom som de impressora e ritmo',s:[4,5,4,1]},
+ {k:'tribunal',name:'Tribunal da Física',tag:'A ficção é julgada e cada parte do corpo é testemunha.',
+  beats:['Gancho: "o réu é acusado de disparar raio pelas mãos".','Testemunhas: Gordura ("eu tenho energia!"), ATP ("eu só tenho 25 kJ"), Músculo ("eu esquento").','A física pede a conta: 3.000 kW contra ~2 kW.','Veredito com martelo: impossível, por potência.'],
+  reuse:'cenário fixo reaproveitável, falas em caixa de diálogo',risk:'mais texto na tela; precisa de falas muito curtas',s:[5,3,4,2]},
+];
+
+const TL=[['Gancho','0–3 s','#ff8a6b',3],['Pergunta','3–5 s','#f2e6c4',2],['Fábrica','5–20 s','#f0b93a',15],['Escada','20–28 s','#5fe0c8',8],['Conta','28–33 s','#6fb4ff',5],['Veredito','33–41 s','#c9c0f0',8],['Loop','41–45 s','#ff8a6b',4]];
+document.getElementById('tl').innerHTML=TL.map(([n,t,c,w])=>`<div style="flex:${w};background:${c}">${n}<small>${t}</small></div>`).join('');
+const BE=[['Gancho','A ação e a consequência impossível, sem texto. Primeiro quadro já em movimento, sem tela de título.'],['Pergunta','Uma linha na tela: "dá pra fazer isso de verdade?". É o único texto longo do vídeo.'],['Fábrica','O mecanismo por dentro, de 4 a 5 etapas, um rótulo por vez, com a câmera seguindo o fluxo. Pode ser o corte do corpo ou a fábrica vista de cima.'],['Escada','O número: o personagem sobe degraus de 10X até o pedido, e a linha dourada marca "você".'],['Conta do Dia a Dia','A tradução: o mesmo número em chuveiros, bananas ou botijões, empilhados na tela.'],['Veredito do Watt','O mascote mede, o ponteiro estoura, sai o "plim" de sempre e a resposta curta. Depois a virada, como em "a gordura daria 37 raios".'],['Loop','O personagem volta à pose do primeiro quadro e olha para a câmera com "e se fosse você?". O vídeo recomeça emendado.']];
+document.getElementById('beats').innerHTML=BE.map(([h,p])=>`<div><h3>${h}</h3>${p}</div>`).join('');
+const RU=[['Primeiro segundo decide','Blogs do setor estimam que a decisão de ficar ou passar acontece em 1 a 2 segundos. Regra: nada de título, logo ou fade no começo; o primeiro quadro já mostra a ação.'],['Gancho e final primeiro','Escreva o gancho e o veredito antes de tudo; o meio é a ponte entre eles.'],['Final que emenda','A recomendação do YouTube é planejar o final para emendar no começo, com imagem e som contínuos. Regra: o último plano repete o primeiro.'],['Cortar o que distrai (coerência)','As pessoas aprendem melhor sem material extra. Regra: nada de painel, legenda de cores ou velocímetro se não for o assunto daquele momento.'],['Destacar o essencial (sinalização)','Marcar o que importa ajuda a aprender. Regra: o anel pulsante e o rótulo apontam só a peça da vez.'],['Palavra junto com a imagem','Texto curto colado na ação que ele descreve, aparecendo ao mesmo tempo. Regra: rótulo com fio, nunca uma caixa longe.'],['Narração ajuda mais que texto','Mayer mostra que imagem com fala ensina melhor do que imagem com texto escrito. Maior mudança possível: narrar (sua voz ou uma voz sintética) e deixar na tela só palavras-chave.'],['Pesquisa com folha de fontes','A Kurzgesagt fecha cada vídeo com uma folha de fontes. Regra: cada episódio tem storyboard com contas e links, e o link vai na descrição.'],['Série reconhecível','Repita o formato e mude o tema. Quadros com nome e ordem fixa fazem a pessoa reconhecer a série em 1 segundo.'],['Personagem legível','Em pixel art pequena, silhueta forte, rosto simples, contorno e contraste valem mais que detalhe.']];
+document.getElementById('rules').innerHTML=RU.map(([b,p])=>`<div><b>${b}</b>${p}</div>`).join('');
+document.getElementById('cards').innerHTML=F.map(f=>`<article class="card"><canvas data-k="${f.k}" width="180" height="320" role="img" aria-label="Prévia animada: ${f.name}"></canvas><div><h3>${f.name}</h3><div class="tag">${f.tag}</div><ol>${f.beats.map(b=>`<li>${b}</li>`).join('')}</ol><div class="meta"><b>Reaproveita:</b> ${f.reuse}.<br><b>Cuidado:</b> ${f.risk}.</div></div></article>`).join('');
+document.getElementById('cmp').insertAdjacentHTML('beforeend',F.map(f=>`<div class="row"><span class="n">${f.name}</span>${f.s.map((v,i)=>`<div class="bar${i===3?' e':''}" title="${v} de 5"><i style="width:${v*20}%"></i></div>`).join('')}</div>`).join(''));
+
+const cans=[...document.querySelectorAll('canvas[data-k]')].map(el=>[el,el.dataset.k]);
+cans.push([document.getElementById('h1'),'fabrica'],[document.getElementById('h2'),'escada'],[document.getElementById('h3'),'conta']);
+const ctxs=cans.map(([el,k])=>{const c=el.getContext('2d');c.imageSmoothingEnabled=false;return[c,k,el]});
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let vis=new Set(ctxs.map(x=>x[2]));
+const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting)vis.add(e.target);else vis.delete(e.target)}});
+ctxs.forEach(x=>io.observe(x[2]));
+function frame(ms){const t=still?5.5:ms/1000;for(const[c,k,el]of ctxs){if(!still&&!vis.has(el))continue;try{scenes[k](c,t)}catch(e){}}if(!still)requestAnimationFrame(frame)}
+document.fonts?.ready?.then(()=>requestAnimationFrame(frame))??requestAnimationFrame(frame);
+}
+</script>
+</body>
+</html>

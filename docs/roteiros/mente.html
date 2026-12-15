@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roteiro: ler mentes</title>
+<style>
+  :root { --ink:#0b0a18; --bg:#14112b; --bg2:#1f1a3d; --lav:#8b7fd0; --lavl:#c9c0f0; --cream:#f2e6c4; --gold:#f0b93a; --teal:#5fe0c8; --red:#ff8a6b; --blue:#6fb4ff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--cream); font: 16px/1.55 ui-monospace, "Cascadia Code", Menlo, Consolas, monospace; }
+  main { max-width: 900px; margin: 0 auto; padding: 32px 20px 80px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; color: #fff8e7; }
+  h2 { font-size: 20px; margin: 48px 0 12px; color: var(--gold); border-bottom: 2px solid var(--bg2); padding-bottom: 6px; }
+  h3 { font-size: 17px; margin: 0 0 6px; color: #fff8e7; }
+  p { margin: 0 0 12px; }
+  .lead { color: var(--lavl); max-width: 70ch; }
+  .facts { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0; }
+  .fact { background: var(--bg2); border: 1px solid #2d2552; padding: 10px 14px; border-radius: 4px; }
+  .fact b { display: block; color: var(--gold); font-size: 18px; }
+  .fact span { color: var(--lavl); font-size: 13px; }
+  .timeline { display: flex; height: 34px; border-radius: 4px; overflow: hidden; margin: 10px 0 6px; font-size: 11px; }
+  .timeline div { display: flex; align-items: center; justify-content: center; color: var(--ink); font-weight: 700; white-space: nowrap; overflow: hidden; }
+  .tl-legend { color: var(--lavl); font-size: 13px; }
+  .beat { display: grid; grid-template-columns: 200px 1fr; gap: 20px; background: var(--bg2); border: 1px solid #2d2552; border-radius: 6px; padding: 16px; margin: 14px 0; }
+  .beat canvas { width: 200px; height: 356px; image-rendering: pixelated; background: var(--ink); border-radius: 4px; display: block; }
+  .time { color: var(--teal); font-size: 13px; }
+  .screen { color: #fff8e7; background: var(--ink); border-left: 3px solid var(--gold); padding: 6px 10px; margin: 8px 0; font-size: 14px; }
+  .vo { color: var(--lavl); font-size: 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid #2d2552; vertical-align: top; }
+  th { color: var(--gold); font-weight: 600; }
+  ul { padding-left: 20px; } li { margin: 4px 0; }
+  .note { color: var(--lavl); font-size: 14px; }
+  a { color: var(--teal); }
+  @media (max-width: 620px) { .beat { grid-template-columns: 1fr; } .beat canvas { margin: 0 auto; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>E se você pudesse ler mentes?</h1>
+  <p class="lead">Episódio da série "Ficção científica na vida real", no formato padrão: Gancho, Pergunta, Fábrica, Escada, Conta do Dia a Dia, Veredito do Watt e Loop. O protagonista ouve os pensamentos da rua inteira, até o barulho engolir tudo. A resposta: à distância é impossível; com implante, treino e permissão, já existe.</p>
+  <div class="facts">
+    <div class="fact"><b>~52 s</b><span>vertical, 1080×1920</span></div>
+    <div class="fact"><b>10–100 fT</b><span>campo de uma região ativa do cérebro</span></div>
+    <div class="fact"><b>100 milhões X</b><span>mais fraco que o campo da Terra</span></div>
+    <div class="fact"><b>74%</b><span>recorde de "voz interior" lida (com implante)</span></div>
+  </div>
+
+  <h2>Linha do tempo</h2>
+  <div class="timeline">
+    <div style="flex:6;background:#f0b93a">GANCHO</div>
+    <div style="flex:3;background:#fff8e7">?</div>
+    <div style="flex:9;background:#5fe0c8">SINAL</div>
+    <div style="flex:8;background:#6fb4ff">DISTÂNCIA</div>
+    <div style="flex:8;background:#c9c0f0">IDIOMA</div>
+    <div style="flex:6;background:#ff8a6b">ESCADA</div>
+    <div style="flex:5;background:#59ff8a">CONTA</div>
+    <div style="flex:4;background:#8b7fd0">WATT</div>
+    <div style="flex:3;background:#f0b93a">LOOP</div>
+  </div>
+  <p class="tl-legend">0:00 → 0:52. Os três blocos do meio são a Fábrica: sinal, distância e idioma.</p>
+
+  <h2>Quadro a quadro</h2>
+  <p class="note">As prévias são rascunhos animados pra mostrar a ideia e o ritmo. No vídeo final, as cenas de rua e de cabeça saem no motor 3D da série, com o protagonista, a cidade e a trilha chiptune; os gráficos saem em pixel art 2D, como no episódio do dragão.</p>
+
+  <div class="beat"><canvas data-scene="hook" width="90" height="160"></canvas><div>
+    <span class="time">0:00 – 0:06 · GANCHO</span><h3>A rua inteira na cabeça dele</h3>
+    <p>Calçada à noite, gente passando. Balões de pensamento estouram em cima de cada pessoa: "ESQUECI O GÁS?", "TÔ ATRASADO", "QUE FOME". Vão se acumulando, ficam rápidos demais e viram chiado. O protagonista leva as mãos à cabeça.</p>
+    <div class="screen">E SE VOCÊ PUDESSE LER MENTES?</div>
+  </div></div>
+
+  <div class="beat"><canvas data-scene="ask" width="90" height="160"></canvas><div>
+    <span class="time">0:06 – 0:09 · PERGUNTA</span><h3>Dá pra captar um pensamento?</h3>
+    <p>Rebobina. Close numa pessoa só, um balão só. Zoom pixelado entrando na cabeça.</p>
+    <div class="screen">DÁ PRA CAPTAR UM PENSAMENTO?</div>
+  </div></div>
+
+  <div class="beat"><canvas data-scene="signal" width="90" height="160"></canvas><div>
+    <span class="time">0:09 – 0:18 · FÁBRICA 1: O SINAL</span><h3>Pensar é corrente elétrica</h3>
+    <p>Corte da cabeça em pixel art: neurônios piscando, um pulso correndo pelos fios. Em volta, aparecem linhas de campo magnético saindo do crânio. Um medidor mostra o valor e, ao lado, uma barra gigante com o campo da Terra.</p>
+    <div class="screen">SEU CÉREBRO: 10 A 100 fT<br>100 MILHÕES X MAIS FRACO QUE O CAMPO DA TERRA</div>
+  </div></div>
+
+  <div class="beat"><canvas data-scene="distance" width="90" height="160"></canvas><div>
+    <span class="time">0:18 – 0:26 · FÁBRICA 2: A DISTÂNCIA</span><h3>Some com o cubo da distância, e a cidade grita mais alto</h3>
+    <p>O protagonista a 4 cm de uma cabeça, depois a 1 m. As linhas de campo minguam. Então entram carros, celulares e fios de poste, cada um com seu chiado, e o sinal some no meio do ruído.</p>
+    <div class="screen">4 cm → 1 m: ÷15.000<br>O RUÍDO DA CIDADE É MAIOR QUE O SINAL</div>
+  </div></div>
+
+  <div class="beat"><canvas data-scene="language" width="90" height="160"></canvas><div>
+    <span class="time">0:26 – 0:34 · FÁBRICA 3: O IDIOMA</span><h3>Cada cérebro fala um código próprio</h3>
+    <p>Duas cabeças pensam a mesma palavra, "MAÇÃ", e acendem padrões diferentes. O decodificador treinado na primeira lê certo; na segunda, sai lixo. Um relógio marca as horas de treino no scanner.</p>
+    <div class="screen">16 HORAS DE TREINO POR PESSOA<br>E SÓ FUNCIONA SE ELA COLABORAR</div>
+  </div></div>
+
+  <div class="beat"><canvas data-scene="ladder" width="90" height="160"></canvas><div>
+    <span class="time">0:34 – 0:40 · ESCADA</span><h3>A escada dos campos magnéticos</h3>
+    <p>O personagem desce degrau por degrau, cada um mil vezes mais fraco, até o pensamento a 1 metro, que mal aparece.</p>
+    <div class="screen">RESSONÂNCIA: 3 T · TERRA: 50 µT · CIDADE: 0,1 µT · CÉREBRO: 10–100 fT · CÉREBRO A 1 m: ~0,005 fT</div>
+  </div></div>
+
+  <div class="beat"><canvas data-scene="bill" width="90" height="160"></canvas><div>
+    <span class="time">0:40 – 0:45 · CONTA DO DIA A DIA</span><h3>Ler o metrô inteiro</h3>
+    <p>Um vagão cheio, 200 pessoas. Cada uma precisa de 16 horas no scanner pra calibrar. O contador roda.</p>
+    <div class="screen">200 PESSOAS × 16 h = 3.200 HORAS<br>133 DIAS SEM PARAR</div>
+  </div></div>
+
+  <div class="beat"><canvas data-scene="watt" width="90" height="160"></canvas><div>
+    <span class="time">0:45 – 0:49 · VEREDITO DO WATT</span><h3>O ponteiro nem se mexe</h3>
+    <p>A piada vira o avesso: desta vez o Watt aperta os olhos e o ponteiro não sai do zero, porque o sinal é fraco demais até pra ele. Carimbo duplo.</p>
+    <div class="screen">À DISTÂNCIA: IMPOSSÍVEL<br>COM IMPLANTE + TREINO + PERMISSÃO: JÁ EXISTE (74%)<br>E TEM SENHA MENTAL</div>
+  </div></div>
+
+  <div class="beat"><canvas data-scene="loop" width="90" height="160"></canvas><div>
+    <span class="time">0:49 – 0:52 · LOOP</span><h3>De volta à calçada</h3>
+    <p>Mesma rua do começo. Uma pessoa olha desconfiada pro protagonista e um balão sobe em cima dela, emendando no primeiro quadro.</p>
+    <div class="screen">"SERÁ QUE ELE TÁ LENDO MINHA MENTE?"</div>
+  </div></div>
+
+  <h2>Contas e fontes</h2>
+  <table>
+    <tr><th>O que</th><th>Valor</th><th>Conta / fonte</th></tr>
+    <tr><td>Campo de uma região ativa do córtex</td><td>10–100 fT</td><td>IEEE (magnetoencefalografia)</td></tr>
+    <tr><td>Comparado ao campo da Terra</td><td>~100 milhões X mais fraco</td><td>IEEE; NIST fala em "100 milhões de vezes"</td></tr>
+    <tr><td>Ruído magnético de uma cidade</td><td>~0,1 µT (10⁸ fT)</td><td>Wikipedia (MEG)</td></tr>
+    <tr><td>De 4 cm a 1 m da cabeça</td><td>÷ ~15.000</td><td>campo de dipolo cai com 1/r³: (100/4)³ = 15.625 · conta nossa</td></tr>
+    <tr><td>Cérebro a 1 m</td><td>~0,005 fT</td><td>~80 fT ÷ 15.625 · conta nossa</td></tr>
+    <tr><td>Treino do decodificador sem cirurgia</td><td>16 h por pessoa</td><td>Tang et al., Nature Neuroscience 2023 (NIH)</td></tr>
+    <tr><td>Precisa colaborar?</td><td>Sim, pra treinar e pra usar</td><td>Tang et al. 2023</td></tr>
+    <tr><td>Voz interior lida</td><td>até 74%, vocabulário de até 125 mil palavras</td><td>Kunz et al., Cell 2025 (Stanford)</td></tr>
+    <tr><td>Senha mental</td><td>reconhecida em mais de 98% das vezes</td><td>Kunz et al. 2025</td></tr>
+    <tr><td>Metrô cheio</td><td>200 × 16 h = 3.200 h ≈ 133 dias</td><td>conta nossa</td></tr>
+  </table>
+  <p class="note">Fontes: <a href="https://technav.ieee.org/topic/magnetoencephalography/">IEEE · MEG</a> · <a href="https://www.nist.gov/node/1084421">NIST</a> · <a href="https://www.wikipedia.com/wiki/Magnetoencephalogram">Wikipedia · MEG</a> · <a href="https://www.nih.gov/news-events/nih-research-matters/brain-decoder-turns-persons-brain-activity-into-words">NIH sobre Tang et al. 2023</a> · <a href="https://www.nature.com/articles/s41593-023-01304-9">Nature Neuroscience</a> · <a href="https://www.ninds.nih.gov/news-events/news/press-releases/decoding-inner-speech-brain-signals">NINDS sobre Kunz et al. 2025</a> · <a href="https://interestingengineering.com/science/inner-speech-decoded-with-74-accuracy">Interesting Engineering</a></p>
+  <p class="note">Os 74% e a senha vêm de quatro participantes com paralisia severa e eletrodos implantados no córtex motor; não é leitura de qualquer pessoa. O vídeo deixa isso claro no veredito.</p>
+
+  <h2>Como vou produzir</h2>
+  <ul>
+    <li><b>Rua (gancho e loop):</b> a cidade 3D do episódio do dragão vista do chão, com o protagonista e pedestres simples andando. Balões de pensamento em pixel art 2D presos à cabeça de cada um.</li>
+    <li><b>Cabeça por dentro:</b> corte 2D com neurônios piscando e um pulso correndo; as linhas de campo são desenhadas a partir da conta real (caem com 1/r³).</li>
+    <li><b>Ruído:</b> cada fonte (carro, celular, poste) ganha um chiado visual e sonoro; o sinal do cérebro afunda no meio.</li>
+    <li><b>Idioma:</b> dois painéis de padrões de pixels, decodificador com barra de confiança.</li>
+    <li><b>Escada, conta e Watt:</b> reaproveitam o estilo do episódio do dragão, com o Watt numa reação nova (o ponteiro que não sai do zero).</li>
+    <li><b>Som:</b> burburinho de pensamentos que vira chiado, "pop" a cada balão, o "plim" fixo do veredito.</li>
+  </ul>
+</main>
+<script>
+const PAL = { ink:'#0b0a18', bg:'#14112b', bg2:'#1f1a3d', lav:'#8b7fd0', lavl:'#c9c0f0', cream:'#f2e6c4', white:'#fff8e7', gold:'#f0b93a', teal:'#5fe0c8', red:'#ff8a6b', blue:'#6fb4ff', skin:'#e8a77c', hair:'#87593f', shirt:'#6fb4ff', green:'#59ff8a', pink:'#ff8a6b', grey:'#5e6384' };
+const FONT = {};
+'A:010101111101101|B:110101110101110|C:011100100100011|D:110101101101110|E:111100110100111|F:111100110100100|G:011100101101011|H:101101111101101|I:111010010010111|J:001001001101010|K:101101110101101|L:100100100100111|M:101111111101101|N:110101101101101|O:010101101101010|P:110101110100100|Q:010101101110011|R:110101110101101|S:011100010001110|T:111010010010010|U:101101101101111|V:101101101101010|W:101101111111101|X:101101010101101|Y:101101010010010|Z:111001010100111|0:111101101101111|1:010110010010111|2:110001010100111|3:110001010001110|4:101101111001001|5:111100110001110|6:011100111101111|7:111001010010010|8:111101111101111|9:111101111001110|.:000000000000010|,:000000000010100|=:000111000111000|+:000010111010000|-:000000111000000|?:110001010000010|!:010010010000010|/:001001010100100|:000010000010000|%:101001010100101'
+  .split('|').forEach(e => { FONT[e[0]] = e.slice(2); });
+function txt(c, s, x, y, col, sc = 1) { c.fillStyle = col; let cx = x; for (const ch of s.toUpperCase()) { const g = FONT[ch]; if (g) for (let i = 0; i < 15; i++) if (g[i] === '1') c.fillRect(cx + (i % 3) * sc, y + Math.floor(i / 3) * sc, sc, sc); cx += 4 * sc; } }
+const tw = (s, sc = 1) => s.length * 4 * sc - sc;
+function ctxt(c, s, y, col, sc = 1) { const x = Math.round(45 - tw(s, sc) / 2); for (const [dx, dy] of [[-1,0],[1,0],[0,-1],[0,1]]) txt(c, s, x + dx, y + dy, PAL.ink, sc); txt(c, s, x, y, col, sc); }
+function R(c, x, y, w, h, col) { c.fillStyle = col; c.fillRect(Math.round(x), Math.round(y), Math.round(w), Math.round(h)); }
+function disc(c, x, y, r, col) { for (let yy = -r; yy <= r; yy++) for (let xx = -r; xx <= r; xx++) if (xx * xx + yy * yy <= r * r + r * 0.5) R(c, x + xx, y + yy, 1, 1, col); }
+function person(c, x, y, shirt, hair = PAL.hair) { R(c, x - 3, y - 12, 6, 5, PAL.skin); R(c, x - 3, y - 13, 6, 2, hair); R(c, x - 3, y - 7, 6, 5, shirt); R(c, x - 3, y - 2, 2, 2, PAL.bg2); R(c, x + 1, y - 2, 2, 2, PAL.bg2); }
+function street(c, t) { R(c, 0, 0, 90, 160, PAL.bg); for (let i = 0; i < 6; i++) { const x = i * 16 - 4, h = 40 + (i * 37) % 40; R(c, x, 110 - h, 14, h, PAL.bg2); for (let y = 114 - h; y < 106; y += 5) for (let k = 2; k < 12; k += 4) if ((i * 7 + y + k) % 3 === 0) R(c, x + k, y, 2, 2, PAL.gold); } R(c, 0, 110, 90, 50, '#1f1a3d'); R(c, 0, 128, 90, 2, PAL.gold); }
+function bubble(c, x, y, s, col = PAL.white) { const w = tw(s) + 6; R(c, x - w / 2, y - 9, w, 9, col); R(c, x - 1, y, 2, 2, col); R(c, x, y + 3, 1, 1, col); txt(c, s, x - w / 2 + 3, y - 7, PAL.ink); }
+function head(c, x, y, r) { disc(c, x, y, r, PAL.skin); for (let a = -2.6; a < -0.5; a += 0.05) R(c, x + Math.cos(a) * r, y + Math.sin(a) * r, 2, 2, PAL.hair); }
+const THOUGHTS = ['GAS?', 'FOME', 'ATRASO', 'BOLETO', 'OI?', 'CHUVA'];
+const scenes = {
+  hook(c, t) { street(c, t); const T = t % 5;
+    const ppl = [[14, PAL.red], [32, PAL.teal], [58, PAL.gold], [76, PAL.lav]]; ppl.forEach(([x, col], i) => person(c, (x + t * 6 * (i % 2 ? 1 : -1) + 200) % 100 - 5, 126, col));
+    person(c, 45, 140, PAL.shirt); R(c, 42, 126, 6, 2, PAL.red);
+    const n = Math.min(12, Math.floor(T * 3));
+    for (let i = 0; i < n; i++) { const x = 12 + (i * 29) % 66, y = 60 + (i * 17) % 40; if (T > 3.2) { for (let k = 0; k < 14; k++) R(c, x - 8 + ((k * 7 + t * 90) % 16), y - 6 + (k * 5) % 8, 1, 1, k % 2 ? PAL.white : PAL.lav); } else bubble(c, x, y, THOUGHTS[i % 6]); }
+    if (T > 3.2) { R(c, 39, 124, 2, 6, PAL.skin); R(c, 50, 124, 2, 6, PAL.skin); }
+    ctxt(c, 'E SE VOCE', 14, PAL.white); ctxt(c, 'PUDESSE', 22, PAL.white); ctxt(c, 'LER MENTES?', 32, PAL.gold, 1); },
+  ask(c, t) { street(c, t); const T = t % 3, z = Math.min(1, T / 2);
+    const r = 6 + z * 30; head(c, 45, 80, Math.round(r)); bubble(c, 45, 80 - r - 4, 'FOME');
+    if (z > 0.6) for (let i = 0; i < 20; i++) R(c, 45 - r * 0.6 + (i * 13) % (r * 1.2), 70 + (i * 7) % (r * 0.8), 1, 1, (i + Math.floor(t * 8)) % 3 ? PAL.lav : PAL.gold);
+    ctxt(c, 'DA PRA CAPTAR', 20, PAL.white); ctxt(c, 'UM PENSAMENTO?', 28, PAL.gold); },
+  signal(c, t) { R(c, 0, 0, 90, 160, PAL.ink); const cx = 45, cy = 70;
+    for (let k = 1; k <= 4; k++) { const r = 24 + k * 7; for (let a = 0; a < 6.28; a += 0.08) { const ph = (a * 3 + t * 3 - k) % 6.28; if (ph < 3) R(c, cx + Math.cos(a) * r, cy + Math.sin(a) * r * 0.8, 1, 1, k < 3 ? PAL.teal : PAL.bg2); } }
+    disc(c, cx, cy, 22, '#2d2552'); disc(c, cx, cy, 20, '#c27a55');
+    for (let i = 0; i < 14; i++) { const x = cx - 14 + (i * 11) % 28, y = cy - 12 + (i * 7) % 24, on = Math.sin(t * 6 + i * 1.7) > 0.6; R(c, x, y, 2, 2, on ? PAL.gold : '#5e3d2e'); }
+    R(c, 6, 112, 78, 6, PAL.bg2); R(c, 6, 112, 1, 6, PAL.teal); txt(c, 'CEREBRO', 6, 104, PAL.teal); R(c, 6, 128, 78, 6, PAL.red); txt(c, 'TERRA X100.000.000', 6, 120, PAL.red);
+    ctxt(c, '10-100 FT', 16, PAL.gold, 2); },
+  distance(c, t) { R(c, 0, 0, 90, 160, PAL.ink); const T = t % 5, d = 4 + Math.min(1, T / 2) * 60;
+    head(c, 14, 80, 9); for (let k = 1; k <= 3; k++) { const a = Math.max(0, 1 - d / 70); for (let y = -k * 6; y <= k * 6; y += 2) if (a > 0.1 * k) R(c, 24 + k * 4, 80 + y, 1, 1, PAL.teal); }
+    person(c, 14 + d, 92, PAL.shirt); txt(c, d < 10 ? '4 CM' : '1 M', 14 + d / 2, 100, PAL.white);
+    if (T > 2.5) { for (let i = 0; i < 40; i++) R(c, (i * 23 + t * 70) % 90, 40 + (i * 37) % 90, 2, 1, i % 3 ? PAL.lav : PAL.red); ctxt(c, 'RUIDO DA CIDADE', 130, PAL.red); }
+    ctxt(c, '1/R3', 16, PAL.teal, 2); ctxt(c, '/15.000', 32, PAL.gold); },
+  language(c, t) { R(c, 0, 0, 90, 160, PAL.ink); ctxt(c, 'MACA', 12, PAL.red, 2);
+    [[22, 1], [68, 2]].forEach(([x, s]) => { head(c, x, 56, 14); for (let i = 0; i < 16; i++) { const on = ((i * 7 * s + 3) % 5) < 2 && Math.sin(t * 4 + i) > -0.2; R(c, x - 8 + (i % 4) * 5, 48 + Math.floor(i / 4) * 5, 3, 3, on ? PAL.gold : '#5e3d2e'); } });
+    R(c, 8, 86, 30, 10, PAL.bg2); txt(c, 'MACA', 12, 89, PAL.green); R(c, 52, 86, 30, 10, PAL.bg2); txt(c, Math.floor(t * 6) % 2 ? 'B#Z?' : 'QX%T', 56, 89, PAL.red);
+    const h = Math.floor((t * 4) % 17); disc(c, 45, 122, 12, PAL.bg2); R(c, 44, 112, 2, 10, PAL.white); R(c, 45, 121, 8, 2, PAL.gold); ctxt(c, h + ' H', 140, PAL.white, 2); ctxt(c, 'DE TREINO', 152, PAL.lavl); },
+  ladder(c, t) { R(c, 0, 0, 90, 160, PAL.ink); const rows = [['RESSONANCIA', '3 T', PAL.white], ['TERRA', '50 UT', PAL.teal], ['CIDADE', '0,1 UT', PAL.red], ['CEREBRO', '100 FT', PAL.gold], ['A 1 METRO', '0,005 FT', PAL.lav]];
+    const k = Math.min(4, Math.floor((t % 6) / 1.1)); rows.forEach(([n, v, col], i) => { if (i > k) return; const y = 20 + i * 27, w = 80 - i * 17; R(c, 5, y, Math.max(2, w), 8, col); txt(c, n, 5, y + 11, PAL.white); txt(c, v, 88 - tw(v), y + 11, col); });
+    person(c, 10 + k * 3, 28 + k * 27, PAL.shirt); },
+  bill(c, t) { R(c, 0, 0, 90, 160, PAL.ink); R(c, 4, 40, 82, 34, PAL.bg2); for (let i = 0; i < 10; i++) R(c, 8 + i * 8, 44, 6, 5, '#2d2552'); for (let i = 0; i < 20; i++) person(c, 8 + (i % 10) * 8, 66 + Math.floor(i / 10) * 6, [PAL.red, PAL.teal, PAL.gold, PAL.lav][i % 4]);
+    const u = Math.min(1, (t % 5) / 3), h = Math.round(3200 * u); ctxt(c, '200 X 16 H', 90, PAL.white); ctxt(c, h.toLocaleString('pt-BR') + ' H', 104, PAL.gold, 2); if (u >= 1) ctxt(c, '133 DIAS', 126, PAL.red, 2); ctxt(c, 'LER O METRO', 18, PAL.white); },
+  watt(c, t) { R(c, 0, 0, 90, 160, PAL.ink); const x = 25, y = 40; R(c, x, y, 40, 46, PAL.cream); R(c, x, y + 42, 40, 4, '#c9b88f');
+    const squint = Math.sin(t * 2) > 0; for (const ex of [x + 11, x + 29]) { if (squint) R(c, ex - 4, y + 10, 8, 2, PAL.ink); else { disc(c, ex, y + 10, 4, PAL.white); R(c, ex - 1, y + 9, 2, 2, PAL.ink); } }
+    R(c, x + 6, y + 22, 28, 16, PAL.ink); for (let a = 0; a <= 1; a += 0.05) R(c, x + 20 + Math.cos(Math.PI * (1 - a)) * 11, y + 36 - Math.sin(Math.PI * (1 - a)) * 11, 1, 1, a < 0.5 ? PAL.green : PAL.red);
+    const ang = Math.PI * (1 - 0.01 * Math.sin(t * 20)); for (let k = 0; k < 10; k++) R(c, x + 20 + Math.cos(ang) * k, y + 36 - Math.sin(ang) * k, 1, 1, PAL.red);
+    ctxt(c, 'A DISTANCIA:', 100, PAL.white); ctxt(c, 'IMPOSSIVEL', 110, PAL.red, 2); ctxt(c, 'COM IMPLANTE:', 132, PAL.white); ctxt(c, 'JA EXISTE 74%', 142, PAL.teal); },
+  loop(c, t) { street(c, t); person(c, 30, 140, PAL.shirt); R(c, 27, 126, 6, 2, PAL.red); person(c, 62, 140, PAL.gold); const T = t % 3; if (T > 1) bubble(c, 62, 118, 'ELE TA LENDO?'); ctxt(c, 'SERA QUE...', 30, PAL.white); },
+};
+const cvs = [...document.querySelectorAll('canvas[data-scene]')].map(el => ({ c: el.getContext('2d'), f: scenes[el.dataset.scene] }));
+const t0 = performance.now();
+function frame(now) { const t = (now - t0) / 1000; for (const { c, f } of cvs) f(c, t); requestAnimationFrame(frame); }
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>
