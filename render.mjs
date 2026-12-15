@@ -3,10 +3,12 @@
 //        node render.mjs <video> --stills        -> one still per second, 1080x1920
 //        node render.mjs <video> --frames 1.5,20 -> stills of given times
 import { createRequire } from 'module';
-import { spawn, execFileSync } from 'child_process';
+import { spawn } from 'child_process';
 import fs from 'fs';
 import path from 'path';
-import { fileURLToPath } from 'url';
+import { fileURLToPath, pathToFileURL } from 'url';
+import { buildSync } from 'esbuild';
+import ffmpegPath from 'ffmpeg-static';
 
 const require = createRequire(import.meta.url);
 let pw;
@@ -15,22 +17,22 @@ const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const [VIDEO, ...args] = process.argv.slice(2);
 const DIR = path.join(ROOT, 'episodes', VIDEO);
 if (process.env.CUT) globalThis.__CUT__ = +process.env.CUT;   // episode cut length (e.g. 90 or 120), read by timeline.js
-const T = (await import(path.join(DIR, 'timeline.js'))).default;
+const T = (await import(pathToFileURL(path.join(DIR, 'timeline.js')).href)).default;
 const FPS = 30, W = 360, H = 640, ST = T.STRETCH || 1, DURATION = T.DURATION * ST;
 const CHAPTERS = T.CHAPTERS.map(c => [c.t0 * ST, c.t1 * ST]);
 
-execFileSync(path.join(ROOT, 'node_modules/.bin/esbuild'), ['common/main.js', '--bundle', '--format=iife', `--alias:@ep=./episodes/${VIDEO}`, `--outfile=episodes/${VIDEO}/bundle.js`, '--log-level=warning', ...(process.env.CUT ? [`--define:globalThis.__CUT__=${+process.env.CUT}`] : [])], { cwd: ROOT, stdio: 'inherit' });
+buildSync({ entryPoints: ['common/main.js'], bundle: true, format: 'iife', alias: { '@ep': `./episodes/${VIDEO}` }, outfile: `episodes/${VIDEO}/bundle.js`, logLevel: 'warning', absWorkingDir: ROOT, define: process.env.CUT ? { 'globalThis.__CUT__': String(+process.env.CUT) } : {} });
 if (!fs.existsSync(path.join(DIR, 'index.html'))) fs.copyFileSync(path.join(ROOT, 'common', 'index.html'), path.join(DIR, 'index.html'));
 
 const browser = await pw.chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--autoplay-policy=no-user-gesture-required'] });
 const page = await browser.newPage({ viewport: { width: 400, height: 700 } });
 page.on('console', m => { if (m.type() === 'error') console.error('[page]', m.text()); });
 page.on('pageerror', e => { console.error('[pageerror]', e.message); process.exit(1); });
-await page.goto('file://' + path.join(DIR, 'index.html') + '?render');
+await page.goto(pathToFileURL(path.join(DIR, 'index.html')).href + '?render');
 await page.waitForFunction(() => window.ready === true);
 
 const ff = (a, input) => new Promise((res, rej) => {
-  const p = spawn('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', ...a], { stdio: [input ? 'pipe' : 'ignore', 'inherit', 'inherit'] });
+  const p = spawn(ffmpegPath || 'ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', ...a], { stdio: [input ? 'pipe' : 'ignore', 'inherit', 'inherit'] });
   p.on('exit', c => (c === 0 ? res() : rej(new Error('ffmpeg exit ' + c))));
   if (input) input(p.stdin);
 });
@@ -91,7 +93,7 @@ for (const [a, b] of CHAPTERS) {
 }
 await browser.close();
 
-fs.writeFileSync(path.join(DIR, 'parts', 'list.txt'), parts.map(p => `file '${p}'`).join('\n'));
+fs.writeFileSync(path.join(DIR, 'parts', 'list.txt'), parts.map(p => `file '${p.replaceAll('\\', '/')}'`).join('\n'));
 await ff(['-f', 'concat', '-safe', '0', '-i', path.join(DIR, 'parts', 'list.txt'), '-c', 'copy', '-fflags', '+bitexact', '-map_metadata', '-1', path.join(DIR, 'parts', 'video.mp4')]);
 await ff(['-i', path.join(DIR, 'parts', 'video.mp4'), '-i', path.join(DIR, 'soundtrack.wav'), '-map', '0:v', '-map', '1:a',
   '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', '-fflags', '+bitexact', '-flags:a', '+bitexact',
