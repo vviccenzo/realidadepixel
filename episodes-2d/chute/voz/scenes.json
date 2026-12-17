@@ -1,9 +1,10 @@
 {
  "gancho": 0.0,
- "velocidade": 7.304,
- "fogo": 22.696,
- "curva": 48.936,
- "placar": 66.176,
- "loop": 82.12,
- "_end": 90.328
+ "velocidade": 6.84,
+ "fogo": 21.384,
+ "bola": 46.32,
+ "curva": 69.264,
+ "placar": 84.984,
+ "loop": 102.6,
+ "_end": 110.496
 }
