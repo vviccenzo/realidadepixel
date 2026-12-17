@@ -15,18 +15,22 @@ for nome, cor in (('g0', '#2f5a34'), ('g1', '#5e9a3e')):
     E.COLS.append(cor); K[nome] = hx(cor)
 ep.BASE = E.COLS
 ep.K.clear(); ep.K.update(K)
-ACCS = dict(hook='#ff8a3a', ch1='#ffd24a', ch2='#ff5a3a', ch3='#5ad0ff', score='#ffd24a', joke='#ff6a4a')
-CH = dict(gancho='hook', velocidade='ch1', fogo='ch2', curva='ch3', placar='score', loop='joke')
+ACCS = dict(hook='#ff8a3a', ch4='#c890ff', ch1='#ffd24a', ch2='#ff5a3a', ch3='#5ad0ff', score='#ffd24a', joke='#ff6a4a')
+CH = dict(gancho='hook', velocidade='ch1', fogo='ch2', bola='ch4', curva='ch3', placar='score', loop='joke')
 
 S = ST
-SEALS = {S['velocidade']: '1 VELOCIDADE', S['fogo']: '2 O FOGO', S['curva']: '3 A CURVA'}
+SEALS = {S['velocidade']: '1 VELOCIDADE', S['fogo']: '2 O FOGO', S['bola']: '3 A BOLA', S['curva']: '4 A CURVA'}
 LAB = [(0.0, W('O', 'gancho') - 0.1, 'CHUTE DE FOGO?', None, 'white'),
        (W('O', 'gancho') - 0.1, S['velocidade'], 'COBAIA: REMO', None, 'acc'),
        (S['velocidade'] + 1.2, W('E', 'velocidade'), '210 KM/H', 'MEDIÇÃO NÃO OFICIAL', 'acc'),
        (W('E', 'velocidade'), S['fogo'], 'E NO HUMANO COMUM?', 'MAL SAIU DA ÁREA', 'white'),
        (S['fogo'] + 1.2, W('Pra', 'fogo'), 'ATRITO COM O AR', 'MENOS DE 2 GRAUS', 'acc'),
        (W('Pra', 'fogo'), W('E', 'fogo'), 'PRA PEGAR FOGO', '~3.200 KM/H', 'acc'),
-       (W('E', 'fogo'), S['curva'], 'E NO HUMANO?', '15X O RECORDE', 'white'),
+       (W('E', 'fogo'), S['bola'], 'E NO HUMANO?', '15X O RECORDE', 'white'),
+       (S['bola'] + 1.2, W('Pra', 'bola'), 'TESTE: 2.500', 'CHUTES A 50 KM/H', 'acc'),
+       (W('Pra', 'bola'), W('Só', 'bola'), 'ESCUDO TÉRMICO', 'DE CÁPSULA', 'white'),
+       (W('Só', 'bola'), W('A', 'bola'), 'ENERGIA DE UM', 'CARRO A 70 KM/H', 'acc'),
+       (W('A', 'bola'), S['curva'], 'A BOLA AGUENTA', 'O GOLEIRO NÃO', 'white'),
        (S['curva'] + 1.2, W('Em', 'curva'), 'EFEITO MAGNUS', 'A BOLA QUE FAZ CURVA', 'acc'),
        (W('Em', 'curva'), W('E', 'curva'), '1997', 'CONTORNOU A BARREIRA', 'acc'),
        (W('E', 'curva'), S['placar'], 'ESSE DÁ PRA TREINAR', None, 'white'),
@@ -34,7 +38,7 @@ LAB = [(0.0, W('O', 'gancho') - 0.1, 'CHUTE DE FOGO?', None, 'white'),
        (W('Veredito', 'placar'), S['loop'], 'FOGO: IMPOSSÍVEL', 'CURVA: JÁ EXISTE', 'acc'),
        (S['loop'], W('A', 'loop'), 'QUEM ESQUENTOU', 'FOI O PÉ', 'acc'),
        (W('A', 'loop'), DURATION, 'A NÃO SER QUE...', None, 'white')]
-needle = N.needle_from([(0, 0.5), (W('E', 'velocidade'), 0.3), (W('menos', 'fogo'), 0.12), (W('E', 'fogo'), 0.03),
+needle = N.needle_from([(0, 0.5), (W('E', 'velocidade'), 0.3), (W('menos', 'fogo'), 0.12), (W('E', 'fogo'), 0.03), (S['bola'], 0.55), (W('Só', 'bola'), 0.3), (W('A', 'bola'), 0.2),
                         (W('Mas', 'curva'), 0.6), (W('E', 'curva'), 0.75), (W('Veredito', 'placar'), 0.0),
                         (W('curva', 'placar', 1), 0.7)])
 
@@ -157,6 +161,31 @@ def magnus(img, t, cx=135, cy=205):
     return (cx - 26, cy - 44, 255, cy + 40)
 
 # ---------------- quadro ----------------
+def kicker(img, x, t, ph):
+    """máquina de teste: caixa com uma perna-pistão que chuta"""
+    rect(img, x - 1, GROUND - 41, 30, 41, K['ink']); rect(img, x, GROUND - 40, 28, 40, K['st1'])
+    rect(img, x + 4, GROUND - 34, 20, 8, K['st0'])
+    if int(t * 4) % 2: rect(img, x + 6, GROUND - 32, 3, 3, K['f2'])
+    a = -0.9 + 1.5 * math.sin(math.pi * cl(ph / 0.25)) if ph < 0.25 else -0.9
+    hx_, hy_ = x + 26, GROUND - 26; fx, fy = hx_ + math.cos(a) * 22, hy_ + math.sin(-a) * 0 + 18 * math.cos(a) * 0.6
+    line(img, hx_, hy_, fx, fy, K['st2'], 4); rect(img, fx - 2, fy - 2, 8, 5, K['ink'])
+    return (x - 2, GROUND - 42, x + 52, GROUND)
+
+def capsule(img, x, y, t):
+    """cápsula genérica caindo com o escudo pra baixo"""
+    for k in range(10):
+        w = 4 + k; rect(img, x - w, y - 14 + k * 1.4, 2 * w, 2, K['st1'] if k < 7 else K['br0'])
+    rng = np.random.default_rng(int(t * 20))
+    for j in range(8): disc(img, x + rng.uniform(-12, 12), y + 2 + j * 3, 3 - j * 0.3, K['f1'] if j < 4 else K['f0'])
+    return (x - 16, y - 16, x + 16, y + 28)
+
+def car(img, x, y):
+    rect(img, x - 1, y - 9, 42, 14, K['ink']); rect(img, x, y - 8, 40, 12, K['f0'])
+    rect(img, x + 8, y - 17, 22, 10, K['ink']); rect(img, x + 9, y - 16, 20, 8, K['b2'])
+    disc(img, x + 9, y + 5, 5, K['ink']); disc(img, x + 31, y + 5, 5, K['ink'])
+    disc(img, x + 9, y + 5, 2, K['st2']); disc(img, x + 31, y + 5, 2, K['st2'])
+    return (x - 2, y - 18, x + 42, y + 11)
+
 def sc_at(t):
     nome = [k for k in N.ORDEM if ST[k] <= t][-1]
     return nome, ST[nome]
@@ -225,6 +254,59 @@ def frame(t, check=None):
             if u > W('pede', 'fogo') - t0: occ.append(panel(img, '200X ENERGIA', 104, 244, K['f2']))
             inf, bb = put(img, remo, pose_for('strain', u, t) if u < tN else pose_for('shrug', u, t), x); occ.append(bb)
             wmood = 'squint'
+    elif cena == 'bola':
+        tP = W('Pra', 'bola') - t0; tS = W('Só', 'bola') - t0; tA = W('A', 'bola') - t0
+        if u < tP:   # a máquina chuta a bola no muro, de novo e de novo
+            inf, bb = put(img, remo, pose_for('look', u, t), 30); occ.append(bb)
+            ph = (u % 0.9) / 0.9
+            occ.append(kicker(img, 96, t, ph))
+            rect(img, 232, GROUND - 70, 14, 70, K['ink']); rect(img, 233, GROUND - 69, 12, 69, K['st0'])
+            for j in range(5): rect(img, 233, GROUND - 60 + j * 13, 12, 1, K['ink'])
+            f = cl((ph - 0.2) / 0.4) if ph < 0.6 else 1 - cl((ph - 0.6) / 0.4)
+            ball(img, lerp(142, 226, f), GROUND - 6 - 10 * math.sin(math.pi * f), t, 4, 14)
+            n = int(2500 * ease(cl((u - 1.0) / (tP - 1.4))))
+            occ.append(panel(img, f'{n:,}'.replace(',', '.'), 128, 172, acc)); occ.append((126, GROUND - 22, 248, GROUND))
+            occ.append((230, GROUND - 72, 248, GROUND))
+        elif u < tS:   # bola com capa de escudo térmico, como uma cápsula
+            k = u - tP
+            inf, bb = put(img, remo, pose_for('lookup', u, t), 30); occ.append(bb)
+            bxx, byy = 150 + 6 * math.sin(t * 3), 196 + 3 * math.sin(t * 5)
+            fire_trail(img, bxx - 10, byy, t, n=12, size=7)
+            disc(img, bxx, byy, 13, K['ink']); disc(img, bxx, byy, 12, K['white'])
+            for j in range(-12, 13, 3):   # placas do escudo na frente da bola
+                h = int(math.sqrt(max(0, 144 - j * j)))
+                if j > -4: rect(img, bxx + j, byy - h, 2, 2 * h, K['br0'] if (j // 3) % 2 else K['br1'])
+            disc(img, bxx + 11, byy, 3, K['f1'])
+            occ.append((bxx - 60, byy - 16, bxx + 16, byy + 16))
+            if k > 2.0: occ.append(capsule(img, 222, lerp(150, 200, cl((k - 2.0) / 3.0)), t))
+            wmood = 'wow'
+        elif u < tA:   # a 3.200 km/h: a energia de um carro de 1 tonelada a 70 km/h
+            k = u - tS
+            inf, bb = put(img, remo, pose_for('look', u, t), 30); occ.append(bb)
+            cx_ = lerp(-50, 96, ease(cl(k / 1.2)))
+            speed_lines(img, cx_, GROUND - 14); occ.append(car(img, cx_, GROUND - 6))
+            if k > 1.2:
+                rect(img, 150, 196, 14, 3, K['white']); rect(img, 150, 203, 14, 3, K['white'])
+                fire_trail(img, 196, 200, t, n=8, size=4); ball(img, 200, 200, t, 7, 20)
+                occ.append((140, 188, 210, 212))
+        else:   # a bola aguenta, o goleiro não
+            k = u - tA
+            gx = 208
+            rect(img, gx, GROUND - 60, 3, 60, K['white']); rect(img, gx, GROUND - 60, 40, 3, K['white'])
+            bulge = 10 * math.exp(-max(0, k - 0.8) * 2) if k > 0.8 else 0
+            for j in range(0, 60, 6): line(img, gx + 3, GROUND - 60 + j, gx + 36 + bulge * math.sin(math.pi * j / 60), GROUND - 60 + j, K['st1'], 1)
+            hit = k > 0.8
+            px_ = lerp(170, 196, ease(cl((k - 0.8) / 0.4))) if hit else 170
+            pose = pose_for('recoil', k - 0.8, t) if hit else HOLD
+            inf, bb = put(img, remo, pose, px_); occ.append(bb)
+            if not hit:
+                f = cl(k / 0.8); fire_trail(img, lerp(30, 170, f), 200, t, n=10, size=5); ball(img, lerp(30, 170, f), 200, t, 5, 30)
+            else:
+                ball(img, 150, GROUND - 4, t, 5, 2)
+                if k < 0.9: flash = 1
+                for j in range(3): E.qmark(img, bb[0] + j * 8, bb[1] - 8 - j * 3, acc) if j == 1 else None
+                wmood = 'squint'
+            occ.append((gx - 2, GROUND - 62, gx + 50, GROUND))
     elif cena == 'curva':
         tEm = W('Em', 'curva') - t0; tE = W('E', 'curva') - t0
         if u < tEm:
@@ -244,18 +326,18 @@ def frame(t, check=None):
                 ball(img, bxx, byy, t, r, 14); occ.append((bxx - 8, byy - 8, bxx + 8, byy + 8))
             wmood = 'wow'
     elif cena == 'placar':
-        ts = [W('chute', 'placar'), W('Bola', 'placar', 0), W('Bola', 'placar', 1)]
+        ts = [W('chute', 'placar'), W('Bola', 'placar', 0), W('Bola', 'placar', 1), W('Bola', 'placar', 2)]
         inf, bb = put(img, remo, pose_for('shrug' if t > W('Veredito', 'placar') else 'look', u, t), 40); occ.append(bb)
-        items = [('FORTE', 'ok'), ('CURVA', 'ok'), ('FOGO', 'x')]
-        rect(img, 70, 158, 160, 66, K['ink'])
+        items = [('FORTE', 'ok'), ('CURVA', 'ok'), ('BOLA', 'ok'), ('FOGO', 'x')]
+        rect(img, 70, 158, 160, 84, K['ink'])
         for i, ((nm, who), ta) in enumerate(zip(items, ts)):
             if t >= ta - 0.3:
                 y = 164 + i * 19; ep.text(img, nm, 80, y, K['white'], 2, record=False)
                 if t >= ta + 0.5:
                     if who == 'ok': icon_ok(img, 212, y + 7, K['g1'])
                     else: icon_x(img, 212, y + 7, K['f0'])
-        if t >= W('Dois', 'placar'): draw_text(img, '2/3', 150 - tw('2/3', 2) // 2, 230, acc, 2)
-        occ.append((68, 156, 232, 246))
+        if t >= W('Três', 'placar'): draw_text(img, '3/4', 150 - tw('3/4', 2) // 2, 248, acc, 2)
+        occ.append((68, 156, 232, 264))
         wmood = 'squint' if t > W('Veredito', 'placar') else 'ok'
     elif cena == 'loop':
         tQ = W('quem', 'loop') - t0

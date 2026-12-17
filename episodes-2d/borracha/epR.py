@@ -15,14 +15,20 @@ for nome, cor in (('g0', '#2f5a34'), ('g1', '#7fb84a')):
     E.COLS.append(cor); K[nome] = hx(cor)
 ep.BASE = E.COLS
 ep.K.clear(); ep.K.update(K)
-ACCS = dict(hook='#ffb040', ch1='#ff6a9a', ch2='#7fe05a', ch3='#ffe04a', score='#ffd24a', joke='#ff6a4a')
-CH = dict(gancho='hook', esticar='ch1', soco='ch2', choque='ch3', placar='score', loop='joke')
-LUGAR = dict(gancho='roof', esticar='lab', soco='jungle', choque='storm', placar='roofn', loop='roof')
+ACCS = dict(hook='#ffb040', ch4='#c890ff', ch1='#ff6a9a', ch2='#7fe05a', ch3='#ffe04a', score='#ffd24a', joke='#ff6a4a')
+CH = dict(gancho='hook', fruta='ch4', esticar='ch1', soco='ch2', choque='ch3', placar='score', loop='joke')
+LUGAR = dict(gancho='roof', fruta='lab', esticar='lab', soco='jungle', choque='storm', placar='roofn', loop='roof')
 
 S = ST
-SEALS = {S['esticar']: '1 ESTICAR', S['soco']: '2 O SOCO', S['choque']: '3 O CHOQUE'}
+SEALS = {S['fruta']: '1 A FRUTA', S['esticar']: '2 ESTICAR', S['soco']: '3 O SOCO', S['choque']: '4 O CHOQUE'}
 LAB = [(0.0, W('O', 'gancho') - 0.1, 'E SE VOCÊ VIRASSE', 'BORRACHA?', 'white'),
-       (W('O', 'gancho') - 0.1, S['esticar'], 'COBAIA: REMO', None, 'acc'),
+       (W('O', 'gancho') - 0.1, S['fruta'], 'COBAIA: REMO', None, 'acc'),
+       (S['fruta'] + 1.2, W('Pra', 'fruta'), 'COMER DNA', 'NÃO MUDA NADA', 'acc'),
+       (W('Pra', 'fruta'), W('Já', 'fruta'), 'VÍRUS ESVAZIADO', 'LEVA UM GENE', 'white'),
+       (W('Já', 'fruta'), W('Mas', 'fruta'), 'JÁ EXISTE', 'REMÉDIO DE 2019', 'acc'),
+       (W('Mas', 'fruta'), W('E', 'fruta'), '1 TIPO DE CÉLULA', 'DE ~30 TRILHÕES', 'acc'),
+       (W('E', 'fruta'), W('Então', 'fruta'), 'BORRACHA: GENES', 'DE ÁRVORE', 'white'),
+       (W('Então', 'fruta'), S['esticar'], 'A FRUTA SERIA', 'UM VÍRUS GIGANTE', 'acc'),
        (S['esticar'] + 1.2, W('E', 'esticar'), 'PELE MAIS ELÁSTICA', '15,8 CM', 'acc'),
        (W('E', 'esticar'), W('Só', 'esticar'), 'BRAÇO ATÉ 10 M?', '~17 VEZES MAIOR', 'white'),
        (W('Só', 'esticar'), W('Com', 'esticar'), 'NERVO FALHA', 'COM 6% A MAIS', 'acc'),
@@ -38,7 +44,7 @@ LAB = [(0.0, W('O', 'gancho') - 0.1, 'E SE VOCÊ VIRASSE', 'BORRACHA?', 'white')
        (W('Veredito', 'placar'), S['loop'], 'IMPOSSÍVEL', 'NADA EM VOCÊ É BORRACHA', 'acc'),
        (S['loop'], W('A', 'loop'), 'SÓ UM ALONGAMENTO', None, 'acc'),
        (W('A', 'loop'), DURATION, 'A NÃO SER QUE...', None, 'white')]
-needle = N.needle_from([(0, 0.5), (W('Só', 'esticar'), 0.2), (W('osso', 'esticar'), 0.08), (W('camaleão', 'soco'), 0.45),
+needle = N.needle_from([(0, 0.5), (W('Comer', 'fruta'), 0.2), (W('Já', 'fruta'), 0.5), (W('Mas', 'fruta'), 0.25), (W('Então', 'fruta'), 0.1), (S['esticar'], 0.5), (W('Só', 'esticar'), 0.2), (W('osso', 'esticar'), 0.08), (W('camaleão', 'soco'), 0.45),
                         (W('Pra', 'soco'), 0.15), (W('Mas', 'choque'), 0.05), (W('Veredito', 'placar'), 0.0)])
 
 P = E.P; IDLE = E.IDLE; breathe = E.breathe; pose_for = E.pose_for
@@ -186,6 +192,44 @@ def icon_x(img, x, y, col):
     line(img, x - 5, y - 5, x + 5, y + 5, col, 3); line(img, x + 5, y - 5, x - 5, y + 5, col, 3)
 
 # ---------------- quadro ----------------
+def dna(img, x, y, t, L=60, broken=0.0, col=None):
+    """dupla hélice deitada; broken>0 quebra em pedaços que se espalham"""
+    col = col if col is not None else K['f1']
+    rng = np.random.default_rng(3)
+    for i in range(0, L, 2):
+        piece = i // 8; off = rng.uniform(-1, 1, 2) * 26 * broken; gap = piece * 3 * broken
+        ph = i * 0.25 + t * 3; a = math.sin(ph) * 6
+        px_ = x + i + gap + off[0]; py = y + off[1] + 4 * broken * math.sin(t * 2 + piece)
+        if abs(a) < 5 and i % 4 == 0: rect(img, px_, py - abs(a), 1, 2 * abs(a), K['st2'])
+        rect(img, px_, py + a - 1, 2, 2, col); rect(img, px_, py - a - 1, 2, 2, K['b3'])
+    return (x - 30, y - 34, x + L + 40, y + 34)
+
+def virus(img, x, y, t, r=10, gene=True):
+    """cápsula de vírus genérica: hexágono com espinhos, gene colorido dentro"""
+    for k in range(6):
+        a = k * math.tau / 6 + t * 0.6
+        line(img, x + math.cos(a) * r, y + math.sin(a) * r, x + math.cos(a) * (r + 5), y + math.sin(a) * (r + 5), K['st2'], 1)
+        disc(img, x + math.cos(a) * (r + 5), y + math.sin(a) * (r + 5), 1.5, K['st2'])
+    disc(img, x, y, r + 1, K['ink']); disc(img, x, y, r, K['purp'])
+    if gene:
+        for i in range(-5, 6, 2): rect(img, x + i, y + 2 * math.sin(i + t * 6), 2, 2, ep.ACC)
+    return (x - r - 7, y - r - 7, x + r + 7, y + r + 7)
+
+def cell(img, x, y, r, lit=0.0):
+    disc(img, x, y, r + 1, K['ink']); disc(img, x, y, r, K['sk2'])
+    disc(img, x + r * 0.15, y - r * 0.1, r * 0.4, ep.ACC if lit > 0.5 else K['sk0'])
+
+def latex_tree(img, x, t):
+    """seringueira: tronco com corte em espiral pingando látex branco num copinho"""
+    rect(img, x - 1, 160, 22, GROUND - 160, K['ink']); rect(img, x, 160, 20, GROUND - 160, K['br1'])
+    rect(img, x + 3, 160, 4, GROUND - 160, K['br2'])
+    for k in range(4): line(img, x, 190 + k * 6, x + 20, 184 + k * 6, K['white'], 1)
+    for k in range(3): disc(img, x + lerp(-26, 46, k / 2), 170 - 5 * (k % 2), 16, K['g0'])
+    for k in range(3): disc(img, x + lerp(-22, 42, k / 2), 166 - 5 * (k % 2), 10, K['g1'])
+    a = (t * 1.2) % 1.0; rect(img, x + 20, 210 + a * 12, 2, 2, K['white'])
+    rect(img, x + 16, 224, 10, 8, K['st1']); rect(img, x + 17, 226, 8, 5, K['white'])
+    return (x - 44, 150, x + 64, GROUND)
+
 def sc_at(t):
     nome = [k for k in N.ORDEM if ST[k] <= t][-1]
     return nome, ST[nome]
@@ -208,7 +252,7 @@ def frame(t, check=None):
             if u < tl:   # braço estica até a borda e volta
                 k = cl((u - 1.3) / 0.7); back = cl((u - 3.0) / 0.4)
                 inf, bb = put(img, remo, REACH, x); occ.append(bb)
-                ax, ay = inf['wrL']; reach = lerp(0, 160, ease(k)) * (1 - eout(back))
+                ax, ay = inf['wrL']; ay += 15; reach = lerp(0, 160, ease(k)) * (1 - eout(back))
                 if reach > 4: occ.append(rubber_arm(img, (ax, ay), (ax + reach, ay - 6 * math.sin(k * 3)), t))
                 wmood = 'wow'
             else:   # leva um soco e amassa como borracha
@@ -219,6 +263,53 @@ def frame(t, check=None):
                 if k < 1.0: disc(img, fx, bb[1] + 30, 7, K['sk1'], K['ink'])
                 if u > W('testar', 'gancho') - t0: E.qmark(img, bb[2] + 2, bb[1] - 4, acc)
         if u < 1.6: wmood = 'wow'
+    elif cena == 'fruta':
+        x = 40; tP = W('Pra', 'fruta') - t0; tJ = W('Já', 'fruta') - t0; tM = W('Mas', 'fruta') - t0
+        tE = W('E', 'fruta') - t0; tN = W('Então', 'fruta') - t0
+        if u < tP:   # a fruta cai no estômago e o DNA dela se quebra
+            inf, bb = put(img, remo, pose_for('look', u, t), x); occ.append(bb)
+            disc(img, 180, 204, 40, K['ink']); disc(img, 180, 204, 38, K['sk0']); disc(img, 180, 204, 33, K['b0'])
+            rect(img, 168, 160, 10, 10, K['ink']); rect(img, 170, 160, 6, 12, K['sk0'])   # esôfago
+            fy = lerp(150, 204, ease(cl((u - 0.8) / 1.0))); fr = 12 * (1 - cl((u - 3.0) / 0.5))
+            if fr > 1:
+                disc(img, 180, fy, fr, K['purp'], K['ink'])
+                for a in range(0, 360, 60): rect(img, 180 + math.cos(math.radians(a + t * 90)) * fr * 0.55, fy + math.sin(math.radians(a + t * 90)) * fr * 0.55, 2, 2, K['f2'])
+                rect(img, 179, fy - fr - 4, 2, 4, K['br1']); rect(img, 181, fy - fr - 4, 4, 2, K['g1'])
+            k = cl((u - 3.4) / 2.2)
+            if u > 3.0: dna(img, 152, 204, t, 56, ease(k), acc)
+            occ.append((138, 158, 222, 242))
+        elif u < tM:   # o vírus esvaziado leva um gene até a célula
+            k = u - tP
+            inf, bb = put(img, remo, pose_for('look', u, t) if k < 3.5 else react(u, t, tJ + 0.3), x); occ.append(bb)
+            cell(img, 196, 206, 26, lit=ease(cl((k - 2.4) / 0.8)))
+            f = ease(cl(k / 2.4)); vx = lerp(110, 190, f); vy = 200 - 20 * math.sin(math.pi * f)
+            if k < 2.6: occ.append(virus(img, vx, vy, t, 8))
+            else:
+                rng = np.random.default_rng(int(t * 8))
+                for j in range(6): rect(img, 196 + rng.uniform(-24, 24), 206 + rng.uniform(-24, 24), 1, 1, acc)
+            if u > tJ: occ.append(panel(img, '2019', 172, 244, acc))
+            occ.append((166, 176, 226, 236))
+        elif u < tE:   # o corpo tem ~30 trilhões de células; o remédio chega a um tipo
+            inf, bb = put(img, remo, pose_for('look', u, t), x); occ.append(bb)
+            n = int(1 + 90 * ease(cl((u - tM) / 2.5)))
+            for i in range(n):
+                cx_, cy_ = 120 + (i % 10) * 12, 168 + (i // 10) * 9
+                lit = i in (13, 14, 23, 24)
+                disc(img, cx_, cy_, 3, acc if lit else K['sk1'])
+            occ.append((116, 162, 242, 252))
+        elif u < tN:   # a borracha vem de genes de árvore
+            inf, bb = put(img, remo, pose_for('shrug', u, t) if u > tE + 2.5 else pose_for('look', u, t), x); occ.append(bb)
+            occ.append(latex_tree(img, 160, t))
+        else:   # a fruta teria que ser um vírus que reescreve o corpo todo
+            k = u - tN
+            inf, bb = put(img, remo, pose_for('recoil', k, t) if k > 1.4 else pose_for('look', u, t), 60); occ.append(bb)
+            vx = lerp(240, bb[2] + 30, ease(cl(k / 1.4)))
+            occ.append(virus(img, vx, 180, t, 18))
+            if k > 1.4:   # o corpo inteiro acende, célula por célula
+                rng = np.random.default_rng(int(t * 10))
+                for j in range(int(30 * cl((k - 1.4) / 1.5))):
+                    rect(img, rng.uniform(bb[0], bb[2]), rng.uniform(bb[1], bb[3]), 2, 2, acc)
+                wmood = 'wow'
     elif cena == 'esticar':
         x = 40; tE = W('E', 'esticar') - t0; tS = W('Só', 'esticar') - t0; tC = W('Com', 'esticar') - t0; tP = W('Pra', 'esticar') - t0
         if u < tE:   # a pele mais elástica: placa de pele esticada com régua
@@ -229,7 +320,7 @@ def frame(t, check=None):
             s = '15,8 CM'; draw_text(img, s, 150 + w // 2 - tw(s, 2) // 2, 208, acc, 2); occ.append((148, 168, 232, 222))
         else:
             inf, bb = put(img, remo, REACH if u < tP + 1.2 else pose_for('recoil', u - tP - 1.2, t), x); occ.append(bb)
-            ax, ay = inf['wrL']
+            ax, ay = inf['wrL']; ay += 15
             k = ease(cl((u - tE - 0.8) / 2.5)); snap = cl((u - tP - 0.9) / 0.35)
             reach = lerp(4, 200, k) * (1 - eout(snap))
             if reach > 5:
@@ -264,7 +355,7 @@ def frame(t, check=None):
         else:   # tenta o soco elástico: o braço vai e volta, sem força
             k = u - tP; fase = (k % 1.6) / 1.6
             inf, bb = put(img, remo, REACH if fase < 0.6 else pose_for('strain', k, t), 56); occ.append(bb)
-            ax, ay = inf['wrL']; reach = 90 * math.sin(math.pi * cl(fase / 0.6))
+            ax, ay = inf['wrL']; ay += 15; reach = 90 * math.sin(math.pi * cl(fase / 0.6))
             if reach > 4: occ.append(rubber_arm(img, (ax, ay), (ax + reach, ay + 4 * math.sin(t * 9)), t, wob=5))
             occ.append(chameleon(img, cx + 30, cy, t, 0.0))
             wmood = 'squint'
@@ -294,16 +385,16 @@ def frame(t, check=None):
                 zx = bb[0] - 10 + rng.uniform(0, bb[2] - bb[0] + 20); line(img, zx, bb[1] + 10, zx + rng.uniform(-6, 6), bb[1] + 30, acc, 1)
             wmood = 'squint'
     elif cena == 'placar':
-        ts = [W('esticar', 'placar'), W('Soco', 'placar'), W('Aguentar', 'placar')]
+        ts = [W('fruta', 'placar'), W('Esticar', 'placar'), W('Soco', 'placar'), W('Aguentar', 'placar')]
         inf, bb = put(img, remo, pose_for('shrug' if t > W('Remo', 'placar') else 'look', u, t), 46); occ.append(bb)
-        items = [('ESTICAR', 'x'), ('SOCO', 'c'), ('RAIO', 'x')]
+        items = [('FRUTA', 'x'), ('ESTICAR', 'x'), ('SOCO', 'c'), ('RAIO', 'x')]
         for i, ((nm, who), ta) in enumerate(zip(items, ts)):
             if t >= ta - 0.3:
                 y = 164 + i * 19; ep.text(img, nm, 74, y, K['white'], 2, record=False)
                 if t >= ta + 0.5:
                     if who == 'c': icon_cham(img, 212, y + 7)
                     else: icon_x(img, 212, y + 7, K['f0'])
-        occ.append((72, 162, 222, 222))
+        occ.append((72, 162, 222, 242))
         wmood = 'squint' if t > W('Veredito', 'placar') else 'ok'
     elif cena == 'loop':
         ph = 0.5 + 0.5 * math.sin(u * 2.4)
@@ -313,6 +404,17 @@ def frame(t, check=None):
     return N.finish(img, t, ch, ACCS, occ, wmood, needle(t), SEALS, LAB, flash, check)
 
 eout = ep.eout if hasattr(ep, 'eout') else (lambda x: 1 - (1 - x) ** 2)
+
+def panel(img, s, x, y, col, sc=2):
+    w = tw(s, sc) + 10; h = 7 * sc + 6
+    rect(img, x - 1, y - 1, w + 2, h + 2, K['white']); rect(img, x, y, w, h, K['ink'])
+    draw_text(img, s, x + 5, y + 3, col, sc)
+    return (x - 1, y - 1, x + w + 1, y + h + 1)
+
+def react(u, t, ta):
+    """olha e aponta quando aparece o número"""
+    if 0 <= u - ta < 1.2: return mixp(pose_for('look', u, t), REACH, ease(cl((u - ta) / 0.3)) * (1 - ease(cl((u - ta - 0.9) / 0.3))))
+    return pose_for('look', u, t)
 
 if __name__ == '__main__':
     N.checar_titulos(LAB)

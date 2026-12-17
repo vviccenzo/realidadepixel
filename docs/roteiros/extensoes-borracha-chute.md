@@ -1,4 +1,4 @@
-# Trechos novos propostos: borracha e chute (aguardando aprovação)
+# Trechos novos: borracha e chute (aprovados e aplicados em 17/12/2026)
 
 Ideia do usuário: aprofundar o processo por trás do poder. Na borracha, como uma fruta mudaria o DNA. No chute, se existiria uma bola que aguentasse o chute de fogo.
 

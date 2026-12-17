@@ -1,0 +1,113 @@
+# 05. Treinar em gravidade 100 vezes maior
+
+- **Inspiração (só referência interna, não citar no vídeo):** a sala/nave de treino com gravidade aumentada de um anime de luta clássico.
+- **Título no vídeo:** "Treinar com 100x a gravidade?" / "Ficção científica na vida real"
+- **Duração estimada:** ~113 s (282 palavras com a voz a +15%)
+- **Veredito:** impossível (100 g esmaga; o que funciona é carga aos poucos)
+
+## ROTEIRO
+
+```
+# gancho
+E se você treinasse numa sala com cem vezes a gravidade da Terra? Na ficção, o herói sai de lá forte o bastante pra derrubar montanhas. O Remo, nosso cobaia, vai testar.
+
+# peso
+Primeiro, a conta. O Remo pesa setenta quilos. Com cem vezes a gravidade, ele pesaria sete toneladas... o mesmo que um caminhão pequeno. Cada braço, cada costela, cada gota de sangue ficaria cem vezes mais pesada. E o coração teria que bombear esse sangue pesado até a cabeça.
+
+# recorde
+E no humano, qual é o recorde? Em mil novecentos e cinquenta e quatro, um médico da Força Aérea americana andou num trenó-foguete e freou com quarenta e seis vírgula dois g. Durou pouco mais de um segundo... e ele saiu com hematomas e ficou cego por um tempo.
+
+# desmaio
+Só que o perigo começa muito antes. Com quatro vírgula sete g, da cabeça aos pés, uma pessoa já pode desmaiar. O sangue fica pesado demais e não sobe até o cérebro. Ou seja: o herói apagaria antes de dar o primeiro passo. E cem g é mais de vinte vezes isso.
+
+# piloto
+E o que funciona? Pilotos de caça treinam numa centrífuga, que gira e aumenta a gravidade aos poucos. Com roupa especial e apertando os músculos, o treino vai no máximo até nove g. Cem g seria onze vezes mais. Pra ficar mais forte, não precisa mudar a gravidade: basta aumentar o peso aos poucos.
+
+# placar
+Placar do Watt: treinar com mais gravidade, só até uns nove g. Aguentar cem g, não. Ficar forte com peso aos poucos, sim. Veredito: impossível... cem g não treina ninguém, esmaga.
+
+# loop
+E o Remo? Ligou a gravidade no dois só pra testar... e virou tapete. A não ser que...
+```
+
+**Contagem de palavras:** 282 no total (gancho 32, peso 48, recorde 49, desmaio 52, piloto 54, placar 31, loop 18).
+
+**Pergunta de virada:** "E no humano, qual é o recorde?" na cena `recorde`; a frase seguinte fala do corpo de um médico aguentando a freada, então cabe. Na cena `piloto` a pergunta é "E o que funciona?", porque o assunto é um equipamento (centrífuga).
+
+**Cuidado da marca:** a cena do desmaio e o loop não podem parecer desafio para imitar; nada de "segure a respiração" ou dicas de treino extremo.
+
+## DESIGN
+
+### Paleta e acento por capítulo
+
+| Cena | Selo | Acento (hex) | Cenário |
+| --- | --- | --- | --- |
+| gancho | (sem selo) | âmbar `#F2A83B` | sala de treino redonda e metálica, painel de gravidade na parede, janela para o espaço |
+| peso | `1 PESO` | verde `#5FD068` | mesma sala, balança gigante no chão |
+| recorde | `2 RECORDE` | rosa `#E85A9B` | deserto ao meio-dia com trilho comprido e trenó-foguete |
+| desmaio | `3 DESMAIO` | ciano `#4CC9E8` | fundo escuro com o corpo do Remo em corte (raio X do sangue) |
+| piloto | `4 PILOTO` | lilás `#A77BE8` | hangar com centrífuga de braço longo girando |
+| placar | `PLACAR` | âmbar `#F2A83B` | painel do Watt |
+| loop | (sem selo) | âmbar `#F2A83B` | sala de treino do gancho |
+
+### Visual (original)
+
+- **Remo fantasiado:** regata cinza-grafite e calça de treino escura, faixa de pulso laranja nos dois braços, toalha no pescoço. Sem quimono laranja e azul, sem cabelo espetado, sem símbolo nas costas.
+- **Sala de treino:** cápsula redonda de metal azul-acinzentado com rebites, painel de botões com um mostrador grande de 1 a 100 (não o painel famoso de cúpula); luz âmbar quando liga.
+- **Trenó-foguete:** carrinho prata sobre trilho, com bico de foguete laranja; o médico é uma figura genérica de capacete e macacão branco (não o Remo).
+- **Centrífuga:** braço longo branco com cabine na ponta, girando em volta de um eixo; o Remo dentro, de roupa verde-oliva de piloto com calças infláveis.
+
+### Por cena
+
+**gancho**
+- Tela: o Remo na cápsula, alongando; painel na parede.
+- Anima: em "cem vezes a gravidade", o mostrador gira de 1 a 100 com clique (step) e a luz fica vermelha; em "derrubar montanhas", corte rápido de um soco imaginário que racha uma montanha ao fundo da janela. Watt antes de 3 s.
+- Impacto: em "vai testar", flash e o chão vibra (avalanche baixinho).
+- LAB: `100 VEZES` / `A GRAVIDADE?`
+
+**peso** — `1 PESO`
+- Tela: balança gigante; o Remo sobe e o visor marca "70 KG"; depois "7.000 KG" com um caminhão pequeno aparecendo no outro prato.
+- Anima: em "setenta quilos", visor normal; em "sete toneladas", o número dispara (cada zero entra com step) e o caminhão desce no outro prato, equilibrando; em "cada gota de sangue", raio X mostra gotas caindo pesadas para os pés; em "até a cabeça", o coração pisca vermelho, esforçado.
+- Impacto: em "caminhão pequeno", o ponteiro bate no fim e treme (catch).
+- LAB: `70 KG VIRA` / `7 TONELADAS` ; `PESO DE UM` / `CAMINHÃO`
+- Watt: agulha 0,3.
+
+**recorde** — `2 RECORDE`
+- Tela: deserto, trilho comprido; trenó-foguete; contador de "g" no canto.
+- Anima: em "mil novecentos e cinquenta e quatro", data em carimbo de época; em "trenó-foguete", o trenó dispara com rastro de fogo (whoosh); em "freou", trava com nuvem de poeira e o contador mostra "46,2 G"; em "cego por um tempo", a tela escurece por um instante e volta embaçada.
+- Impacto: em "quarenta e seis vírgula dois", tremida forte de tela (shatter curto).
+- LAB: `1954: 46,2 G` ; `POUCO MAIS DE` / `1 SEGUNDO` ; `HEMATOMAS E` / `CEGUEIRA`
+- Watt: agulha 0,2.
+
+**desmaio** — `3 DESMAIO`
+- Tela: corpo do Remo em corte, coluna de sangue vermelho do coração até a cabeça; medidor "G" ao lado; o mostrador de 100 em fantasma.
+- Anima: em "quatro vírgula sete g", o sangue escorre para as pernas e a cabeça fica cinza (scan); em "não sobe até o cérebro", setinhas tentam subir e caem; em "primeiro passo", o Remo da ficção cai de cara (bounce, sem se machucar); em "vinte vezes", 20 medidores de 4,7 empilham até 100.
+- Impacto: em "desmaiar", a tela inteira vira cinza e volta (fail).
+- LAB: `4,7 G:` / `JÁ PODE APAGAR` ; `100 G =` / `+20 VEZES ISSO`
+- Watt: agulha 0,05.
+
+**piloto** — `4 PILOTO`
+- Tela: centrífuga girando no hangar; o Remo na cabine com a roupa inflável; medidor sobe "3... 6... 9 G" e trava.
+- Anima: em "aumenta a gravidade aos poucos", a velocidade da centrífuga cresce em degraus; em "apertando os músculos", as pernas e a barriga do Remo ficam tensas e a roupa infla (whoosh de ar); em "nove g", o medidor trava com faixa vermelha; em "onze vezes", 11 medidores de 9 lado a lado até 100; em "aumentar o peso aos poucos", corte para o Remo na academia empilhando anilhas de 1 em 1.
+- Impacto: em "nove g", stamp "LIMITE DO TREINO".
+- LAB: `TREINO VAI` / `ATÉ 9 G` ; `100 G = 11 VEZES` / `O LIMITE` ; `MAIS PESO,` / `AOS POUCOS`
+- Watt: agulha sobe para 0,25 (o caminho real).
+
+**placar**
+- Itens: `MAIS GRAVIDADE` (meio, "até ~9 G") ; `AGUENTAR 100 G` (x) ; `PESO AOS POUCOS` (ok).
+- Veredito `IMPOSSÍVEL` carimbado.
+
+**loop**
+- Tela: sala de treino do gancho. O Remo gira o mostrador só até o 2, confiante; ele achata no chão como um tapete (formas viram uma panqueca com a cara dele), piscando.
+- Impacto: em "virou tapete", squeak e poeira; em "A não ser que...", o mostrador treme e sobe sozinho para o 3.
+
+### Selos de capítulo
+`1 PESO`, `2 RECORDE`, `3 DESMAIO`, `4 PILOTO`
+
+## FONTES
+
+- 1954: médico da Força Aérea dos EUA aguentou 46,2 g por pouco mais de um segundo num trenó-foguete, com hematomas e cegueira temporária: [US Air Force](https://www.af.mil/News/Article-Display/Article/555822/60-years-later-earning-the-title-the-fastest-man-on-earth/)
+- Com 4,7 g (da cabeça aos pés) um piloto já pode desmaiar, porque o sangue não chega ao cérebro: [Whinnery e Forster, 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3710154)
+- Centrífuga: alunos são treinados até no máximo 9 g, com o aumento de força aos poucos e a manobra de contração muscular: [AFRL, ficha da centrífuga humana](https://www.afrl.af.mil/About-Us/Fact-Sheets/Fact-Sheet-Display/Article/2333796/711-hpw-human-rated-centrifuge/); [US Air Force](https://www.af.mil/News/Article-Display/Article/1595781/only-dod-human-rated-centrifuge-gains-full-operational-capability/)
+- Roupa anti-g com bolsas de ar na barriga e nas pernas: [Air & Space Forces Magazine](https://www.airandspaceforces.com/article/1091glock/)
+- Contas: 70 kg × 100 = 7.000 kg = 7 toneladas (caminhão pequeno é comparação aproximada); 100 ÷ 4,7 = 21,3 ("mais de vinte vezes"); 100 ÷ 9 = 11,1 ("onze vezes").
