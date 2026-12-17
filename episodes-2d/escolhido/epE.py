@@ -40,8 +40,8 @@ LAB = [(0.0, W('O', 'gancho') - 0.1, 'O ESCOLHIDO', 'DO DESERTO?', 'white'),
        (W('E', 'futuro'), S['voz'], 'O CÉREBRO PREVÊ', 'MENOS DE 0,1 S', 'white'),
        (S['voz'] + 1.2, W('Sessenta', 'voz'), '1963: SÓ ORDENS', None, 'acc'),
        (W('Sessenta', 'voz'), W('Os', 'voz'), '65% FORAM', 'ATÉ O FIM', 'acc'),
-       (W('Os', 'voz'), W('E', 'voz', 1), 'CHOQUE FALSO', 'OBEDIÊNCIA REAL', 'white'),
-       (W('E', 'voz', 1), S['verme'], 'AUTORIDADE', 'NÃO MÁGICA', 'white'),
+       (W('Os', 'voz'), W('Ou', 'voz'), 'CHOQUE FALSO', 'OBEDIÊNCIA REAL', 'white'),
+       (W('Ou', 'voz'), S['verme'], 'AUTORIDADE', 'NÃO MÁGICA', 'white'),
        (S['verme'] + 1.2, W('Pra', 'verme'), 'MINHOCA RECORDE', '6,7 M', 'acc'),
        (W('Pra', 'verme'), W('Só', 'verme'), 'PRA LEVAR GENTE', 'CENTENAS DE M', 'white'),
        (W('Só', 'verme'), S['placar'], '100X O TAMANHO', '1.000.000X O PESO', 'acc'),
@@ -50,7 +50,7 @@ LAB = [(0.0, W('O', 'gancho') - 0.1, 'O ESCOLHIDO', 'DO DESERTO?', 'white'),
        (S['loop'], W('A', 'loop'), 'MINHOCA NÃO OUVE', 'SENTE O CHÃO', 'acc'),
        (W('A', 'loop'), DURATION, 'A NÃO SER QUE...', None, 'white')]
 needle = N.needle_from([(0, 0.5), (W('E', 'agua'), 0.45), (W('Só', 'agua'), 0.25), (W('A', 'futuro', 1), 0.3), (W('E', 'futuro'), 0.15),
-                        (W('Sessenta', 'voz'), 0.55), (W('E', 'voz', 1), 0.35), (W('Pra', 'verme'), 0.1), (W('Só', 'verme'), 0.02),
+                        (W('Sessenta', 'voz'), 0.55), (W('Ou', 'voz'), 0.35), (W('Pra', 'verme'), 0.1), (W('Só', 'verme'), 0.02),
                         (W('Veredito', 'placar'), 0.0)])
 
 P = E.P; IDLE = E.IDLE; breathe = E.breathe; pose_for = E.pose_for
@@ -306,7 +306,7 @@ def frame(t, check=None):
             inf, bb = put(img, remo, pose, 58); occ.append(bb)
             occ.append(panel(img, '0,08 S', 150, 226, acc))
     elif cena == 'voz':
-        tS = W('Sessenta', 'voz') - t0; tE = W('E', 'voz', 1) - t0
+        tS = W('Sessenta', 'voz') - t0; tE = W('Ou', 'voz') - t0
         if u < tS:   # o mostrador sobe até 450 V
             v = 15 + 435 * ease(cl((u - 1.6) / 4.0))
             occ.append(dial(img, 176, 196, v, acc))

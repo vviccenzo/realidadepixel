@@ -13,7 +13,7 @@ EV = [(0.0, 'whoosh', 0.2), (1.3, 'avalanche', -0.2), (1.5, 'whoosh', 0.4), (2.8
       (S['futuro'], 'seal', 0), (S['futuro'] + 1.5, 'scan', 0.2), (W('A', 'futuro', 1), 'fail', 0), (W('E', 'futuro'), 'whoosh', 0.2)] + [
       (W('E', 'futuro') + 1.9 + k * 2.2, 'catch', 0.1) for k in range(int((S['voz'] - W('E', 'futuro') - 2) / 2.2) + 1)] + [
       (S['voz'], 'seal', 0), (S['voz'] + 1.8, 'scan', 0.1), (W('Sessenta', 'voz'), 'stamp', 0.1), (W('Os', 'voz'), 'zap', 0.1),
-      (W('E', 'voz', 1) + 0.4, 'holo', 0.3), (W('E', 'voz', 1) + 2.0, 'fail', 0),
+      (W('Ou', 'voz') + 0.4, 'holo', 0.3), (W('Ou', 'voz') + 2.0, 'fail', 0),
       (S['verme'], 'seal', 0), (S['verme'] + 1.3, 'squeak', 0), (W('Pra', 'verme'), 'avalanche', -0.2), (W('Só', 'verme') + 1.0, 'shatter', -0.1),
       (W('traje', 'placar') + 0.5, 'stamp', 0.2), (W('Ver', 'placar') + 0.5, 'stamp', 0.2), (W('Voz', 'placar') + 0.5, 'stamp', 0.2),
       (W('Verme', 'placar') + 0.5, 'fail', 0.2), (W('Veredito', 'placar'), 'fail', 0),
