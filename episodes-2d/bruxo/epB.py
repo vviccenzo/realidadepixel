@@ -16,13 +16,46 @@ for nome, cor in (('g0', '#2f5a34'), ('g1', '#5e9a3e')):
     E.COLS.append(cor); K[nome] = hx(cor)
 ep.BASE = E.COLS
 ep.K.clear(); ep.K.update(K)
-aliens._m('cabeloB', ['#525a6a', '#8e98a8', '#d4dce6', '#fff8e7'])
-aliens._m('olhoY', ['#e07a44', '#fbe2a0', '#fbe2a0', '#fff8e7'])
+aliens._m('cabeloB', ['#525a6a', '#8e98a8', '#d4dce6', '#d4dce6'])
+aliens._m('olhoY', ['#fff8e7', '#fff8e7', '#fff8e7', '#fff8e7'])   # branco puro: só os olhos usam, pra achar e acender
 
 def mutante(P):
     """o Remo mutado: cabelo branco e olhos amarelos"""
     out, J = remo(P)
+    ic = [i for i, (m, f) in enumerate(out) if m == 'cabelo'][-3:]   # sem a franja: cabelo penteado pra trás, olhos à mostra
+    out = [o for i, o in enumerate(out) if i not in ic]
     return [({'cabelo': 'cabeloB', 'eyeD': 'olhoY'}.get(m, m), f) for m, f in out], J
+
+def find_eyes(img, bb):
+    """posição dos olhos do caçador no quadro: os únicos pixels branco puro na cabeça"""
+    x0, y0, x1, y1 = [int(v) for v in bb]
+    sub = img[y0:y0 + 26, x0:x1]
+    ys, xs = np.nonzero((sub == K['white']).all(-1))
+    if len(ys): return [(x0 + x, y0 + y) for x, y in zip(xs, ys)]
+    # olhos escondidos pela pose: acha o rosto (pele) no topo da cabeça e põe os olhos ali
+    skin = np.zeros(sub.shape[:2], bool)
+    for c in ('#bf8c5c', '#e0a47c', '#fbe2a0'): skin |= (sub == hx(c)).all(-1)
+    ys, xs = np.nonzero(skin)
+    if not len(ys): return None
+    ty = ys.min(); row = xs[ys <= ty + 1]
+    ex = x0 + int(row.max()) - 1; ey = y0 + int(ty) + 2
+    return [(ex, ey), (ex - 1, ey), (ex - 4, ey)]
+
+def light_eyes(img, pts, k=1.0, halo=False):
+    if not pts or k <= 0.05: return
+    cx = int(round(np.mean([p[0] for p in pts]))); cy = int(round(np.mean([p[1] for p in pts])))
+    if not halo:   # com luz: olho de gato âmbar, pupila em fenda
+        xs_ = sorted(set(p[0] for p in pts))
+        for ex in (xs_[-1], xs_[0] if xs_[-1] - xs_[0] >= 3 else None):
+            if ex is None: continue
+            img[cy - 1:cy + 1, ex - 1:ex + 1] = K['f1']; img[cy - 1:cy + 1, ex] = K['ink']
+        return
+    for x, y in pts: img[y, x] = K['f2']
+    img[cy, cx] = K['white']
+    if halo:
+        for x, y in pts:
+            for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1)):
+                if (img[y + dy, x + dx] != K['f2']).any(): img[y + dy, x + dx] = K['f1']
 
 ACCS = dict(hook='#fbe2a0', fab='#7fe05a', ch1='#ffd24a', ch2='#ff6a4a', ch3='#ff5a8a', ch4='#5ad0ff', cost='#ffb040',
             score='#ffd24a', joke='#ffd24a')
@@ -101,38 +134,105 @@ def ambient(img, place, t):
             if int(t * 3 + k) % 4: rect(img, x, y, 1, 1, K['f2'])
 
 # ---------------- objetos ----------------
-def sword_back(img, x, ground=GROUND):
-    """espada nas costas: desenhar antes do personagem"""
-    line(img, x - 13, ground - 84, x + 9, ground - 34, K['ink'], 4); line(img, x - 13, ground - 84, x + 9, ground - 34, K['st1'], 2)
-    line(img, x - 16, ground - 78, x - 8, ground - 82, K['br1'], 3)
+JOFF = 15   # as articulações do rig vêm ~15 px acima do desenho (calibrado com marcador nos olhos e na mão)
+def J(inf, k):
+    x, y = inf[k]; return (x, y + JOFF)
+def eye_pos(inf):
+    hx_, hy_ = J(inf, 'head'); return (hx_ + 4, hy_ + 3)
 
-def sword_hand(img, wx, wy, t):
-    tip = (wx + 30, wy - 26 + 2 * math.sin(t * 3))
-    line(img, wx, wy, tip[0], tip[1], K['ink'], 4); line(img, wx, wy, tip[0], tip[1], K['st2'], 2)
-    line(img, wx - 3, wy + 4, wx + 4, wy - 4, K['br1'], 3)
-    if int(t * 5) % 3 == 0: rect(img, tip[0] - 1, tip[1] - 1, 2, 2, K['white'])
-    return (wx - 4, tip[1] - 3, tip[0] + 3, wy + 5)
+def seg(u, keys):
+    """valor por quadros-chave com ease entre eles (12 fps, como a animação)"""
+    u = math.floor(u * 12) / 12
+    if u <= keys[0][0]: return keys[0][1]
+    for (a, va), (b, vb) in zip(keys, keys[1:]):
+        if u < b: return lerp(va, vb, ease((u - a) / (b - a)))
+    return keys[-1][1]
 
-def troll(img, x, t, show=1.0, eyes=True):
-    """monstro de musgo original: corpanzil curvado, braços longos, olhos amarelos"""
-    gy = GROUND; b = 2 * math.sin(t * 1.5)
-    if show > 0.05:
-        cy = gy - 46 + b
-        body = (((xx - x) / 26.0) ** 2 + ((yy - cy) / 34.0) ** 2) <= 1
-        img[body & (yy < gy)] = K['g0']
-        img[body & (yy < cy - 14) & (yy < gy)] = K['g1']
-        rng = np.random.default_rng(3)
-        for k in range(22):   # tufos de musgo
-            a = rng.uniform(0, math.tau); r = rng.uniform(0.3, 0.95)
-            disc(img, x + math.cos(a) * 24 * r, cy + math.sin(a) * 30 * r, 2.5, K['g1'] if k % 2 else K['br0'])
-        for sx in (-1, 1):   # braços
-            line(img, x + sx * 20, cy - 6, x + sx * 32, gy - 6 + b, K['g0'], 7)
-            disc(img, x + sx * 32, gy - 6 + b, 5, K['br0'])
-        rect(img, x - 14, gy - 10, 9, 10, K['br0']); rect(img, x + 5, gy - 10, 9, 10, K['br0'])
-    if eyes:
-        ey = gy - 64 + b
-        for sx in (-6, 6): rect(img, x + sx - 2, ey, 4, 3, K['f2']); rect(img, x + sx - 1, ey + 1, 2, 1, K['white'])
-    return (x - 38, gy - 82, x + 38, gy)
+def glow_eyes(img, ex, ey, k=1.0, halo=False, other=-5, big=False):
+    """olhos de gato acesos: a pálpebra abre com k (0 a 1)"""
+    if k <= 0.05: return
+    h = 1 if k < 0.5 else 2
+    if halo:
+        for dx, dy in ((-3, 0), (3, 0), (0, -3), (0, 3), (-2, -2), (2, -2), (-2, 2), (2, 2)):
+            rect(img, ex + dx, ey + dy, 1, 1, K['f1'])
+    w = 4 if big else 3
+    rect(img, ex - 1, ey - h // 2, w, h, K['f2']); rect(img, ex, ey - h // 2, 1, 1, K['white'])
+    rect(img, ex + other, ey - h // 2, w - 1, h, K['f2'] if big else K['f1'])   # o outro olho
+    if big: rect(img, ex + other + 1, ey - h // 2, 1, 1, K['white'])
+
+def sword(img, hx_, hy_, ang, t, L=36):
+    """espada presa na mão (hx_, hy_); ang: 0 = pra frente, negativo = pra cima"""
+    dx, dy = math.cos(ang), math.sin(ang); px_, py_ = -dy, dx
+    bx, by = hx_ + dx * 4, hy_ + dy * 4; tx, ty = hx_ + dx * L, hy_ + dy * L
+    line(img, bx, by, tx, ty, K['ink'], 4); line(img, bx, by, tx, ty, K['st1'], 2)
+    line(img, bx + dx * 2, by + dy * 2, lerp(bx, tx, 0.75), lerp(by, ty, 0.75), K['white'], 1)
+    line(img, bx + px_ * 5, by + py_ * 5, bx - px_ * 5, by - py_ * 5, K['ink'], 3)   # guarda
+    line(img, bx + px_ * 4, by + py_ * 4, bx - px_ * 4, by - py_ * 4, K['br1'], 1)
+    line(img, hx_, hy_, hx_ - dx * 5, hy_ - dy * 5, K['br0'], 3)   # cabo
+    disc(img, hx_ - dx * 6, hy_ - dy * 6, 1.6, K['f2'])
+    if int(t * 6) % 4 == 0: rect(img, tx - 1, ty - 1, 2, 2, K['white'])
+    return (min(hx_, tx) - 6, min(hy_, ty) - 6, max(hx_, tx) + 6, max(hy_, ty) + 6)
+
+def sheath(img, inf):
+    """espada nas costas: só o cabo aparece por cima do ombro de trás"""
+    nx, ny = J(inf, 'neck')
+    a = math.radians(-120); dx, dy = math.cos(a), math.sin(a)
+    bx, by = nx - 5, ny + 2
+    line(img, bx, by, bx + dx * 12, by + dy * 12, K['ink'], 4); line(img, bx, by, bx + dx * 12, by + dy * 12, K['br0'], 2)
+    line(img, bx - dy * 5 + dx * 2, by + dx * 5 + dy * 2, bx + dy * 5 + dx * 2, by - dx * 5 + dy * 2, K['br1'], 2)
+    disc(img, bx + dx * 13, by + dy * 13, 1.6, K['f2'])
+
+TROLL_EYE = [0, 0]
+def troll(img, x, t, lit=True, eyes=1.0, roar=0.0, hit=0.0, reach=0.0):
+    """monstro de musgo original, curvado e maior que o Remo, de frente pra esquerda.
+    roar: boca aberta e braços pra cima; hit: recua do golpe; reach: estica o braço da frente"""
+    gy = GROUND; br = math.sin(t * 2.2); x = x + 2 * math.sin(t * 0.9) + 8 * hit
+    sy = 1.0 + 0.03 * br
+    cx, cy = x + 4, gy - 50 * sy
+    ol = K['ink']; c0, c1, c2 = (K['br0'], K['br1'], K['g1']) if lit else (K['deep'], K['purp'], K['purp'])
+    def ell(x0, y0, rx, ry, col, out=True):
+        m = (((xx - x0) / rx) ** 2 + ((yy - y0) / ry) ** 2) <= 1
+        if out: img[((((xx - x0) / (rx + 1.2)) ** 2 + ((yy - y0) / (ry + 1.2)) ** 2) <= 1) & (yy < gy)] = ol
+        img[m & (yy < gy)] = col
+        return m
+    # braço de trás
+    sh2 = (cx + 14, cy - 18); h2 = (cx + 26, gy - 10 - 20 * roar)
+    line(img, *sh2, *h2, ol, 9); line(img, *sh2, *h2, c0, 7)
+    # pernas
+    for lx in (-14, 6):
+        rect(img, cx + lx - 1, gy - 16, 12, 16, ol); rect(img, cx + lx, gy - 15, 10, 15, c0)
+    # corpo curvado
+    ell(cx, cy + 4, 28, 34 * sy, c0)
+    ell(cx - 8, cy - 20, 22, 16, c0)   # corcunda dos ombros
+    ell(cx - 4, cy + 10, 18, 20, c1, out=False)   # barriga
+    rng = np.random.default_rng(3)
+    for k in range(26):   # musgo nas costas e ombros
+        a = rng.uniform(math.pi * 1.05, math.pi * 1.95); r = rng.uniform(0.55, 1.0)
+        disc(img, cx + math.cos(a) * 28 * r, cy + math.sin(a) * 34 * r, rng.uniform(2, 4), c2 if k % 3 else c1)
+    for k in range(5):   # fios de musgo pendurados
+        mx = cx - 20 + k * 10; line(img, mx, cy - 20, mx + 2 * math.sin(t * 2 + k), cy - 6 + (k % 2) * 4, c2, 1)
+    # cabeça baixa, à frente
+    hx_, hy_ = cx - 26, cy - 16 - 4 * roar
+    ell(hx_, hy_, 15, 13, c0)
+    ell(hx_ + 2, hy_ - 6, 11, 6, c2 if lit else c1, out=False)   # musgo na cabeça
+    rect(img, hx_ - 14, hy_ - 4, 22, 2, ol)   # sobrancelha pesada
+    mo = 2 + int(8 * roar)
+    rect(img, hx_ - 11, hy_ + 3, 14, mo, K['ink'])
+    if roar > 0.2:
+        for k in range(4): rect(img, hx_ - 10 + k * 4, hy_ + 3, 2, 2, K['white']); rect(img, hx_ - 9 + k * 4, hy_ + 2 + mo - 2, 2, 2, K['white'])
+    # braço da frente, comprido, com garras
+    sh1 = (cx - 16, cy - 12); h1 = (cx - 40 - 26 * reach, gy - 8 - 34 * roar - 10 * reach)
+    line(img, *sh1, *h1, ol, 10); line(img, *sh1, *h1, c0, 8)
+    disc(img, *h1, 6, c1, ol)
+    for k in range(3): line(img, h1[0] - 4, h1[1] - 3 + k * 3, h1[0] - 9, h1[1] - 4 + k * 3, K['st2'] if lit else K['purp'], 1)
+    TROLL_EYE[:] = [int(hx_ - 7), int(hy_ - 1)]
+    if eyes > 0: glow_eyes(img, int(hx_ - 7), int(hy_ - 1), eyes, halo=not lit, other=6, big=True)
+    return (int(h1[0] - 10), int(hy_ - 16), int(cx + 34), gy)
+
+def darken(img, mask=None, f=0.28):
+    d = (img.astype(np.float32) * f).astype(np.uint8)
+    if mask is None: img[:] = d
+    else: img[~mask] = d[~mask]
 
 def cauldron(img, x, y, t):
     disc(img, x, y, 22, K['ink']); rect(img, x - 26, y - 22, 52, 6, K['ink'])
@@ -245,6 +345,16 @@ def icon_x(img, x, y, col):
 def icon_meio(img, x, y, col):
     rect(img, x - 6, y - 1, 13, 3, col)
 
+POINT = P(armL=(1.6, 0.15, 0.15), armR=(0.3, 0.3, 0.6), chest=(0.08, 0.15, 0), head=(0.0, 0.15, 0))
+def react(u, t, beats, hold=1.1):
+    """o Remo olha e aponta pra cada número novo (antecipa, aponta, segura e volta)"""
+    base = pose_for('look', u, t)
+    for b in beats:
+        k = u - b
+        if -0.2 < k < hold + 0.4:
+            return E.keyp([(-0.2, base), (0.0, mixp(base, POINT, 0.3)), (0.2, POINT), (hold, POINT), (hold + 0.4, base)], k)
+    return base
+
 # ---------------- quadro ----------------
 def sc_at(t):
     nome = [k for k in N.ORDEM if ST[k] <= t][-1]
@@ -261,22 +371,53 @@ def frame(t, check=None):
     occ = []; flash = 0; wmood = 'ok'
     if cena == 'gancho':
         tO = W('O', 'gancho') - t0
-        if u < tO:   # o caçador mutante: olhos acendem, a visão liga, saca a espada
-            if 1.1 < u < 1.25: flash = 1
-            occ.append(troll(img, 210, t, show=1.0 if u > 1.2 else 0.0, eyes=u > 1.2))
-            x = 70; drawn = u > 3.0
-            if not drawn: sword_back(img, x)
-            inf, bb = put(img, mutante, GUARD if drawn else breathe(IDLE, t), x); occ.append(bb)
-            if drawn: occ.append(sword_hand(img, *inf['wrL'], t))
-            if u < 1.2:   # escuro: só os olhos
-                img[:] = (img.astype(np.uint16) * 2 // 5).astype(np.uint8)
-                hx_, hy_ = bb[0] + (bb[2] - bb[0]) * 0.62, bb[1] + 13
-                rect(img, hx_ - 3, hy_, 2, 2, K['f2']); rect(img, hx_ + 2, hy_, 2, 2, K['f2'])
+        if u < tO:   # o caçador mutante: olhos acendem, a visão liga, ele saca a espada e enfrenta o monstro
+            REV = 1.3                                   # começa a "ligar" a visão
+            roar = seg(u, [(0, 0), (3.6, 0), (4.0, 1), (4.7, 1), (5.0, 0.2), (6.4, 0.2), (6.8, 0)])
+            hit = seg(u, [(0, 0), (5.55, 0), (5.7, 1), (6.3, 0.4), (7.5, 0)])
+            reach = seg(u, [(0, 0), (4.9, 0), (5.3, 1), (5.55, 1), (5.75, 0)])
+            occ.append(troll(img, 206 - 8 * ease(cl((u - 2) / 3)), t, lit=True, eyes=1.0 if u > 0.2 else 0.0, roar=roar, hit=hit, reach=reach))
+            RB = P(armL=(2.9, 0.2, 1.9), chest=(-0.1, 0.2, 0), head=(0.05, 0.2, 0), legL=(0.1, 0.1, 0.2))
+            HIGH = P(armL=(2.6, 0.2, 0.4), armR=(1.1, 0.4, 0.8), chest=(-0.2, 0, 0), legL=(0.35, 0.1, 0.3), legR=(-0.3, 0.1, 0.3), head=(0.05, 0.1, 0))
+            LOW = P(armL=(0.9, 0.2, 0.2), armR=(0.5, 0.5, 0.6), chest=(0.35, 0, 0), legL=(0.45, 0.1, 0.5), legR=(-0.35, 0.1, 0.4), head=(0.15, 0.1, 0))
+            GLOW = mixp(GUARD, LOW, 0.35)
+            alive = mixp(GUARD, GLOW, 0.5 + 0.5 * math.sin(t * 2.6))
+            pose = E.keyp([(0, breathe(IDLE, t)), (1.9, breathe(IDLE, t)), (2.3, RB), (2.5, RB), (2.85, HIGH), (3.2, mixp(GUARD, LOW, 0.15)),
+                           (3.45, GUARD), (5.2, alive), (5.45, HIGH), (5.62, LOW), (5.95, LOW), (6.5, GUARD), (tO, alive)], u)
+            if 3.45 < u < 5.2 or u > 6.5: pose = mixp(pose, alive, 0.6)
+            x = 66 + 14 * ease(cl((u - 3.3) / 1.6))
+            inf, bb = put(img, mutante, pose, x); occ.append(bb)
+            hx_, hy_ = J(inf, 'wrL')
+            if u < 2.5: sheath(img, inf)
+            else:
+                ang = seg(u, [(2.5, 1.75), (2.85, 4.4), (3.2, 5.75), (3.45, 5.55), (5.2, 5.55), (5.45, 4.5), (5.62, 6.9), (5.95, 6.9), (6.5, 5.55)])
+                if 3.45 < u < 5.2 or u > 6.5: ang += 0.07 * math.sin(t * 2.6)
+                occ.append(sword(img, hx_, hy_, ang, t))
+                if 5.6 < u < 5.75:   # faísca do golpe
+                    for k in range(8):
+                        a_ = k * math.tau / 8; rr = 4 + 10 * (u - 5.6) / 0.15
+                        line(img, hx_ + 40, hy_ + 10, hx_ + 40 + math.cos(a_) * rr, hy_ + 10 + math.sin(a_) * rr, K['white'], 1)
+                    flash = 1
+            ex, ey = eye_pos(inf); eyes_px = find_eyes(img, bb)
+            if u < REV + 0.7:   # escuro; a visão liga num círculo que cresce a partir dos olhos
+                r = 320 * ease(cl((u - REV) / 0.7)) if u > REV else 0
+                mask = ((xx - ex) ** 2 + (yy - ey) ** 2) <= r * r
+                darken(img, mask)
+            lid = seg(u, [(0, 0), (0.35, 0), (0.5, 1), (0.9, 1), (0.95, 0.3), (1.05, 1)])
+            light_eyes(img, eyes_px, lid, halo=u < REV + 0.4)
+            if u < REV + 0.7: glow_eyes(img, *TROLL_EYE, seg(u, [(0, 0), (0.7, 0), (0.85, 1)]), halo=True, other=6, big=True)
             wmood = 'wow'
-        else:   # rebobina: o Remo normal tropeça no escuro
+        else:   # rebobina: o Remo normal, no escuro, tropeça numa raiz
             k = u - tO
-            occ.append(troll(img, 230, t, show=0.0, eyes=int(t * 2) % 5 != 0))
-            inf, bb = put(img, remo, pose_for('recoil', k % 2.5, t) if k < 2.5 else pose_for('look', u, t), 80); occ.append(bb)
+            if k < 0.07: flash = 1
+            blink = 0.0 if int(t * 1.7) % 4 == 0 else 1.0
+            occ.append(troll(img, 236, t, lit=False, eyes=blink))
+            trip = P(chest=(0.5, 0, 0.1), head=(0.2, 0, 0), armL=(1.3, 0.6, 0.3), armR=(1.0, 0.7, 0.4), legL=(0.7, 0.1, 0.6), legR=(-0.6, 0.1, 0.3))
+            pose = E.keyp([(0, pose_for('walk', u, t)), (0.6, pose_for('walk', u, t)), (0.85, trip), (1.2, trip), (1.7, breathe(IDLE, t)), (9, breathe(IDLE, t))], k)
+            if k > 1.7: pose = pose_for('look', u, t)
+            xr = 60 + 30 * ease(cl(k / 0.9))
+            inf, bb = put(img, remo, pose, xr); occ.append(bb)
+            rect(img, 96, GROUND - 3, 16, 3, K['br0'])   # a raiz
             if u > W('testar', 'gancho') - t0: E.qmark(img, bb[2] + 2, bb[1] - 4, acc)
     elif cena == 'fabrica':
         tN = W('Na', 'fabrica', 1) - t0; tT = W('três', 'fabrica') - t0
@@ -306,17 +447,17 @@ def frame(t, check=None):
         if u < tEs:   # luz que precisa: humano x gato
             occ.append(hbar(img, 70, 170, 150 * ease(cl((u - 1.2) / 0.8)), K['b3'], 'HUMANO'))
             occ.append(hbar(img, 70, 210, 25 * ease(cl((u - 2.0) / 0.6)), acc, 'GATO: 1/6'))
-            inf, bb = put(img, remo, pose_for('look', u, t), 36); occ.append(bb)
+            inf, bb = put(img, remo, react(u, t, [1.2, 2.0]), 36); occ.append(bb)
         elif u < tE:
             occ.append(eye_section(img, 160, 205, t, acc))
-            inf, bb = put(img, remo, pose_for('look', u, t), 36); occ.append(bb)
+            inf, bb = put(img, remo, react(u, t, [tEs + 0.2]), 36); occ.append(bb)
         else:   # colírio caseiro: arriscado
             img[:] = BG['forest']
             ambient(img, 'forest', t)
             for j, sx in enumerate((170, 196, 222)): silhouette(img, sx, GROUND - 2, 14 + j % 2 * 2)
             rect(img, 120, GROUND - 26, 1, 8, K['f2']); rect(img, 232, GROUND - 26, 1, 8, K['f2']); rect(img, 120, GROUND - 22, 113, 1, K['f2']); draw_text(img, '50 M', 176 - tw('50 M', 2) // 2, GROUND - 40, K['f2'], 2)
             inf, bb = put(img, remo, PHONE if u < tE + 2 else pose_for('look', u, t), 60); occ.append(bb)
-            if u < tE + 2.5: occ.append(dropper(img, inf['wrL'][0] + 4, inf['wrL'][1] - 20))
+            if u < tE + 2.5: occ.append(dropper(img, J(inf, 'wrL')[0] + 2, J(inf, 'wrL')[1] - 18))
             if u > W('Teste', 'olhos') - t0:
                 rect(img, 118, 166, 116, 22, K['ink']); draw_text(img, 'ARRISCADO', 176 - tw('ARRISCADO', 2) // 2, 170, K['f0'], 2)
                 occ.append((118, 166, 234, 188)); wmood = 'squint'
@@ -339,7 +480,7 @@ def frame(t, check=None):
             occ.append(panel(img, '2004', 150, 160, acc))
             occ.append(hbar(img, 120, 196, 50, K['b3'], 'NORMAL'))
             occ.append(hbar(img, 120, 232, 100 * ease(cl((k - 1.5) / 1.0)) + 1, acc, '2X'))
-            inf, bb = put(img, remo, pose_for('look', u, t), 50); occ.append(bb)
+            inf, bb = put(img, remo, react(u, t, [tE + 0.3, tE + 1.5]), 50); occ.append(bb)
     elif cena == 'coracao':
         tA = W('Atleta', 'coracao') - t0; tR = W('recorde', 'coracao') - t0
         bpm = 80 if u < tA else (lerp(80, 40, ease(cl((u - tA) / 1.0))) if u < tR else lerp(40, 27, ease(cl((u - tR) / 0.8))))
@@ -377,7 +518,7 @@ def frame(t, check=None):
                 y = lerp(150, 206, ease(cl((u - ta) / 0.4)))
                 occ.append(tag(img, fx - 16, y, '4,25' if u < tT else '~3,3', K['f2']))
         occ.append((104, 150, 246, 250))
-        inf, bb = put(img, remo, pose_for('shrug' if u > tE else 'look', u, t), 54); occ.append(bb)
+        inf, bb = put(img, remo, pose_for('shrug', u, t) if u > tE else react(u, t, [0.4, tT + 0.4]), 54); occ.append(bb)
         if u > tE:
             k = cl((u - tE) / 0.3); s = 'PRISÃO'
             rect(img, 110, 150, 130, 30, K['ink']); rect(img, 112, 152, 126, 26, K['f0'])
@@ -386,6 +527,7 @@ def frame(t, check=None):
             wmood = 'squint'
     elif cena == 'placar':
         ts = [W('coração', 'placar'), W('Músculo', 'placar'), W('Olhos', 'placar'), W('Reflexo', 'placar')]
+        peek = 46 * ease(cl((u - 2.0) / 1.0)) * (1 - ease(cl((u - 12.0) / 1.0)))
         inf, bb = put(img, remo, pose_for('shrug' if t > W('Veredito', 'placar') else 'look', u, t), 40); occ.append(bb)
         items = [('CORAÇÃO', 'ok'), ('MÚSCULO', 'meio'), ('OLHOS', 'meio'), ('REFLEXO', 'x')]
         rect(img, 70, 156, 162, 84, K['ink'])
@@ -396,20 +538,28 @@ def frame(t, check=None):
                     if who == 'ok': icon_ok(img, 214, y + 7, K['g1'])
                     elif who == 'meio': icon_meio(img, 214, y + 7, K['f2'])
                     else: icon_x(img, 214, y + 7, K['f0'])
+        troll(img, 308 - peek, t, lit=False, eyes=0.0 if int(t * 1.5) % 5 == 0 else 1.0, reach=-1.0)   # espia por trás do placar
         occ.append((68, 154, 234, 242))
         wmood = 'squint' if t > W('Veredito', 'placar') else 'ok'
     elif cena == 'loop':
-        tA = W('achou', 'loop') - t0
-        inf, bb = put(img, remo, PHONE if u > 1.0 else breathe(IDLE, t), 60); occ.append(bb)
-        if u > W('ligou', 'loop') - t0:   # feixe da lanterna
-            wx, wy = inf['wrL']
-            for i in range(0, 170, 2):
-                hh = 4 + i * 0.28
-                img[int(max(0, wy - hh)):int(wy + hh), int(wx + i):int(wx + i + 2)] = (img[int(max(0, wy - hh)):int(wy + hh), int(wx + i):int(wx + i + 2)].astype(np.uint16) + 60).clip(0, 255).astype(np.uint8)
-            rect(img, wx - 2, wy - 3, 4, 6, K['ink'])
-        if u > tA:   # dois olhos olhando de volta
-            occ.append(troll(img, 215, t, show=1.0 if u > tA + 0.4 else 0.0))
-            wmood = 'wow'
+        tL = W('ligou', 'loop') - t0; tA = W('achou', 'loop') - t0
+        pose = E.keyp([(0, breathe(IDLE, t)), (tL - 0.4, breathe(IDLE, t)), (tL, PHONE), (99, PHONE)], u)
+        if u > tL + 0.3: pose = dict(pose, head=(0.05, 0.1 + 0.25 * math.sin((u - tL) * 1.8), 0))   # procura com o feixe
+        if u > tA + 0.3: pose = pose_for('recoil', u - tA - 0.3, t) if u < tA + 1.5 else pose
+        occ.append(troll(img, 212, t, lit=True, eyes=1.0, roar=seg(u, [(0, 0), (tA + 0.5, 0), (tA + 0.9, 1)])))
+        inf, bb = put(img, remo, pose, 60); occ.append(bb)
+        wx, wy = J(inf, 'wrL')
+        if u > tL:   # só o feixe da lanterna ilumina
+            sw = seg(u, [(tL, 0.45), (tA - 0.35, 0.45), (tA, 0.0)]) + (0.08 * math.sin((u - tL) * 2.2) if u < tA - 0.35 else 0.0)
+            mask = (xx > wx) & (np.abs(yy - (wy + (xx - wx) * sw)) < 4 + (xx - wx) * 0.3)
+            mask |= ((xx - bb[0] - 14) ** 2 + (yy - bb[1] - 30) ** 2) < 22 ** 2   # luz que volta no rosto do Remo
+            darken(img, mask, 0.22)
+            beam = img[mask].astype(np.uint16); img[mask] = np.minimum(beam + 22, 255).astype(np.uint8)
+            rect(img, wx - 2, wy - 3, 4, 6, K['ink']); rect(img, wx + 2, wy - 1, 2, 2, K['white'])
+        else:
+            darken(img, None, 0.3)
+        if u < tA: glow_eyes(img, *TROLL_EYE, 1.0 if int(t * 1.7) % 4 else 0.0, halo=True, other=6, big=True)
+        if u > tA: wmood = 'wow'
         if t > DURATION - 0.6: flash = 1
     return N.finish(img, t, ch, ACCS, occ, wmood, needle(t), SEALS, LAB, flash, check)
 

@@ -6,8 +6,9 @@ import epB
 from novo import W, ST, DURATION as D
 S = ST
 tO = W('O', 'gancho'); tEr = W('E', 'reflexo', 1); tEp = W('E', 'preco', 1)
-EV = [(0.0, 'whoosh', 0.2), (1.15, 'zap', 0.3), (1.2, 'holo', 0.2), (3.0, 'whoosh', 0.4), (3.2, 'catch', 0.2),
-      (tO, 'whoosh', -0.2), (tO + 0.2, 'stamp', 0), (W('testar', 'gancho'), 'squeak', 0),
+EV = [(0.0, 'whoosh', 0.2), (0.4, 'zap', 0.5), (1.3, 'holo', 0.2), (2.5, 'catch', 0.3), (2.6, 'whoosh', 0.4), (3.2, 'stamp', 0.3),
+      (3.6, 'avalanche', -0.3), (5.2, 'whoosh', 0.5), (5.6, 'stamp', 0.2), (5.62, 'zap', 0.1),
+      (tO, 'whoosh', -0.2), (tO + 0.8, 'stamp', -0.2), (tO + 0.9, 'cough', 0), (W('testar', 'gancho'), 'squeak', 0),
       (S['fabrica'] + 0.6, 'gulp', 0), (S['fabrica'] + 1.3, 'gulp', 0), (S['fabrica'] + 2.0, 'gulp', 0),
       (W('três', 'fabrica') + 0.1, 'fail', -0.2), (W('tira', 'fabrica') + 0.3, 'zap', 0.2), (W('coloca', 'fabrica'), 'catch', 0.2),
       (W('entrega', 'fabrica'), 'whoosh', 0.3), (W('entrega', 'fabrica') + 1.3, 'stamp', 0.2),

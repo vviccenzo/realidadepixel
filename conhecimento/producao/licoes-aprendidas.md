@@ -27,3 +27,10 @@
 - Na conversão para material PBR (teste sem filtro), escolher a cor no meio da rampa escurece a pele. Use um índice mais claro para a pele.
 - O contorno do `postProcess` (`common/scenebase.js`) pinta de preto o chão visto quase de lado, perto do horizonte: a profundidade muda tanto de um pixel para o outro que tudo vira borda. Aparece na abertura do bruxo (3,6 s), sob o braço esquerdo do monstro. No teste com Blender foi resolvido tirando o chão do mapa de contorno; no motor ainda está pendente.
 - Nos quadros do Blender, modificador de subdivisão em copa de árvore é recalculado a cada quadro (13 s em vez de 3 s). Aplicar na malha uma vez só.
+
+## Motor 2D: articulações do `put` vêm ~15 px acima do desenho (17/12/2026)
+
+- **Erro:** no bruxo 2D a espada flutuava solta e o brilho dos olhos caía no cabelo. `inf['wrL']`, `inf['head']` etc. (retorno de `epsm.put`) ficam cerca de 15 px acima do pixel real (calibrado com um material marcador no olho e na mão).
+- **Solução:** `J(inf, k)` em `episodes-2d/bruxo/epB.py` soma 15 px no y. Para os olhos, o caçador usa material branco puro só nos olhos e o quadro acha esses pixels (`find_eyes`); se a pose esconde os olhos, acha o topo da pele do rosto.
+- **Cuidado:** `borracha/epR.py` usa `inf['wrL']` direto para o braço de borracha, então ele sai um pouco acima da mão.
+- **Animação:** objeto preso à mão precisa sair da posição real da mão e seguir quadros-chave (saque das costas, guarda viva, golpe com antecipação). Nada de trocar de pose de uma vez.
