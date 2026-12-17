@@ -10,16 +10,16 @@
 
 ```
 # gancho
-E se a raiva te transformasse num gigante verde? Ficar com três metros, rasgar a roupa, levantar um carro... e depois voltar ao normal, como se nada tivesse acontecido. O Remo, nosso cobaia, vai testar.
+E se a raiva te transformasse num gigante verde? Ficar com três metros, levantar um carro... e depois voltar ao normal. O problema não é a raiva: é de onde vêm quatrocentos quilos de corpo. O Remo, nosso cobaia, vai testar.
 
 # adrenalina
 Primeiro, a raiva. E no humano? Quando você fica bravo, o cérebro manda as glândulas soltarem adrenalina no sangue. O coração dispara e a pressão sobe, tudo pronto pra briga. Só que o corpo não cresce nem um milímetro. E tem um preço: uma raiva forte mais que dobra o risco de infarto nas duas horas seguintes.
 
 # massa
-E o tamanho? Um adulto de setenta quilos virando um gigante de quinhentos precisa de quatrocentos e trinta quilos novos. É o peso de seis pessoas... aparecendo em segundos. Nenhum corpo cria matéria do nada. Pra crescer assim, ele teria que engolir esse peso todo antes... e ainda achar onde guardar.
+E o tamanho? Um adulto de setenta quilos virando um gigante de quinhentos precisa de quatrocentos e trinta quilos novos. É o peso de seis pessoas... aparecendo em segundos. Nenhum corpo cria matéria do nada. Ele teria que engolir esse peso todo antes... e ainda achar onde guardar.
 
 # forca
-E a força? O recorde humano no levantamento terra é de quinhentos e dez quilos, em dois mil e vinte e cinco. É como erguer mais de sete adultos de uma vez. E quem fez isso foi um atleta enorme, depois de anos de treino e comida contada... não num acesso de raiva.
+E a força? O recorde no levantamento terra é de quinhentos e onze quilos, de dois mil e vinte e seis. É como erguer mais de sete adultos de uma vez. E quem fez isso foi um atleta enorme, depois de anos de treino... não num acesso de raiva.
 
 # volta
 E voltar ao normal? Os quatrocentos e trinta quilos teriam que sumir em segundos também. Pra onde? Não dá pra evaporar carne num estalo. Pra ser possível, o gigante teria que ser uma armadura que infla... e aí já não é raiva, é engenharia.
@@ -30,6 +30,9 @@ Placar do Watt: raiva que acelera o coração, sim. Força de recorde, só com a
 # loop
 E o Remo? Ficou com muita raiva... e só ficou vermelho. A camisa nem rasgou, só suou. A não ser que...
 ```
+
+> **Revisão de 17/12/2026 aplicada só até a cena `volta`:** o texto revisado chegou cortado no placar. O placar e o loop abaixo ainda são da primeira versão (o placar tem mais de 30 palavras e precisa encurtar). O recorde do levantamento terra foi atualizado para 511 kg (setembro de 2026, com cinta e macacão de competição): [Wikipedia, lista de recordes](https://en.wikipedia.org/wiki/List_of_national_deadlift_record_holders); [Mexico Times](https://x.com/mexicotimes/article/2096507254673424659).
+
 
 **Contagem de palavras:** 293 (gancho:35, adrenalina:57, massa:51, forca:53, volta:44, placar:32, loop:21)
 

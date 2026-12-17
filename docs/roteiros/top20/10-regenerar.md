@@ -9,28 +9,32 @@
 
 ```
 # gancho
-E se o seu corpo se curasse de qualquer ferida? Corte que fecha em segundos, osso que cola sozinho... até um braço que nasce de novo. O Remo, nosso cobaia, vai testar.
+E se o seu corpo se curasse de qualquer ferida? Corte que fecha em segundos... até um braço que nasce de novo. Um bicho já faz isso. E um órgão seu também. O Remo, nosso cobaia, vai testar.
 
 # salamandra
-O campeão existe: uma salamandra mexicana que vive na água. Se ela perde uma pata... as células do toco voltam a ser "coringa" e montam uma pata nova inteira, com osso, músculo e nervo. Em algumas semanas, está pronta. E o melhor: sem cicatriz nenhuma. Parece truque... mas é rotina pra ela.
+O campeão existe: uma salamandra mexicana que vive na água. Se ela perde uma pata... as células do toco voltam a ser "coringa" e montam uma pata nova inteira, com osso, músculo e nervo. Em algumas semanas, está pronta. E sem cicatriz nenhuma.
 
 # verme
-E até onde isso vai? Em mil oitocentos e noventa e oito, um cientista cortou um verme achatado em pedacinhos. Um pedaço de um, duzentos e setenta e nove avos do verme... refez o bicho inteiro. É como um farelo de você virar uma pessoa nova, com cabeça e tudo.
+E até onde isso vai? Em mil oitocentos e noventa e oito, um cientista cortou um verme achatado em pedacinhos. Um pedaço quase trezentas vezes menor que o verme... refez o bicho inteiro. É como um farelo de você virar uma pessoa nova, com cabeça e tudo.
 
 # figado
-E no humano? A gente tem um campeão escondido: o fígado. Quem doa metade do fígado pra um transplante... em seis semanas já tem uns oitenta por cento do tamanho de volta. Mas só ele faz isso. Um dedo cortado, um braço... não volta. Fica um toco com cicatriz.
+E no humano? A gente tem um campeão escondido: o fígado. Quem doa metade do fígado pra um transplante... em seis semanas já tem uns oitenta por cento do tamanho de volta. Mas só ele faz isso. Um dedo inteiro, um braço... não voltam. Fica um toco com cicatriz.
 
 # cicatriz
 Por quê? O nosso corpo prefere fechar rápido com cicatriz, pra parar o sangue e as infecções. A salamandra não faz cicatriz... por isso consegue refazer. Pra regenerar um braço, a gente teria que trocar a cicatriz pelo modo salamandra. Cientistas já acharam algumas moléculas desse modo... mas ninguém ligou isso num humano.
 
 # placar
-Placar do Watt: fígado que volta, sim. Corte que fecha em segundos, não. Braço que nasce de novo, não. Veredito: regenerar é possível em parte... o fígado já faz, o resto ainda é salamandra.
+Placar do Watt: fígado que volta, sim. Corte que fecha em segundos, não. Braço que nasce de novo, não. Veredito: em parte... o fígado já faz, o resto ainda é salamandra.
 
 # loop
-E o Remo? Cortou o dedo no papel... e ficou esperando nascer outro. Três semanas depois, só um band-aid e muita paciência. A não ser que...
+E o Remo? Cortou o dedo no papel... e ficou esperando fechar em segundos. Três dias depois, só um band-aid e muita paciência. A não ser que...
 ```
 
-**Contagem de palavras:** 296 no total (gancho 32 · salamandra 52 · verme 50 · figado 49 · cicatriz 53 · placar 34 · loop 26).
+> **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: gancho antecipa a salamandra e o fígado; "um, duzentos e setenta e nove avos" virou "quase trezentas vezes menor"; "um dedo cortado" virou "um dedo inteiro" (ponta de dedo às vezes regenera); loop ajustado: corte de papel não faz nascer dedo.
+> O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
+
+
+**Contagem de palavras:** 295 (contagem automática da versão revisada).
 
 ## DESIGN
 

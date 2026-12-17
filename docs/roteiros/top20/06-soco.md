@@ -9,25 +9,29 @@
 
 ```
 # gancho
-E se um único soco seu acabasse com qualquer luta? Sem segundo golpe, sem anos de treino... um soco só, e o inimigo voa pro outro lado da cidade. O Remo, nosso cobaia, vai testar.
+E se um único soco seu acabasse com qualquer luta? Um soco só, e o inimigo voa pro outro lado da cidade. Só que o soco mais rápido da natureza não é de nenhum lutador... é de um camarão. O Remo, nosso cobaia, vai testar.
 
 # boxe
-Na ficção, um soco derruba um monstro. E no humano? Pesquisadores puseram boxeadores olímpicos pra socar um boneco cheio de sensores. A média foi de três mil e quatrocentos newtons... como levar o peso de trezentos e cinquenta quilos num instante. E a mão chegou a nove metros por segundo... uns trinta e três quilômetros por hora.
+Na ficção, um soco derruba um monstro. E no humano? Pesquisadores puseram boxeadores olímpicos pra socar um boneco cheio de sensores. A média foi de três mil e quatrocentos newtons... como levar trezentos e cinquenta quilos num instante. E a mão chegou a nove metros por segundo... uns trinta e três quilômetros por hora.
 
 # elite
-E os melhores do mundo? Boxeadores de elite chegaram a quatro mil e oitocentos newtons... quase meia tonelada de força. Mas tem um problema: toda força volta. Cada newton que acerta o outro... acerta também a sua mão. Por isso boxeador usa faixa e luva. Um soco forte o bastante pra derrubar prédio... quebraria primeiro o seu próprio braço.
+E os melhores do mundo? Chegaram a quatro mil e oitocentos newtons... quase meia tonelada. Mas tem um problema: toda força volta. O que acerta o outro... acerta também a sua mão. Por isso boxeador usa faixa e luva. Um soco capaz de derrubar prédio... quebraria primeiro o seu braço.
 
 # camarao
-E quem tem o soco mais forte da natureza? Um camarão de poucos centímetros. A garra dele sai a vinte e três metros por segundo, mais que o dobro da mão do boxeador... e bate com mais de mil newtons. O segredo: o martelo dele tem uma casca do mesmo mineral dos seus ossos e dentes, com amortecedor por dentro. Bate, bate... e não quebra.
+E o soco mais rápido da natureza? É de um camarão de poucos centímetros. A garra dele sai a vinte e três metros por segundo, mais que o dobro da mão do boxeador. O segredo: o martelo dele tem uma casca do mesmo mineral dos seus ossos e dentes, com amortecedor por dentro. Bate, bate... e não quebra.
 
 # placar
-Placar do Watt: soco de meia tonelada, só com anos de treino. Derrubar qualquer um com um golpe, só às vezes. Soco que destrói prédio, não. Veredito: o herói de um soco só é impossível... e o recorde ainda é de um camarão.
+Placar do Watt: soco de meia tonelada, só com anos de treino. Derrubar com um golpe, só às vezes. Soco que destrói prédio, não. Veredito: impossível... e o soco mais rápido ainda é de um camarão.
 
 # loop
 E o Remo? Deu o soco definitivo na parede... e a parede venceu. Agora ele luta de mão enfaixada. A não ser que...
 ```
 
-**Contagem de palavras:** 282 no total (gancho 35 · boxe 57 · elite 59 · camarao 65 · placar 43 · loop 23).
+> **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: correção: o camarão não tem o soco mais forte (1.000 N é menos que os 3.400 N do boxeador), tem o mais rápido; saiu o "mais de mil newtons"; gancho antecipa o camarão; placar encurtado.
+> O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
+
+
+**Contagem de palavras:** 272 (contagem automática da versão revisada).
 
 ## DESIGN
 

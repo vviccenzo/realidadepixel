@@ -9,28 +9,32 @@
 
 ```
 # gancho
-E se você treinasse numa sala com cem vezes a gravidade da Terra? Na ficção, o herói sai de lá forte o bastante pra derrubar montanhas. O Remo, nosso cobaia, vai testar.
+E se você treinasse numa sala com cem vezes a gravidade da Terra? Na ficção, o herói sai de lá forte o bastante pra derrubar montanhas. Na vida real, o recorde humano não chega nem à metade disso... e durou um segundo. O Remo, nosso cobaia, vai testar.
 
 # peso
-Primeiro, a conta. O Remo pesa setenta quilos. Com cem vezes a gravidade, ele pesaria sete toneladas... o mesmo que um caminhão pequeno. Cada braço, cada costela, cada gota de sangue ficaria cem vezes mais pesada. E o coração teria que bombear esse sangue pesado até a cabeça.
+Primeiro, a conta. O Remo pesa setenta quilos. Com cem vezes a gravidade, ele pesaria sete toneladas... o mesmo que um caminhão pequeno. Cada gota de sangue ficaria cem vezes mais pesada. E o coração teria que bombear esse sangue até a cabeça.
 
 # recorde
 E no humano, qual é o recorde? Em mil novecentos e cinquenta e quatro, um médico da Força Aérea americana andou num trenó-foguete e freou com quarenta e seis vírgula dois g. Durou pouco mais de um segundo... e ele saiu com hematomas e ficou cego por um tempo.
 
 # desmaio
-Só que o perigo começa muito antes. Com quatro vírgula sete g, da cabeça aos pés, uma pessoa já pode desmaiar. O sangue fica pesado demais e não sobe até o cérebro. Ou seja: o herói apagaria antes de dar o primeiro passo. E cem g é mais de vinte vezes isso.
+Só que o perigo começa muito antes. Em testes com pilotos, quatro vírgula sete g, da cabeça aos pés, já bastaram pra desmaiar. O sangue fica pesado demais e não sobe até o cérebro. O herói apagaria antes de dar o primeiro passo. E cem g é mais de vinte vezes isso.
 
 # piloto
-E o que funciona? Pilotos de caça treinam numa centrífuga, que gira e aumenta a gravidade aos poucos. Com roupa especial e apertando os músculos, o treino vai no máximo até nove g. Cem g seria onze vezes mais. Pra ficar mais forte, não precisa mudar a gravidade: basta aumentar o peso aos poucos.
+E o que funciona? Pilotos de caça treinam numa centrífuga, que gira e aumenta a gravidade aos poucos. Com roupa especial e apertando os músculos, o treino vai no máximo até nove g. Cem g seria onze vezes mais. Pra ficar forte, não precisa mudar a gravidade: basta aumentar o peso aos poucos.
 
 # placar
-Placar do Watt: treinar com mais gravidade, só até uns nove g. Aguentar cem g, não. Ficar forte com peso aos poucos, sim. Veredito: impossível... cem g não treina ninguém, esmaga.
+Placar do Watt: treinar com mais gravidade, só até nove g. Aguentar cem g, não. Ficar forte com peso aos poucos, sim. Veredito: impossível... cem g não treina ninguém, esmaga.
 
 # loop
-E o Remo? Ligou a gravidade no dois só pra testar... e virou tapete. A não ser que...
+E o Remo? Ligou a gravidade no dez, só pra testar... e virou tapete. A não ser que...
 ```
 
-**Contagem de palavras:** 282 no total (gancho 32, peso 48, recorde 49, desmaio 52, piloto 54, placar 31, loop 18).
+> **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: gancho antecipa o recorde; 4,7 g agora vem com o contexto (testes com pilotos); loop trocou a gravidade 2 por 10, porque com 2 g ninguém vira tapete e a piada contradizia o episódio. Design do loop: o mostrador vai só até o 10.
+> O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
+
+
+**Contagem de palavras:** 300 (contagem automática da versão revisada).
 
 **Pergunta de virada:** "E no humano, qual é o recorde?" na cena `recorde`; a frase seguinte fala do corpo de um médico aguentando a freada, então cabe. Na cena `piloto` a pergunta é "E o que funciona?", porque o assunto é um equipamento (centrífuga).
 

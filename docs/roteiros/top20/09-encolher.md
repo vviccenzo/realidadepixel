@@ -9,28 +9,32 @@
 
 ```
 # gancho
-E se você encolhesse até o tamanho de uma formiga? Meio centímetro de altura, passando por baixo da porta, levantando um torrão de açúcar como se fosse nada... O Remo, nosso cobaia, vai testar.
+E se você encolhesse até o tamanho de uma formiga? Meio centímetro de altura, passando por baixo da porta... Só que encolher tem dois preços: o seu peso e o seu cérebro. O Remo, nosso cobaia, vai testar.
 
 # massa
-Primeiro: pra onde vai o seu peso? De um metro e setenta e cinco pra meio centímetro, o Remo fica trezentas e cinquenta vezes menor. E o volume cai quarenta e três milhões de vezes. Se os setenta quilos ficassem... cada gota de Remo pesaria quase duas mil vezes mais que o metal mais denso que existe.
+Primeiro: pra onde vai o seu peso? De um metro e setenta e cinco pra meio centímetro, o Remo fica trezentas e cinquenta vezes menor. E o volume cai quarenta e três milhões de vezes. Se os setenta quilos ficassem... o Remo seria quase dois milhões de vezes mais denso que o metal mais denso que existe.
 
 # atomos
-E se o peso encolher junto? Aí aparece outro problema: átomo não encolhe. Pra ficar desse tamanho, o Remo teria que jogar fora quase todos os átomos do corpo... inclusive os do cérebro. Sobraria um Remo de um vírgula seis miligrama. Um grão de areia pensando... com quase nada de cérebro.
+E se o peso encolher junto? Aí aparece outro problema: átomo não encolhe. Pra ficar desse tamanho, o Remo teria que jogar fora quase todos os átomos do corpo... inclusive os do cérebro. Sobraria um Remo de um vírgula seis miligrama. Um grão de areia... tentando pensar.
 
 # formiga
-Mas pequeno também tem vantagem. E na vida real? O pescoço de uma formiga aguenta até cinco mil vezes o peso dela antes de romper. Não é mágica: a força depende da grossura do músculo, e o peso, do volume. Quanto menor, mais forte pro próprio tamanho. O Remo-formiga levantaria o açúcar, sim.
+Mas pequeno também tem vantagem. O pescoço de uma formiga aguenta até cinco mil vezes o peso dela antes de romper. Não é mágica: a força depende da grossura do músculo, e o peso, do volume. Quanto menor, mais forte pro próprio tamanho. Só que o Remo-formiga pesa quase nada... e um torrão de açúcar pesa mais de mil vezes ele. O torrão nem mexe.
 
 # frio
-Só que tem o frio. O menor mamífero do mundo, um musaranho de um grama e oito, tem o coração batendo até mil e quinhentas vezes por minuto, pra se manter quente. O Remo-formiga seria mil vezes mais leve que ele... e com trezentas e cinquenta vezes mais pele por grama pra perder calor.
+E tem o frio. O menor mamífero do mundo, um musaranho de um grama e oito, precisa do coração batendo até mil e quinhentas vezes por minuto pra se manter quente. O Remo-formiga seria mil vezes mais leve que ele... e perderia calor ainda mais rápido.
 
 # placar
-Placar do Watt: encolher com o mesmo peso, não. Força de formiga, sim, se fosse pequeno de verdade. Ficar quente sendo mamífero, não. Veredito: encolher é impossível... átomo não encolhe, e o cérebro não cabe.
+Placar do Watt: encolher com o mesmo peso, não. Força de formiga, sim... mas não pro torrão. Ficar quente sendo mamífero, não. Veredito: impossível... átomo não encolhe, e o cérebro não cabe.
 
 # loop
 E o Remo? Encolheu, subiu no açucareiro... e uma formiga carregou ele pro formigueiro. Achou que era farelo. A não ser que...
 ```
 
-**Contagem de palavras:** 306 no total (gancho 34 · massa 57 · atomos 51 · formiga 53 · frio 54 · placar 35 · loop 22).
+> **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: erro de conta corrigido: a densidade dá quase dois MILHÕES de vezes o ósmio, não duas mil (o volume final é 1,63 mm³, não 1,63 cm³); o Remo-formiga não levanta o torrão (o torrão pesa mais de mil vezes o Remo), então a cena `formiga` virou a quebra de expectativa e o gancho perdeu o torrão; saiu "350 vezes mais pele por grama". LAB de `massa`: `1,9 MILHÃO DE VEZES` / `MAIS DENSO QUE METAL` passa de 16 caracteres; usar `1,9 MILHÃO X` / `MAIS DENSO`.
+> O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
+
+
+**Contagem de palavras:** 314 (contagem automática da versão revisada).
 
 ## DESIGN
 

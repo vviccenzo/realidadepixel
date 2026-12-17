@@ -9,28 +9,32 @@
 
 ```
 # gancho
-Correr com os braços esticados pra trás e o corpo inclinado pra frente, feito ninja... deixa você mais rápido? Na ficção, eles atravessam uma floresta assim em segundos. O Remo, nosso cobaia, vai testar.
+Correr com os braços esticados pra trás e o corpo inclinado, feito ninja... deixa você mais rápido? A ciência testou correr sem balançar os braços. E o resultado é o contrário. O Remo, nosso cobaia, vai testar.
 
 # recorde
-Primeiro, o mais rápido de verdade. No trecho mais veloz do recorde dos cem metros, em dois mil e nove, o velocista chegou a quarenta e quatro vírgula sete quilômetros por hora. É um carro numa avenida... movido a perna. E repara: ele corria balançando os braços com toda a força.
+Primeiro, o mais rápido de verdade. No trecho mais veloz do recorde dos cem metros, em dois mil e nove, o velocista chegou a quarenta e quatro vírgula sete quilômetros por hora. E repara: ele corria balançando os braços com toda a força.
 
 # bracos
 E sem balançar? A cada passo, a perna gira o quadril pra um lado... e o braço do outro lado segura o tronco pra ele não torcer. Pesquisadores fizeram treze corredores correrem com as mãos atrás das costas. Gastaram três por cento mais energia. Com as mãos na cabeça... treze por cento a mais.
 
 # vento
-E o vento? A pose não corta o ar? Na velocidade de um velocista, vencer o ar gasta uns treze por cento da energia. E o ar pesa mais quanto mais rápido: no dobro da velocidade, quatro vezes mais vento. Só que esconder os braços tira só um pedacinho da área que bate no ar.
+E o vento? A pose não corta o ar? Na velocidade de um velocista, vencer o ar gasta uns treze por cento da energia. Só que esconder os braços tira só um pedacinho da área que bate no ar. O ganho é quase nada.
 
 # vacuo
-Então, o que funciona de verdade? Correr um metro atrás de outra pessoa. Num teste na pista, isso quase zerou o vento... e economizou seis e meio por cento de oxigênio. Ou seja: o ninja ganharia mais se escondendo atrás de alguém... do que escondendo os braços.
+Então, o que funciona de verdade? Correr um metro atrás de outra pessoa. Num teste na pista, isso quase zerou o vento... e economizou seis e meio por cento de oxigênio. O ninja ganharia mais se escondendo atrás de alguém... do que escondendo os braços.
 
 # placar
-Placar do Watt: correr com os braços pra trás, dá... mas cansa mais. Cortar o vento com a pose, quase nada. Correr atrás de alguém, sim. Veredito: a corrida ninja é possível... só que deixa você mais lento, não mais rápido.
+Placar do Watt: correr com os braços pra trás, dá... mas cansa mais. Cortar o vento com a pose, quase nada. Correr atrás de alguém, sim. Veredito: possível... só que deixa você mais lento.
 
 # loop
 E o Remo? Correu feito ninja, braço pra trás, nariz na frente... e tropeçou. Sem a mão pra apoiar, quem freou foi a cara. A não ser que...
 ```
 
-**Contagem de palavras:** 310 no total (gancho 34 · recorde 51 · bracos 54 · vento 55 · vacuo 47 · placar 41 · loop 28).
+> **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: gancho antecipa o resultado do teste; saiu a comparação com o carro e a regra do dobro da velocidade (dois números a menos na cena `vento`); placar encurtado.
+> O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
+
+
+**Contagem de palavras:** 292 (contagem automática da versão revisada).
 
 ## DESIGN
 

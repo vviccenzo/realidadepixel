@@ -9,13 +9,13 @@
 
 ```
 # gancho
-E se um estalar de dedos apagasse metade de tudo? Na ficção, um vilão de luva brilhante faz isso num segundo. Mas quão forte é um estalo de verdade? O Remo, nosso cobaia, vai testar.
+E se um estalar de dedos apagasse metade de tudo? Na ficção, um vilão de luva brilhante faz isso num segundo. Só que a ciência testou o estalo com luva de metal... e o resultado estraga o plano. O Remo, nosso cobaia, vai testar.
 
 # rapido
-Primeiro, a velocidade. Cientistas filmaram estalos com câmeras ultrarrápidas. Um estalo inteiro dura uns sete milésimos de segundo... vinte vezes mais rápido que uma piscada. Antes do seu olho terminar de fechar, o dedo já saiu do polegar, bateu na palma e fez o barulho. Tudo isso numa fração de piscada.
+Primeiro, a velocidade. Cientistas filmaram estalos com câmeras ultrarrápidas. Um estalo inteiro dura uns sete milésimos de segundo... vinte vezes mais rápido que uma piscada. Antes do seu olho terminar de fechar, o dedo já saiu do polegar, bateu na palma e fez o barulho.
 
 # aceleracao
-E no humano, tem algo mais rápido? Não. O dedo gira a sete mil e oitocentos graus por segundo. Se ele não parasse, daria mais de vinte voltas num segundo. E a aceleração passa de um milhão e meio de graus por segundo ao quadrado... mais que o braço de um arremessador profissional. É o movimento mais acelerado do corpo.
+E é recorde. O dedo gira a sete mil e oitocentos graus por segundo. Se ele não parasse na palma, daria mais de vinte voltas num segundo. E a arrancada é quase três vezes maior que a do braço de um arremessador profissional. É o movimento mais acelerado do corpo humano já medido.
 
 # atrito
 O segredo é o atrito. O dedo trava no polegar, acumula força e solta de uma vez, como um elástico. Com o dedo escorregadio, ele não trava. Com borracha, ele agarra demais e perde velocidade. O estalo só funciona com o atrito na medida certa.
@@ -24,15 +24,19 @@ O segredo é o atrito. O dedo trava no polegar, acumula força e solta de uma ve
 E a luva? Os cientistas testaram com dedais de metal, pra imitar uma luva de armadura. O estalo perdeu velocidade de forma drástica. Ou seja: com a luva de metal, o estalo mal sai. Pra funcionar, a luva teria que ter a ponta dos dedos de pele.
 
 # placar
-Placar do Watt: estalo ultrarrápido, sim. Estalar de luva de metal, quase nada. Sumir com metade de tudo, não. Veredito: impossível... a luva que daria o poder é justamente o que estraga o estalo.
+Placar do Watt: estalo ultrarrápido, sim. Estalar de luva de metal, quase nada. Sumir com metade de tudo, não. Veredito: impossível... a luva que daria o poder é o que estraga o estalo.
 
 # loop
 E o Remo? Estalou os dedos de luva... e ninguém ouviu nada. Nem o próprio Remo. A não ser que...
 ```
 
-**Contagem de palavras:** 288 no total (gancho 35, rapido 51, aceleracao 60, atrito 45, luva 47, placar 34, loop 20).
+> **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: gancho antecipa o teste com luva de metal (era o melhor fato e só aparecia na cena 4); saiu "E no humano, tem algo mais rápido? Não."; "um milhão e meio de graus por segundo ao quadrado" virou "quase três vezes o braço de um arremessador" (o número certo é 1,6 milhão e ninguém visualiza a unidade); "já medido" no superlativo.
+> O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
 
-**Pergunta de virada:** "E no humano, tem algo mais rápido?" na cena `aceleracao`; a frase seguinte fala do dedo e do corpo humano, então cabe. Na cena `luva` a pergunta é "E a luva?", porque o assunto é o objeto.
+
+**Contagem de palavras:** 294 (contagem automática da versão revisada).
+
+**Pergunta de virada:** nenhuma "E no humano?". Na cena `aceleracao` a revisão tirou "E no humano, tem algo mais rápido? Não." e a cena começa direto no fato ("E é recorde."). Na cena `luva` a pergunta é "E a luva?", porque o assunto é o objeto.
 
 ## DESIGN
 

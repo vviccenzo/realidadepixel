@@ -9,28 +9,32 @@
 
 ```
 # gancho
-E se desse pra trazer um dinossauro de volta? Pegar o DNA de dentro de um fóssil, clonar no laboratório e abrir um parque cheio de gigantes de verdade. O Remo, nosso cobaia, vai testar.
+E se desse pra trazer um dinossauro de volta? Pegar o DNA de dentro de um fóssil e abrir um parque de gigantes de verdade. O problema: DNA tem prazo de validade. O Remo, nosso cobaia, vai testar.
 
 # dna
 O primeiro problema: o DNA estraga. Cientistas mediram em ossos de aves extintas. A cada quinhentos e vinte e um anos, metade do DNA de um osso se desfaz. É como uma pilha de livros que perde metade das páginas... e depois metade do que sobrou, de novo e de novo.
 
 # prazo
-Mesmo no frio ideal, depois de seis vírgula oito milhões de anos não sobra nenhum pedaço inteiro. E os dinossauros sumiram há sessenta e seis milhões de anos... quase dez vezes mais. Dá pra dividir o DNA pela metade mais de cem mil vezes. Não sobra nem uma letra.
+Mesmo no frio ideal, depois de seis vírgula oito milhões de anos não sobra nenhum pedaço inteiro. O DNA mais antigo já lido tem dois milhões de anos. E os dinossauros sumiram há sessenta e seis milhões... quase dez vezes o prazo. Não sobra nem uma letra.
 
 # lobo
-E na vida real, o que já deu pra fazer? Entre dois mil e vinte e quatro e dois mil e vinte e cinco, nasceram filhotes de lobo com vinte edições em catorze genes, pra imitar um lobo extinto. Mas o próprio cientista-chefe admitiu: são lobos-cinzentos editados. Não é o bicho antigo de volta.
+E na vida real, o que já deu pra fazer? Entre dois mil e vinte e quatro e dois mil e vinte e cinco, nasceram filhotes de lobo com vinte edições em catorze genes, pra imitar um lobo extinto. Mas a própria cientista-chefe admitiu: são lobos-cinzentos editados. Não é o bicho antigo de volta.
 
 # galinha
-E tem um atalho curioso: as aves são dinossauros. Em dois mil e quinze, cientistas bloquearam duas proteínas em embriões de galinha... e o bico virou um focinho parecido com o de um dinossauro. Os embriões nem nasceram. Pra ser possível, seria preciso montar o bicho assim, gene por gene, sem o DNA original.
+E tem um atalho curioso: as aves são dinossauros. Em dois mil e quinze, cientistas bloquearam duas proteínas em embriões de galinha... e o bico virou um focinho parecido com o de um dinossauro. Os embriões nem nasceram. Pra ter um dinossauro, seria preciso montar o bicho assim, gene por gene, sem o DNA original.
 
 # placar
-Placar do Watt: DNA de dinossauro, não. Clonar bicho extinto há pouco, só editando um parente. Galinha com focinho, só em embrião. Veredito: impossível... o parque teria que ser de cópias.
+Placar do Watt: DNA de dinossauro, não. Bicho extinto há pouco, só editando um parente. Galinha com focinho, só em embrião. Veredito: impossível... o parque teria que ser de cópias.
 
 # loop
 E o Remo? Achou um osso de dinossauro na cozinha... era do frango do almoço. A não ser que...
 ```
 
-**Contagem de palavras:** 291 no total (gancho 35, dna 51, prazo 49, lobo 54, galinha 54, placar 31, loop 19).
+> **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: gancho ganhou o conflito ("DNA tem prazo de validade"); entrou o recorde real de DNA lido (2 milhões de anos, Kjær et al., Nature 2022) no lugar das "cem mil metades"; "o próprio cientista-chefe" corrigido para "a própria cientista-chefe".
+> O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
+
+
+**Contagem de palavras:** 301 (contagem automática da versão revisada).
 
 **Pergunta de virada:** "E na vida real, o que já deu pra fazer?" na cena `lobo`; a frase seguinte é um fato de laboratório (filhotes de lobo editados), não o corpo humano, por isso nada de "E no humano?".
 

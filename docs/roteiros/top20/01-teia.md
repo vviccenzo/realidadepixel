@@ -9,28 +9,32 @@
 
 ```
 # gancho
-E se você soltasse teia pelo pulso? Pular entre prédios, amarrar bandido... e parar um trem desgovernado só com as mãos. Mas uma teia aguentaria isso? O Remo, nosso cobaia, vai testar.
+E se você soltasse teia pelo pulso... e parasse um trem desgovernado só com ela? Uma teia aguentaria isso? A resposta surpreende: a parte difícil não é a teia. O Remo, nosso cobaia, vai testar.
 
 # forca
-Primeiro, a força. Estudantes de física fizeram a conta: pra frear um trem de quatro vagões, a teia teria que segurar trezentos mil newtons. É o peso de trinta toneladas... uns vinte carros pendurados num fio. Parece demais pra uma coisa tão fininha e leve.
+Primeiro, a força. Estudantes de física fizeram a conta: pra frear um trem de quatro vagões, a teia teria que segurar trezentos mil newtons. É o peso de trinta toneladas... uns vinte carros pendurados num fio.
 
 # seda
-Na ficção, a teia é quase mágica. E na vida real? A seda das aranhas de jardim tem rigidez de um e meio até doze gigapascais. E a conta do trem pede só três vírgula doze. Ou seja... a seda de verdade já está dentro da faixa. Nessa, a ficção acertou.
+Na ficção, a teia é quase mágica. E na vida real? A seda das aranhas de jardim tem rigidez de um e meio até doze gigapascais. E a conta do trem pede pouco mais de três. Ou seja... a seda de verdade já está dentro da faixa. Nessa, a ficção acertou.
 
 # campea
-E tem seda ainda melhor. Uma aranha de Madagascar faz a seda mais resistente já medida: ela absorve mais de dez vezes a energia do Kevlar, o material dos coletes à prova de bala. E ela usa isso pra esticar teias por cima de rios inteiros.
+E tem seda ainda melhor. Uma aranha de Madagascar faz a seda mais tenaz já medida: ela absorve mais de dez vezes a energia do Kevlar, o material dos coletes à prova de bala. E usa isso pra esticar teias por cima de rios inteiros.
 
 # pulso
-O problema é o pulso. Gente não tem glândula de seda. E nem dá pra criar aranha em fazenda: elas comem umas às outras. Em dois mil e vinte e três, cientistas puseram genes de aranha no bicho-da-seda... e ele fiou um fio seis vezes mais resistente que o Kevlar... mas ainda mais fraco que o da aranha. Pra sair do pulso, faltaria a glândula.
+O problema é o pulso. Gente não tem glândula de seda. E nem dá pra criar aranha em fazenda: elas comem umas às outras. Em dois mil e vinte e três, cientistas puseram genes de aranha no bicho-da-seda... e ele fiou um fio seis vezes mais tenaz que o Kevlar. A fábrica de seda já existe... mas é uma lagarta. Pra sair do pulso, faltaria a glândula.
 
 # placar
-Placar do Watt: seda forte o bastante, sim. Parar o trem, só na conta. Teia saindo do pulso, não. Veredito: em parte... a teia é possível. Quem não consegue fabricar ela é o humano.
+Placar do Watt: seda forte o bastante, sim. Parar o trem, só na conta. Teia saindo do pulso, não. Veredito: em parte... a teia é possível. Quem não fabrica é o humano.
 
 # loop
 E o Remo? Soltou a teia pra cima... e grudou o próprio cabelo no teto. A não ser que...
 ```
 
-**Contagem de palavras:** 286 no total (gancho 32, forca 45, seda 51, campea 46, pulso 65, placar 34, loop 19).
+> **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: gancho promete a virada ("a parte difícil não é a teia"); cortada a frase de enchimento da cena `forca`; "mais resistente" virou "mais tenaz" (é o que o estudo mede: energia absorvida); 3,12 falado como "pouco mais de três"; a cena `pulso` perdeu a ressalva sobre a seda natural (fica só nas fontes).
+> O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
+
+
+**Contagem de palavras:** 292 (contagem automática da versão revisada).
 
 **Pergunta de virada:** só uma, "E na vida real?", na cena `seda`; a frase seguinte fala da seda de aranhas de verdade (fato do mundo), por isso não é "E no humano?".
 

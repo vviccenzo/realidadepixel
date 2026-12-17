@@ -32,5 +32,28 @@
 
 - **Erro:** no bruxo 2D a espada flutuava solta e o brilho dos olhos caía no cabelo. `inf['wrL']`, `inf['head']` etc. (retorno de `epsm.put`) ficam cerca de 15 px acima do pixel real (calibrado com um material marcador no olho e na mão).
 - **Solução:** `J(inf, k)` em `episodes-2d/bruxo/epB.py` soma 15 px no y. Para os olhos, o caçador usa material branco puro só nos olhos e o quadro acha esses pixels (`find_eyes`); se a pose esconde os olhos, acha o topo da pele do rosto.
-- **Cuidado:** `borracha/epR.py` usa `inf['wrL']` direto para o braço de borracha, então ele sai um pouco acima da mão.
+- **Cuidado:** `borracha/epR.py` usava `inf['wrL']` direto para o braço de borracha; corrigido em 17/12/2026 (soma 15 px no y).
 - **Animação:** objeto preso à mão precisa sair da posição real da mão e seguir quadros-chave (saque das costas, guarda viva, golpe com antecipação). Nada de trocar de pose de uma vez.
+
+## Roteiro: padrões da revisão do top 20 (17/12/2026)
+
+Revisão dos roteiros 01 a 13 do top 20 (`docs/roteiros/top20/`). Erros que se repetiam e a regra para evitar:
+
+1. **Gancho sem promessa:** 30+ palavras sem fato. Pergunta na primeira frase, uma imagem só e uma frase que antecipa a virada.
+2. **Fato mais forte escondido ou ausente:** listar os fatos por surpresa antes de escrever; o primeiro da lista entra no gancho.
+3. **Números demais por cena:** um número falado por cena, no máximo dois; o resto só na tela.
+4. **Unidade que ninguém visualiza** (newton, gigapascal, graus por segundo ao quadrado): falar a comparação e deixar a unidade na tela.
+5. **Frase de enchimento depois do fato:** se não traz dado novo nem piada, sai.
+6. **Superlativo errado:** conferir o que o estudo mediu ("mais rápido" e não "mais forte"; "mais tenaz" e não "mais resistente") e dizer "já medido".
+7. **Recorde que envelhece:** toda frase com "recorde", "maior" ou "mais" é pesquisada de novo no dia da gravação; a tela mostra o ano.
+8. **Conta de cabeça:** toda conta roda em código, com as unidades escritas (o encolher errou a densidade por mil: mm³ tratado como cm³).
+9. **Pergunta de virada forçada:** "E no humano?" só quando a frase seguinte fala do corpo; senão a cena começa direto no fato.
+10. **Placar que repete o episódio:** três itens de duas ou três palavras e o veredito, em até 30 palavras.
+11. **Veredito previsível** (9 de 13 "impossível"): abrir pelo que já existe e fechar com contagem ("um de três").
+12. **Piada que contradiz a ciência:** o loop usa um número que o episódio sustenta (2 g não vira ninguém em tapete).
+13. **Forma sempre igual:** três capítulos como padrão; o quarto só quando é a virada.
+14. **Tela carregada:** no máximo dois títulos por cena.
+15. **Fonte secundária:** citar o artigo; matéria de divulgação só como apoio.
+16. **Detalhes que escapam** (gênero de quem é citado, selo diferente entre tabelas, duração que não bate): uma passada final só de consistência.
+
+Duração: o Instagram aceita Reels de até 3 minutos, então 100 a 120 s não é barrado. Para testar ~85 s, cada roteiro revisado tem uma cena candidata a corte.

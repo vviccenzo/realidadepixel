@@ -40,28 +40,32 @@ Cada arquivo tem roteiro pronto para o `roteiro.txt`, design por cena, títulos 
 
 ```
 # gancho
-E se você soltasse teia pelo pulso? Pular entre prédios, amarrar bandido... e parar um trem desgovernado só com as mãos. Mas uma teia aguentaria isso? O Remo, nosso cobaia, vai testar.
+E se você soltasse teia pelo pulso... e parasse um trem desgovernado só com ela? Uma teia aguentaria isso? A resposta surpreende: a parte difícil não é a teia. O Remo, nosso cobaia, vai testar.
 
 # forca
-Primeiro, a força. Estudantes de física fizeram a conta: pra frear um trem de quatro vagões, a teia teria que segurar trezentos mil newtons. É o peso de trinta toneladas... uns vinte carros pendurados num fio. Parece demais pra uma coisa tão fininha e leve.
+Primeiro, a força. Estudantes de física fizeram a conta: pra frear um trem de quatro vagões, a teia teria que segurar trezentos mil newtons. É o peso de trinta toneladas... uns vinte carros pendurados num fio.
 
 # seda
-Na ficção, a teia é quase mágica. E na vida real? A seda das aranhas de jardim tem rigidez de um e meio até doze gigapascais. E a conta do trem pede só três vírgula doze. Ou seja... a seda de verdade já está dentro da faixa. Nessa, a ficção acertou.
+Na ficção, a teia é quase mágica. E na vida real? A seda das aranhas de jardim tem rigidez de um e meio até doze gigapascais. E a conta do trem pede pouco mais de três. Ou seja... a seda de verdade já está dentro da faixa. Nessa, a ficção acertou.
 
 # campea
-E tem seda ainda melhor. Uma aranha de Madagascar faz a seda mais resistente já medida: ela absorve mais de dez vezes a energia do Kevlar, o material dos coletes à prova de bala. E ela usa isso pra esticar teias por cima de rios inteiros.
+E tem seda ainda melhor. Uma aranha de Madagascar faz a seda mais tenaz já medida: ela absorve mais de dez vezes a energia do Kevlar, o material dos coletes à prova de bala. E usa isso pra esticar teias por cima de rios inteiros.
 
 # pulso
-O problema é o pulso. Gente não tem glândula de seda. E nem dá pra criar aranha em fazenda: elas comem umas às outras. Em dois mil e vinte e três, cientistas puseram genes de aranha no bicho-da-seda... e ele fiou um fio seis vezes mais resistente que o Kevlar... mas ainda mais fraco que o da aranha. Pra sair do pulso, faltaria a glândula.
+O problema é o pulso. Gente não tem glândula de seda. E nem dá pra criar aranha em fazenda: elas comem umas às outras. Em dois mil e vinte e três, cientistas puseram genes de aranha no bicho-da-seda... e ele fiou um fio seis vezes mais tenaz que o Kevlar. A fábrica de seda já existe... mas é uma lagarta. Pra sair do pulso, faltaria a glândula.
 
 # placar
-Placar do Watt: seda forte o bastante, sim. Parar o trem, só na conta. Teia saindo do pulso, não. Veredito: em parte... a teia é possível. Quem não consegue fabricar ela é o humano.
+Placar do Watt: seda forte o bastante, sim. Parar o trem, só na conta. Teia saindo do pulso, não. Veredito: em parte... a teia é possível. Quem não fabrica é o humano.
 
 # loop
 E o Remo? Soltou a teia pra cima... e grudou o próprio cabelo no teto. A não ser que...
 ```
 
-**Contagem de palavras:** 286 no total (gancho 32, forca 45, seda 51, campea 46, pulso 65, placar 34, loop 19).
+> **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: gancho promete a virada ("a parte difícil não é a teia"); cortada a frase de enchimento da cena `forca`; "mais resistente" virou "mais tenaz" (é o que o estudo mede: energia absorvida); 3,12 falado como "pouco mais de três"; a cena `pulso` perdeu a ressalva sobre a seda natural (fica só nas fontes).
+> O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
+
+
+**Contagem de palavras:** 292 (contagem automática da versão revisada).
 
 **Pergunta de virada:** só uma, "E na vida real?", na cena `seda`; a frase seguinte fala da seda de aranhas de verdade (fato do mundo), por isso não é "E no humano?".
 
@@ -156,13 +160,13 @@ E o Remo? Soltou a teia pra cima... e grudou o próprio cabelo no teto. A não s
 
 ```
 # gancho
-E se um estalar de dedos apagasse metade de tudo? Na ficção, um vilão de luva brilhante faz isso num segundo. Mas quão forte é um estalo de verdade? O Remo, nosso cobaia, vai testar.
+E se um estalar de dedos apagasse metade de tudo? Na ficção, um vilão de luva brilhante faz isso num segundo. Só que a ciência testou o estalo com luva de metal... e o resultado estraga o plano. O Remo, nosso cobaia, vai testar.
 
 # rapido
-Primeiro, a velocidade. Cientistas filmaram estalos com câmeras ultrarrápidas. Um estalo inteiro dura uns sete milésimos de segundo... vinte vezes mais rápido que uma piscada. Antes do seu olho terminar de fechar, o dedo já saiu do polegar, bateu na palma e fez o barulho. Tudo isso numa fração de piscada.
+Primeiro, a velocidade. Cientistas filmaram estalos com câmeras ultrarrápidas. Um estalo inteiro dura uns sete milésimos de segundo... vinte vezes mais rápido que uma piscada. Antes do seu olho terminar de fechar, o dedo já saiu do polegar, bateu na palma e fez o barulho.
 
 # aceleracao
-E no humano, tem algo mais rápido? Não. O dedo gira a sete mil e oitocentos graus por segundo. Se ele não parasse, daria mais de vinte voltas num segundo. E a aceleração passa de um milhão e meio de graus por segundo ao quadrado... mais que o braço de um arremessador profissional. É o movimento mais acelerado do corpo.
+E é recorde. O dedo gira a sete mil e oitocentos graus por segundo. Se ele não parasse na palma, daria mais de vinte voltas num segundo. E a arrancada é quase três vezes maior que a do braço de um arremessador profissional. É o movimento mais acelerado do corpo humano já medido.
 
 # atrito
 O segredo é o atrito. O dedo trava no polegar, acumula força e solta de uma vez, como um elástico. Com o dedo escorregadio, ele não trava. Com borracha, ele agarra demais e perde velocidade. O estalo só funciona com o atrito na medida certa.
@@ -171,15 +175,19 @@ O segredo é o atrito. O dedo trava no polegar, acumula força e solta de uma ve
 E a luva? Os cientistas testaram com dedais de metal, pra imitar uma luva de armadura. O estalo perdeu velocidade de forma drástica. Ou seja: com a luva de metal, o estalo mal sai. Pra funcionar, a luva teria que ter a ponta dos dedos de pele.
 
 # placar
-Placar do Watt: estalo ultrarrápido, sim. Estalar de luva de metal, quase nada. Sumir com metade de tudo, não. Veredito: impossível... a luva que daria o poder é justamente o que estraga o estalo.
+Placar do Watt: estalo ultrarrápido, sim. Estalar de luva de metal, quase nada. Sumir com metade de tudo, não. Veredito: impossível... a luva que daria o poder é o que estraga o estalo.
 
 # loop
 E o Remo? Estalou os dedos de luva... e ninguém ouviu nada. Nem o próprio Remo. A não ser que...
 ```
 
-**Contagem de palavras:** 288 no total (gancho 35, rapido 51, aceleracao 60, atrito 45, luva 47, placar 34, loop 20).
+> **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: gancho antecipa o teste com luva de metal (era o melhor fato e só aparecia na cena 4); saiu "E no humano, tem algo mais rápido? Não."; "um milhão e meio de graus por segundo ao quadrado" virou "quase três vezes o braço de um arremessador" (o número certo é 1,6 milhão e ninguém visualiza a unidade); "já medido" no superlativo.
+> O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
 
-**Pergunta de virada:** "E no humano, tem algo mais rápido?" na cena `aceleracao`; a frase seguinte fala do dedo e do corpo humano, então cabe. Na cena `luva` a pergunta é "E a luva?", porque o assunto é o objeto.
+
+**Contagem de palavras:** 294 (contagem automática da versão revisada).
+
+**Pergunta de virada:** nenhuma "E no humano?". Na cena `aceleracao` a revisão tirou "E no humano, tem algo mais rápido? Não." e a cena começa direto no fato ("E é recorde."). Na cena `luva` a pergunta é "E a luva?", porque o assunto é o objeto.
 
 ## DESIGN
 
@@ -268,28 +276,32 @@ E o Remo? Estalou os dedos de luva... e ninguém ouviu nada. Nem o próprio Remo
 
 ```
 # gancho
-E se desse pra trazer um dinossauro de volta? Pegar o DNA de dentro de um fóssil, clonar no laboratório e abrir um parque cheio de gigantes de verdade. O Remo, nosso cobaia, vai testar.
+E se desse pra trazer um dinossauro de volta? Pegar o DNA de dentro de um fóssil e abrir um parque de gigantes de verdade. O problema: DNA tem prazo de validade. O Remo, nosso cobaia, vai testar.
 
 # dna
 O primeiro problema: o DNA estraga. Cientistas mediram em ossos de aves extintas. A cada quinhentos e vinte e um anos, metade do DNA de um osso se desfaz. É como uma pilha de livros que perde metade das páginas... e depois metade do que sobrou, de novo e de novo.
 
 # prazo
-Mesmo no frio ideal, depois de seis vírgula oito milhões de anos não sobra nenhum pedaço inteiro. E os dinossauros sumiram há sessenta e seis milhões de anos... quase dez vezes mais. Dá pra dividir o DNA pela metade mais de cem mil vezes. Não sobra nem uma letra.
+Mesmo no frio ideal, depois de seis vírgula oito milhões de anos não sobra nenhum pedaço inteiro. O DNA mais antigo já lido tem dois milhões de anos. E os dinossauros sumiram há sessenta e seis milhões... quase dez vezes o prazo. Não sobra nem uma letra.
 
 # lobo
-E na vida real, o que já deu pra fazer? Entre dois mil e vinte e quatro e dois mil e vinte e cinco, nasceram filhotes de lobo com vinte edições em catorze genes, pra imitar um lobo extinto. Mas o próprio cientista-chefe admitiu: são lobos-cinzentos editados. Não é o bicho antigo de volta.
+E na vida real, o que já deu pra fazer? Entre dois mil e vinte e quatro e dois mil e vinte e cinco, nasceram filhotes de lobo com vinte edições em catorze genes, pra imitar um lobo extinto. Mas a própria cientista-chefe admitiu: são lobos-cinzentos editados. Não é o bicho antigo de volta.
 
 # galinha
-E tem um atalho curioso: as aves são dinossauros. Em dois mil e quinze, cientistas bloquearam duas proteínas em embriões de galinha... e o bico virou um focinho parecido com o de um dinossauro. Os embriões nem nasceram. Pra ser possível, seria preciso montar o bicho assim, gene por gene, sem o DNA original.
+E tem um atalho curioso: as aves são dinossauros. Em dois mil e quinze, cientistas bloquearam duas proteínas em embriões de galinha... e o bico virou um focinho parecido com o de um dinossauro. Os embriões nem nasceram. Pra ter um dinossauro, seria preciso montar o bicho assim, gene por gene, sem o DNA original.
 
 # placar
-Placar do Watt: DNA de dinossauro, não. Clonar bicho extinto há pouco, só editando um parente. Galinha com focinho, só em embrião. Veredito: impossível... o parque teria que ser de cópias.
+Placar do Watt: DNA de dinossauro, não. Bicho extinto há pouco, só editando um parente. Galinha com focinho, só em embrião. Veredito: impossível... o parque teria que ser de cópias.
 
 # loop
 E o Remo? Achou um osso de dinossauro na cozinha... era do frango do almoço. A não ser que...
 ```
 
-**Contagem de palavras:** 291 no total (gancho 35, dna 51, prazo 49, lobo 54, galinha 54, placar 31, loop 19).
+> **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: gancho ganhou o conflito ("DNA tem prazo de validade"); entrou o recorde real de DNA lido (2 milhões de anos, Kjær et al., Nature 2022) no lugar das "cem mil metades"; "o próprio cientista-chefe" corrigido para "a própria cientista-chefe".
+> O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
+
+
+**Contagem de palavras:** 301 (contagem automática da versão revisada).
 
 **Pergunta de virada:** "E na vida real, o que já deu pra fazer?" na cena `lobo`; a frase seguinte é um fato de laboratório (filhotes de lobo editados), não o corpo humano, por isso nada de "E no humano?".
 
@@ -384,19 +396,19 @@ E o Remo? Achou um osso de dinossauro na cozinha... era do frango do almoço. A 
 
 ```
 # gancho
-E se um fungo tomasse conta do seu corpo? Na ficção, ele cresce no cérebro, faz a pessoa atacar os outros e espalha esporos pela cidade inteira. O Remo, nosso cobaia, vai testar.
+E se um fungo tomasse conta do seu corpo? Na ficção, ele cresce no cérebro e faz a pessoa atacar os outros. Na vida real, isso existe... em formigas. E o fungo nem entra no cérebro. O Remo, nosso cobaia, vai testar.
 
 # formiga
-O assustador é que isso existe... em formigas. Na floresta tropical, um fungo invade a formiga e muda o comportamento dela. Ela sai do ninho, sobe numa planta e morde uma folha com toda a força. Ali ela morre... e um talo de fungo brota da cabeça dela.
+Na floresta tropical, um fungo invade a formiga e muda o comportamento dela. Ela sai do ninho, sobe numa planta e morde uma folha com toda a força. Ali ela morre... e um talo de fungo brota da cabeça dela.
 
 # precisao
-E a precisão é assustadora. As formigas mortas ficam do lado norte das plantas, a uns vinte e cinco centímetros do chão. É pouco mais que um palmo. Nem mais alto, nem mais baixo. E a mordida acontece quase sempre perto do meio-dia. É o ponto perfeito de umidade pro fungo crescer.
+E a precisão assusta. As formigas mortas ficam do lado norte das plantas, a uns vinte e cinco centímetros do chão... pouco mais que um palmo. E a mordida acontece quase sempre perto do meio-dia. É o ponto perfeito de umidade pro fungo crescer.
 
 # calor
 E no humano? O nosso corpo é quente demais. A gente vive a uns trinta e sete graus, e a maioria dos fungos não cresce nesse calor. Pesquisadores testaram quase cinco mil tipos: a cada grau acima de trinta, mais uns seis por cento deles param de crescer.
 
 # febre
-E a gente ainda tem uma arma: a febre. Quando o corpo esquenta mais uns graus, ainda mais fungos ficam de fora, sem conseguir crescer. Pra ser possível, um fungo teria que aguentar esse calor... e controlar um cérebro muito mais complexo que o de uma formiga. Nenhum fungo faz as duas coisas.
+E a gente ainda tem uma arma: a febre, que deixa ainda mais fungos de fora. Pra dar certo, um fungo teria que aguentar esse calor... e comandar um corpo muito mais complexo que o de uma formiga. E nem na formiga ele chega ao cérebro: ele toma os músculos e deixa o cérebro intacto.
 
 # placar
 Placar do Watt: fungo que controla formiga, sim. Fungo que aguenta o calor humano, só poucos. Zumbi de gente, não. Veredito: impossível em humanos... mas real, e bem assustador, nas formigas.
@@ -405,7 +417,11 @@ Placar do Watt: fungo que controla formiga, sim. Fungo que aguenta o calor human
 E o Remo? Acordou andando torto, de olho meio fechado... achou que virou zumbi. Era só segunda de manhã. A não ser que...
 ```
 
-**Contagem de palavras:** 283 no total (gancho 33, formiga 48, precisao 52, calor 48, febre 53, placar 31, loop 23).
+> **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: entrou o fato mais forte do tema, que faltava: o fungo não invade o cérebro da formiga, toma os músculos (Fredericksen et al., PNAS 2017, [PMC5703306](https://pmc.ncbi.nlm.nih.gov/articles/PMC5703306)); gancho antecipa isso; a cena `formiga` perdeu a frase que repetia o gancho; cena `febre` encurtada.
+> O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
+
+
+**Contagem de palavras:** 290 (contagem automática da versão revisada).
 
 **Pergunta de virada:** "E no humano?" na cena `calor`; a frase seguinte é "O nosso corpo é quente demais", sobre o corpo humano, então cabe. Nas cenas das formigas não há pergunta (o assunto já é o bicho).
 
@@ -502,28 +518,32 @@ E o Remo? Acordou andando torto, de olho meio fechado... achou que virou zumbi. 
 
 ```
 # gancho
-E se você treinasse numa sala com cem vezes a gravidade da Terra? Na ficção, o herói sai de lá forte o bastante pra derrubar montanhas. O Remo, nosso cobaia, vai testar.
+E se você treinasse numa sala com cem vezes a gravidade da Terra? Na ficção, o herói sai de lá forte o bastante pra derrubar montanhas. Na vida real, o recorde humano não chega nem à metade disso... e durou um segundo. O Remo, nosso cobaia, vai testar.
 
 # peso
-Primeiro, a conta. O Remo pesa setenta quilos. Com cem vezes a gravidade, ele pesaria sete toneladas... o mesmo que um caminhão pequeno. Cada braço, cada costela, cada gota de sangue ficaria cem vezes mais pesada. E o coração teria que bombear esse sangue pesado até a cabeça.
+Primeiro, a conta. O Remo pesa setenta quilos. Com cem vezes a gravidade, ele pesaria sete toneladas... o mesmo que um caminhão pequeno. Cada gota de sangue ficaria cem vezes mais pesada. E o coração teria que bombear esse sangue até a cabeça.
 
 # recorde
 E no humano, qual é o recorde? Em mil novecentos e cinquenta e quatro, um médico da Força Aérea americana andou num trenó-foguete e freou com quarenta e seis vírgula dois g. Durou pouco mais de um segundo... e ele saiu com hematomas e ficou cego por um tempo.
 
 # desmaio
-Só que o perigo começa muito antes. Com quatro vírgula sete g, da cabeça aos pés, uma pessoa já pode desmaiar. O sangue fica pesado demais e não sobe até o cérebro. Ou seja: o herói apagaria antes de dar o primeiro passo. E cem g é mais de vinte vezes isso.
+Só que o perigo começa muito antes. Em testes com pilotos, quatro vírgula sete g, da cabeça aos pés, já bastaram pra desmaiar. O sangue fica pesado demais e não sobe até o cérebro. O herói apagaria antes de dar o primeiro passo. E cem g é mais de vinte vezes isso.
 
 # piloto
-E o que funciona? Pilotos de caça treinam numa centrífuga, que gira e aumenta a gravidade aos poucos. Com roupa especial e apertando os músculos, o treino vai no máximo até nove g. Cem g seria onze vezes mais. Pra ficar mais forte, não precisa mudar a gravidade: basta aumentar o peso aos poucos.
+E o que funciona? Pilotos de caça treinam numa centrífuga, que gira e aumenta a gravidade aos poucos. Com roupa especial e apertando os músculos, o treino vai no máximo até nove g. Cem g seria onze vezes mais. Pra ficar forte, não precisa mudar a gravidade: basta aumentar o peso aos poucos.
 
 # placar
-Placar do Watt: treinar com mais gravidade, só até uns nove g. Aguentar cem g, não. Ficar forte com peso aos poucos, sim. Veredito: impossível... cem g não treina ninguém, esmaga.
+Placar do Watt: treinar com mais gravidade, só até nove g. Aguentar cem g, não. Ficar forte com peso aos poucos, sim. Veredito: impossível... cem g não treina ninguém, esmaga.
 
 # loop
-E o Remo? Ligou a gravidade no dois só pra testar... e virou tapete. A não ser que...
+E o Remo? Ligou a gravidade no dez, só pra testar... e virou tapete. A não ser que...
 ```
 
-**Contagem de palavras:** 282 no total (gancho 32, peso 48, recorde 49, desmaio 52, piloto 54, placar 31, loop 18).
+> **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: gancho antecipa o recorde; 4,7 g agora vem com o contexto (testes com pilotos); loop trocou a gravidade 2 por 10, porque com 2 g ninguém vira tapete e a piada contradizia o episódio. Design do loop: o mostrador vai só até o 10.
+> O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
+
+
+**Contagem de palavras:** 300 (contagem automática da versão revisada).
 
 **Pergunta de virada:** "E no humano, qual é o recorde?" na cena `recorde`; a frase seguinte fala do corpo de um médico aguentando a freada, então cabe. Na cena `piloto` a pergunta é "E o que funciona?", porque o assunto é um equipamento (centrífuga).
 
@@ -618,25 +638,29 @@ E o Remo? Ligou a gravidade no dois só pra testar... e virou tapete. A não ser
 
 ```
 # gancho
-E se um único soco seu acabasse com qualquer luta? Sem segundo golpe, sem anos de treino... um soco só, e o inimigo voa pro outro lado da cidade. O Remo, nosso cobaia, vai testar.
+E se um único soco seu acabasse com qualquer luta? Um soco só, e o inimigo voa pro outro lado da cidade. Só que o soco mais rápido da natureza não é de nenhum lutador... é de um camarão. O Remo, nosso cobaia, vai testar.
 
 # boxe
-Na ficção, um soco derruba um monstro. E no humano? Pesquisadores puseram boxeadores olímpicos pra socar um boneco cheio de sensores. A média foi de três mil e quatrocentos newtons... como levar o peso de trezentos e cinquenta quilos num instante. E a mão chegou a nove metros por segundo... uns trinta e três quilômetros por hora.
+Na ficção, um soco derruba um monstro. E no humano? Pesquisadores puseram boxeadores olímpicos pra socar um boneco cheio de sensores. A média foi de três mil e quatrocentos newtons... como levar trezentos e cinquenta quilos num instante. E a mão chegou a nove metros por segundo... uns trinta e três quilômetros por hora.
 
 # elite
-E os melhores do mundo? Boxeadores de elite chegaram a quatro mil e oitocentos newtons... quase meia tonelada de força. Mas tem um problema: toda força volta. Cada newton que acerta o outro... acerta também a sua mão. Por isso boxeador usa faixa e luva. Um soco forte o bastante pra derrubar prédio... quebraria primeiro o seu próprio braço.
+E os melhores do mundo? Chegaram a quatro mil e oitocentos newtons... quase meia tonelada. Mas tem um problema: toda força volta. O que acerta o outro... acerta também a sua mão. Por isso boxeador usa faixa e luva. Um soco capaz de derrubar prédio... quebraria primeiro o seu braço.
 
 # camarao
-E quem tem o soco mais forte da natureza? Um camarão de poucos centímetros. A garra dele sai a vinte e três metros por segundo, mais que o dobro da mão do boxeador... e bate com mais de mil newtons. O segredo: o martelo dele tem uma casca do mesmo mineral dos seus ossos e dentes, com amortecedor por dentro. Bate, bate... e não quebra.
+E o soco mais rápido da natureza? É de um camarão de poucos centímetros. A garra dele sai a vinte e três metros por segundo, mais que o dobro da mão do boxeador. O segredo: o martelo dele tem uma casca do mesmo mineral dos seus ossos e dentes, com amortecedor por dentro. Bate, bate... e não quebra.
 
 # placar
-Placar do Watt: soco de meia tonelada, só com anos de treino. Derrubar qualquer um com um golpe, só às vezes. Soco que destrói prédio, não. Veredito: o herói de um soco só é impossível... e o recorde ainda é de um camarão.
+Placar do Watt: soco de meia tonelada, só com anos de treino. Derrubar com um golpe, só às vezes. Soco que destrói prédio, não. Veredito: impossível... e o soco mais rápido ainda é de um camarão.
 
 # loop
 E o Remo? Deu o soco definitivo na parede... e a parede venceu. Agora ele luta de mão enfaixada. A não ser que...
 ```
 
-**Contagem de palavras:** 282 no total (gancho 35 · boxe 57 · elite 59 · camarao 65 · placar 43 · loop 23).
+> **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: correção: o camarão não tem o soco mais forte (1.000 N é menos que os 3.400 N do boxeador), tem o mais rápido; saiu o "mais de mil newtons"; gancho antecipa o camarão; placar encurtado.
+> O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
+
+
+**Contagem de palavras:** 272 (contagem automática da versão revisada).
 
 ## DESIGN
 
@@ -697,28 +721,32 @@ E o Remo? Deu o soco definitivo na parede... e a parede venceu. Agora ele luta d
 
 ```
 # gancho
-E se você crescesse até quinze metros de altura? Mais alto que um prédio de cinco andares, olhando por cima dos muros... e cada passo tremendo a cidade inteira. O Remo, nosso cobaia, vai testar.
+E se você crescesse até quinze metros de altura? Mais alto que um prédio de cinco andares, cada passo tremendo a cidade inteira... Só que o primeiro passo já daria errado. O Remo, nosso cobaia, vai testar.
 
 # peso
-O Remo tem um metro e setenta e cinco e setenta quilos. Pra chegar a quinze metros, ele fica oito vezes e meia mais alto. Só que o corpo cresce pra cima, pros lados e pra frente... e o peso sobe mais de seiscentas vezes. O Remo gigante pesaria quarenta e quatro toneladas... o peso de uns trinta carros.
+O Remo tem um metro e setenta e cinco e setenta quilos. Pra chegar a quinze metros, ele fica oito vezes e meia mais alto. Só que o corpo cresce pra cima, pros lados e pra frente... e o peso sobe mais de seiscentas vezes. O Remo gigante pesaria quarenta e quatro toneladas... uns trinta carros.
 
 # osso
-Agora, o osso. A largura do osso cresce só em duas direções: fica setenta e quatro vezes maior. Mas ele carrega seiscentas vezes mais peso. Ou seja, cada pedacinho de osso aguenta oito vezes e meia mais pressão. É como andar o dia inteiro com mais sete Remos nas costas... sem nunca tirar.
+Agora, o osso. Ele engrossa só em duas direções: fica setenta e quatro vezes mais largo. Mas carrega seiscentas vezes mais peso. Ou seja, cada pedacinho de osso aguenta oito vezes e meia mais pressão. É como andar o dia inteiro com mais sete Remos nas costas.
 
 # recorde
-E no humano? O homem mais alto da história tinha dois metros e setenta e dois. Ele andava com aparelho nas pernas... e morreu aos vinte e dois anos, de uma infecção que começou numa bolha causada pelo próprio aparelho. Com só um metro a mais que a gente... o corpo já sofria.
+E no humano? O homem mais alto da história tinha dois metros e setenta e dois. Andava com aparelho nas pernas... e morreu aos vinte e dois anos, de uma infecção que começou numa bolha causada pelo próprio aparelho. Com só um metro a mais que a gente... o corpo já sofria.
 
 # colunas
-Então, como existe gigante? A baleia-azul chega a cento e noventa toneladas... mas é a água que segura o peso dela. Em terra, o maior dinossauro pesava umas cinquenta e sete toneladas... com pernas grossas feito colunas. Pra ficar de pé, o gigante precisaria de outro esqueleto... não de um corpo humano esticado.
+Então, como existe gigante? A baleia-azul chega a cento e noventa toneladas... mas é a água que segura o peso dela. Em terra, os maiores dinossauros passavam de sessenta toneladas... com pernas grossas feito colunas. Pra ficar de pé, o gigante precisaria de outro esqueleto... não de um corpo humano esticado.
 
 # placar
-Placar do Watt: pesar quarenta e quatro toneladas em terra, só com pernas de coluna. Andar com ossos de gente, não. Veredito: o gigante de quinze metros é impossível... o corpo humano não foi feito pra crescer assim.
+Placar do Watt: quarenta e quatro toneladas em terra, só com pernas de coluna. Andar com ossos de gente, não. Veredito: impossível... o corpo humano não foi feito pra crescer assim.
 
 # loop
 E o Remo? Cresceu quinze metros, deu o primeiro passo... e a canela fez crec. Agora ele é o maior paciente do hospital. A não ser que...
 ```
 
-**Contagem de palavras:** 318 no total (gancho 35 · peso 59 · osso 53 · recorde 53 · colunas 53 · placar 38 · loop 27).
+> **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: "o maior dinossauro pesava 57 toneladas" virou "os maiores passavam de sessenta" (o recordista aceito é estimado em 65 a 75 t: Paul, Annals of Carnegie Museum 2019); gancho antecipa o problema; frases de enchimento cortadas. LAB de `colunas`: `DINOSSAURO` / `+60 TONELADAS`.
+> O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
+
+
+**Contagem de palavras:** 308 (contagem automática da versão revisada).
 
 ## DESIGN
 
@@ -778,28 +806,32 @@ E o Remo? Cresceu quinze metros, deu o primeiro passo... e a canela fez crec. Ag
 
 ```
 # gancho
-Correr com os braços esticados pra trás e o corpo inclinado pra frente, feito ninja... deixa você mais rápido? Na ficção, eles atravessam uma floresta assim em segundos. O Remo, nosso cobaia, vai testar.
+Correr com os braços esticados pra trás e o corpo inclinado, feito ninja... deixa você mais rápido? A ciência testou correr sem balançar os braços. E o resultado é o contrário. O Remo, nosso cobaia, vai testar.
 
 # recorde
-Primeiro, o mais rápido de verdade. No trecho mais veloz do recorde dos cem metros, em dois mil e nove, o velocista chegou a quarenta e quatro vírgula sete quilômetros por hora. É um carro numa avenida... movido a perna. E repara: ele corria balançando os braços com toda a força.
+Primeiro, o mais rápido de verdade. No trecho mais veloz do recorde dos cem metros, em dois mil e nove, o velocista chegou a quarenta e quatro vírgula sete quilômetros por hora. E repara: ele corria balançando os braços com toda a força.
 
 # bracos
 E sem balançar? A cada passo, a perna gira o quadril pra um lado... e o braço do outro lado segura o tronco pra ele não torcer. Pesquisadores fizeram treze corredores correrem com as mãos atrás das costas. Gastaram três por cento mais energia. Com as mãos na cabeça... treze por cento a mais.
 
 # vento
-E o vento? A pose não corta o ar? Na velocidade de um velocista, vencer o ar gasta uns treze por cento da energia. E o ar pesa mais quanto mais rápido: no dobro da velocidade, quatro vezes mais vento. Só que esconder os braços tira só um pedacinho da área que bate no ar.
+E o vento? A pose não corta o ar? Na velocidade de um velocista, vencer o ar gasta uns treze por cento da energia. Só que esconder os braços tira só um pedacinho da área que bate no ar. O ganho é quase nada.
 
 # vacuo
-Então, o que funciona de verdade? Correr um metro atrás de outra pessoa. Num teste na pista, isso quase zerou o vento... e economizou seis e meio por cento de oxigênio. Ou seja: o ninja ganharia mais se escondendo atrás de alguém... do que escondendo os braços.
+Então, o que funciona de verdade? Correr um metro atrás de outra pessoa. Num teste na pista, isso quase zerou o vento... e economizou seis e meio por cento de oxigênio. O ninja ganharia mais se escondendo atrás de alguém... do que escondendo os braços.
 
 # placar
-Placar do Watt: correr com os braços pra trás, dá... mas cansa mais. Cortar o vento com a pose, quase nada. Correr atrás de alguém, sim. Veredito: a corrida ninja é possível... só que deixa você mais lento, não mais rápido.
+Placar do Watt: correr com os braços pra trás, dá... mas cansa mais. Cortar o vento com a pose, quase nada. Correr atrás de alguém, sim. Veredito: possível... só que deixa você mais lento.
 
 # loop
 E o Remo? Correu feito ninja, braço pra trás, nariz na frente... e tropeçou. Sem a mão pra apoiar, quem freou foi a cara. A não ser que...
 ```
 
-**Contagem de palavras:** 310 no total (gancho 34 · recorde 51 · bracos 54 · vento 55 · vacuo 47 · placar 41 · loop 28).
+> **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: gancho antecipa o resultado do teste; saiu a comparação com o carro e a regra do dobro da velocidade (dois números a menos na cena `vento`); placar encurtado.
+> O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
+
+
+**Contagem de palavras:** 292 (contagem automática da versão revisada).
 
 ## DESIGN
 
@@ -858,28 +890,32 @@ E o Remo? Correu feito ninja, braço pra trás, nariz na frente... e tropeçou. 
 
 ```
 # gancho
-E se você encolhesse até o tamanho de uma formiga? Meio centímetro de altura, passando por baixo da porta, levantando um torrão de açúcar como se fosse nada... O Remo, nosso cobaia, vai testar.
+E se você encolhesse até o tamanho de uma formiga? Meio centímetro de altura, passando por baixo da porta... Só que encolher tem dois preços: o seu peso e o seu cérebro. O Remo, nosso cobaia, vai testar.
 
 # massa
-Primeiro: pra onde vai o seu peso? De um metro e setenta e cinco pra meio centímetro, o Remo fica trezentas e cinquenta vezes menor. E o volume cai quarenta e três milhões de vezes. Se os setenta quilos ficassem... cada gota de Remo pesaria quase duas mil vezes mais que o metal mais denso que existe.
+Primeiro: pra onde vai o seu peso? De um metro e setenta e cinco pra meio centímetro, o Remo fica trezentas e cinquenta vezes menor. E o volume cai quarenta e três milhões de vezes. Se os setenta quilos ficassem... o Remo seria quase dois milhões de vezes mais denso que o metal mais denso que existe.
 
 # atomos
-E se o peso encolher junto? Aí aparece outro problema: átomo não encolhe. Pra ficar desse tamanho, o Remo teria que jogar fora quase todos os átomos do corpo... inclusive os do cérebro. Sobraria um Remo de um vírgula seis miligrama. Um grão de areia pensando... com quase nada de cérebro.
+E se o peso encolher junto? Aí aparece outro problema: átomo não encolhe. Pra ficar desse tamanho, o Remo teria que jogar fora quase todos os átomos do corpo... inclusive os do cérebro. Sobraria um Remo de um vírgula seis miligrama. Um grão de areia... tentando pensar.
 
 # formiga
-Mas pequeno também tem vantagem. E na vida real? O pescoço de uma formiga aguenta até cinco mil vezes o peso dela antes de romper. Não é mágica: a força depende da grossura do músculo, e o peso, do volume. Quanto menor, mais forte pro próprio tamanho. O Remo-formiga levantaria o açúcar, sim.
+Mas pequeno também tem vantagem. O pescoço de uma formiga aguenta até cinco mil vezes o peso dela antes de romper. Não é mágica: a força depende da grossura do músculo, e o peso, do volume. Quanto menor, mais forte pro próprio tamanho. Só que o Remo-formiga pesa quase nada... e um torrão de açúcar pesa mais de mil vezes ele. O torrão nem mexe.
 
 # frio
-Só que tem o frio. O menor mamífero do mundo, um musaranho de um grama e oito, tem o coração batendo até mil e quinhentas vezes por minuto, pra se manter quente. O Remo-formiga seria mil vezes mais leve que ele... e com trezentas e cinquenta vezes mais pele por grama pra perder calor.
+E tem o frio. O menor mamífero do mundo, um musaranho de um grama e oito, precisa do coração batendo até mil e quinhentas vezes por minuto pra se manter quente. O Remo-formiga seria mil vezes mais leve que ele... e perderia calor ainda mais rápido.
 
 # placar
-Placar do Watt: encolher com o mesmo peso, não. Força de formiga, sim, se fosse pequeno de verdade. Ficar quente sendo mamífero, não. Veredito: encolher é impossível... átomo não encolhe, e o cérebro não cabe.
+Placar do Watt: encolher com o mesmo peso, não. Força de formiga, sim... mas não pro torrão. Ficar quente sendo mamífero, não. Veredito: impossível... átomo não encolhe, e o cérebro não cabe.
 
 # loop
 E o Remo? Encolheu, subiu no açucareiro... e uma formiga carregou ele pro formigueiro. Achou que era farelo. A não ser que...
 ```
 
-**Contagem de palavras:** 306 no total (gancho 34 · massa 57 · atomos 51 · formiga 53 · frio 54 · placar 35 · loop 22).
+> **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: erro de conta corrigido: a densidade dá quase dois MILHÕES de vezes o ósmio, não duas mil (o volume final é 1,63 mm³, não 1,63 cm³); o Remo-formiga não levanta o torrão (o torrão pesa mais de mil vezes o Remo), então a cena `formiga` virou a quebra de expectativa e o gancho perdeu o torrão; saiu "350 vezes mais pele por grama". LAB de `massa`: `1,9 MILHÃO DE VEZES` / `MAIS DENSO QUE METAL` passa de 16 caracteres; usar `1,9 MILHÃO X` / `MAIS DENSO`.
+> O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
+
+
+**Contagem de palavras:** 314 (contagem automática da versão revisada).
 
 ## DESIGN
 
@@ -941,28 +977,32 @@ E o Remo? Encolheu, subiu no açucareiro... e uma formiga carregou ele pro formi
 
 ```
 # gancho
-E se o seu corpo se curasse de qualquer ferida? Corte que fecha em segundos, osso que cola sozinho... até um braço que nasce de novo. O Remo, nosso cobaia, vai testar.
+E se o seu corpo se curasse de qualquer ferida? Corte que fecha em segundos... até um braço que nasce de novo. Um bicho já faz isso. E um órgão seu também. O Remo, nosso cobaia, vai testar.
 
 # salamandra
-O campeão existe: uma salamandra mexicana que vive na água. Se ela perde uma pata... as células do toco voltam a ser "coringa" e montam uma pata nova inteira, com osso, músculo e nervo. Em algumas semanas, está pronta. E o melhor: sem cicatriz nenhuma. Parece truque... mas é rotina pra ela.
+O campeão existe: uma salamandra mexicana que vive na água. Se ela perde uma pata... as células do toco voltam a ser "coringa" e montam uma pata nova inteira, com osso, músculo e nervo. Em algumas semanas, está pronta. E sem cicatriz nenhuma.
 
 # verme
-E até onde isso vai? Em mil oitocentos e noventa e oito, um cientista cortou um verme achatado em pedacinhos. Um pedaço de um, duzentos e setenta e nove avos do verme... refez o bicho inteiro. É como um farelo de você virar uma pessoa nova, com cabeça e tudo.
+E até onde isso vai? Em mil oitocentos e noventa e oito, um cientista cortou um verme achatado em pedacinhos. Um pedaço quase trezentas vezes menor que o verme... refez o bicho inteiro. É como um farelo de você virar uma pessoa nova, com cabeça e tudo.
 
 # figado
-E no humano? A gente tem um campeão escondido: o fígado. Quem doa metade do fígado pra um transplante... em seis semanas já tem uns oitenta por cento do tamanho de volta. Mas só ele faz isso. Um dedo cortado, um braço... não volta. Fica um toco com cicatriz.
+E no humano? A gente tem um campeão escondido: o fígado. Quem doa metade do fígado pra um transplante... em seis semanas já tem uns oitenta por cento do tamanho de volta. Mas só ele faz isso. Um dedo inteiro, um braço... não voltam. Fica um toco com cicatriz.
 
 # cicatriz
 Por quê? O nosso corpo prefere fechar rápido com cicatriz, pra parar o sangue e as infecções. A salamandra não faz cicatriz... por isso consegue refazer. Pra regenerar um braço, a gente teria que trocar a cicatriz pelo modo salamandra. Cientistas já acharam algumas moléculas desse modo... mas ninguém ligou isso num humano.
 
 # placar
-Placar do Watt: fígado que volta, sim. Corte que fecha em segundos, não. Braço que nasce de novo, não. Veredito: regenerar é possível em parte... o fígado já faz, o resto ainda é salamandra.
+Placar do Watt: fígado que volta, sim. Corte que fecha em segundos, não. Braço que nasce de novo, não. Veredito: em parte... o fígado já faz, o resto ainda é salamandra.
 
 # loop
-E o Remo? Cortou o dedo no papel... e ficou esperando nascer outro. Três semanas depois, só um band-aid e muita paciência. A não ser que...
+E o Remo? Cortou o dedo no papel... e ficou esperando fechar em segundos. Três dias depois, só um band-aid e muita paciência. A não ser que...
 ```
 
-**Contagem de palavras:** 296 no total (gancho 32 · salamandra 52 · verme 50 · figado 49 · cicatriz 53 · placar 34 · loop 26).
+> **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: gancho antecipa a salamandra e o fígado; "um, duzentos e setenta e nove avos" virou "quase trezentas vezes menor"; "um dedo cortado" virou "um dedo inteiro" (ponta de dedo às vezes regenera); loop ajustado: corte de papel não faz nascer dedo.
+> O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
+
+
+**Contagem de palavras:** 295 (contagem automática da versão revisada).
 
 ## DESIGN
 
@@ -1024,28 +1064,32 @@ E o Remo? Cortou o dedo no papel... e ficou esperando nascer outro. Três semana
 
 ```
 # gancho
-E se você ficasse invisível? Passar pelos outros sem ninguém ver, entrar em qualquer lugar... Parece o poder perfeito. Mas tem uma pegadinha que quase ninguém percebe. O Remo, nosso cobaia, vai testar.
+E se você ficasse invisível? Passar pelos outros sem ninguém ver... Parece o poder perfeito. Mas tem uma pegadinha: quem fica invisível fica cego. O Remo, nosso cobaia, vai testar.
 
 # olho
-Primeiro, a pegadinha. Ficar invisível é deixar a luz passar direto pelo corpo. E no humano? Pra enxergar, o fundo do olho precisa segurar a luz: cada célula da retina absorve um pouquinho dela e avisa o cérebro. Se a luz atravessa... a retina não recebe nada. A pessoa invisível fica cega.
+Ficar invisível é deixar a luz passar direto pelo corpo. E no humano? Pra enxergar, o fundo do olho precisa segurar a luz: cada célula da retina absorve um pouquinho dela e avisa o cérebro. Se a luz atravessa... a retina não recebe nada. A pessoa invisível fica cega.
 
 # capa
 E a capa que esconde? Em dois mil e seis, cientistas fizeram uma de verdade: anéis de cobre com doze centímetros desviaram micro-ondas em volta de um cilindro. Só que funcionava numa faixa só de onda, e no plano. Pra esconder gente, teria que desviar todas as cores, de todos os lados... e ainda assim, nenhuma luz chegaria no olho.
 
 # ra
-E num bicho só? A rã de vidro chega perto. Quando dorme, ela esconde quase noventa por cento do sangue vermelho dentro do fígado, que é espelhado. Assim, fica de duas a três vezes mais transparente. Mesmo assim, não some de vez: o fígado brilhante continua lá. Transparente, sim... invisível, não.
+E num bicho? A rã de vidro chega perto. Quando dorme, ela esconde quase noventa por cento do sangue vermelho dentro do fígado, que é espelhado. Assim, fica de duas a três vezes mais transparente. Mas o fígado brilhante continua lá. Transparente, sim... invisível, não.
 
 # precisaria
-Então, o que precisaria pra dar certo de verdade? Um corpo todo transparente, menos um detalhe: a retina. Ela teria que continuar escura pra pegar a luz. Ou seja: sobrariam dois pontinhos escuros flutuando no ar... e qualquer um ia perceber que tem alguém ali.
+Então, o que precisaria pra dar certo? Um corpo todo transparente, menos a retina. Ela teria que continuar escura pra pegar a luz. Ou seja: sobrariam dois pontinhos escuros flutuando no ar... e qualquer um ia perceber que tem alguém ali.
 
 # placar
-Placar do Watt: capa que desvia onda, só com micro-ondas e num objeto pequeno. Corpo transparente, só na rã, e em parte. Pessoa invisível que enxerga, não. Veredito: impossível... pra ver, seu olho precisa aparecer um pouquinho.
+Placar do Watt: capa que desvia onda, só com micro-ondas. Corpo transparente, só na rã, e em parte. Invisível que enxerga, não. Veredito: impossível... pra ver, seu olho precisa aparecer.
 
 # loop
 E o Remo? Ficou invisível... e saiu andando cego, direto num poste. Ninguém viu. A não ser que...
 ```
 
-**Contagem de palavras:** 296 (gancho:33, olho:52, capa:60, ra:51, precisaria:45, placar:37, loop:18)
+> **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: gancho entrega a pegadinha de cara ("quem fica invisível fica cego"), em vez de só prometer; cenas `ra` e `precisaria` enxugadas; placar encurtado.
+> O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
+
+
+**Contagem de palavras:** 280 (contagem automática da versão revisada).
 
 ## DESIGN
 
@@ -1112,16 +1156,16 @@ E o Remo? Ficou invisível... e saiu andando cego, direto num poste. Ninguém vi
 
 ```
 # gancho
-E se a raiva te transformasse num gigante verde? Ficar com três metros, rasgar a roupa, levantar um carro... e depois voltar ao normal, como se nada tivesse acontecido. O Remo, nosso cobaia, vai testar.
+E se a raiva te transformasse num gigante verde? Ficar com três metros, levantar um carro... e depois voltar ao normal. O problema não é a raiva: é de onde vêm quatrocentos quilos de corpo. O Remo, nosso cobaia, vai testar.
 
 # adrenalina
 Primeiro, a raiva. E no humano? Quando você fica bravo, o cérebro manda as glândulas soltarem adrenalina no sangue. O coração dispara e a pressão sobe, tudo pronto pra briga. Só que o corpo não cresce nem um milímetro. E tem um preço: uma raiva forte mais que dobra o risco de infarto nas duas horas seguintes.
 
 # massa
-E o tamanho? Um adulto de setenta quilos virando um gigante de quinhentos precisa de quatrocentos e trinta quilos novos. É o peso de seis pessoas... aparecendo em segundos. Nenhum corpo cria matéria do nada. Pra crescer assim, ele teria que engolir esse peso todo antes... e ainda achar onde guardar.
+E o tamanho? Um adulto de setenta quilos virando um gigante de quinhentos precisa de quatrocentos e trinta quilos novos. É o peso de seis pessoas... aparecendo em segundos. Nenhum corpo cria matéria do nada. Ele teria que engolir esse peso todo antes... e ainda achar onde guardar.
 
 # forca
-E a força? O recorde humano no levantamento terra é de quinhentos e dez quilos, em dois mil e vinte e cinco. É como erguer mais de sete adultos de uma vez. E quem fez isso foi um atleta enorme, depois de anos de treino e comida contada... não num acesso de raiva.
+E a força? O recorde no levantamento terra é de quinhentos e onze quilos, de dois mil e vinte e seis. É como erguer mais de sete adultos de uma vez. E quem fez isso foi um atleta enorme, depois de anos de treino... não num acesso de raiva.
 
 # volta
 E voltar ao normal? Os quatrocentos e trinta quilos teriam que sumir em segundos também. Pra onde? Não dá pra evaporar carne num estalo. Pra ser possível, o gigante teria que ser uma armadura que infla... e aí já não é raiva, é engenharia.
@@ -1132,6 +1176,9 @@ Placar do Watt: raiva que acelera o coração, sim. Força de recorde, só com a
 # loop
 E o Remo? Ficou com muita raiva... e só ficou vermelho. A camisa nem rasgou, só suou. A não ser que...
 ```
+
+> **Revisão de 17/12/2026 aplicada só até a cena `volta`:** o texto revisado chegou cortado no placar. O placar e o loop abaixo ainda são da primeira versão (o placar tem mais de 30 palavras e precisa encurtar). O recorde do levantamento terra foi atualizado para 511 kg (setembro de 2026, com cinta e macacão de competição): [Wikipedia, lista de recordes](https://en.wikipedia.org/wiki/List_of_national_deadlift_record_holders); [Mexico Times](https://x.com/mexicotimes/article/2096507254673424659).
+
 
 **Contagem de palavras:** 293 (gancho:35, adrenalina:57, massa:51, forca:53, volta:44, placar:32, loop:21)
 

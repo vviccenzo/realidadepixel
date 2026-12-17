@@ -9,19 +9,19 @@
 
 ```
 # gancho
-E se um fungo tomasse conta do seu corpo? Na ficção, ele cresce no cérebro, faz a pessoa atacar os outros e espalha esporos pela cidade inteira. O Remo, nosso cobaia, vai testar.
+E se um fungo tomasse conta do seu corpo? Na ficção, ele cresce no cérebro e faz a pessoa atacar os outros. Na vida real, isso existe... em formigas. E o fungo nem entra no cérebro. O Remo, nosso cobaia, vai testar.
 
 # formiga
-O assustador é que isso existe... em formigas. Na floresta tropical, um fungo invade a formiga e muda o comportamento dela. Ela sai do ninho, sobe numa planta e morde uma folha com toda a força. Ali ela morre... e um talo de fungo brota da cabeça dela.
+Na floresta tropical, um fungo invade a formiga e muda o comportamento dela. Ela sai do ninho, sobe numa planta e morde uma folha com toda a força. Ali ela morre... e um talo de fungo brota da cabeça dela.
 
 # precisao
-E a precisão é assustadora. As formigas mortas ficam do lado norte das plantas, a uns vinte e cinco centímetros do chão. É pouco mais que um palmo. Nem mais alto, nem mais baixo. E a mordida acontece quase sempre perto do meio-dia. É o ponto perfeito de umidade pro fungo crescer.
+E a precisão assusta. As formigas mortas ficam do lado norte das plantas, a uns vinte e cinco centímetros do chão... pouco mais que um palmo. E a mordida acontece quase sempre perto do meio-dia. É o ponto perfeito de umidade pro fungo crescer.
 
 # calor
 E no humano? O nosso corpo é quente demais. A gente vive a uns trinta e sete graus, e a maioria dos fungos não cresce nesse calor. Pesquisadores testaram quase cinco mil tipos: a cada grau acima de trinta, mais uns seis por cento deles param de crescer.
 
 # febre
-E a gente ainda tem uma arma: a febre. Quando o corpo esquenta mais uns graus, ainda mais fungos ficam de fora, sem conseguir crescer. Pra ser possível, um fungo teria que aguentar esse calor... e controlar um cérebro muito mais complexo que o de uma formiga. Nenhum fungo faz as duas coisas.
+E a gente ainda tem uma arma: a febre, que deixa ainda mais fungos de fora. Pra dar certo, um fungo teria que aguentar esse calor... e comandar um corpo muito mais complexo que o de uma formiga. E nem na formiga ele chega ao cérebro: ele toma os músculos e deixa o cérebro intacto.
 
 # placar
 Placar do Watt: fungo que controla formiga, sim. Fungo que aguenta o calor humano, só poucos. Zumbi de gente, não. Veredito: impossível em humanos... mas real, e bem assustador, nas formigas.
@@ -30,7 +30,11 @@ Placar do Watt: fungo que controla formiga, sim. Fungo que aguenta o calor human
 E o Remo? Acordou andando torto, de olho meio fechado... achou que virou zumbi. Era só segunda de manhã. A não ser que...
 ```
 
-**Contagem de palavras:** 283 no total (gancho 33, formiga 48, precisao 52, calor 48, febre 53, placar 31, loop 23).
+> **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: entrou o fato mais forte do tema, que faltava: o fungo não invade o cérebro da formiga, toma os músculos (Fredericksen et al., PNAS 2017, [PMC5703306](https://pmc.ncbi.nlm.nih.gov/articles/PMC5703306)); gancho antecipa isso; a cena `formiga` perdeu a frase que repetia o gancho; cena `febre` encurtada.
+> O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
+
+
+**Contagem de palavras:** 290 (contagem automática da versão revisada).
 
 **Pergunta de virada:** "E no humano?" na cena `calor`; a frase seguinte é "O nosso corpo é quente demais", sobre o corpo humano, então cabe. Nas cenas das formigas não há pergunta (o assunto já é o bicho).
 

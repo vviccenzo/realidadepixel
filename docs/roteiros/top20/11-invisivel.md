@@ -10,28 +10,32 @@
 
 ```
 # gancho
-E se você ficasse invisível? Passar pelos outros sem ninguém ver, entrar em qualquer lugar... Parece o poder perfeito. Mas tem uma pegadinha que quase ninguém percebe. O Remo, nosso cobaia, vai testar.
+E se você ficasse invisível? Passar pelos outros sem ninguém ver... Parece o poder perfeito. Mas tem uma pegadinha: quem fica invisível fica cego. O Remo, nosso cobaia, vai testar.
 
 # olho
-Primeiro, a pegadinha. Ficar invisível é deixar a luz passar direto pelo corpo. E no humano? Pra enxergar, o fundo do olho precisa segurar a luz: cada célula da retina absorve um pouquinho dela e avisa o cérebro. Se a luz atravessa... a retina não recebe nada. A pessoa invisível fica cega.
+Ficar invisível é deixar a luz passar direto pelo corpo. E no humano? Pra enxergar, o fundo do olho precisa segurar a luz: cada célula da retina absorve um pouquinho dela e avisa o cérebro. Se a luz atravessa... a retina não recebe nada. A pessoa invisível fica cega.
 
 # capa
 E a capa que esconde? Em dois mil e seis, cientistas fizeram uma de verdade: anéis de cobre com doze centímetros desviaram micro-ondas em volta de um cilindro. Só que funcionava numa faixa só de onda, e no plano. Pra esconder gente, teria que desviar todas as cores, de todos os lados... e ainda assim, nenhuma luz chegaria no olho.
 
 # ra
-E num bicho só? A rã de vidro chega perto. Quando dorme, ela esconde quase noventa por cento do sangue vermelho dentro do fígado, que é espelhado. Assim, fica de duas a três vezes mais transparente. Mesmo assim, não some de vez: o fígado brilhante continua lá. Transparente, sim... invisível, não.
+E num bicho? A rã de vidro chega perto. Quando dorme, ela esconde quase noventa por cento do sangue vermelho dentro do fígado, que é espelhado. Assim, fica de duas a três vezes mais transparente. Mas o fígado brilhante continua lá. Transparente, sim... invisível, não.
 
 # precisaria
-Então, o que precisaria pra dar certo de verdade? Um corpo todo transparente, menos um detalhe: a retina. Ela teria que continuar escura pra pegar a luz. Ou seja: sobrariam dois pontinhos escuros flutuando no ar... e qualquer um ia perceber que tem alguém ali.
+Então, o que precisaria pra dar certo? Um corpo todo transparente, menos a retina. Ela teria que continuar escura pra pegar a luz. Ou seja: sobrariam dois pontinhos escuros flutuando no ar... e qualquer um ia perceber que tem alguém ali.
 
 # placar
-Placar do Watt: capa que desvia onda, só com micro-ondas e num objeto pequeno. Corpo transparente, só na rã, e em parte. Pessoa invisível que enxerga, não. Veredito: impossível... pra ver, seu olho precisa aparecer um pouquinho.
+Placar do Watt: capa que desvia onda, só com micro-ondas. Corpo transparente, só na rã, e em parte. Invisível que enxerga, não. Veredito: impossível... pra ver, seu olho precisa aparecer.
 
 # loop
 E o Remo? Ficou invisível... e saiu andando cego, direto num poste. Ninguém viu. A não ser que...
 ```
 
-**Contagem de palavras:** 296 (gancho:33, olho:52, capa:60, ra:51, precisaria:45, placar:37, loop:18)
+> **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: gancho entrega a pegadinha de cara ("quem fica invisível fica cego"), em vez de só prometer; cenas `ra` e `precisaria` enxugadas; placar encurtado.
+> O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
+
+
+**Contagem de palavras:** 280 (contagem automática da versão revisada).
 
 ## DESIGN
 
