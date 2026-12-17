@@ -116,3 +116,18 @@ Este é o resumo da regra real da legenda (`subtitles()` no motor):
 - Cor: com `t0 <= t < max(t1, t0 + 0,12)`, a palavra está em destaque (cor do capítulo). Com `t >= t1`, fica branca. Antes disso, cinza.
 
 Por isso o `words.json` precisa manter a pontuação colada na palavra, e as palavras não podem ter `[tags]`.
+
+## Alternativa grátis: edge-tts (`voz_edge.py`)
+
+Gera os mesmos `voz.wav`, `words.json` e `scenes.json` do `voz.py tts`, sem chave de API e sem custo, usando as vozes neurais da Microsoft (Edge "Ler em voz alta"). Os tempos de cada palavra vêm do próprio serviço, então não é preciso `alinhar`.
+
+```bash
+pip install edge-tts numpy pillow
+python voz_edge.py tts roteiro.txt --voice pt-BR-AntonioNeural --rate=+10% --respiro 0.8 --cauda 1.2
+python voz_edge.py vozes                      # vozes em português
+python voz_edge.py previa voz.wav words.json scenes.json   # vídeo de teste só com a legenda
+```
+
+- As tags `[serious]`/`[dramatic]` são removidas (o edge-tts não as entende); use `--rate` e `--pitch`.
+- Serviço não oficial: sem cota publicada e pode mudar sem aviso. Para volume grande com garantia, use o Azure Speech.
+- Episódio que usa `bounds.json` (como a tartaruga): gere `bounds.json` a partir do `scenes.json` (`[[inicio, inicio_da_proxima, nome], ...]`, a última termina em `_end - 0.25`).

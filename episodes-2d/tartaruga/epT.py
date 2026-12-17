@@ -28,10 +28,11 @@ BOUNDS = json.load(open(os.path.join(HERE, 'bounds.json')))
 DURATION = round(BOUNDS[-1][1] + 0.25, 2)
 E.DURATION = DURATION
 def W(word, k=0, after=0.0):
-    """início da k-ésima palavra (a partir de `after`) que começa com `word`"""
+    """início da k-ésima palavra (a partir de `after`) igual a `word`, diferenciando
+    maiúsculas: 'E' acha "E no humano?" e não o "e" de "costelas e coluna"."""
     n = 0
     for w in WORDS:
-        if w['t0'] >= after and w['w'].lower().strip('.,?:') == word.lower():
+        if w['t0'] >= after and w['w'].strip('.,?:') == word:
             if n == k: return w['t0']
             n += 1
     raise KeyError(word)
