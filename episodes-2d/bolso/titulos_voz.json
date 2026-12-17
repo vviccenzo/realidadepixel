@@ -1,0 +1,5 @@
+[
+ {"de": ["E", "encolher", 0], "ate": ["E", "encolher", 1], "titulo": "E O PESO?", "sub": "CONTINUA 100 KG", "cor": "acc"},
+ {"de": ["Nele", "pausar"], "ate": "eletrico", "titulo": "GELO RASGA A CÉLULA", "sub": "NÃO TEM VOLTA", "cor": "white"},
+ {"de": ["Ela", "eletrico"], "ate": ["E", "eletrico", 1], "titulo": "PILHAS EM SÉRIE", "sub": "MILHARES DE CÉLULAS", "cor": "acc"}
+]

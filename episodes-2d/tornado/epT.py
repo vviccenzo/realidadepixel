@@ -17,9 +17,9 @@ SEALS = {7.4: '1 O GIRO', 26.7: '2 O VENTO', 43.3: '3 O PREÇO'}
 LAB = [(0.0, 7.4, 'DÁ PRA VIRAR TORNADO?', None, 'white'),
        (8.6, 14.1, '342 VOLTAS POR MINUTO', 'RECORDE NO GELO', 'acc'), (14.1, 20.7, 'E NO HUMANO COMUM?', 'TONTURA RÁPIDA', 'white'),
        (20.7, 26.7, 'O LÍQUIDO DO OUVIDO', 'CONTINUA GIRANDO', 'acc'),
-       (27.9, 32.9, '486 KM/H', 'O TORNADO MAIS RÁPIDO', 'acc'), (32.9, 40.8, 'PRECISARIA DE', '1.300 VOLTAS POR MINUTO', 'white'),
-       (40.8, 43.3, 'QUASE 4X O RECORDE', None, 'acc'),
-       (44.5, 49.2, 'NA MÃO: ~1.900 G', None, 'acc'), (49.2, 54.9, 'E NO HUMANO?', '4,7 G JÁ PODE APAGAR', 'white'),
+       (27.9, 32.9, '517 KM/H', 'O TORNADO MAIS RÁPIDO', 'acc'), (32.9, 40.8, 'PRECISARIA DE', '1.400 VOLTAS POR MINUTO', 'white'),
+       (40.8, 43.3, '4X A PATINADORA', None, 'acc'),
+       (44.5, 49.2, 'NA MÃO: +2.000 G', None, 'acc'), (49.2, 54.9, 'E NO HUMANO?', 'PILOTO APAGA COM 4,7 G', 'white'),
        (54.9, 61.7, 'PLACAR DO WATT', None, 'white'), (61.7, 63.4, '1 DE 3', None, 'acc'),
        (66.8, 71.6, 'TORNADO SÓ NA CABEÇA', None, 'acc')]
 NEEDLE = [(0, 0.5), (11.0, 0.68), (17.5, 0.5), (23.0, 0.42), (30.0, 0.32), (38.5, 0.2), (47.0, 0.12), (53.0, 0.05)]
@@ -270,7 +270,7 @@ def frame(t, check=None):
         occ.append((140, GROUND - 112, 225, GROUND))
         inf, bb = put(img, ninja, pose_for('recoil', u - 1.0, t) if u < 2.2 else breathe(IDLE, t), 56); occ.append(bb)
         if u > 1.2:   # velocímetro do vento
-            rect(img, 34, 246, 92, 18, K['ink']); s = f'{min(486, int((u - 1.2) / 1.4 * 486))} KM/H'
+            rect(img, 34, 246, 92, 18, K['ink']); s = f'{min(517, int((u - 1.2) / 1.4 * 517))} KM/H'
             draw_text(img, s, 80 - tw(s, 2) // 2, 249, acc, 2); occ.append((34, 246, 126, 264))
         wmood = 'wow'
     elif place == 'shop':
@@ -284,17 +284,17 @@ def frame(t, check=None):
             funnel(img, cx, GROUND - 2, 120, 40, t, K['b2'], K['b4'], wbot=18)
             inf, bb = put(img, ninja, ARMS_OUT, cx, yaw=spin_yaw(t, 7))
             for j in range(10): rect(img, cx + math.cos(t * 9 + j) * 30, GROUND - 20 - j * 10, 3, 1, K['white'])
-            rpm = 1300; wmood = 'wow'
+            rpm = 1400; wmood = 'wow'
         elif u < 7.9:   # falha: o tornado some, sobra a tontura
             if int(u * 20) % 2: funnel(img, cx, GROUND - 2, 120 * (7.9 - u), 40, t, K['b2'], K['b4'], wbot=18)
             inf, bb = put(img, ninja, DZ, cx + 6 * math.sin(t * 9))
-            rpm = int(1300 * (7.9 - u) / 0.9)
+            rpm = int(1400 * (7.9 - u) / 0.9)
         else:
             inf, bb = put(img, ninja, DZ, cx); dizzy(img, (bb[0] + bb[2]) // 2, bb[1] - 4, t, acc)
             rpm = None; wmood = 'squint'
             k = ease(cl((u - 8.0) / 0.6))   # barras: recorde x necessário
-            for i, (lbl, val, col) in enumerate((('342', 342, K['b3']), ('1.300', 1300, acc))):
-                bx = 150 + i * 46; h = int(80 * val / 1300 * k)
+            for i, (lbl, val, col) in enumerate((('342', 342, K['b3']), ('1.400', 1400, acc))):
+                bx = 150 + i * 46; h = int(80 * val / 1400 * k)
                 rect(img, bx, GROUND - 4 - h, 22, h, col)
                 draw_text(img, lbl, bx + 11 - tw(lbl, 2) // 2, GROUND - 20 - h, K['white'], 2)
             occ.append((136, GROUND - 104, 222, GROUND))
@@ -314,7 +314,7 @@ def frame(t, check=None):
         disc(img, gx, gy + 6, 12, K['ink']); disc(img, gx, gy + 6, 10, K['st1']); disc(img, gx + (2 if math.sin(ang) > 0 else -2), gy + 4, 4, K['b2'])
         occ.append((min(120, gx) - 14, gy - 10, max(120, gx) + 14, gy + 20))
         if u < 5.9:
-            g = min(1900, int((u - 0.6) / 3.0 * 1900)) if u > 0.6 else 0
+            g = min(2100, int((u - 0.6) / 3.0 * 2100)) if u > 0.6 else 0
             rect(img, 34, 236, 92, 18, K['ink']); s = f'{g} G'
             draw_text(img, s, 80 - tw(s, 2) // 2, 239, acc, 2); occ.append((34, 236, 126, 254))
             inf, bb = put(img, ninja, breathe(IDLE, t), 210, flip=True); occ.append(bb)

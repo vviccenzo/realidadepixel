@@ -17,11 +17,11 @@ SC = [(ST['hook'], ST['usina'], 'quarto', 'hook'), (ST['usina'], ST['dna'], 'usi
       (ST['placar'], ST['piada'], 'fliper', 'score'), (ST['piada'], DURATION, 'quartom', 'joke')]
 SEALS = {ST['usina']: '1 SAIR DA TELA', ST['bacteria']: '2 EVOLUIR'}
 LAB = [(0.0, ST['usina'], 'DÁ PRA SAIR DA TELA E EVOLUIR?', None, 'white'),
-       (8.7, 16.4, '1 KG DO NADA', '= 16 DIAS DE BRASIL', 'acc'), (16.4, ST['dna'], 'E NO HUMANO?', 'SÓ A TELA ESQUENTA', 'white'),
+       (8.7, 16.4, '1 KG DO NADA', '16 DIAS DE LUZ DO BRASIL', 'acc'), (16.4, ST['dna'], 'E NA VIDA REAL?', 'SÓ A TELA ESQUENTA', 'white'),
        (ST['dna'], 24.3, 'ARQUIVO VIRA DNA', None, 'white'), (24.3, 26.8, '1 G = 215 PB', 'PETABYTES', 'acc'), (26.8, ST['bacteria'], 'GUARDAR NÃO É VIVER', None, 'white'),
        (30.9, 35.2, '31.500 GERAÇÕES', '~15 ANOS', 'acc'), (35.2, ST['servidor'], '1 HABILIDADE NOVA', None, 'white'),
        (ST['servidor'], 42.0, 'PROGRAMAS QUE EVOLUEM', None, 'white'), (42.0, 45.6, '23 DE 50 TESTES', 'FUNÇÃO COMPLEXA NOVA', 'acc'),
-       (45.6, ST['telhado'], 'E NO HUMANO?', 'MUDA A ESPÉCIE, NÃO VOCÊ', 'white'),
+       (45.6, ST['telhado'], 'E NUM BICHO SÓ?', 'SÓ ENTRE GERAÇÕES', 'white'),
        (ST['telhado'], 52.3, 'TENTATIVA DE EVOLUÇÃO', None, 'white'), (52.3, 53.6, 'ESTÁGIO 1', None, 'acc'), (53.6, 54.9, 'ESTÁGIO 2', None, 'acc'),
        (54.9, ST['placar'], 'ERRO', 'VOLTOU A SER REMO', 'acc'),
        (ST['placar'], 66.4, 'PLACAR DO WATT', None, 'white'), (66.4, ST['piada'], '2 DE 4', 'SÓ DENTRO DO PC', 'acc'),

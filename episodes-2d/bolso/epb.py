@@ -16,13 +16,13 @@ DURATION = 79.74
 SEALS = {7.51: '1 ENCOLHER', 23.14: '2 PAUSAR', 35.86: '3 O MONSTRO', 47.5: '4 A VOLTA'}
 LAB = [(0.0, 4.6, 'MONSTRO NUMA BOLA DE BOLSO?', None, 'white'), (4.6, 7.51, 'O REMO VAI TESTAR', None, 'acc'),
        (8.75, 13.1, 'BICHO DE 100 KG', 'NUMA BOLINHA', 'white'), (13.1, 19.0, '39X MAIS DENSO', 'QUE O ÓSMIO', 'acc'),
-       (19.0, 20.8, 'E NO HUMANO?', None, 'white'), (20.8, 23.14, 'ENTALOU NO OMBRO', None, 'white'),
+       (19.0, 20.8, 'E NA VIDA REAL?', None, 'white'), (20.8, 23.14, 'ENTALOU NO OMBRO', None, 'white'),
        (24.4, 26.4, 'PAUSAR O BICHO', None, 'white'), (26.4, 28.1, 'TARDÍGRADO', None, 'white'), (28.1, 30.9, '30 ANOS CONGELADO', None, 'acc'),
-       (30.9, 32.5, 'E NO HUMANO?', None, 'white'), (32.5, 35.86, 'NÃO VOLTA', 'DO CONGELAMENTO', 'white'),
+       (30.9, 32.5, 'E NUM BICHO GRANDE?', None, 'white'), (32.5, 35.86, 'NÃO VOLTA', 'DO CONGELAMENTO', 'white'),
        (37.1, 38.8, 'MONSTRO ELÉTRICO?', None, 'white'), (38.8, 42.2, '860 VOLTS', 'ENGUIA DA AMAZÔNIA', 'acc'),
-       (42.2, 44.6, 'E NO HUMANO?', None, 'white'), (44.6, 47.5, 'SÓ ESTÁTICA', None, 'white'),
-       (48.7, 51.0, 'VOLTAR NUM RAIO?', None, 'white'), (51.0, 57.6, '1.200 KM', '1 PARTÍCULA DE LUZ', 'acc'),
-       (57.6, 61.02, 'O REMO TEM', 'BILHÕES DE BILHÕES', 'white'),
+       (42.2, 44.6, 'E O REMO?', None, 'white'), (44.6, 47.5, 'SÓ ESTÁTICA', None, 'white'),
+       (48.7, 51.0, 'VOLTAR NUM RAIO?', None, 'white'), (51.0, 57.6, '1.400 KM', 'SÓ A INFORMAÇÃO DE 1 FÓTON', 'acc'),
+       (57.6, 61.02, 'O REMO TEM', 'BILHÕES DE BILHÕES...', 'white'),
        (61.02, 69.6, 'PLACAR DO WATT', None, 'white'), (69.6, 72.25, '2,5 DE 4', None, 'acc'),
        (73.6, 77.0, 'ENTALADO', None, 'white'), (77.0, 79.74, 'A NÃO SER QUE...', None, 'acc')]
 NEEDLE = [(0, 0.5), (16.1, 0.15), (30.2, 0.7), (41.5, 0.88), (55.4, 0.48), (69.7, 0.62)]
