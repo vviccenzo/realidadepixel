@@ -17,13 +17,43 @@ for nome, cor in (('dune', '#e8c27e'), ('dusk', '#3a1840')):
     E.COLS.append(cor); K[nome] = hx(cor)
 ep.BASE = E.COLS
 ep.K.clear(); ep.K.update(K)
-aliens._m('manto', ['#46282e', '#946244', '#bf8c5c', '#e8c27e'])
-aliens._m('manto2', ['#2e1e36', '#6a4232', '#946244', '#bf8c5c'])
+# visual da primeira versão (v4): traje justo cinza-arroxeado, capa longa roxo-escura ao vento,
+# mochila com alças no peito e cinto com fivela dourada. Olhos normais (nada de olho azul).
+aliens._m('traje', ['#2e1e36', '#4e3046', '#6e5a7e', '#8e98a8'])
+aliens._m('traje2', ['#160c1c', '#2e1e36', '#4e3046', '#6e5a7e'])
+aliens._m('capa', ['#160c1c', '#160c1c', '#2e1e36', '#4e3046'])
+aliens._m('fivela', ['#6a4232', '#946244', '#e07a44', '#fbe2a0'])
+import rig
+from rig import V, sd_box
+CAPA = [0.35]   # balanço da capa (o quadro atualiza com o vento)
 
 def escolhido(P):
-    """o Remo de manto do deserto (cor de areia)"""
+    """o Remo escolhido do deserto: traje, capa, mochila de peito e fivela"""
+    P = dict(P); P['cape'] = CAPA[0]
     out, J_ = remo(P)
-    return [({'preto2': 'manto', 'preto': 'manto2'}.get(m, m), f) for m, f in out], J_
+    L, _ = rig.parts(P)
+    nsc = 0; base = []; prev = None; nsk = 0
+    for m, f in L:   # mesma ordem do remo(), mas o antebraço (manga curta do Remo) vira manga do traje
+        if m == 'scarf':
+            nsc += 1
+            if nsc <= 2: continue
+            base.append('traje'); continue
+        if m in ('wool', 'inside', 'cape'): continue
+        if m == 'skin':   # cada braço: antebraço (2 peças) e mão (1): só a mão fica de pele
+            nsk = nsk + 1 if prev == 'skin' else 1
+            base.append('traje' if nsk <= 2 else None); prev = m; continue
+        prev = m
+        base.append(None)
+    out = [((base[i] or m) if i < len(base) else m, f) for i, (m, f) in enumerate(out)]
+    out = [({'preto2': 'traje', 'preto': 'traje2'}.get(m, m), f) for m, f in out]
+    capa = [('capa', f) for m, f in L if m == 'cape']
+    Rch, ch = J_['Rch'], J_['chest']
+    extra = [('traje2', lambda p, c=ch + Rch @ V(0, 1.0, 5.6): sd_box(p, c, (5.2, 6.0, 1.6), 1.0, Rch)),          # mochila de peito
+             ('traje', lambda p, c=ch + Rch @ V(0, 1.6, 7.0): sd_box(p, c, (3.6, 3.6, 0.6), 0.6, Rch)),            # bolso
+             ('traje2', lambda p, c=ch + Rch @ V(-4.6, 6.5, 4.6): sd_box(p, c, (1.0, 3.5, 1.0), 0.4, Rch)),        # alças
+             ('traje2', lambda p, c=ch + Rch @ V(4.6, 6.5, 4.6): sd_box(p, c, (1.0, 3.5, 1.0), 0.4, Rch)),
+             ('fivela', lambda p, c=ch + Rch @ V(0, -10.5, 5.4): sd_box(p, c, (1.8, 1.4, 0.8), 0.3, Rch))]         # fivela
+    return capa + out + extra, J_
 
 ACCS = dict(hook='#e8c27e', ch1='#5ad0ff', ch2='#ffd24a', ch3='#ff6a9a', ch4='#ff8a3a', score='#ffd24a', joke='#ff6a4a')
 CH = dict(gancho='hook', agua='ch1', futuro='ch2', voz='ch3', verme='ch4', placar='score', loop='joke')
@@ -235,6 +265,7 @@ def sc_at(t):
 def frame(t, check=None):
     ep.BOXES.clear()
     cena, t0 = sc_at(t); u = t - t0
+    CAPA[0] = 0.35 + 0.18 * math.sin(t * 2.6) + 0.06 * math.sin(t * 7.1)   # capa ao vento
     ch = CH[cena]; acc = hx(ACCS[ch]); ep.ACC = acc
     place = LUGAR[cena]
     img = np.roll(BG[place].copy(), int(round(2 * math.sin(t * 0.4))), 1)
