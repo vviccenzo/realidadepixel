@@ -19,7 +19,8 @@ Tudo o que já foi pesquisado e aprendido para produzir a série, num lugar só.
 | [animacao/estudo-animacao-personagem.md](animacao/estudo-animacao-personagem.md) | Estudo completo: 12 princípios, anatomia, ciclos, rig procedural, composição vertical |
 | [animacao/sistema-de-animacao.md](animacao/sistema-de-animacao.md) | Como o código de animação do bruxo funciona e como reaproveitar |
 | [visual/modelagem-organica.md](visual/modelagem-organica.md) | Como fazer modelos não-geométricos por código (árvores, monstro, coração) |
-| [visual/realismo-blender.md](visual/realismo-blender.md) | Filtro pixel x sem filtro, Blender + RTX 4060, BlenderMCP |
+| [visual/iluminacao-3d.md](visual/iluminacao-3d.md) | Sombras projetadas, luz por cena, luzes pontuais, neblina e câmera na mão |
+| [visual/realismo-blender.md](visual/realismo-blender.md) | Filtro pixel x sem filtro, Blender + RTX 4060, MCP e quadro de teste do bruxo |
 | [episodios/bruxo.md](episodios/bruxo.md) | Virar bruxo mutante: fatos, números e fontes |
 | [episodios/ler-mentes.md](episodios/ler-mentes.md) | Ler mentes: fatos, números, contas e fontes |
 | [episodios/dragao.md](episodios/dragao.md) | Virar dragão: textos e contas usadas |

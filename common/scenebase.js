@@ -1,4 +1,4 @@
-import { THREE, ramp, flat, idMaterial } from './materials.js';
+import { THREE, ramp, flat, idMaterial, LIGHT } from './materials.js';
 import { W, H } from './core.js';
 import { C, RAMPS, BRIGHT, DARK, rgbKey, bayer } from './palette.js';
 
@@ -71,9 +71,41 @@ export class BaseScene {
       r.readRenderTargetPixels(this.rt, 0, 0, W, H, this.mask);
       for (const [o, v, m] of vis) { o.visible = v; o.material = m; }
     }
+    this.lightPass(t);
     r.setRenderTarget(null); r.clear();
     r.render(this.scene, this.camera);
     return st;
+  }
+  // World lighting (opt-in per episode via lighting(t)): key direction, shadow map from an orthographic
+  // light camera centred on the shot, up to 3 point lights, depth fog. All quantised in the ramp shader.
+  lightPass(t) {
+    const cfg = this.lighting ? this.lighting(t) : null;
+    if (!cfg) { LIGHT.uAmb.value = 0; LIGHT.uWorld.value = 0; LIGHT.uShadowOn.value = 0; LIGHT.uFogOn.value = 0; return; }
+    const v = new THREE.Vector3(...cfg.dir).normalize();
+    LIGHT.uWorld.value = 1; LIGHT.uL.value.copy(v); LIGHT.uAmb.value = cfg.amb || 0;
+    const pls = cfg.points || [];
+    for (let i = 0; i < 3; i++) { const p = pls[i]; LIGHT.uPLi.value[i] = p ? p.i : 0; if (p) { LIGHT.uPL.value[i].set(...p.pos); LIGHT.uPLr.value[i] = p.r; LIGHT.uPLc.value[i].set(...p.c); } }
+    if (cfg.fog) { LIGHT.uFogOn.value = 1; LIGHT.uFog.value.set(...cfg.fog.c); LIGHT.uFogR.value.set(cfg.fog.near, cfg.fog.far); LIGHT.uFogMax.value = cfg.fog.max ?? 0.6; } else LIGHT.uFogOn.value = 0;
+    if (!cfg.shadow) { LIGHT.uShadowOn.value = 0; return; }
+    const S = cfg.shadow, size = S.size || 1024;
+    if (!this.srt) {
+      this.srt = new THREE.WebGLRenderTarget(size, size, { minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter });
+      this.scam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0.1, 200);
+      this.depthMat = new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking, side: THREE.DoubleSide });
+    }
+    const c = new THREE.Vector3(...S.center), h = S.half, cam = this.scam;
+    cam.left = -h; cam.right = h; cam.top = h; cam.bottom = -h; cam.near = 0.1; cam.far = S.depth || 120;
+    cam.position.copy(c).addScaledVector(v, (S.depth || 120) / 2); cam.up.set(0, 1, 0); if (Math.abs(v.y) > 0.99) cam.up.set(0, 0, 1);
+    cam.lookAt(c); cam.updateProjectionMatrix(); cam.updateMatrixWorld();
+    const r = this.renderer, hidden = [];
+    this.scene.traverse(o => { if (!o.isMesh) return; const m = o.material, gh = m.uniforms?.ghost?.value ?? 1;
+      if (o.visible && (o.userData.isTint || o.userData.noShadow || m.userData?.skipId || m.uniforms?.uEmit?.value > 0.5 || gh < 0.99)) { hidden.push(o); o.visible = false; } });
+    this.scene.overrideMaterial = this.depthMat;
+    r.setRenderTarget(this.srt); r.setClearColor(0xffffff, 1); r.clear(); r.render(this.scene, cam);
+    this.scene.overrideMaterial = null; r.setClearColor(0x000000, 0);
+    for (const o of hidden) o.visible = true;
+    LIGHT.uShadowMat.value.multiplyMatrices(cam.projectionMatrix, cam.matrixWorldInverse);
+    LIGHT.uShadowMap.value = this.srt.texture; LIGHT.uShadowOn.value = 1; LIGHT.uShadowBias.value = S.bias ?? 0.002; LIGHT.uShadowK.value = S.k ?? 1;
   }
   post(d) { postProcess(d, this.idbuf); }
   depthAt(x, y) { const i = ((H - 1 - y) * W + x) * 4; return this.idbuf[i + 3] ? (this.idbuf[i] * 256 + this.idbuf[i + 1]) / 65535 * (FAR - NEAR) + NEAR : Infinity; }

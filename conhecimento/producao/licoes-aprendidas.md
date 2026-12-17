@@ -25,3 +25,5 @@
 - Formas geométricas puras (esfera, cone, caixa) parecem desenho infantil. Use ruído, deformação e detalhes secundários ([../visual/modelagem-organica.md](../visual/modelagem-organica.md)).
 - Uma pele cinza de barba por fazer (`stubble`) em close parece máscara. Não use.
 - Na conversão para material PBR (teste sem filtro), escolher a cor no meio da rampa escurece a pele. Use um índice mais claro para a pele.
+- O contorno do `postProcess` (`common/scenebase.js`) pinta de preto o chão visto quase de lado, perto do horizonte: a profundidade muda tanto de um pixel para o outro que tudo vira borda. Aparece na abertura do bruxo (3,6 s), sob o braço esquerdo do monstro. No teste com Blender foi resolvido tirando o chão do mapa de contorno; no motor ainda está pendente.
+- Nos quadros do Blender, modificador de subdivisão em copa de árvore é recalculado a cada quadro (13 s em vez de 3 s). Aplicar na malha uma vez só.

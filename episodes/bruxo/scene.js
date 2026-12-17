@@ -7,6 +7,7 @@ import { HERO, addHunterGear, addCatEyes, buildSword, buildPhone, buildDropper, 
 import { B, sceneAt } from './timeline.js';
 import { heroAt } from './hero.js';
 import { springPose, alive, lookAt, clampPose } from './anim.js';
+import { RAMPS, rgb01 } from '../../common/palette.js';
 
 const lerp = (a, b, u) => a + (b - a) * u, cl = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v)), sm = u => { u = cl(u); return u * u * (3 - 2 * u); };
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
@@ -68,6 +69,7 @@ export class Mechanism extends BaseScene {
       heartPos: V(-12, 2.4, TRACK_Z), flaskLook: u => { for (let i = 2; i >= 0; i--) { const t0 = 0.6 + i * 1.1; if (u > t0 - 0.2) { const f = this.lab.big[i]; return u < t0 + 1.2 ? wp(f) : V(LAB_X, 1.1, 0); } } return V(LAB_X, 1.1, 0); } };
     this.objs = { forest: this.forest, monster: this.monster, friend: fr.root, lab: this.lab.root, virus: this.virus.root, cell: this.cell.root, eye: this.eye.root, track: this.track.root, stairs: this.stairs };
   }
+  get flat3d() { return !!globalThis.FLAT3D; }
   look(pos, tgt) { const d = Math.hypot(pos.x - tgt.x, pos.y - tgt.y, pos.z - tgt.z); return { tx: tgt.x, ty: tgt.y, tz: tgt.z, d, az: Math.atan2(pos.x - tgt.x, pos.z - tgt.z) * 180 / Math.PI, el: Math.asin((pos.y - tgt.y) / d) * 180 / Math.PI }; }
   virusPos(t) { const u = t - B.virus[0], k = sm((u - 4.0) / 1.4); return VIRUS0.clone().lerp(V(205.4, 10, 0.3), k); }
   shot(t) {
@@ -100,7 +102,36 @@ export class Mechanism extends BaseScene {
     const o = this.shot(t);
     // reflex: a small shake when he hits the wall
     const a = t - (B.reflex[0] + 2.3); if (a > 0 && a < 0.35) { const A = 0.06 * (1 - a / 0.35); o.tx += A * Math.sin(t * 90); o.ty += A * Math.sin(t * 70); }
+    if (!this.flat3d) {
+      // living camera: slow handheld drift (orbit + target), plus a small kick when the hero hits the ground after the trip
+      const n = (f, p) => Math.sin(t * f + p) * 0.6 + Math.sin(t * f * 2.17 + p * 1.7) * 0.4;
+      o.az += 0.35 * n(0.41, 1.3); o.el += 0.22 * n(0.33, 4.1); o.tx += 0.012 * n(0.57, 2.2); o.ty += 0.01 * n(0.49, 0.7);
+      const b = t - (B.ask[0] + 2.05); if (b > 0 && b < 0.3) { const A = 0.03 * (1 - b / 0.3); o.ty += A * Math.sin(t * 80); o.tx += A * 0.6 * Math.sin(t * 63); }
+    }
+    this._focus = [o.tx, o.ty, o.tz];
     super.setCamera(t, o);
+  }
+  // 3D upgrade: per-scene world light, cast shadows, point lights from glowing props, depth fog.
+  lighting(t) {
+    if (this.flat3d) return null;
+    const S = this.scene_ ?? sceneAt(t), f = this._focus || [0, 1, 0], c = h => rgb01(h);
+    const night = { dir: [-0.6, 0.6, 0.5], amb: -0.14, fog: { c: c(RAMPS.ink[2]), near: 7, far: 34, max: 0.75 } };
+    const mEye = this.monster.userData.head.getWorldPosition(V()).add(V(0.5, 0, 0));
+    const sh = (half, extra = {}) => ({ center: [f[0], Math.max(0, f[1] - 0.6), f[2]], half, size: 2048, ...extra });
+    const hp = this.ch.root.position, heroKey = { pos: [hp.x + 0.5, hp.y + 2.3, hp.z + 0.7], i: 0.5, r: 1.7, c: c(RAMPS.bone[3]) };
+    switch (S) {
+      case 'hook': case 'loop': return { ...night, shadow: sh(9), points: [heroKey, { pos: mEye.toArray(), i: 0.9, r: 3.2, c: c(RAMPS.red[2]) }, ] };
+      case 'ask': return { ...night, amb: -0.06, fog: { ...night.fog, near: 9, max: 0.6 }, shadow: sh(6), points: [heroKey, { pos: [this.heroX + 2.2, 0.35, 1.2], i: 0.55, r: 2.8, c: c(RAMPS.teal[3]) }] };
+      case 'eyeB': return { ...night, amb: -0.12, shadow: sh(10), points: [heroKey] };
+      case 'fiction': case 'bill': { const X = LAB_X; return { dir: [0.55, 0.65, 0.45], amb: -0.24, shadow: sh(S === 'bill' ? 5 : 8),
+        fog: { c: c(RAMPS.ink[1]), near: 9, far: 24, max: 0.55 },
+        points: [{ pos: [X, 1.5, 0], i: 0.95, r: 4.6, c: c(RAMPS.teal[3]) }, { pos: [X + 2.2, 1.35, -1.1], i: 0.75, r: 2.8, c: c(RAMPS.gold[3]) }, { pos: [X + 4.2, 1.35, -0.6], i: 0.75, r: 2.8, c: c(RAMPS.gold[3]) }] }; }
+      case 'virus': case 'eyeA': return { dir: [-0.4, 0.8, 0.45] };
+      case 'muscle': case 'heart': case 'reflex': return { dir: [-0.65, 0.55, 0.45], amb: -0.04, shadow: sh(S === 'heart' ? 8 : 6),
+        fog: { c: c(RAMPS.ink[3]), near: 16, far: 50, max: 0.45 } };
+      case 'ladder': return { dir: [-0.6, 0.6, 0.45], amb: -0.06, shadow: sh(9), fog: { c: c(RAMPS.ink[2]), near: 16, far: 40, max: 0.4 } };
+      default: return null;
+    }
   }
   show(list) { for (const [k, o] of Object.entries(this.objs)) o.visible = list.includes(k); }
   update(t) {
@@ -144,6 +175,7 @@ export class Mechanism extends BaseScene {
     tr.heart.visible = S === 'heart'; tr.pedal.visible = S === 'muscle'; tr.wall.visible = S === 'reflex'; tr.blocks.visible = S === 'reflex';
     // monster: sways, leans in when the light hits it
     this.monster.rotation.z = 0.03 * Math.sin(t * 1.3); this.monster.userData.head.rotation.y = 0.15 * Math.sin(t * 0.9);
+    this.shadow.visible = !!this.flat3d;
     this.scene_ = S; this.u_ = u;
     return {};
   }

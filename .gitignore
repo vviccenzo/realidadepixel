@@ -12,3 +12,15 @@ tools/*/bundle.js
 .DS_Store
 Thumbs.db
 _sync/
+
+# motor 2D (Python) e mídia gerada
+__pycache__/
+*.pyc
+*.mp3
+*.wav
+*.mp4
+*.pkl
+*.tar.gz
+_novos/
+motor2d/stills/
+episodes-2d/*/stills/
