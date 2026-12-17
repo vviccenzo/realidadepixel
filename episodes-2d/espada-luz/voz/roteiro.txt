@@ -1,0 +1,20 @@
+# gancho
+E se você tivesse uma espada de luz? Uma lâmina que brilha, para sozinha em um metro e corta aço como se fosse manteiga. O Remo, nosso cobaia, vai testar.
+
+# laser
+Primeiro, a ideia mais óbvia: um laser. Só que luz não para sozinha. O feixe segue reto até bater em alguma coisa... e no ar limpo ele é quase invisível. Ou seja: uma espada de laser não brilharia e não teria ponta. Ela cortaria a parede do outro lado da sala.
+
+# plasma
+Então, plasma: um gás tão quente que vira brilho. Isso existe. A tocha de plasma de oficina passa de vinte mil graus... mais de três vezes a temperatura da superfície do Sol. E corta aço de verdade: chapas de até uns cinco centímetros de espessura.
+
+# segurar
+O problema é segurar a lâmina. No ar livre, o plasma esfria e some na hora. Pra prender ele em forma de espada, precisaria de um campo magnético fortíssimo. E na vida real? Os aparelhos que prendem plasma só funcionam dentro de câmaras de vácuo. E um cálculo estimou o gasto: sessenta e três megawatts... a potência de oitocentos carros.
+
+# fotons
+E a luz que gruda? Em dois mil e treze, cientistas de Harvard e do MIT fizeram partículas de luz andarem grudadas, como uma molécula. Eles mesmos lembraram das espadas. Só que foi numa nuvem de átomos a quase zero absoluto, dentro de um laboratório.
+
+# placar
+Placar do Watt: lâmina de laser, não, a luz não para. Plasma que corta aço, sim... numa tocha. Lâmina presa no cabo, não. Veredito: a espada de luz é impossível... por enquanto, luz que gruda só existe no frio de um laboratório.
+
+# loop
+E o Remo? Ligou a espada de luz... era uma lanterna. E a lâmina só parou na parede. A não ser que...

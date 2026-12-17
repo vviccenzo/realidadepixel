@@ -57,3 +57,7 @@ Revisão dos roteiros 01 a 13 do top 20 (`docs/roteiros/top20/`). Erros que se r
 16. **Detalhes que escapam** (gênero de quem é citado, selo diferente entre tabelas, duração que não bate): uma passada final só de consistência.
 
 Duração: o Instagram aceita Reels de até 3 minutos, então 100 a 120 s não é barrado. Para testar ~85 s, cada roteiro revisado tem uma cena candidata a corte.
+
+## Cenário de "fase de videogame" lembra franquia (pulo-game, 17/12/2026)
+- Erro: céu azul + morros verdes redondos + nuvens brancas + blocos de tijolo flutuando + chão xadrez = cara de jogo de plataforma famoso, mesmo sem "?" nem cano.
+- Solução: trocar a combinação inteira, não só um item: céu de entardecer (roxo/laranja), mesas angulosas escuras, chão em camadas, caixote de metal rebitado no lugar do tijolo.
