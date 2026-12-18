@@ -61,3 +61,7 @@ Duração: o Instagram aceita Reels de até 3 minutos, então 100 a 120 s não �
 ## Cenário de "fase de videogame" lembra franquia (pulo-game, 17/12/2026)
 - Erro: céu azul + morros verdes redondos + nuvens brancas + blocos de tijolo flutuando + chão xadrez = cara de jogo de plataforma famoso, mesmo sem "?" nem cano.
 - Solução: trocar a combinação inteira, não só um item: céu de entardecer (roxo/laranja), mesas angulosas escuras, chão em camadas, caixote de metal rebitado no lugar do tijolo.
+
+## Articulações em escala diferente de ~0,8 (raiva, 18/12/2026)
+- Erro: o `info` de `rig.render` não multiplica as posições das articulações pela escala; a correção de +15 px do `kit.J` só acerta perto da escala 0,8. Em personagem inflado (gigante) ou encolhido, objeto preso na mão sai do lugar.
+- Solução: calcular a posição real da articulação na escala usada (ver `putc()` em `episodes-2d/raiva/ep_raiva.py`).
