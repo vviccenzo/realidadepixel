@@ -80,3 +80,8 @@ Duração: o Instagram aceita Reels de até 3 minutos, então 100 a 120 s não �
 - `putc(rot=)` conta quartos de volta, não graus. Para cair de verdade, usar `girado()`.
 - Tremida com `np.roll` puxava a cor da borda oposta: a borda agora repete a linha vizinha.
 - Personagem fora da estufa ou da nave precisa de capacete.
+- Personagem em escala acima de 0,9 saía com o topo da cabeça cortado reto: a tela do `sprite()` (`epsm.py`) agora cresce com a escala.
+- Personagem de capacete não se resolve trocando a cor do cabelo (o rosto fica exposto): desenhar por cima da articulação `head`, como o `elmo()` de `ferro/`. Trocar também o material `pele` para cobrir braços e mãos.
+- Contagem na tela deve bater com o número falado (800 carros = 800 desenhos).
+- `line()` grossa e inclinada vira polígono: para cápsula ou lâmina, usar máscara de distância ao segmento.
+- "dois metros e quarenta" vira "2 M / E 40" na legenda: juntar em `2,4 M` no `words.json`.

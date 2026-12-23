@@ -4,7 +4,7 @@ def eventos(txt):
     out = [(.1, 'whoosh', 0)]
     for ln in txt.strip().splitlines():
         cena, itens = [q.strip() for q in ln.split('|', 1)]
-        for it in itens.split(';'):
+        for it in [q for q in itens.split(';') if q.strip()]:
             p = it.split(); w = p[0]; big = '!' in p; pan = float(p[2]) if len(p) > 2 and p[2] != '!' else 0; dt = 0.
             if w == '*': t = ST[cena]
             else:

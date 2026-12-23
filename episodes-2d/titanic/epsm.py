@@ -116,7 +116,7 @@ def subtitles(img, t, acc):
 _SP = {}
 def _pkey(p): return json.dumps({k: (list(v) if isinstance(v, (tuple, np.ndarray)) else v) for k, v in p.items()}, sort_keys=True, default=float)
 def sprite(build, pose, scale, yaw, flip=False):
-    W, H = (120, 150) if build is rigsm.armored else (84, 104)
+    W, H = (120, 150) if build is rigsm.armored else ((84, 104) if scale <= .9 else (2 * int(56 * scale), int(130 * scale)))
     key = (build.__name__, _pkey(pose), scale, yaw, flip)
     if key not in _SP:
         im, info = rig.render(pose, yaw, size=(W, H), origin=(W // 2, 4), scale=scale, build=build, flip=flip)
