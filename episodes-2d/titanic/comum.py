@@ -90,3 +90,14 @@ def fechar(img, s, t, ta, ch, accs, needle, seals, lab, check):
     if s.pun is not None: img = N.punch(img, s.pun[0], s.pun[1], 2, Y0, Y1); s.occ = []
     if s.tremer: img = np.roll(img, int(s.tremer * (1 if int(t * 12) % 2 else -1)), 0)
     return N.finish(img, t, ch, accs, s.occ, s.humor, needle(t), seals, lab, s.flash, check, tw_=ta)
+def poli(img, pts, col, borda=None):
+    """polígono cheio (par-ímpar) com contorno opcional"""
+    xs = [p[0] for p in pts]; ys = [p[1] for p in pts]; x0, x1 = max(0, int(min(xs))), min(AW, int(max(xs)) + 2); y0, y1 = max(0, int(min(ys))), min(AH, int(max(ys)) + 2)
+    if x1 <= x0 or y1 <= y0: return None
+    X = xx[y0:y1, x0:x1] + .01; Y = yy[y0:y1, x0:x1] + .01; m = np.zeros(X.shape, bool)
+    for (a, b), (c, d) in zip(pts, pts[1:] + pts[:1]):
+        if b != d: m ^= ((b > Y) != (d > Y)) & (X < (c - a) * (Y - b) / (d - b) + a)
+    img[y0:y1, x0:x1][m] = col
+    if borda is not None:
+        for (a, b), (c, d) in zip(pts, pts[1:] + pts[:1]): line(img, a, b, c, d, borda, 1)
+    return (x0, y0, x1, y1)
