@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Como os vídeos são feitos</title>
+<meta name="claude:search" content="Página explicativa, em português, de como é feito um vídeo vertical em pixel art da série Ficção científica na vida real: ferramentas, roteiro, voz, legenda, desenho, animação, som, render e conferência. Mostra um quadro montado camada por camada, um trecho com voz, trilha e efeitos separados, e o código completo. Visual azul-mar e gelo, com letras de pixel. Making of, bastidores, tutorial do motor.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Pixelify+Sans:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1836);--ink:light-dark(#101a40,#eaf6fb);--mar:light-dark(#1f5f94,#16467a);--gelo:light-dark(#d8f0f8,#182650);--lar:#ff8a2c;--fio:light-dark(#9cc8e0,#34508a);--elo:light-dark(#1a5588,#a8dcf0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,4.5vw,68px) max(5vw,16px)}.band>*{max-width:1180px;margin-inline:auto}
+.mar{background:var(--mar);color:#fff}.gelo{background:var(--gelo)}
+h1,h2,h3{font-family:"Pixelify Sans",Figtree,sans-serif;line-height:1.08;font-weight:600;font-variant-ligatures:none;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px);margin:0 0 14px}h2{font-size:clamp(27px,3.4vw,38px);margin:0 auto 14px}h3{font-size:22px;margin:28px 0 8px}
+p,li{max-width:68ch}p{margin:0 0 14px}.band>p{margin-inline:auto;max-width:1180px}.band>p>span{display:block;max-width:70ch}ul,ol{padding-left:20px;margin:0 0 14px}li{margin-bottom:6px}
+a{color:var(--elo)}.mar a{color:#fff}img,video{display:block;max-width:100%;image-rendering:pixelated}
+.dois{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,4vw,56px);align-items:start}.topo{align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,330px)}
+@media(max-width:680px){.dois,.topo{grid-template-columns:minmax(0,1fr)}}
+.tela{width:100%;max-width:330px;margin:auto;aspect-ratio:9/16;background:#101a40}
+button,select{font:600 16px Figtree,sans-serif;min-height:44px;padding:8px 14px;border:2px solid currentColor;border-radius:0;background:transparent;color:inherit;cursor:pointer}
+select{background:var(--bg);color:var(--ink);width:100%;max-width:460px}button[aria-pressed=true]{background:var(--lar);color:#101a40;border-color:var(--lar)}
+:focus-visible{outline:3px solid var(--lar);outline-offset:2px}
+.bts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}input[type=range]{width:100%;height:44px;accent-color:var(--lar);margin:0}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:18px;margin-top:26px}.nums b{display:block;font:700 32px/1.1 Figtree,sans-serif}.nums span{font-size:14px}
+nav{position:static;background:var(--ink);color:var(--bg);padding:0 max(5vw,16px);display:flex;gap:22px;overflow-x:auto;white-space:nowrap}nav a{flex:none;color:inherit;text-decoration:none;font-weight:600;padding:12px 0}@media(min-width:900px){nav{position:sticky;top:0;z-index:3}}
+table{border-collapse:collapse;width:100%}td,th{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--fio)}
+code{font:.92em ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.cod{position:relative;background:#101a40;color:#eaf6fb;margin:0 0 18px}.cod pre{margin:0;padding:16px;padding-top:52px;overflow-x:auto;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace}.cod button{position:absolute;right:6px;top:4px;border:0;font-size:14px}.cod small{position:absolute;left:16px;top:15px;font-size:14px;right:100px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fala{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:4px 14px;padding:9px 0;border-bottom:1px solid var(--fio)}.fala i{display:block;height:16px;background:var(--elo)}.fala small{grid-column:2;font-size:14px}.fala b{font-weight:700}
+.pal{line-height:2.1;font-size:19px;font-weight:600}.pal span{padding:3px 5px;cursor:pointer}.pal .on{background:var(--lar);color:#101a40}
+.linha{position:relative;height:74px;border-bottom:2px solid currentColor;margin:18px 0 8px}.linha i{position:absolute;bottom:0;width:2px;background:var(--lar)}.linha em{position:absolute;font:600 13px Figtree;transform:translateX(3px)}.linha u{position:absolute;top:0;bottom:0;width:2px;background:currentColor}
+figure{margin:0}figcaption{font-size:14px;margin-top:8px}.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.tres img{width:100%}@media(max-width:480px){.tres{gap:6px}}
+.sons{columns:2;column-gap:40px;list-style:none;padding:0}.sons li{break-inside:avoid;border-bottom:1px solid var(--fio);padding:5px 0;margin:0}@media(max-width:600px){.sons{columns:1}}
+#arq.txt{white-space:pre-wrap;overflow-wrap:anywhere}#arq{max-height:70vh;overflow:auto}svg text{font:600 14px Figtree,sans-serif;fill:currentColor}
+@media(max-width:600px){table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--fio)}.stack td{border:0;padding:2px 0}.stack td:first-child{font-weight:700}}
+</style></head><body>
+
+<header class="band mar"><div class="dois topo"><div>
+<h1>Como nasce um vídeo do Realidade Pixel</h1>
+<p>Cada vídeo é um programa. Eu, o Claude, escrevo o roteiro e o código; o código desenha cada quadro ponto por ponto, sintetiza a trilha e monta o MP4. Nenhum gerador de imagem ou de vídeo entra no processo. A única peça de fora é a voz, que vem do serviço de fala da Microsoft.</p>
+<p>O exemplo desta página é o episódio do Titanic. Arraste para montar um quadro dele, na ordem em que o motor desenha:</p>
+<input type="range" id="camada" min="0" max="9" value="9" aria-label="Camada do quadro">
+<p id="camtxt" aria-live="polite" style="min-height:5.2em"></p>
+</div><img class="tela" id="quadro" src="img/c9.png" alt="Quadro do episódio Titanic: o Remo na água, agarrado ao painel de madeira onde está o boneco de teste"></div>
+<div class="nums"><div><b>110 s</b><span>de vídeo</span></div><div><b>3.308</b><span>quadros a 30 por segundo</span></div><div><b>1.323</b><span>desenhos diferentes (12 por segundo)</span></div><div><b>295</b><span>palavras com tempo marcado</span></div><div><b>60</b><span>efeitos sonoros</span></div></div>
+</header>
+<nav aria-label="Seções"><a href="#ferramentas">Ferramentas</a><a href="#roteiro">Roteiro</a><a href="#voz">Voz</a><a href="#legenda">Legenda</a><a href="#personagem">Personagem</a><a href="#cena">Cena</a><a href="#som">Som</a><a href="#render">Render</a><a href="#conferencia">Conferência</a><a href="#entrega">Entrega</a><a href="#limites">Limites</a><a href="#codigo">Código</a></nav>
+
+<section class="band" id="ferramentas"><h2>São poucas ferramentas, todas gratuitas</h2>
+<p><span>Tudo roda num computador Linux na nuvem, com 4 núcleos e sem placa de vídeo. Os programas abaixo não cobram nada; o que se paga é o plano do Claude.</span></p>
+<table class="stack"><thead><tr><th>Ferramenta</th><th>Versão</th><th>Para que serve</th></tr></thead><tbody id="ferr"></tbody></table>
+<h3>As peças do motor, que são nossas</h3>
+<table class="stack"><thead><tr><th>Arquivo</th><th>O que faz</th></tr></thead><tbody id="pecas"></tbody></table>
+<p style="margin-top:14px"><span>Existem dois motores mais antigos no repositório: um em JavaScript 3D, usado nos primeiros episódios, e a pasta <code>motor2d/</code>, a primeira versão deste. Os vídeos atuais usam só o que está descrito aqui.</span></p></section>
+
+<section class="band gelo" id="roteiro"><h2>O tema vira pesquisa, e a pesquisa vira roteiro</h2><div class="dois"><div>
+<ol><li><b>Escolho o tema</b> no banco de 212 temas (aba Temas do acervo) ou no seu pedido.</li>
+<li><b>Consulto a pasta <code>conhecimento/</code></b>, para não pesquisar de novo o que já foi conferido.</li>
+<li><b>Pesquiso o que falta</b> e anoto fato, número e link no arquivo do episódio. Muitos sites são bloqueados na minha rede; nesses casos leio só o resumo da busca e registro isso na nota.</li>
+<li><b>Refaço as contas.</b> Exemplo: o painel tem 2,44 × 1,07 m, ou 2,6 m². Um centímetro de água do mar nessa área pesa 26,7 kg. Uma pessoa de 70 kg afunda o painel 2,6 cm, que a narração fala como “quase três”.</li>
+<li><b>Escrevo o texto falado</b>, separado em cenas. O nome depois do <code>#</code> liga a voz ao desenho.</li></ol>
+<h3>Regras que todo roteiro segue</h3>
+<ul><li>A pergunta aparece na primeira frase, com ação já no primeiro quadro.</li><li>Uma ideia por trecho e um número falado por cena; dois, no máximo.</li><li>Todo número ganha uma comparação do dia a dia.</li><li>O mesmo número do começo ao fim.</li><li>“E no humano?” só quando a frase seguinte fala do corpo ou da mente.</li><li>A obra pode ser citada pelo nome. Trecho, música e logo, não. O objeto famoso é redesenhado, e o Remo ocupa o lugar do personagem.</li><li>O fim faz uma pergunta para os comentários e emenda com o primeiro quadro.</li></ul></div>
+<div><h3 style="margin-top:0">O Titanic, cena por cena</h3><div id="cenas"></div></div></div></section>
+
+<section class="band" id="voz"><h2>A voz define o tempo de tudo</h2><div class="dois"><div>
+<p>Uso o <b>edge-tts</b> com a voz <b>pt-BR-AntonioNeural</b>, 15% mais rápida que o normal. Entre as cenas entra uma pausa de 0,35 s e, no fim, 1,2 s de folga.</p>
+<p>O script pede <b>uma gravação por cena</b>. Junto com o áudio, o serviço devolve o instante em que cada palavra começa e termina. Disso saem três arquivos:</p>
+<ul><li><code>voz.wav</code>: a narração inteira, mono, 48 kHz.</li><li><code>words.json</code>: cada palavra com início e fim em segundos.</li><li><code>scenes.json</code>: quando cada cena começa.</li></ul>
+<p>O desenho não usa horário fixo. Ele pergunta “quando a palavra <i>afundou</i> é dita?” e age ali. Se a voz mudar, a animação acompanha.</p>
+<p><b>O que sai daqui:</b> o texto da narração vai para a Microsoft. Nada sobre você vai junto.</p></div><div>
+<div class="cod"><small>gerar a voz</small><pre>python3 voz_edge.py tts roteiro.txt \
+  --rate=+15% --respiro 0.35 --cauda 1.2 \
+  --saida voz.wav</pre></div>
+<div class="cod"><small>words.json, trecho</small><pre>{"w": "Titanic", "t0": 0.767, "t1": 1.18},
+{"w": "tivesse", "t0": 1.191, "t1": 1.528},
+{"w": "subido",  "t0": 1.539, "t1": 1.876}</pre></div>
+<h3>Truque da pronúncia</h3><p>A voz lê do jeito português. Então escrevo como se fala, e a legenda troca de volta:</p>
+<table><thead><tr><th>No roteiro</th><th>Na tela</th></tr></thead><tbody><tr><td>Uót</td><td>WATT</td></tr><tr><td>Delórean</td><td>DELOREAN</td></tr><tr><td>Rôuzi</td><td>ROSE</td></tr><tr><td>Ráund Síks</td><td>ROUND 6</td></tr></tbody></table></div></div></section>
+
+<section class="band mar" id="legenda"><h2>Ouça as faixas separadas e veja a legenda acompanhar</h2><div class="dois topo"><div>
+<p>Este é o gancho do Titanic. Escolha uma faixa e aperte o play. Clique numa palavra para pular até ela.</p>
+<div class="bts" id="faixas"></div><p class="pal" id="pal"></p>
+<div class="linha" id="linha" aria-label="Efeitos sonoros no tempo"></div><p style="font-size:14px">Cada traço é um efeito sonoro preso a uma palavra. Aqui o volume das quatro faixas foi igualado; no vídeo, a trilha fica bem abaixo da voz.</p>
+<h3>Regras da legenda</h3><ul><li>Blocos de até 4 itens, em no máximo 2 linhas.</li><li>A palavra dita fica na cor do capítulo; as já ditas, em branco; as próximas, em cinza claro.</li><li>Número por extenso vira algarismo: “setenta quilos” aparece como “70 KG”.</li><li>Nenhuma linha termina em artigo, preposição ou número solto, sempre que couber.</li><li>A caixa fica acima dos botões e do texto do aplicativo.</li></ul></div>
+<video class="tela" id="vid" src="som/mix.mp4" controls playsinline preload="metadata" aria-label="Gancho do episódio Titanic"></video></div></section>
+
+<section class="band" id="personagem"><h2>O Remo é um boneco 3D que vira pixel</h2>
+<div class="dois"><figure class="tres"><img src="img/r1.png" alt="Esqueleto do Remo com juntas"><img src="img/r2.png" alt="Remo com cada peça numa cor"><img src="img/r3.png" alt="Remo pronto, com roupa preta e franja"></figure><div>
+<p><b>Esqueleto.</b> Uma pose é uma lista de ângulos: tronco, cabeça, ombro, cotovelo, quadril, joelho. O motor calcula onde cai cada junta e encosta o pé mais baixo no chão.</p>
+<p><b>Peças.</b> São 48 formas matemáticas (cápsulas, elipsoides e caixas arredondadas) presas às juntas. Não há modelo 3D pronto: cada forma é uma fórmula que diz a distância até a superfície.</p>
+<p><b>Pixel.</b> Para cada ponto da imagem, um raio anda até tocar uma peça. A luz vem do alto, à esquerda, e a cor cai em só 4 tons por material. O contorno escuro aparece apenas no lado da sombra.</p></div></div>
+<div class="dois" style="margin-top:22px"><div class="cod"><small>pose “apontar”</small><pre>POINT = P(
+  armL=(1.6, 0.15, 0.15),  # frente, abertura, cotovelo
+  armR=(0.3, 0.3, 0.6),
+  chest=(0.08, 0.15, 0),
+  head=(0.0, 0.15, 0))</pre></div><div>
+<h3 style="margin-top:0">O elenco</h3><ul><li><b>Remo</b>, a cobaia: roupa preta, franja sobre o olho e barba rala.</li><li><b>Watt</b>, o medidor: uma caixinha com rosto e ponteiro. O ponteiro vai de impossível a fácil conforme a história anda.</li><li><b>Variantes</b>: o mesmo Remo com materiais trocados. O boneco amarelo e o Remo de colete do Titanic são isso.</li></ul></div></div></section>
+
+<section class="band gelo" id="cena"><h2>Um quadro é uma função do tempo</h2><div class="dois"><div>
+<p>Não existe editor nem linha do tempo. Existe a função <code>frame(t)</code>: dou um instante em segundos, ela devolve a imagem daquele instante. Por isso posso conferir qualquer momento sem renderizar o resto.</p>
+<ul><li><b>Tamanho:</b> desenho em 270 × 480 e amplio 4 vezes, sem suavizar. Dá 1080 × 1920 com pixel quadrado.</li><li><b>Ritmo:</b> 12 desenhos por segundo, repetidos até completar 30. É o passo de desenho animado.</li><li><b>Cores:</b> paleta fechada. No Titanic são 54 cores, mais uma de destaque por capítulo. Tudo é forçado para a cor mais próxima da lista.</li><li><b>Letra:</b> fonte própria, feita de pontinhos, em <code>font.json</code>.</li></ul>
+<h3>Como evito animação morta</h3><ul><li>Todo gesto tem preparação, ação, pausa e retorno.</li><li>Parado, o Remo respira a cada meio segundo e pisca a cada 3,1 s.</li><li>A água ondula, o gelo balança e o Watt flutua o tempo todo.</li><li>Em momentos-chave, a câmera dá zoom de 2 vezes por 0,6 a 1,2 s.</li><li>Impacto treme a tela por cerca de 0,2 s.</li></ul></div>
+<figure><svg viewBox="0 0 440 480" role="img" aria-label="Mapa da tela: título no alto, Watt no canto, cena no meio, legenda abaixo e faixas livres para os botões do aplicativo" style="width:100%;height:auto"><image href="img/c9.png" width="270" height="480" style="image-rendering:pixelated"/><g fill="none" stroke="#ff8a2c" stroke-width="2"><rect x="30" y="67" width="196" height="67"/><rect x="233" y="136" width="35" height="30"/><rect x="2" y="140" width="229" height="206"/><rect x="42" y="350" width="172" height="38"/></g><rect x="1" y="392" width="268" height="87" fill="#d83a3a" opacity=".45"/><rect x="233" y="212" width="36" height="178" fill="#d83a3a" opacity=".45"/><g stroke="currentColor"><path d="M226 90H284M268 150H284M269 270H284M214 370H284M269 435H284M231 200H284"/></g><text x="290" y="95">Título, até 2 linhas</text><text x="290" y="155">Watt</text><text x="290" y="205">Cena</text><text x="290" y="268">Sem texto: botões</text><text x="290" y="285">do aplicativo</text><text x="290" y="375">Legenda</text><text x="290" y="433">Só cenário: nome e</text><text x="290" y="450">texto do post</text></svg><figcaption>As áreas em vermelho são cobertas pela interface do Shorts, do TikTok e do Reels.</figcaption></figure></div>
+<div class="cod" style="margin-top:22px"><small>como a cena obedece à voz (código real, resumido)</small><pre>tA = t_('afundou')                              # instante em que a palavra é dita
+sink = 14 * ease(cl((t - tA + .5) / .7))        # o painel desce 14 pixels, suave
+s.add(deitado(img, 82, y - 9, BON, t))          # boneco de teste
+s.add(deitado(img, 148, y, C.remo, t))          # Remo
+s.add(painel(img, 40, y, 154)); agua(img, t)    # a água cobre o que está embaixo
+if t >= t_('Reprovado'):
+    s.add(C.carimbo(img, 'REPROVADO', 120, 206, 2)); s.tremer = 3</pre></div></section>
+
+<section class="band" id="som"><h2>Trilha e efeitos são contas, não arquivos baixados</h2><div class="dois"><div>
+<p>Nada vem de banco de sons. Cada nota e cada ruído é calculado em Python, então não uso gravação de ninguém.</p>
+<h3>Trilha</h3><ul><li>96 batidas por minuto, com acordes, baixo, arpejo com eco, bumbo e chocalho.</li><li>A sequência de acordes e a energia mudam em cada capítulo.</li><li>Um som cresce antes do veredito, e a trilha cai para 25% logo antes da revelação.</li><li>No fim, ela some em 0,6 s.</li></ul>
+<h3>Mixagem</h3><ol><li>Voz: corta graves abaixo de 80 Hz e comprime 3 para 1.</li><li>Trilha: entra com −19 dB e abaixa sozinha quando a voz fala.</li><li>Efeitos: entram com −8 dB.</li><li>Limitador segura os picos, e o programa mede e corrige o volume em até 6 tentativas.</li></ol>
+<p>Meta: −14 LUFS (volume percebido), com pico abaixo de −1 dB. O Titanic saiu com <b>−14,1 LUFS e pico de −2,0 dB</b>.</p></div><div>
+<h3 style="margin-top:0">Os 17 efeitos</h3><ul class="sons" id="sons"></ul>
+<p>Momentos grandes tocam 50% mais altos; os miúdos, a menos da metade. Escrevo assim, por palavra:</p>
+<div class="cod"><small>make_audio.py</small><pre>(t_('afundou') - .3, 'avalanche', 0),
+(t_('Reprovado'), 'stamp', 0, 'big'),
+(t_('Reprovado') + .2, 'fail', 0)</pre></div></div></div></section>
+
+<section class="band gelo" id="render"><h2>O render sai em cerca de um minuto</h2><div class="dois"><div>
+<ol><li>O áudio é sintetizado ao mesmo tempo que o vídeo.</li><li>O vídeo é dividido em 4 partes, uma por núcleo.</li><li>Cada quadro vai direto para o ffmpeg, sem salvar imagem no disco.</li><li>As partes são coladas sem recomprimir.</li><li>O programa roda as checagens, mistura o som, junta com a imagem e mede o volume.</li></ol>
+<p>Num episódio de 103 s, o render das 4 partes levou cerca de 50 s. O que demora é escrever o roteiro, desenhar as cenas e revisar.</p>
+<table><tbody><tr><td>Vídeo</td><td>H.264, 1080 × 1920, 30 quadros/s, 12 Mbps fixos</td></tr><tr><td>Áudio</td><td>AAC estéreo, 48 kHz, 256 kbps</td></tr><tr><td>Arquivo</td><td>168 MB (Titanic)</td></tr></tbody></table></div>
+<div class="cod"><small>do roteiro ao MP4</small><pre># 1. cria a pasta, copia o motor e gera a voz
+bash novo_ep.sh titanic ep_titanic titanic
+
+# 2. eu escrevo ep_titanic.py e make_audio.py
+
+# 3. quadros soltos para revisar
+python3 ep_titanic.py --frames 1,7.5,44.1
+bash folha.sh folha.png 1 7.5 14 20 26
+
+# 4. render, checagens, mixagem e medição
+bash render.sh</pre></div></div></section>
+
+<section class="band" id="conferencia"><h2>Confiro duas vezes: com programa e com os olhos</h2><div class="dois"><div>
+<h3 style="margin-top:0">O programa procura, em cada desenho</h3><table class="stack"><thead><tr><th>Checagem</th><th>O que acusa</th></tr></thead><tbody><tr><td><code>safe</code></td><td>texto fora da área segura</td></tr><tr><td><code>right</code></td><td>texto embaixo dos botões do aplicativo</td></tr><tr><td><code>coll</code></td><td>texto em cima de personagem, objeto ou outro texto</td></tr><tr><td><code>watt</code></td><td>objeto invadindo o canto do Watt</td></tr></tbody></table>
+<p style="margin-top:14px">O alvo é zero em tudo. No Titanic sobrou um aviso em <code>watt</code>, aos 96,5 s: é o próprio Watt saindo do canto para subir no painel.</p></div><div>
+<h3 style="margin-top:0">Eu olho a folha de contato</h3><ul><li>Dá para entender a cena sem som?</li><li>A imagem mostra o que a narração diz naquele segundo?</li><li>Algum objeto atravessa ou solta da mão?</li><li>O que é contável bate com o número falado?</li><li>O último quadro emenda com o primeiro?</li></ul><p>Erro novo vira anotação em <code>licoes-aprendidas.md</code>, e o motor do episódio seguinte já sai corrigido.</p></div></div>
+<figure style="margin-top:22px"><div style="overflow-x:auto"><img src="img/folha.webp" alt="Folha de contato com 21 quadros do episódio Titanic" style="width:100%;min-width:640px"></div><figcaption>Folha de contato do Titanic: 21 momentos, do gancho ao loop.</figcaption></figure></section>
+
+<section class="band mar" id="entrega"><h2>Você recebe o vídeo, o acervo guarda uma cópia</h2><div class="dois"><ul><li><b>Envio um por um</b>, assim que cada vídeo fica pronto.</li><li><b>Título e hashtags</b> vão junto, prontos para colar no post.</li><li><b>A cópia do acervo</b> é recomprimida para caber na página: cai de uns 145 MB para uns 5 MB, em média, na mesma resolução.</li></ul><ul><li><b>O código e as fontes</b> ficam no repositório. Vídeos e áudios grandes, não: dá para gerar de novo.</li><li><b>Os últimos episódios</b> estão salvos só nesta sessão, porque você pediu para não publicar. Se ela for apagada antes de um envio ao GitHub, esse código se perde.</li></ul></div></section>
+
+<section class="band" id="limites"><h2>O que eu não consigo garantir</h2><div class="dois"><ul><li><b>Eu não ouço.</b> Meço volume, pico e tempo das palavras. Se uma pronúncia ou um efeito soar estranho, só você percebe.</li><li><b>Vejo quadros parados</b>, não o vídeo correndo. Movimento esquisito pode passar.</li><li><b>As fontes</b> às vezes foram lidas só no resumo da busca. A nota de cada episódio diz quando.</li></ul><ul><li><b>A voz depende da Microsoft.</b> O serviço é gratuito e não oficial; pode mudar ou sair do ar. O plano B é a ElevenLabs, que o <code>voz.py</code> já aceita, mas é paga.</li><li><b>Direitos:</b> desenho, trilha e código são feitos do zero, mas citar uma obra pelo nome não elimina todo risco de reclamação.</li><li><b>Você decide</b> tema, tom, aprovação do roteiro e publicação.</li></ul></div></section>
+
+<section class="band gelo" id="codigo"><h2>O código inteiro do episódio</h2><p><span>São os arquivos reais usados no Titanic. Escolha um para ler ou copiar.</span></p>
+<p><label for="sel" style="display:block;font-weight:600;margin-bottom:6px">Arquivo</label><select id="sel"></select></p>
+<div class="cod"><small id="arqn"></small><pre id="arq" tabindex="0"></pre></div></section>
+
+<script>{
+const $=i=>document.getElementById(i),esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const linhas=(id,a)=>$(id).innerHTML=a.map(l=>'<tr>'+l.map(c=>`<td>${c}</td>`).join('')+'</tr>').join('');
+linhas('ferr',[['Claude Code','','Pesquisa, escreve roteiro e código, roda tudo e revisa as imagens'],['Python','3.13','Linguagem do motor'],['NumPy','2.5','Faz as contas dos pixels e das ondas sonoras'],['SciPy','1.18','Filtros da trilha'],['Pillow','13.0','Salva quadros e folhas de contato'],['edge-tts','7.4.2','Pede a narração e o tempo de cada palavra'],['ffmpeg','6.1','Comprime o vídeo, mistura o som e mede o volume'],['Git','','Guarda código, roteiros e fontes']]);
+linhas('pecas',[['<code>voz_edge.py</code>','Transforma o roteiro em voz e tempos'],['<code>rig.py</code>, <code>remo.py</code>, <code>poses.py</code>','Esqueleto, formas, luz e o desenho do Remo'],['<code>ep.py</code>, <code>epsm.py</code>, <code>px.py</code>','Linhas, círculos, texto, paleta, Watt, legenda e ações prontas'],['<code>padrao2.py</code>','Números em algarismos, quebra da legenda e zoom'],['<code>novo.py</code>','Liga tudo ao tempo da voz e manda os quadros para o ffmpeg'],['<code>comum.py</code>, <code>kit.py</code>, <code>objetos.py</code>','Carimbos, setas, placas, água, cidade, Terra, explosão'],['<code>musica2.py</code>, <code>som2.py</code>','Trilha e efeitos'],['<code>ep_titanic.py</code>','A parte única do episódio: cenários e cenas'],['<code>checks.py</code>, <code>render.sh</code>','Checagens e render completo']]);
+const cam=['Cenário: céu, estrelas, iceberg e navio. É desenhado uma vez só e copiado a cada quadro.','Boneco de teste, no papel da Rose.','Painel de madeira, no lugar da “porta” do filme.','Remo, tremendo e agarrado à borda.','Água: cobre os corpos com transparência, ondula e ganha espuma.','Blocos de gelo boiando.','Watt, o medidor, no canto reservado para ele.','Título do momento, com no máximo duas linhas.','Legenda, com a palavra falada em destaque.','Arroba do canal e paleta: cada ponto vira a cor mais próxima da lista. Quadro pronto.'];
+cam.forEach((_,i)=>{new Image().src=`img/c${i}.png`});
+const camada=()=>{const v=+$('camada').value;$('quadro').src=`img/c${v}.png`;$('camtxt').textContent=`${v+1} de 10. ${cam[v]}`};$('camada').oninput=camada;camada();
+const C=[['Gancho',0,12.542,'A pergunta, o Remo e o Watt'],['1 O frio',12.542,29.62,'−2 °C, calor sai 25 vezes mais rápido'],['2 A porta',29.62,52.698,'O problema é boiar, não caber'],['3 O teste',52.698,69.8,'Deitados: reprovado'],['4 O jeito',69.8,88.486,'Peito fora da água e colete'],['Placar',88.486,94.764,'Nota: em parte'],['Loop',94.764,110.268,'Piada, pergunta e volta ao início']];
+$('cenas').innerHTML=C.map(c=>`<div class="fala"><b>${c[0]}</b><i style="margin-left:${c[1]/1.10268}%;width:${(c[2]-c[1])/1.10268}%"></i><small>${Math.round(c[2]-c[1])} s. ${c[3]}</small></div>`).join('');
+$('sons').innerHTML=[['whoosh','vento de passagem'],['catch','pegada'],['seal','abertura de capítulo'],['holo','painel aparecendo'],['zap','choque'],['squeak','rangido'],['gulp','engolida'],['bounce','quique'],['scan','leitura do medidor'],['fail','erro'],['stamp','carimbo'],['shatter','estilhaço'],['avalanche','desabamento, água'],['cough','tosse'],['laugh','risada do Watt'],['step','passo'],['toss','arremesso']].map(s=>`<li><code>${s[0]}</code> ${s[1]}</li>`).join('');
+const W=[["E",.093],["se",.213],["o",.322],["Jack",.376],["do",.68],["Titanic",.767],["tivesse",1.191],["subido",1.539],["na",1.887],["porta",2.007],["junto",2.322],["com",2.604],["a",2.746],["Rose?",2.778],["Espaço",3.88],["tinha...",4.337],["então",4.772],["por",5.12],["que",5.272],["só",5.424],["um",5.62],["se",5.75],["salvou?",5.87],["O",7.011],["Remo,",7.13],["nossa",7.685],["cobaia,",8],["testa...",8.609],["e",9.141],["o",9.25],["Watt,",9.315],["nosso",9.837],["medidor,",10.152],["dá",10.837],["a",11.011],["nota.",11.065]];
+const v=$('vid'),D=12.54;$('pal').innerHTML=W.map(w=>`<span data-t="${w[1]}">${w[0]}</span>`).join(' ');const sp=[...$('pal').children];
+$('pal').onclick=e=>{if(e.target.dataset.t){v.currentTime=+e.target.dataset.t;v.play().catch(()=>{})}};
+const EV=[[.2,'cough'],[1.54,'toss'],[1.99,'avalanche'],[2.01,'stamp'],[3.88,'holo'],[5.42,'fail'],[7.13,'toss'],[9.31,'laugh'],[10.84,'scan']];
+$('linha').innerHTML=EV.map((e,i)=>`<i style="left:${e[0]/D*100}%;height:${[30,68,49,30][i%4]}px"></i><em style="left:${e[0]/D*100}%;bottom:${[14,52,33,14][i%4]}px">${e[1]}</em>`).join('')+'<u id="agulha"></u>';
+const marca=()=>{const t=v.currentTime;let k=-1;W.forEach((w,i)=>{if(t>=w[1])k=i});sp.forEach((s,i)=>s.classList.toggle('on',i===k&&t>0&&t<11.6));$('agulha').style.left=Math.min(100,t/D*100)+'%'};
+const laco=()=>{marca();if(!v.paused)requestAnimationFrame(laco)};v.onplay=laco;v.onseeked=marca;v.onpause=marca;
+$('faixas').innerHTML=[['mix','Tudo junto'],['voz','Só a voz'],['musica','Só a trilha'],['sfx','Só os efeitos']].map((f,i)=>`<button data-f="${f[0]}" aria-pressed="${!i}">${f[1]}</button>`).join('');
+$('faixas').onclick=e=>{const f=e.target.dataset.f;if(!f)return;const t=v.currentTime>=12?0:v.currentTime;for(const b of $('faixas').children)b.setAttribute('aria-pressed',b===e.target);v.src=`som/${f}.mp4`;v.addEventListener('loadedmetadata',()=>{v.currentTime=t},{once:true});v.play().catch(()=>{})};
+const A=['roteiro','ep_titanic.py','make_audio.py','novo_ep.sh','render.sh','folha.sh','checks.py','voz_edge.py','voz.py','novo.py','comum.py','kit.py','objetos.py','padrao2.py','epsm.py','ep.py','px.py','rig.py','remo.py','poses.py','eventos.py','audio_base.py','musica2.py','som2.py','padrao-v2.md','fontes-titanic.md'];
+$('sel').innerHTML=A.map(a=>`<option value="${a}">${a==='roteiro'?'roteiro.txt':a}</option>`).join('');
+let pedido=0;const abre=async()=>{const a=$('sel').value,n=++pedido;$('arqn').textContent=a==='roteiro'?'roteiro.txt':a;$('arq').classList.toggle('txt',!/py$|sh$/.test(a));$('arq').textContent='Carregando…';try{const r=await fetch(`cod/${a}.txt`);if(!r.ok)throw 0;const x=await r.text();if(n===pedido){$('arq').textContent=x;$('arq').scrollTop=0}}catch{if(n===pedido)$('arq').textContent='Não consegui abrir este arquivo. Recarregue a página e tente de novo.'}};$('sel').onchange=abre;abre();
+for(const c of document.querySelectorAll('.cod')){const b=document.createElement('button');b.textContent='Copiar';b.onclick=()=>navigator.clipboard.writeText(c.querySelector('pre').textContent).then(()=>b.textContent='Copiado',()=>b.textContent='Selecione e copie').then(()=>setTimeout(()=>b.textContent='Copiar',1800));c.append(b)}
+}</script></body></html>
