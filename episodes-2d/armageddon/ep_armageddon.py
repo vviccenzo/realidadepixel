@@ -43,7 +43,7 @@ def _rocha(r, seed=1):
         _RC[k] = im
     return _RC[k]
 def cola_(img, im, cx, cy, mask=None):
-    h, w = im.shape[:2]; X, Y = int(cx - w // 2), int(cy - h // 2); x0, y0, x1, y1 = max(0, X), max(0, Y), min(AW, X + w), min(AH, Y + h)
+    h, w = im.shape[:2]; X, Y = int(cx - w // 2), int(cy - h // 2); x0, y0, x1, y1 = max(0, X), max(140, Y), min(AW, X + w), min(AH, Y + h)
     if x1 <= x0 or y1 <= y0: return
     s_ = im[y0 - Y:y1 - Y, x0 - X:x1 - X]; m = s_.any(-1)
     if mask is not None: m &= mask[y0 - Y:y1 - Y, x0 - X:x1 - X]
@@ -88,7 +88,7 @@ def frame(t, check=None):
         tS = g('solução') - .15; tP = g('A') - .1; tT = g('Terra') - .2; tD = g('Daria') - .1; tJ = g('Já') - .1; tR = g('Remo') - .15; img = BG['esp'].copy()
         if t < tS: inicio(img, t); s.humor = 'wow'; s.pun = (150, 236) if g('gigante') - .1 <= t < g('gigante') + .7 else None
         elif t < tP:
-            solo(img); td = g('dentro') - .2; q = ease(cl((t - td) / .8)) if t > td else 0; rect(img, 130, GROUND - 4, 44, 60, K['roc0']); rect(img, 134, GROUND - 2, 36, 58, K['ink']); Y = lerp(286, 336, q); line(img, 152, 150, 152, Y - 20, K['bom3'], 2); rect(img, 96, 176, 70, 6, K['ink']); rect(img, 97, 177, 68, 4, K['am3']); rect(img, 96, 176, 6, 160, K['ink']); rect(img, 97, 177, 4, 160, K['am3']); s.add(bomba(img, 152, Y, 1.1, t)); s.add(C.putc(img, C.apontar(t, tS), 58, GROUND, R, build=ASTRO)[1]); s.humor = 'wow'
+            solo(img); td = g('dentro') - .2; q = ease(cl((t - td) / .8)) if t > td else 0; rect(img, 130, GROUND - 4, 44, 60, K['roc0']); rect(img, 134, GROUND - 2, 36, 58, K['ink']); Y = lerp(286, 322, q); line(img, 152, 150, 152, Y - 20, K['bom3'], 2); rect(img, 96, 176, 70, 6, K['ink']); rect(img, 97, 177, 68, 4, K['am3']); rect(img, 96, 176, 6, 160, K['ink']); rect(img, 97, 177, 4, 160, K['am3']); s.add(bomba(img, 152, Y, 1.1, t)); s.add(C.putc(img, C.apontar(t, tS), 58, GROUND, R, build=ASTRO)[1]); s.humor = 'wow'
             img[346:, :] = K['roc1'] if False else img[346:, :]
             if g('bomba') - .1 <= t < g('bomba') + .7: s.pun = (140, 290)
         elif t < tD:

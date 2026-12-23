@@ -88,7 +88,10 @@ class Cena:
 def cena_em(t): return [k for k in N.ORDEM if ST[k] <= t][-1]
 def fechar(img, s, t, ta, ch, accs, needle, seals, lab, check):
     if s.pun is not None: img = N.punch(img, s.pun[0], s.pun[1], 2, Y0, Y1); s.occ = []
-    if s.tremer: img = np.roll(img, int(s.tremer * (1 if int(t * 12) % 2 else -1)), 0)
+    if s.tremer:
+        k = int(s.tremer * (1 if int(t * 12) % 2 else -1)); img = np.roll(img, k, 0)
+        if k > 0: img[:k] = img[k]
+        elif k < 0: img[k:] = img[k - 1]
     return N.finish(img, t, ch, accs, s.occ, s.humor, needle(t), seals, lab, s.flash, check, tw_=ta)
 def poli(img, pts, col, borda=None):
     """polígono cheio (par-ímpar) com contorno opcional"""
