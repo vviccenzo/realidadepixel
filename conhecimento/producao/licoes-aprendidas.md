@@ -72,3 +72,11 @@ Duração: o Instagram aceita Reels de até 3 minutos, então 100 a 120 s não �
 - **Palavra solta na linha de cima:** "E / SÓ 130 CAVALOS" acontecia quando só sobravam palavras de ligação. Corrigido em `linhas()` no mesmo arquivo.
 - **Render em 4 partes paralelas** (`render.sh`) leva cerca de 50 s para 103 s de vídeo.
 - **Pronúncia de "DeLorean":** o edge-tts (Antonio) lia "dji-lorian". No texto falado, escrever **"Delórean"**; o `DISPLAY` de `padrao2.py` devolve "DELOREAN" na legenda (mesmo truque do Uót/WATT). Para nome estrangeiro, gerar amostras com grafias diferentes antes da narração completa.
+
+## Lote "temas com obras" (23/12/2026)
+
+- `titanic/objetos.py` reúne cenários e objetos comuns (espaço, lab, quintal, Terra, Sol, explosão, casa, cidade); `titanic/eventos.py` escreve os efeitos sonoros em texto (cena | palavra efeito).
+- "um por cento" virava "1 POR 100" na legenda: juntar em `1%` no `words.json`. Números tipo "trezentos bilhões" viram fila de zeros: trocar por `300` + `BILX` (o `DISPLAY` mostra BILHÕES).
+- `putc(rot=)` conta quartos de volta, não graus. Para cair de verdade, usar `girado()`.
+- Tremida com `np.roll` puxava a cor da borda oposta: a borda agora repete a linha vizinha.
+- Personagem fora da estufa ou da nave precisa de capacete.
