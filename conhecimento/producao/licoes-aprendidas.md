@@ -71,3 +71,4 @@ Duração: o Instagram aceita Reels de até 3 minutos, então 100 a 120 s não �
 - **Número decimal na legenda:** "um vírgula vinte e um gigawatts" virava "UM VÍRGULA 21 GW". `numerar()` em `episodes-2d/delorean/padrao2.py` agora junta em "1,21 GW". Copiar esse arquivo para os próximos episódios.
 - **Palavra solta na linha de cima:** "E / SÓ 130 CAVALOS" acontecia quando só sobravam palavras de ligação. Corrigido em `linhas()` no mesmo arquivo.
 - **Render em 4 partes paralelas** (`render.sh`) leva cerca de 50 s para 103 s de vídeo.
+- **Pronúncia de "DeLorean":** o edge-tts (Antonio) lia "dji-lorian". No texto falado, escrever **"Delórean"**; o `DISPLAY` de `padrao2.py` devolve "DELOREAN" na legenda (mesmo truque do Uót/WATT). Para nome estrangeiro, gerar amostras com grafias diferentes antes da narração completa.

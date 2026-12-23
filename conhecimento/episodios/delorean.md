@@ -23,6 +23,8 @@ O desenho e o nome **têm dono**; não é domínio público.
 
 ## Decisões do vídeo (23/12/2026)
 
+- Pronúncia: no `voz/roteiro.txt` está "Delórean" de propósito (ver lições aprendidas).
+
 - Pedido do usuário: o carro aparece **com as peças da máquina do tempo do começo ao fim**, inclusive no capítulo 1 (nada de versão de fábrica).
 - Arrancada com corte para a traseira (placa e trilhas de fogo), flash azul e placa girando no chão.
 - Código em `episodes-2d/delorean/`; `bash render.sh` faz tudo (áudio, 4 partes em paralelo, checagens, mix e medição).
