@@ -10,7 +10,7 @@ Vídeos verticais (1080x1920, 30 fps) em pixel art da série **"Ficção cientí
 
 ## Regras fixas (não quebrar)
 
-- **Nada de franquias:** nenhum nome, símbolo ou design de personagem existente (anime, jogos, filmes). Mesmo com imagem de referência do usuário, crie um design original. Veja `conhecimento/restricoes-e-marca.md`.
+- **Nada de franquias:** (desde 23/12/2026 o usuário liberou citar obras pelo nome; veja o fim de `conhecimento/restricoes-e-marca.md`) nenhum nome, símbolo ou design de personagem existente (anime, jogos, filmes). Mesmo com imagem de referência do usuário, crie um design original. Veja `conhecimento/restricoes-e-marca.md`.
 - **Manter o filtro pixel** (paleta de 48 cores, pontilhado, render interno 360x640 ampliado 3x). Decisão do usuário: o problema eram as formas geométricas, não o filtro. Use modelagem orgânica (`episodes/bruxo/organic.js`).
 - **Animação viva, nunca pose parada misturada:** quadros-chave com curvas, atraso em cadeia, molas e "parado vivo" (`episodes/bruxo/anim.js`; estudo em `conhecimento/animacao/`). Personagem não se ajoelha nem trava sem motivo.
 - **Didática:** uma ideia por trecho, texto grande, números explicados com comparações do dia a dia. Informação "largada" na tela é o erro mais criticado.
