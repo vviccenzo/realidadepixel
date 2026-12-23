@@ -3,35 +3,37 @@
 - **Título do vídeo:** Dá pra desviar de uma bala?
 - **Inspiração (não citar no vídeo):** o herói de casaco preto que desvia de balas curvando o corpo.
 - **Ficha no estoque:** nº 42
-- **Duração estimada:** ~110 s (voz edge-tts a +15%)
+- **Duração estimada:** ~100 s (voz edge-tts a +15%)
 - **Veredito:** impossível (de perto)
 
 ## ROTEIRO
 
 ```
 # gancho
-E se você desviasse de bala em câmera lenta? O tiro vem, o tempo quase para, você dobra o corpo pra trás... e a bala passa raspando. O Remo, nosso cobaia, vai testar.
+E se você desviasse de bala em câmera lenta? O tiro vem, o tempo quase para, você dobra o corpo pra trás... e a bala passa raspando. O Remo, nossa cobaia, testa... e o Uót, nosso medidor, dá a nota.
 
 # reflexo
-Primeiro, a sua reação. E no humano? Quando uma luz acende, você leva uns duzentos e trinta e três milésimos de segundo pra reagir. É quase um quarto de segundo... e isso é só pra começar a se mexer, não pra terminar o movimento.
+Primeiro, a reação. Quando uma luz acende, você leva uns duzentos e trinta e três milésimos de segundo pra reagir. É quase um quarto de segundo... e isso é só pra começar a se mexer.
 
 # bala
-Agora, a bala. Uma pistola comum dispara a uns trezentos e setenta e cinco metros por segundo. Faz a conta: nesse quarto de segundo, ela anda uns oitenta e sete metros. A cinco metros de você, ela chega em treze milésimos. Seu reflexo teria que ser umas dezoito vezes mais rápido.
+Agora, a bala. Uma pistola dispara a uns trezentos e setenta e cinco metros por segundo. Nesse quarto de segundo, ela anda uns oitenta e sete metros. A cinco metros de você, ela chega em treze milésimos. Duzentos e trinta e três dividido por treze: seu reflexo teria que ser dezoito vezes mais rápido.
 
 # mosca
-E num bicho só? Alguém vê mesmo em câmera lenta? A mosca varejeira percebe umas trezentas piscadas de luz por segundo. A gente, umas sessenta e cinco. Ela vê o mundo umas quatro vezes mais picotado... por isso é tão difícil pegar uma. Mas nem quatro vezes chega perto de dezoito.
+E a câmera lenta? A mosca varejeira percebe umas trezentas piscadas de luz por segundo. A gente, umas sessenta e cinco. Ela vê o mundo mais de quatro vezes mais picotado... por isso é tão difícil pegar uma. Mas quatro não chega perto de dezoito.
 
 # longe
-Então, o que precisaria? Distância. A mais de oitenta e sete metros, você até começa a se mexer antes de ela chegar. Mas teria que ver o tiro na hora, adivinhar pra onde ela vai... e tirar o corpo inteiro da frente. Na prática, quem escapa é quem não está na linha.
+Então, o que precisaria? Distância. A mais de oitenta e sete metros, você começa a se mexer antes de ela chegar. Mas teria que ver o tiro, adivinhar o caminho... e tirar o corpo inteiro da frente.
 
 # placar
-Placar do Watt: ver em câmera lenta, só a mosca, e um pouco. Desviar de longe, só a mais de oitenta e sete metros. Desviar de perto, não. Veredito: impossível... de perto, a bala sempre ganha.
+Nota do Uót: impossível. De perto, a bala sempre ganha.
 
 # loop
-E o Remo? Desviou em câmera lenta... de uma bolinha de papel. E levou ela na testa mesmo assim. A não ser que...
+E o Remo? Desviou em câmera lenta... de uma bolinha de papel. E levou na testa mesmo assim. A não ser que... o colega jogue lá do fim do corredor. Aí dá tempo: ele vê, desvia, e a bolinha passa. E você: já desviou de algo no reflexo?
 ```
 
-**Contagem de palavras:** 291 (gancho:33, reflexo:44, bala:51, mosca:52, longe:52, placar:36, loop:23)
+> **Revisão padrão v2 (18/12/2026):** "E no humano?" vazio cortado; a conta do 18 (233 ÷ 13) agora é dita; "mais de 4 vezes" para a mosca (300 ÷ 65 = 4,6); cortado "quem escapa é quem não está na linha"; placar de ~5 s; loop paga o "a não ser que" (jogada de longe, ele desvia, como no capítulo `longe`) e termina com pergunta. Gancho com "nossa cobaia" e o Uót.
+
+**Contagem de palavras (v2):** 269 (gancho:40, reflexo:35, bala:54, mosca:45, longe:37, placar:10, loop:48)
 
 ## DESIGN
 
@@ -51,7 +53,7 @@ E o Remo? Desviou em câmera lenta... de uma bolinha de papel. E levou ela na te
 
 ### Cena a cena
 
-**gancho** — Galpão. Flash fora de quadro (*zap*). Em "o tempo quase para" a tela ganha tom esverdeado e o relógio gigante desacelera; o Remo dobra o corpo pra trás em arco com rastros (*whoosh* grave lento). Em "passa raspando" o projétil passa por cima dele, anéis de ar ondulam a franja (*whoosh*). Em "O Remo, nosso cobaia" ele volta de pé e faz pose.
+**gancho** — Galpão. Flash fora de quadro (*zap*). Em "o tempo quase para" a tela ganha tom esverdeado e o relógio gigante desacelera; o Remo dobra o corpo pra trás em arco com rastros (*whoosh* grave lento). Em "passa raspando" o projétil passa por cima dele, anéis de ar ondulam a franja (*whoosh*). Em "nossa cobaia" ele volta de pé e faz pose; em "o Uót" o Watt acende no canto.
 
 **reflexo** — Selo `1 REFLEXO`. Remo diante de uma lâmpada e um botão. Em "luz acende" a lâmpada acende (*scan*); cronômetro corre de 0 a 233 MS e só então a mão desce no botão (*catch*). Em "só pra começar a se mexer" a mão para no meio do caminho com "AINDA FALTA" (*fail*).
 - LAB: `233 MILÉSIMOS` · `QUASE UM QUARTO / DE SEGUNDO`
@@ -65,17 +67,13 @@ E o Remo? Desviou em câmera lenta... de uma bolinha de papel. E levou ela na te
 - LAB: `MOSCA: ~300 / POR SEGUNDO` · `HUMANO: ~65` · `4X NÃO É 18X`
 - Impacto: chinelo batendo na mesa vazia.
 
-**longe** — Selo `4 LONGE`. Régua comprida: o Remo a 87 m do alvo, o projétil vindo de longe (pontinho). Em "começa a se mexer" o cronômetro termina antes do projétil chegar e o Remo dá um passo (*step*). Em "adivinhar pra onde ela vai" aparecem três setas possíveis piscando (*scan*). Em "quem não está na linha" a linha tracejada da trajetória passa longe do Remo, atrás de uma pilastra (*seal*).
+**longe** — Selo `4 LONGE`. Régua comprida: o Remo a 87 m do alvo, o projétil vindo de longe (pontinho). Em "começa a se mexer" o cronômetro termina antes do projétil chegar e o Remo dá um passo (*step*). Em "adivinhar o caminho" aparecem três setas possíveis piscando (*scan*). Em "tirar o corpo inteiro da frente" o Remo dá um passo para trás de uma pilastra e a linha tracejada passa longe dele (*seal*).
 - LAB: `MAIS DE 87 / METROS` · `VER, ADIVINHAR / E SAIR` 
 - Impacto: pilastra protegendo, poeira caindo.
 
-**placar**
-- `meio` VER EM CÂMERA LENTA (só a mosca)
-- `meio` DESVIAR DE LONGE (mais de 87 m)
-- `x` DESVIAR DE PERTO
-- Carimbo `IMPOSSÍVEL`.
+**placar** — ~5 s, sem lista de itens (o placar não repete os capítulos). Em "Nota do Uót" cai o carimbo `IMPOSSÍVEL` (*stamp*, 'big') e o Watt reage.
 
-**loop** — Escritório: um colega (silhueta) joga bolinha de papel (*toss*); tudo fica verde e lento, o Remo dobra o corpo em arco com rastros... e a bolinha acerta a testa dele (*bounce*), o arco desmonta (*fail*). "A não ser que..." o relógio gigante começa a desacelerar de novo.
+**loop** — Escritório: um colega (silhueta) joga bolinha de papel (*toss*); tudo fica verde e lento, o Remo dobra o corpo em arco com rastros... e a bolinha acerta a testa dele (*bounce*), o arco desmonta (*fail*). Em "lá do fim do corredor" corte para o corredor comprido: o colega (pequeno, lá no fundo) joga de novo; a bolinha vem devagar, o Remo dá um passo de lado e ela passa (*whoosh*); ele faz pose. Último quadro emenda com o galpão do gancho.
 
 ## FONTES
 - Tempo de reação visual simples: ~233 ms — [PMC4374455](https://pmc.ncbi.nlm.nih.gov/articles/PMC4374455)

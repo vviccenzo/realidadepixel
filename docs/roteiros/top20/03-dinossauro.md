@@ -2,39 +2,41 @@
 
 - **Inspiração (só referência interna, não citar no vídeo):** o filme do parque de dinossauros clonados a partir de DNA no âmbar.
 - **Título no vídeo:** "Dinossauro de volta pelo DNA?" / "Ficção científica na vida real"
-- **Duração estimada:** ~117 s (291 palavras com a voz a +15%)
+- **Duração estimada:** ~100 s (264 palavras com a voz a +15%)
 - **Veredito:** impossível para dinossauros (em parte para bichos extintos há pouco, e só como cópia editada)
 
 ## ROTEIRO
 
 ```
 # gancho
-E se desse pra trazer um dinossauro de volta? Pegar o DNA de dentro de um fóssil e abrir um parque de gigantes de verdade. O problema: DNA tem prazo de validade. O Remo, nosso cobaia, vai testar.
+E se desse pra trazer um dinossauro de volta? Tirar o DNA de um fóssil e abrir um parque de gigantes de verdade. O problema: DNA tem prazo de validade. O Remo, nossa cobaia, testa... e o Uót, nosso medidor, dá a nota.
 
 # dna
-O primeiro problema: o DNA estraga. Cientistas mediram em ossos de aves extintas. A cada quinhentos e vinte e um anos, metade do DNA de um osso se desfaz. É como uma pilha de livros que perde metade das páginas... e depois metade do que sobrou, de novo e de novo.
+Primeiro, o DNA estraga. Medindo ossos de aves extintas, cientistas viram que, a cada quinhentos e vinte e um anos, metade do DNA de um osso se desfaz. É como uma pilha de livros que perde metade das páginas... e depois metade do que sobrou, de novo e de novo.
 
 # prazo
-Mesmo no frio ideal, depois de seis vírgula oito milhões de anos não sobra nenhum pedaço inteiro. O DNA mais antigo já lido tem dois milhões de anos. E os dinossauros sumiram há sessenta e seis milhões... quase dez vezes o prazo. Não sobra nem uma letra.
+Mesmo no frio ideal, depois de seis vírgula oito milhões de anos não sobra nenhum pedaço inteiro. E os dinossauros sumiram há sessenta e seis milhões... quase dez vezes esse prazo. Não sobra nem uma letra.
 
 # lobo
-E na vida real, o que já deu pra fazer? Entre dois mil e vinte e quatro e dois mil e vinte e cinco, nasceram filhotes de lobo com vinte edições em catorze genes, pra imitar um lobo extinto. Mas a própria cientista-chefe admitiu: são lobos-cinzentos editados. Não é o bicho antigo de volta.
+E na vida real, o que já deu pra fazer? Nasceram filhotes de lobo com vinte edições em catorze genes, pra imitar um lobo extinto. Mas a própria cientista-chefe admitiu: são lobos-cinzentos editados. Não é o bicho antigo de volta.
 
 # galinha
-E tem um atalho curioso: as aves são dinossauros. Em dois mil e quinze, cientistas bloquearam duas proteínas em embriões de galinha... e o bico virou um focinho parecido com o de um dinossauro. Os embriões nem nasceram. Pra ter um dinossauro, seria preciso montar o bicho assim, gene por gene, sem o DNA original.
+E tem um atalho: as aves são dinossauros. Em dois mil e quinze, cientistas bloquearam duas proteínas em embriões de galinha... e o bico virou um focinho parecido com o de dinossauro. Os embriões nem nasceram. Pra ter um dinossauro, seria preciso montar o bicho gene por gene, sem o DNA original.
 
 # placar
-Placar do Watt: DNA de dinossauro, não. Bicho extinto há pouco, só editando um parente. Galinha com focinho, só em embrião. Veredito: impossível... o parque teria que ser de cópias.
+Nota do Uót: impossível. Esse DNA passou da validade.
 
 # loop
-E o Remo? Achou um osso de dinossauro na cozinha... era do frango do almoço. A não ser que...
+E o Remo? Achou um osso de dinossauro na cozinha... era do frango do almoço. Mas espera: frango é ave. E ave é dinossauro. Então ele achou mesmo! E você: frango conta como dinossauro?
 ```
 
 > **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: gancho ganhou o conflito ("DNA tem prazo de validade"); entrou o recorde real de DNA lido (2 milhões de anos, Kjær et al., Nature 2022) no lugar das "cem mil metades"; "o próprio cientista-chefe" corrigido para "a própria cientista-chefe".
 > O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
 
 
-**Contagem de palavras:** 301 (contagem automática da versão revisada).
+> **Revisão padrão v2 (18/12/2026):** gancho com o Uót e "nossa cobaia"; `prazo` ficou com um número só para o limite (6,8 milhões de anos; saiu o recorde de 2 milhões); `lobo` sem datas; placar de 5 s. O loop paga o "a não ser que": o osso do frango é mesmo de dinossauro, porque ave é dinossauro. Termina com pergunta.
+
+**Contagem de palavras:** 264 (gancho:43, dna:50, prazo:36, lobo:40, galinha:52, placar:9, loop:34; padrão v2, sem os nomes de cena).
 
 **Pergunta de virada:** "E na vida real, o que já deu pra fazer?" na cena `lobo`; a frase seguinte é um fato de laboratório (filhotes de lobo editados), não o corpo humano, por isso nada de "E no humano?".
 
@@ -65,7 +67,7 @@ E o Remo? Achou um osso de dinossauro na cozinha... era do frango do almoço. A 
 **gancho**
 - Tela: o Remo na frente do portão, dinossauro passando atrás da grade.
 - Anima: em "DNA de dentro de um fóssil", uma dupla hélice brilhante sai de um osso (holo); em "parque", o portão abre (step pesado); em "gigantes de verdade", o dinossauro rosna e a câmera treme. Watt antes de 3 s.
-- Impacto: em "vai testar", flash (holo).
+- Impacto: em "dá a nota", o Watt pula no canto (holo).
 - LAB: `DINOSSAURO` / `PELO DNA?`
 
 **dna** — `1 DNA`
@@ -77,9 +79,9 @@ E o Remo? Achou um osso de dinossauro na cozinha... era do frango do almoço. A 
 
 **prazo** — `2 PRAZO`
 - Tela: linha do tempo no chão do museu. Marco "6,8 MILHÕES" perto do Remo; o Remo caminha e caminha até o marco "66 MILHÕES", lá longe.
-- Anima: em "seis vírgula oito", a fita de DNA no marco vira poeira; em "sessenta e seis", câmera faz pan rápido pela linha (whoosh) até o marco distante, com o dinossauro desbotado; em "cem mil vezes", contador de metades dispara até 126.000.
+- Anima: em "seis vírgula oito", a fita de DNA no marco vira poeira; em "sessenta e seis", câmera faz pan rápido pela linha (whoosh) até o marco distante, com o dinossauro desbotado; em "quase dez vezes", dez réguas de 6,8 em fila cobrem o caminho.
 - Impacto: em "nem uma letra", as letras A, T, C, G caem e quebram (shatter).
-- LAB: `LIMITE:` / `6,8 MILHÕES` ; `DINOSSAUROS:` / `66 MILHÕES` ; `+100 MIL` / `METADES`
+- LAB: `LIMITE:` / `6,8 MILHÕES` ; `DINOSSAUROS:` / `66 MILHÕES` ; `QUASE 10X` / `O PRAZO`
 - Watt: agulha despenca para 0,05.
 
 **lobo** — `3 LOBO`
@@ -96,13 +98,12 @@ E o Remo? Achou um osso de dinossauro na cozinha... era do frango do almoço. A 
 - LAB: `AVES SÃO` / `DINOSSAUROS` ; `2015: FOCINHO` / `NO EMBRIÃO`
 - Watt: agulha 0,15.
 
-**placar**
-- Itens: `DNA DE DINO` (x) ; `BICHO RECENTE` (meio, "só editando") ; `GALINHA-DINO` (meio, "só embrião").
-- Veredito `IMPOSSÍVEL` carimbado.
+**placar** (~5 s)
+- Sem lista de itens: só o carimbo `IMPOSSÍVEL` (stamp, 'big') sobre uma etiqueta de validade `VENCIDO`.
 
 **loop**
 - Tela: cozinha. O Remo, de chapéu de explorador, escova um osso no prato com pincel, todo sério; a câmera abre e mostra o frango assado pela metade.
-- Impacto: em "frango do almoço", gulp; em "A não ser que...", o osso brilha com uma hélice.
+- Impacto: em "frango do almoço", gulp e cara de decepção; em "frango é ave. E ave é dinossauro", a sombra do frango na parede vira a silhueta do terópode (holo, 'big'); em "achou mesmo!", o Remo ergue o osso como troféu e o Watt faz 'wow'. Último quadro igual ao primeiro do gancho (loop), sem quadro preto nem clarão.
 
 ### Selos de capítulo
 `1 DNA`, `2 PRAZO`, `3 LOBO`, `4 GALINHA`

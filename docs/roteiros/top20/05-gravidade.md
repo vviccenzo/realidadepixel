@@ -2,41 +2,43 @@
 
 - **Inspiração (só referência interna, não citar no vídeo):** a sala/nave de treino com gravidade aumentada de um anime de luta clássico.
 - **Título no vídeo:** "Treinar com 100x a gravidade?" / "Ficção científica na vida real"
-- **Duração estimada:** ~113 s (282 palavras com a voz a +15%)
+- **Duração estimada:** ~97 s (254 palavras com a voz a +15%)
 - **Veredito:** impossível (100 g esmaga; o que funciona é carga aos poucos)
 
 ## ROTEIRO
 
 ```
 # gancho
-E se você treinasse numa sala com cem vezes a gravidade da Terra? Na ficção, o herói sai de lá forte o bastante pra derrubar montanhas. Na vida real, o recorde humano não chega nem à metade disso... e durou um segundo. O Remo, nosso cobaia, vai testar.
+E se você treinasse com cem vezes a gravidade da Terra, pra sair derrubando montanha? O recorde humano não chega nem à metade disso... e durou um segundo. O Remo, nossa cobaia, testa... e o Uót, nosso medidor, dá a nota.
 
 # peso
-Primeiro, a conta. O Remo pesa setenta quilos. Com cem vezes a gravidade, ele pesaria sete toneladas... o mesmo que um caminhão pequeno. Cada gota de sangue ficaria cem vezes mais pesada. E o coração teria que bombear esse sangue até a cabeça.
+Primeiro, a conta. O Remo pesa setenta quilos. Com cem vezes a gravidade, ele pesaria sete toneladas... o mesmo que um caminhão pequeno. E o coração teria que bombear um sangue cem vezes mais pesado até a cabeça.
 
 # recorde
-E no humano, qual é o recorde? Em mil novecentos e cinquenta e quatro, um médico da Força Aérea americana andou num trenó-foguete e freou com quarenta e seis vírgula dois g. Durou pouco mais de um segundo... e ele saiu com hematomas e ficou cego por um tempo.
+E o recorde de verdade? Em mil novecentos e cinquenta e quatro, um médico da Força Aérea americana freou num trenó-foguete com quarenta e seis vírgula dois g. Durou pouco mais de um segundo... e ele saiu com hematomas e ficou cego por um tempo.
 
 # desmaio
-Só que o perigo começa muito antes. Em testes com pilotos, quatro vírgula sete g, da cabeça aos pés, já bastaram pra desmaiar. O sangue fica pesado demais e não sobe até o cérebro. O herói apagaria antes de dar o primeiro passo. E cem g é mais de vinte vezes isso.
+E o perigo começa muito antes. Em testes com pilotos, quatro vírgula sete g, da cabeça aos pés, já podem fazer alguém desmaiar: o sangue não sobe até o cérebro. Cem g é mais de vinte vezes isso. O herói apagaria antes do primeiro passo.
 
 # piloto
-E o que funciona? Pilotos de caça treinam numa centrífuga, que gira e aumenta a gravidade aos poucos. Com roupa especial e apertando os músculos, o treino vai no máximo até nove g. Cem g seria onze vezes mais. Pra ficar forte, não precisa mudar a gravidade: basta aumentar o peso aos poucos.
+E o que funciona? Pilotos de caça treinam numa centrífuga, que aumenta a gravidade aos poucos. Com roupa especial e apertando os músculos, o treino vai no máximo até nove g. Pra ficar forte, não precisa mudar a gravidade: basta aumentar o peso aos poucos.
 
 # placar
-Placar do Watt: treinar com mais gravidade, só até nove g. Aguentar cem g, não. Ficar forte com peso aos poucos, sim. Veredito: impossível... cem g não treina ninguém, esmaga.
+Nota do Uót: impossível. Cem g não treina ninguém: esmaga.
 
 # loop
-E o Remo? Ligou a gravidade no dez, só pra testar... e virou tapete. A não ser que...
+E o Remo? Ligou a gravidade no dez, só pra testar... e virou tapete. Desligou tudo, levantou... e pegou um halter pequeno. Esse treino funciona. E você: entraria nessa sala?
 ```
 
 > **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: gancho antecipa o recorde; 4,7 g agora vem com o contexto (testes com pilotos); loop trocou a gravidade 2 por 10, porque com 2 g ninguém vira tapete e a piada contradizia o episódio. Design do loop: o mostrador vai só até o 10.
 > O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
 
 
-**Contagem de palavras:** 300 (contagem automática da versão revisada).
+> **Revisão padrão v2 (18/12/2026):** gancho mais curto, com o Uót e "nossa cobaia"; "E no humano?" virou "E o recorde de verdade?" (o episódio inteiro já é sobre o corpo humano); saiu o "onze vezes" (fica só o "mais de vinte vezes" do desmaio); placar de 5 s. O loop mostra o que funciona: o Remo desliga a sala e pega um halter. Termina com pergunta.
 
-**Pergunta de virada:** "E no humano, qual é o recorde?" na cena `recorde`; a frase seguinte fala do corpo de um médico aguentando a freada, então cabe. Na cena `piloto` a pergunta é "E o que funciona?", porque o assunto é um equipamento (centrífuga).
+**Contagem de palavras:** 254 (gancho:41, peso:38, recorde:45, desmaio:45, piloto:45, placar:10, loop:30; padrão v2, sem os nomes de cena).
+
+**Pergunta de virada:** nenhuma "E no humano?". A cena `recorde` abre com "E o recorde de verdade?": o episódio inteiro já é sobre o corpo humano, então "E no humano?" ficaria vazio. Na cena `piloto` a pergunta é "E o que funciona?", porque o assunto é um equipamento (centrífuga).
 
 **Cuidado da marca:** a cena do desmaio e o loop não podem parecer desafio para imitar; nada de "segure a respiração" ou dicas de treino extremo.
 
@@ -65,13 +67,13 @@ E o Remo? Ligou a gravidade no dez, só pra testar... e virou tapete. A não ser
 
 **gancho**
 - Tela: o Remo na cápsula, alongando; painel na parede.
-- Anima: em "cem vezes a gravidade", o mostrador gira de 1 a 100 com clique (step) e a luz fica vermelha; em "derrubar montanhas", corte rápido de um soco imaginário que racha uma montanha ao fundo da janela. Watt antes de 3 s.
-- Impacto: em "vai testar", flash e o chão vibra (avalanche baixinho).
+- Anima: em "cem vezes a gravidade", o mostrador gira de 1 a 100 com clique (step) e a luz fica vermelha; em "derrubando montanha", corte rápido de um soco imaginário que racha uma montanha ao fundo da janela. Watt antes de 3 s.
+- Impacto: em "dá a nota", o chão vibra (avalanche baixinho) e o Watt pula no canto.
 - LAB: `100 VEZES` / `A GRAVIDADE?`
 
 **peso** — `1 PESO`
 - Tela: balança gigante; o Remo sobe e o visor marca "70 KG"; depois "7.000 KG" com um caminhão pequeno aparecendo no outro prato.
-- Anima: em "setenta quilos", visor normal; em "sete toneladas", o número dispara (cada zero entra com step) e o caminhão desce no outro prato, equilibrando; em "cada gota de sangue", raio X mostra gotas caindo pesadas para os pés; em "até a cabeça", o coração pisca vermelho, esforçado.
+- Anima: em "setenta quilos", visor normal; em "sete toneladas", o número dispara (cada zero entra com step) e o caminhão desce no outro prato, equilibrando; em "sangue cem vezes mais pesado", raio X mostra gotas caindo pesadas para os pés; em "até a cabeça", o coração pisca vermelho, esforçado.
 - Impacto: em "caminhão pequeno", o ponteiro bate no fim e treme (catch).
 - LAB: `70 KG VIRA` / `7 TONELADAS` ; `PESO DE UM` / `CAMINHÃO`
 - Watt: agulha 0,3.
@@ -92,18 +94,17 @@ E o Remo? Ligou a gravidade no dez, só pra testar... e virou tapete. A não ser
 
 **piloto** — `4 PILOTO`
 - Tela: centrífuga girando no hangar; o Remo na cabine com a roupa inflável; medidor sobe "3... 6... 9 G" e trava.
-- Anima: em "aumenta a gravidade aos poucos", a velocidade da centrífuga cresce em degraus; em "apertando os músculos", as pernas e a barriga do Remo ficam tensas e a roupa infla (whoosh de ar); em "nove g", o medidor trava com faixa vermelha; em "onze vezes", 11 medidores de 9 lado a lado até 100; em "aumentar o peso aos poucos", corte para o Remo na academia empilhando anilhas de 1 em 1.
+- Anima: em "aumenta a gravidade aos poucos", a velocidade da centrífuga cresce em degraus; em "apertando os músculos", as pernas e a barriga do Remo ficam tensas e a roupa infla (whoosh de ar); em "nove g", o medidor trava com faixa vermelha; em "aumentar o peso aos poucos", corte para o Remo na academia empilhando anilhas de 1 em 1.
 - Impacto: em "nove g", stamp "LIMITE DO TREINO".
-- LAB: `TREINO VAI` / `ATÉ 9 G` ; `100 G = 11 VEZES` / `O LIMITE` ; `MAIS PESO,` / `AOS POUCOS`
+- LAB: `TREINO VAI` / `ATÉ 9 G`  ; `MAIS PESO,` / `AOS POUCOS`
 - Watt: agulha sobe para 0,25 (o caminho real).
 
-**placar**
-- Itens: `MAIS GRAVIDADE` (meio, "até ~9 G") ; `AGUENTAR 100 G` (x) ; `PESO AOS POUCOS` (ok).
-- Veredito `IMPOSSÍVEL` carimbado.
+**placar** (~5 s)
+- Sem lista de itens: carimbo `IMPOSSÍVEL` (stamp, 'big'); em "esmaga", o carimbo amassa um halter de brinquedo.
 
 **loop**
-- Tela: sala de treino do gancho. O Remo gira o mostrador só até o 2, confiante; ele achata no chão como um tapete (formas viram uma panqueca com a cara dele), piscando.
-- Impacto: em "virou tapete", squeak e poeira; em "A não ser que...", o mostrador treme e sobe sozinho para o 3.
+- Tela: sala de treino do gancho. O Remo gira o mostrador até o 10, confiante; ele achata no chão como um tapete (formas viram uma panqueca com a cara dele), piscando.
+- Impacto: em "virou tapete", squeak e poeira; em "desligou tudo", o mostrador volta ao 1 e ele se descola do chão; em "halter pequeno", ele levanta um halter com uma mão, sorrindo (bounce), e o Watt faz 'wow'. Último quadro igual ao primeiro do gancho (loop), sem quadro preto nem clarão.
 
 ### Selos de capítulo
 `1 PESO`, `2 RECORDE`, `3 DESMAIO`, `4 PILOTO`

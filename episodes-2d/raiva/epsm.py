@@ -9,7 +9,8 @@ import rig, rigsm, poses
 from ep import rect, line, disc, blit, ease, eout, cl, lerp, tw, draw_text, wrap, hx, keyp, mixp
 
 AW, AH = 270, 480
-GROUND = 262
+GROUND = 340          # padrão v2: cena ocupa ~14% a ~72% da altura
+HANDLE_Y = 50
 NAMES = ['ink', 'deep', 'purp', 'haze', 'b0', 'b1', 'b2', 'b3', 'b4', 'st0', 'st1', 'st2', 'sk0', 'sk1', 'sk2',
          'br0', 'br1', 'br2', 'f0', 'f1', 'f2', 'white']
 COLS = ['#160c1c', '#2e1e36', '#4e3046', '#6e5a7e', '#10142e', '#1e2e5e', '#3456a0', '#6e98d8', '#a8dcff', '#525a6a', '#8e98a8',
@@ -63,7 +64,7 @@ def sc_at(t):
     return SC[-1]
 
 # ---------------- legendas com efeito de leitura ----------------
-SUBW = 178; SUBX0, SUBX1 = 32, 222; SUBY = 274
+SUBW = 178; SUBX0, SUBX1 = 32, 222; SUBY = 352
 def _chunks():
     out, cur = [], []
     def flush():
@@ -88,11 +89,12 @@ def subtitles(img, t, acc):
         if a <= t < b: break
     else: return None
     full = ' '.join(w['txt'] for w in c)
-    lines = wrap(full, 2, SUBW)
-    # mapeia palavras às linhas
+    import padrao2
+    grupos = padrao2.linhas([w['txt'] for w in c], tw, SUBW)
+    lines = [' '.join(g) for g in grupos]
     idx = 0; lay = []
-    for ln in lines:
-        n = len(ln.split()); lay.append(c[idx:idx + n]); idx += n
+    for g in grupos:
+        lay.append(c[idx:idx + len(g)]); idx += len(g)
     h = len(lines) * 16 + 4
     wmax = max(tw(l, 2) for l in lines)
     x0 = (SUBX0 + SUBX1 - wmax) // 2 - 4; y0 = SUBY
@@ -102,7 +104,7 @@ def subtitles(img, t, acc):
     for ln, ws in zip(lines, lay):
         x = (SUBX0 + SUBX1 - tw(ln, 2)) // 2
         for w in ws:
-            col = acc if w['t0'] <= t < max(w['t1'], w['t0'] + 0.12) else (K['white'] if t >= w['t1'] else K['st1'])
+            col = acc if w['t0'] <= t < max(w['t1'], w['t0'] + 0.12) else (K['white'] if t >= w['t1'] else K['st2'])
             draw_text(img, w['txt'], x, y, col, 2)
             x += tw(w['txt'] + ' ', 2) + 2
         y += 16
@@ -123,7 +125,7 @@ def sprite(build, pose, scale, yaw, flip=False):
         _SP[key] = (im, info, bot)
     return _SP[key]
 YAW = math.pi / 2 * 0.62
-RS, SS = 0.8, 1.04           # escala do recruta / do supersoldado
+RS, SS = 1.25, 1.6           # escala do recruta / do supersoldado
 def put(img, build, pose, x, ground=GROUND, flip=False, scale=None, rot=0, shadow=True, sq=1.0):
     scale = scale or (SS if build is rigsm.armored else RS)
     im, info, bot = sprite(build, pose, scale, YAW, flip)
@@ -148,7 +150,7 @@ def put(img, build, pose, x, ground=GROUND, flip=False, scale=None, rot=0, shado
         edge = a & ~np.roll(a, -1, 1)
         ys, xs = np.nonzero(edge)
         for y_, x_ in zip(ys, xs):
-            if 0 <= Y + y_ < AH and 0 <= X + x_ < AW and y_ % 2 == 0: img[Y + y_, X + x_] = K['f2'] if build is rigsm.recruit else K['b4']
+            pass   # padrão v2: sem contorno pontilhado claro
     ys_, xs_ = np.nonzero(a)
     tb = (X + xs_.min(), Y + ys_.min(), X + xs_.max() + 1, Y + ys_.max() + 1) if len(ys_) else None
     if rot: return {}, tb
@@ -411,7 +413,7 @@ def ambient(img, place, t):
 
 # ---------------- títulos (faixa de cima, y 82..142) ----------------
 def title(img, main, col, sub=None):
-    X0, X1 = 30, 225; y = 82
+    X0, X1 = 30, 225; y = 70
     if ep.tw(main, 3) <= X1 - X0 - 4: ls, sc = [main], 3
     else: ls, sc = wrap(main, 2, X1 - X0 - 4), 2
     for l in ls:
@@ -419,7 +421,7 @@ def title(img, main, col, sub=None):
     if sub:
         for l in wrap(sub, 2, X1 - X0 - 4):
             ep.text(img, l, (X0 + X1 - tw(l, 2)) // 2, y + 1, K['f2'], 2); y += 18
-    assert y <= 146, (main, y)
+    assert y <= 134, (main, y)
 
 # ---------------- quadro ----------------
 def label_at(t):

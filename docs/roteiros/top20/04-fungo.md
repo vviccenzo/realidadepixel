@@ -2,39 +2,41 @@
 
 - **Inspiração (só referência interna, não citar no vídeo):** o jogo e a série do fungo que cria zumbis.
 - **Título no vídeo:** "Fungo zumbi existe?" / "Ficção científica na vida real"
-- **Duração estimada:** ~113 s (283 palavras com a voz a +15%)
+- **Duração estimada:** ~97 s (256 palavras com a voz a +15%)
 - **Veredito:** impossível em humanos (real em formigas)
 
 ## ROTEIRO
 
 ```
 # gancho
-E se um fungo tomasse conta do seu corpo? Na ficção, ele cresce no cérebro e faz a pessoa atacar os outros. Na vida real, isso existe... em formigas. E o fungo nem entra no cérebro. O Remo, nosso cobaia, vai testar.
+E se um fungo crescesse no seu cérebro e te virasse zumbi? Na vida real, isso existe... em formigas. E o fungo nem entra no cérebro. O Remo, nossa cobaia, testa... e o Uót, nosso medidor, dá a nota.
 
 # formiga
 Na floresta tropical, um fungo invade a formiga e muda o comportamento dela. Ela sai do ninho, sobe numa planta e morde uma folha com toda a força. Ali ela morre... e um talo de fungo brota da cabeça dela.
 
 # precisao
-E a precisão assusta. As formigas mortas ficam do lado norte das plantas, a uns vinte e cinco centímetros do chão... pouco mais que um palmo. E a mordida acontece quase sempre perto do meio-dia. É o ponto perfeito de umidade pro fungo crescer.
+E é tudo calculado. A formiga morde do lado norte da planta, a uns vinte e cinco centímetros do chão, quase sempre perto do meio-dia: o ponto perfeito de umidade pro fungo. E o cérebro dela fica intacto. O fungo toma os músculos.
 
 # calor
 E no humano? O nosso corpo é quente demais. A gente vive a uns trinta e sete graus, e a maioria dos fungos não cresce nesse calor. Pesquisadores testaram quase cinco mil tipos: a cada grau acima de trinta, mais uns seis por cento deles param de crescer.
 
 # febre
-E a gente ainda tem uma arma: a febre, que deixa ainda mais fungos de fora. Pra dar certo, um fungo teria que aguentar esse calor... e comandar um corpo muito mais complexo que o de uma formiga. E nem na formiga ele chega ao cérebro: ele toma os músculos e deixa o cérebro intacto.
+E a gente ainda tem a febre, que deixa mais fungos de fora. Pra dar certo, um fungo teria que aguentar esse calor... e pilotar um corpo muito mais complexo que o de uma formiga.
 
 # placar
-Placar do Watt: fungo que controla formiga, sim. Fungo que aguenta o calor humano, só poucos. Zumbi de gente, não. Veredito: impossível em humanos... mas real, e bem assustador, nas formigas.
+Nota do Uót: impossível em gente. Mas não conta isso pras formigas.
 
 # loop
-E o Remo? Acordou andando torto, de olho meio fechado... achou que virou zumbi. Era só segunda de manhã. A não ser que...
+E o Remo? Acordou andando torto, de olho meio fechado... achou que virou zumbi. Mediu a temperatura: trinta e sete graus. Quente demais pra maioria dos fungos. Era só segunda de manhã. E você: também acorda zumbi na segunda?
 ```
 
 > **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: entrou o fato mais forte do tema, que faltava: o fungo não invade o cérebro da formiga, toma os músculos (Fredericksen et al., PNAS 2017, [PMC5703306](https://pmc.ncbi.nlm.nih.gov/articles/PMC5703306)); gancho antecipa isso; a cena `formiga` perdeu a frase que repetia o gancho; cena `febre` encurtada.
 > O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
 
 
-**Contagem de palavras:** 290 (contagem automática da versão revisada).
+> **Revisão padrão v2 (18/12/2026):** gancho mais curto, com o Uót e "nossa cobaia"; a promessa "nem entra no cérebro" agora se fecha em `precisao` (o fungo toma os músculos); `febre` sem repetição; placar de 5 s. O loop paga o "a não ser que": o Remo mede 37 graus, quente demais pro fungo. Termina com pergunta.
+
+**Contagem de palavras:** 256 (gancho:39, formiga:40, precisao:43, calor:48, febre:35, placar:12, loop:39; padrão v2, sem os nomes de cena).
 
 **Pergunta de virada:** "E no humano?" na cena `calor`; a frase seguinte é "O nosso corpo é quente demais", sobre o corpo humano, então cabe. Nas cenas das formigas não há pergunta (o assunto já é o bicho).
 
@@ -66,8 +68,8 @@ E o Remo? Acordou andando torto, de olho meio fechado... achou que virou zumbi. 
 
 **gancho**
 - Tela: cidade abandonada, esporos (pontinhos amarelos) flutuando. O Remo de máscara anda devagar.
-- Anima: em "cresce no cérebro", contorno de cabeça em raio X com fios verdes crescendo (holo); em "atacar os outros", silhueta ao longe vira a cabeça de repente (squeak); em "esporos pela cidade", nuvem de esporos atravessa a tela. Watt antes de 3 s.
-- Impacto: em "vai testar", o Remo puxa a máscara para o rosto e flash (seal).
+- Anima: em "crescesse no seu cérebro", contorno de cabeça em raio X com fios verdes crescendo (holo); em "zumbi", silhueta ao longe vira a cabeça de repente (squeak); em "em formigas", nuvem de esporos atravessa a tela e corta para uma formiga. Watt antes de 3 s.
+- Impacto: em "dá a nota", o Remo puxa a máscara para o rosto e o Watt pula no canto (seal).
 - LAB: `FUNGO ZUMBI` / `EXISTE?`
 
 **formiga** — `1 FORMIGA`
@@ -79,9 +81,9 @@ E o Remo? Acordou andando torto, de olho meio fechado... achou que virou zumbi. 
 
 **precisao** — `2 MIRA`
 - Tela: planta em corte lateral, régua vertical "25 CM", bússola com "N" e o sol no alto do céu.
-- Anima: em "lado norte", a bússola gira e a formiga desliza para o lado norte (scan); em "vinte e cinco centímetros", a régua mede e trava; em "um palmo", uma mão em pixel aparece ao lado como comparação; em "meio-dia", o sol sobe ao topo e a sombra encurta.
+- Anima: em "lado norte", a bússola gira e a formiga desliza para o lado norte (scan); em "vinte e cinco centímetros", a régua mede e trava; em "meio-dia", o sol sobe ao topo e a sombra encurta; em "toma os músculos", raio X da formiga: cérebro aceso e intacto, fios do fungo só nas pernas e na mandíbula.
 - Impacto: em "ponto perfeito", alvo de mira aparece sobre a formiga (holo).
-- LAB: `LADO NORTE` / `A 25 CM` ; `MORDIDA PERTO` / `DO MEIO-DIA`
+- LAB: `LADO NORTE` / `A 25 CM` ; `MORDIDA PERTO` / `DO MEIO-DIA` ; `CÉREBRO INTACTO`
 - Watt: agulha 0,4.
 
 **calor** — `3 CALOR`
@@ -94,17 +96,16 @@ E o Remo? Acordou andando torto, de olho meio fechado... achou que virou zumbi. 
 **febre** — `4 FEBRE`
 - Tela: o Remo de cobertor, termômetro na boca, bolsa de gelo na cabeça. Ao lado, comparação: cérebro de formiga (pontinho) e cérebro humano (grande, enrugado).
 - Anima: em "febre", o termômetro do Remo sobe e mais colônias em volta dele somem (zap); em "aguentar esse calor", um fungo resistente (gota laranja com óculos escuros) resiste... até aparecer o cérebro humano enorme e ele encolher (fail).
-- Impacto: em "as duas coisas", "X" grande vermelho (stamp). Nada de mostrar a febre como algo bom de provocar: é defesa natural, não dica.
+- Impacto: em "muito mais complexo", "X" grande vermelho (stamp). Nada de mostrar a febre como algo bom de provocar: é defesa natural, não dica.
 - LAB: `FEBRE:` / `ARMA DO CORPO` ; `CÉREBRO MUITO` / `MAIS COMPLEXO`
 - Watt: agulha 0,05.
 
-**placar**
-- Itens: `FUNGO EM FORMIGA` (ok) ; `AGUENTA 37 GRAUS` (meio, "só poucos") ; `ZUMBI DE GENTE` (x).
-- Veredito `IMPOSSÍVEL` carimbado; abaixo, em letra menor, `EM FORMIGA: REAL`.
+**placar** (~5 s)
+- Sem lista de itens: carimbo `IMPOSSÍVEL` (stamp, 'big'); em "pras formigas", uma formiga passa por baixo do carimbo, nervosa.
 
 **loop**
 - Tela: cozinha de manhã. O Remo anda torto até a cafeteira, um olho meio fechado, braços caídos; ele se olha no reflexo da chaleira e leva um susto.
-- Impacto: em "segunda de manhã", aparece um calendário "SEGUNDA" (stamp) e ele boceja (laugh curto); em "A não ser que...", um esporo amarelo passa flutuando pela janela.
+- Impacto: em "mediu a temperatura", termômetro na boca marca "37" (scan) e um esporo amarelo que entrava pela janela dá meia-volta; em "segunda de manhã", aparece um calendário "SEGUNDA" (stamp) e ele boceja (laugh curto). Último quadro igual ao primeiro do gancho (loop), sem quadro preto nem clarão.
 
 ### Selos de capítulo
 `1 FORMIGA`, `2 MIRA`, `3 CALOR`, `4 FEBRE`

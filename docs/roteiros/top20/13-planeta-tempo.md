@@ -3,35 +3,37 @@
 - **Título do vídeo:** Dá pro tempo passar mais devagar?
 - **Inspiração (não citar no vídeo):** o filme do planeta das ondas gigantes perto de um buraco negro.
 - **Ficha no estoque:** nº 118
-- **Duração estimada:** ~120 s (voz edge-tts a +15%)
+- **Duração estimada:** ~100 s (voz edge-tts a +15%)
 - **Veredito:** em parte
 
 ## ROTEIRO
 
 ```
 # gancho
-E se existisse um planeta onde uma hora vale sete anos? Você desce, passa a tarde lá... e quando volta, todo mundo envelheceu. O tempo pode mesmo passar mais devagar? O Remo, nosso cobaia, vai testar.
+E se existisse um planeta onde uma hora vale sete anos? Você desce, passa a tarde lá... e quando volta, todo mundo envelheceu. O Remo, nossa cobaia, testa... e o Uót, nosso medidor, dá a nota.
 
 # gps
-Parece ficção. E na vida real? Já acontece no seu celular. Os relógios dos satélites de GPS andam trinta e oito milionésimos de segundo por dia mais rápido que os daqui de baixo. Parece nada... mas, se ninguém corrigisse, o mapa erraria uns dez quilômetros por dia. Em poucas horas, você ia parar no bairro errado.
+E na vida real? Já acontece no seu celular. Os relógios dos satélites de GPS andam trinta e oito milionésimos de segundo por dia mais rápido que os daqui de baixo. Parece nada... mas, sem correção, o mapa erraria uns dez quilômetros por dia.
 
 # gravidade
-Por quê? São dois efeitos. A velocidade do satélite atrasa o relógio em sete milionésimos. Mas lá em cima a gravidade é mais fraca... e isso adianta quarenta e cinco. Ou seja: quanto mais forte a gravidade, mais devagar o tempo passa pra quem está perto dela.
+Por quê? A velocidade do satélite atrasa o relógio em sete milionésimos. Mas lá em cima a gravidade é mais fraca... e isso adianta quarenta e cinco. Quarenta e cinco menos sete: os trinta e oito. Ou seja: quanto mais forte a gravidade, mais devagar o tempo passa.
 
 # cabeca
 E aqui embaixo? Em dois mil e dez, cientistas puseram dois relógios atômicos com só trinta e três centímetros de diferença de altura. O de cima andou mais rápido. Sua cabeça envelhece mais rápido que seus pés... uns noventa bilionésimos de segundo numa vida inteira.
 
 # buraco
-E uma hora valendo sete anos? É o tempo ficar umas sessenta mil vezes mais lento. Pra isso, o planeta teria que orbitar colado num buraco negro gigante... que gira quase no limite máximo, a uma parte em cem trilhões dele. Qualquer coisa a menos... e a conta não fecha.
+E uma hora valendo sete anos? Sete anos têm umas sessenta mil horas. Então o tempo lá teria que andar sessenta mil vezes mais devagar. Só colado num buraco negro gigante, girando quase no limite máximo: falta uma parte em cem trilhões.
 
 # placar
-Placar do Watt: tempo mais lento, sim, já medido. Uma hora valer sete anos, só colado num buraco negro girando no limite. Planeta pra visitar, não por enquanto. Veredito: em parte... o tempo estica de verdade, só que aqui é bem pouquinho.
+Nota do Uót: em parte. O tempo estica, mas aqui é bem pouquinho.
 
 # loop
-E o Remo? Passou uma hora no planeta do tempo lento... e voltou com sete anos de boleto atrasado. A não ser que...
+E o Remo? Passou uma hora no planeta... e voltou com sete anos de boleto atrasado. A não ser que... leve a família junto. Aí ninguém envelhece mais que ninguém... só cresce a pilha de boletos. E você: levaria quem?
 ```
 
-**Contagem de palavras:** 299 (gancho:36, gps:56, gravidade:47, cabeca:45, buraco:50, placar:42, loop:23)
+> **Revisão padrão v2 (18/12/2026):** O "60 mil vezes" agora sai de conta dita no vídeo (7 anos ≈ 61 mil horas); a conta 45 − 7 = 38 foi para a narração; cortados "bairro errado" e a pergunta repetida do gancho; placar de ~5 s; loop paga o "a não ser que" (a família vai junto: ninguém envelhece, só os boletos) e termina com pergunta. Gancho com "nossa cobaia" e o Uót.
+
+**Contagem de palavras (v2):** 268 (gancho:36, gps:44, gravidade:48, cabeca:45, buraco:42, placar:13, loop:40)
 
 ## DESIGN
 
@@ -69,12 +71,9 @@ E o Remo? Passou uma hora no planeta do tempo lento... e voltou com sete anos de
 - LAB: `1 HORA = 7 ANOS` · `~60 MIL VEZES / MAIS LENTO` · `1 PARTE EM / 100 TRILHÕES`
 - Impacto: tremida + zoom no velocímetro.
 
-**placar**
-- `ok` TEMPO MAIS LENTO (já medido)
-- `meio` 1 HORA = 7 ANOS (só num buraco negro)
-- Carimbo `EM PARTE`.
+**placar** — ~5 s, sem lista de itens (o placar não repete os capítulos). Em "Nota do Uót" cai o carimbo `EM PARTE` (*stamp*, 'big') e o Watt reage.
 
-**loop** — Remo chega em casa com o capacete na mão, abre a caixa de correio e cai uma avalanche de envelopes (*avalanche*); um envelope gigante "7 ANOS" na frente. "A não ser que..." o relógio de pulso dele volta 1 hora.
+**loop** — Remo chega em casa com o capacete na mão, abre a caixa de correio e cai uma avalanche de envelopes (*avalanche*); um envelope gigante "7 ANOS" na frente. Em "leve a família junto" corte para a nave: o Remo desce no planeta com a família (3 silhuetas); na volta, ninguém mudou de cara e a pilha de envelopes cresce até o teto (*avalanche*). Último quadro emenda com a nave do gancho.
 
 ## FONTES
 - GPS: relógios dos satélites ganham ~38 µs/dia; velocidade −7 µs, gravidade +45 µs; sem correção, erro de ~10 km por dia — [Ohio State (Pogge)](https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps); [Smithsonian, Time and Navigation](https://timeandnavigation.si.edu/multimedia-asset/albert-einstein)

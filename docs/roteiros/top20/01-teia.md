@@ -2,41 +2,43 @@
 
 - **Inspiração (só referência interna, não citar no vídeo):** o herói aranha do cinema que segura um trem com teias.
 - **Título no vídeo:** "Teia que para um trem?" / "Ficção científica na vida real"
-- **Duração estimada:** ~115 s (286 palavras com a voz a +15%)
+- **Duração estimada:** ~102 s (267 palavras com a voz a +15%)
 - **Veredito:** em parte (a seda aguenta; o corpo humano não fabrica)
 
 ## ROTEIRO
 
 ```
 # gancho
-E se você soltasse teia pelo pulso... e parasse um trem desgovernado só com ela? Uma teia aguentaria isso? A resposta surpreende: a parte difícil não é a teia. O Remo, nosso cobaia, vai testar.
+E se você soltasse teia pelo pulso... e parasse um trem desgovernado só com ela? A resposta surpreende: a parte difícil não é a teia. O Remo, nossa cobaia, testa... e o Uót, nosso medidor, dá a nota.
 
 # forca
-Primeiro, a força. Estudantes de física fizeram a conta: pra frear um trem de quatro vagões, a teia teria que segurar trezentos mil newtons. É o peso de trinta toneladas... uns vinte carros pendurados num fio.
+Primeiro, a força. Estudantes de física fizeram a conta: pra frear um trem de quatro vagões, a teia teria que segurar trezentos mil newtons. É o peso de trinta toneladas... uns vinte carros de uma tonelada e meia, pendurados num fio.
 
 # seda
-Na ficção, a teia é quase mágica. E na vida real? A seda das aranhas de jardim tem rigidez de um e meio até doze gigapascais. E a conta do trem pede pouco mais de três. Ou seja... a seda de verdade já está dentro da faixa. Nessa, a ficção acertou.
+E a seda de verdade aguenta? Pra esse tranco, o fio precisa de uma rigidez de pouco mais de três gigapascais. A seda das aranhas de jardim vai de um e meio até doze. Ou seja: já está na faixa. Nessa, a ficção acertou.
 
 # campea
-E tem seda ainda melhor. Uma aranha de Madagascar faz a seda mais tenaz já medida: ela absorve mais de dez vezes a energia do Kevlar, o material dos coletes à prova de bala. E usa isso pra esticar teias por cima de rios inteiros.
+E ainda sobra margem. Frear um trem é absorver o tranco. E uma aranha de Madagascar faz a seda que mais absorve energia já medida: mais de dez vezes o Kevlar, o material dos coletes à prova de bala.
 
 # pulso
-O problema é o pulso. Gente não tem glândula de seda. E nem dá pra criar aranha em fazenda: elas comem umas às outras. Em dois mil e vinte e três, cientistas puseram genes de aranha no bicho-da-seda... e ele fiou um fio seis vezes mais tenaz que o Kevlar. A fábrica de seda já existe... mas é uma lagarta. Pra sair do pulso, faltaria a glândula.
+O problema é o pulso. Gente não tem glândula de seda. E nem dá pra criar aranha em fazenda: elas comem umas às outras. Em dois mil e vinte e três, cientistas puseram genes de aranha no bicho-da-seda... e ele fiou um fio seis vezes mais tenaz que o Kevlar. A fábrica existe... mas é uma lagarta.
 
 # placar
-Placar do Watt: seda forte o bastante, sim. Parar o trem, só na conta. Teia saindo do pulso, não. Veredito: em parte... a teia é possível. Quem não fabrica é o humano.
+Nota do Uót: em parte. A seda passa; quem reprova é o pulso.
 
 # loop
-E o Remo? Soltou a teia pra cima... e grudou o próprio cabelo no teto. A não ser que...
+E o Remo? Sem glândula, encheu o carretel com seda de bicho-da-seda, mirou no teto... e o fio grudou no próprio topete. A teia aguentou. A mira, nem tanto. Você confiaria num fio de seda?
 ```
 
 > **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: gancho promete a virada ("a parte difícil não é a teia"); cortada a frase de enchimento da cena `forca`; "mais resistente" virou "mais tenaz" (é o que o estudo mede: energia absorvida); 3,12 falado como "pouco mais de três"; a cena `pulso` perdeu a ressalva sobre a seda natural (fica só nas fontes).
 > O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
 
 
-**Contagem de palavras:** 292 (contagem automática da versão revisada).
+> **Revisão padrão v2 (18/12/2026):** gancho com o Uót apresentado e "nossa cobaia"; o peso do trem agora diz de onde vem (30 t ÷ 1,5 t por carro = 20 carros); `seda` sem pergunta solta e `campea` ligada ao tranco do trem; placar de 5 s. O loop paga o "a não ser que": o carretel usa seda de bicho-da-seda, a teia aguenta e o Remo fica pendurado pelo topete. Termina com pergunta.
 
-**Pergunta de virada:** só uma, "E na vida real?", na cena `seda`; a frase seguinte fala da seda de aranhas de verdade (fato do mundo), por isso não é "E no humano?".
+**Contagem de palavras:** 267 (gancho:38, forca:41, seda:44, campea:39, pulso:57, placar:13, loop:35; padrão v2, sem os nomes de cena).
+
+**Pergunta de virada:** nenhuma "E no humano?" nem "E na vida real?". A cena `seda` abre com "E a seda de verdade aguenta?", porque o assunto é o fio, não o corpo.
 
 ## DESIGN
 
@@ -65,7 +67,7 @@ E o Remo? Soltou a teia pra cima... e grudou o próprio cabelo no teto. A não s
 **gancho** (0 a ~9 s)
 - Tela: o Remo no parapeito de um prédio, cidade à noite com janelas acesas piscando; trilho elevado ao fundo.
 - Anima: em "soltasse teia", o Remo estica o braço e o fio dispara (whoosh) até um prédio vizinho; em "pular entre prédios", pêndulo curto com atraso em cadeia no cabelo e nas faixas; em "parar um trem", farol do trem invade o quadro pela direita. O Watt surge no canto antes de 3 s com a agulha no meio.
-- Impacto: em "vai testar", flash branco curto e o Remo encara a câmera (holo).
+- Impacto: em "dá a nota", o Watt pula no canto e o Remo encara a câmera (holo).
 - LAB: `TEIA PARA` / `UM TREM?`
 
 **forca** — `1 FORÇA`
@@ -77,14 +79,14 @@ E o Remo? Soltou a teia pra cima... e grudou o próprio cabelo no teto. A não s
 
 **seda** — `2 SEDA`
 - Tela: régua horizontal de 0 a 12 GPa. Faixa da seda de aranha de jardim pintada de rosa de 1,5 até 12; um marcador "3,12" (a conta do trem) cai do alto.
-- Anima: em "E na vida real?", corte para o microscópio (scan); em "um e meio até doze", a faixa rosa cresce da esquerda para a direita; em "três vírgula doze", o marcador cai e encaixa dentro da faixa (seal).
+- Anima: em "E a seda de verdade aguenta?", corte para o microscópio (scan); em "pouco mais de três", o marcador "3,12" fica no alto, esperando; em "um e meio até doze", a faixa rosa cresce da esquerda para a direita e o marcador cai e encaixa dentro dela (seal).
 - Impacto: em "a ficção acertou", carimbo verde "DENTRO DA FAIXA" (stamp).
 - LAB: `SEDA DE JARDIM` / `1,5 A 12 GPA` ; `O TREM PEDE` / `3,12 GPA` ; `DENTRO DA FAIXA`
 - Watt: agulha sobe para 0,6.
 
 **campea** — `3 CAMPEÃ`
 - Tela: rio largo, teia esticada de margem a margem; a aranha no centro. Gráfico de barras: Kevlar (barra curta cinza) contra a seda campeã (barra 10 vezes maior, ciano).
-- Anima: em "mais de dez vezes", a barra ciano sobe em 10 degraus com som crescente; em "coletes à prova de bala", um colete cinza aparece ao lado da barra do Kevlar; em "rios inteiros", a câmera faz pan lateral pela teia.
+- Anima: em "mais de dez vezes", a barra ciano sobe em 10 degraus com som crescente; em "coletes à prova de bala", um colete cinza aparece ao lado da barra do Kevlar; em "absorver o tranco", a câmera faz pan lateral pela teia sobre o rio, que balança e não arrebenta.
 - Impacto: em "dez vezes", a barra estoura o topo do quadro (bounce).
 - LAB: `10 VEZES` / `O KEVLAR` ; `TEIA SOBRE` / `UM RIO`
 - Watt: agulha 0,7.
@@ -92,17 +94,16 @@ E o Remo? Soltou a teia pra cima... e grudou o próprio cabelo no teto. A não s
 **pulso** — `4 PULSO`
 - Tela: o Remo olha o próprio pulso nu (raio X em pixel mostrando osso e músculo, nenhuma glândula). Depois, uma caixa com várias aranhas que se atacam (silhuetas, sem sangue). Depois, bicho-da-seda num casulo dourado.
 - Anima: em "glândula de seda", raio X varre o pulso (scan) e aparece um "X" vermelho onde estaria a glândula; em "comem umas às outras", aranhas da caixa somem uma a uma com gulp; em "bicho-da-seda", o fio dourado sai em espiral; em "seis vezes", barra 6x ao lado do Kevlar, menor que a barra da aranha campeã (que volta em fantasma).
-- Impacto: em "faltaria a glândula", o carretel do Remo engasga e solta um fiapo (fail).
+- Impacto: em "mas é uma lagarta", o carretel do Remo engasga e solta um fiapo (fail).
 - LAB: `GENTE NÃO TEM` / `GLÂNDULA` ; `2023: SEDA EM` / `BICHO-DA-SEDA` ; `6 VEZES` / `O KEVLAR`
 - Watt: agulha cai para 0,45.
 
-**placar**
-- Itens: `SEDA AGUENTA` (ok) ; `PARAR O TREM` (meio, "só na conta") ; `TEIA DO PULSO` (x).
-- Anima: cada item entra com stamp; veredito `EM PARTE` carimbado em âmbar.
+**placar** (~5 s)
+- Sem lista de itens: só o carimbo `EM PARTE` em âmbar (stamp, 'big') e o Watt reagindo; o título mostra `SEDA OK` / `PULSO NÃO`.
 
 **loop**
-- Tela: quarto do Remo. Ele aponta o carretel para cima, o fio volta e cola o topete no teto; ele fica pendurado pelo cabelo, pernas balançando (mola).
-- Impacto: em "teto", squeak e tremidinha; em "A não ser que...", zoom lento no carretel piscando.
+- Tela: quarto do Remo. Em "seda de bicho-da-seda", ele enrola no carretel um fio dourado que sai de um casulo (a lagarta acena). Em "mirou no teto", aponta para cima e dispara; o fio cola no topete e ele fica pendurado pelo cabelo, pernas balançando (mola), o fio esticado sem arrebentar.
+- Impacto: em "a teia aguentou", punch no fio (tremidinha); em "a mira, nem tanto", o Remo gira devagar pendurado (squeak). Na pergunta, o Watt aponta para a câmera. Último quadro igual ao primeiro do gancho (loop), sem quadro preto nem clarão.
 
 ### Selos de capítulo
 `1 FORÇA`, `2 SEDA`, `3 CAMPEÃ`, `4 PULSO`

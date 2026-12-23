@@ -13,5 +13,6 @@ Pergunta: quantos balões levantam uma casa? Veredito: em parte.
 | 1 litro = 1 grama | Hélio ergue ~1 g por litro (~1 kg por m³) | Conferido | [Smithsonian, How Things Fly](https://howthingsfly.si.edu/ask-an-explainer/what-equation-find-how-much-helium-you-have-have-displace-certain-amount-weight); [CNES](https://cnes.fr/en/node/4344) |
 | Carro de 1 t | 1.000.000 g → 1 milhão de litros | Conta | — |
 | Balão grande ~7 kg | 4/3·π·1,2³ ≈ 7,2 m³ ≈ 7 kg de empuxo bruto | Conta | — |
+| Casinha de 2011 em balão de festa (v2) | 300 × 7,2 kg ≈ 2,16 t de empuxo; 2.160.000 g ÷ 14 g ≈ 154 mil ("uns cento e cinquenta mil") | Conta | — |
 | Balão de festa | 30 cm: 4/3·π·0,15³ ≈ 14 L ≈ 14 g; 1 t ÷ 14 g ≈ 71 mil balões | Conta | — |
 | Não usado | Peso de casa de tijolo em toneladas: só estimativas de blog/fórum (50 a 200 t) | — | — |

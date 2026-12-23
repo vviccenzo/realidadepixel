@@ -14,3 +14,4 @@ Pergunta: dá pra voar com uma armadura de jatos? Veredito: em parte; voa, mas a
 | Aço | Densidade do aço comum 7,85 g/cm³ | Conferido | [Physics Factbook](https://hypertextbook.com/facts/2004/KarenSutherland.shtml) |
 | Blindagem | 1 cm de aço no corpo todo: 1,7 x 0,01 x 7.850 = 133 kg (contra 144 kg de empuxo) | Conta | — |
 | Potência | 1.050 cv = 10,5 carros de 100 cv; 136,9 / 51,5 = 2,7x | Conta | — |
+| Alcance (v2) | 4 min a 136 km/h: 136 × 4 ÷ 60 ≈ 9 km (teto: o recorde de velocidade e a duração típica não são do mesmo voo) | Conta | — |

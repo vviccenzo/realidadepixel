@@ -2,39 +2,41 @@
 
 - **Inspiração (não citar no vídeo):** o mutante de garras de metal que se cura de tudo.
 - **Veredito:** em parte
-- **Duração estimada:** ~115 s (edge-tts a +15%, ~2,6 palavras por segundo, com as pausas das reticências)
+- **Duração estimada:** ~97 s (edge-tts a +15%, ~2,6 palavras por segundo, com as pausas das reticências)
 - **Slug:** `regenerar` · fatos em `conhecimento/episodios/regenerar.md`
 
 ## ROTEIRO
 
 ```
 # gancho
-E se o seu corpo se curasse de qualquer ferida? Corte que fecha em segundos... até um braço que nasce de novo. Um bicho já faz isso. E um órgão seu também. O Remo, nosso cobaia, vai testar.
+E se o seu corpo se curasse de qualquer ferida? Corte que fecha em segundos... até um braço que nasce de novo. Um bicho já faz isso. E um órgão seu também. O Remo, nossa cobaia, testa... e o Uót, nosso medidor, dá a nota.
 
 # salamandra
-O campeão existe: uma salamandra mexicana que vive na água. Se ela perde uma pata... as células do toco voltam a ser "coringa" e montam uma pata nova inteira, com osso, músculo e nervo. Em algumas semanas, está pronta. E sem cicatriz nenhuma.
+O campeão existe: uma salamandra mexicana que vive na água. Se ela perde uma pata, as células do toco voltam a ser "coringa" e montam uma pata nova inteira, com osso, músculo e nervo. Em algumas semanas. E sem cicatriz nenhuma.
 
 # verme
-E até onde isso vai? Em mil oitocentos e noventa e oito, um cientista cortou um verme achatado em pedacinhos. Um pedaço quase trezentas vezes menor que o verme... refez o bicho inteiro. É como um farelo de você virar uma pessoa nova, com cabeça e tudo.
+E até onde isso vai? Em mil oitocentos e noventa e oito, um cientista cortou um verme achatado em pedacinhos. Um pedaço quase trezentas vezes menor que o verme... refez o bicho inteiro, com cabeça e tudo.
 
 # figado
-E no humano? A gente tem um campeão escondido: o fígado. Quem doa metade do fígado pra um transplante... em seis semanas já tem uns oitenta por cento do tamanho de volta. Mas só ele faz isso. Um dedo inteiro, um braço... não voltam. Fica um toco com cicatriz.
+E no humano? A gente tem um campeão escondido: o fígado. Quem doa metade do fígado pra um transplante, em seis semanas já tem uns oitenta por cento do tamanho de volta. Mas só ele faz isso. Um dedo inteiro, um braço... não voltam.
 
 # cicatriz
-Por quê? O nosso corpo prefere fechar rápido com cicatriz, pra parar o sangue e as infecções. A salamandra não faz cicatriz... por isso consegue refazer. Pra regenerar um braço, a gente teria que trocar a cicatriz pelo modo salamandra. Cientistas já acharam algumas moléculas desse modo... mas ninguém ligou isso num humano.
+Por quê? O nosso corpo prefere fechar rápido com cicatriz, pra parar o sangue e as infecções. A salamandra não faz cicatriz... por isso consegue refazer. Cientistas já acharam algumas moléculas desse modo salamandra... mas ninguém ligou isso num humano.
 
 # placar
-Placar do Watt: fígado que volta, sim. Corte que fecha em segundos, não. Braço que nasce de novo, não. Veredito: em parte... o fígado já faz, o resto ainda é salamandra.
+Nota do Uót: em parte. Seu fígado é herói; o braço, não.
 
 # loop
-E o Remo? Cortou o dedo no papel... e ficou esperando fechar em segundos. Três dias depois, só um band-aid e muita paciência. A não ser que...
+E o Remo? Cortou o dedo no papel... e ficou encarando, esperando fechar em segundos. Nada. Só um band-aid. Pelo menos, se precisar, o fígado dele volta. E você: que parte do corpo queria que voltasse?
 ```
 
 > **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: gancho antecipa a salamandra e o fígado; "um, duzentos e setenta e nove avos" virou "quase trezentas vezes menor"; "um dedo cortado" virou "um dedo inteiro" (ponta de dedo às vezes regenera); loop ajustado: corte de papel não faz nascer dedo.
 > O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
 
 
-**Contagem de palavras:** 295 (contagem automática da versão revisada).
+> **Revisão padrão v2 (18/12/2026):** gancho com o Uót e "nossa cobaia"; `verme` encurtado; placar de 5 s. O loop sai do "três dias" sem fonte e fecha com o que é verdade: o dedo não regenera, mas o fígado volta. Termina com pergunta.
+
+**Contagem de palavras:** 255 (gancho:45, salamandra:41, verme:37, figado:44, cicatriz:40, placar:12, loop:36; padrão v2, sem os nomes de cena).
 
 ## DESIGN
 
@@ -50,13 +52,13 @@ E o Remo? Cortou o dedo no papel... e ficou esperando fechar em segundos. Três 
 - Fígado: forma estilizada de duas partes em vinho, sem realismo médico.
 
 **Por cena**
-- **gancho** — Remo se corta de leve no papel (traço fino), brilho verde fecha na hora (`seal`). Em "osso que cola", raio X de um osso trincado que se junta (`catch`). Em "braço que nasce de novo", silhueta de braço se desenha em contorno pontilhado. `stamp` em "vai testar".
+- **gancho** — Remo se corta de leve no papel (traço fino), brilho verde fecha na hora (`seal`). Em "osso que cola", raio X de um osso trincado que se junta (`catch`). Em "braço que nasce de novo", silhueta de braço se desenha em contorno pontilhado. `stamp` em "dá a nota", com o Watt pulando no canto.
 - **salamandra** — painel 1: salamandra no aquário; a pata da frente some num corte de câmera (sem mostrar corte), aparece o toco. Em "células... coringa", bolinhas multicoloridas se juntam no toco (botão). Em "osso, músculo e nervo", três camadas se desenham uma por vez (branco, vermelho, amarelo). Calendário passa folhas em "algumas semanas" (`toss` de folhas). Em "sem cicatriz", lupa passa pela pata nova: pele lisa, brilho (`holo`).
 - **verme** — painel 2: bancada com data "1898". O verme é dividido por linhas pontilhadas em muitos pedaços; um pedacinho brilha "1/279" e cresce até o verme inteiro com cabeça (`bounce`). Em "um farelo de você", miniatura do Remo surge de um farelo (piada visual rápida).
-- **fígado** — painel 3: silhueta neutra de pessoa com o fígado destacado; metade some em "doa metade"; barra de tamanho enche até 80% enquanto um calendário mostra "6 SEMANAS" (`seal`). Em "um dedo cortado, um braço... não volta", mão do Remo com contorno pontilhado de um dedo que não preenche, piscando cinza (`fail`).
+- **fígado** — painel 3: silhueta neutra de pessoa com o fígado destacado; metade some em "doa metade"; barra de tamanho enche até 80% enquanto um calendário mostra "6 SEMANAS" (`seal`). Em "um dedo inteiro, um braço... não voltam", mão do Remo com contorno pontilhado de um dedo que não preenche, piscando cinza (`fail`).
 - **cicatriz** — painel 4: zoom na pele; à esquerda (humano) fibras se cruzam rápido e fecham com uma faixa clara (cicatriz) em "fechar rápido"; à direita (salamandra) bolinhas-coringa crescem num botão. Em "trocar a cicatriz pelo modo salamandra", interruptor grande "CICATRIZ / SALAMANDRA" com a alavanca travada no meio (`squeak` do mecanismo). Em "algumas moléculas", 2 frascos brilhando na bancada.
-- **placar** — itens com `scan`, veredito com `stamp`.
-- **loop** — Remo se corta no papel, cola um band-aid e fica encarando o dedo; relógio de parede gira rápido, calendário vira 3 semanas; barba cresce, nada no dedo muda (`laugh` abafado de fundo). "A não ser que..." = Remo olha pra salamandra no aquário, ela sorri (`holo`).
+- **placar** (~5 s) — sem lista de itens: carimbo do veredito com `stamp` 'big' e o Watt reagindo.
+- **loop** — Remo se corta no papel e fica encarando o dedo, esperando; relógio de parede gira rápido; em "nada", o corte continua igual; em "só um band-aid", ele cola o band-aid, conformado. Em "o fígado dele volta", raio X na barriga: o fígado brilha verde-menta e dá uma piscadinha (`holo`). Na pergunta, o Watt aponta para a câmera. Último quadro igual ao primeiro do gancho (loop), sem quadro preto nem clarão.
 
 **Títulos de tela (LAB)**
 - salamandra: `PATA NOVA` / `INTEIRA` · `OSSO MÚSCULO` / `E NERVO` · `EM SEMANAS` · `ZERO CICATRIZ`
@@ -66,11 +68,7 @@ E o Remo? Cortou o dedo no papel... e ficou esperando fechar em segundos. Três 
 
 **Selos de capítulo:** `1 ANFÍBIO` · `2 VERME` · `3 FÍGADO` · `4 CICATRIZ` · `PLACAR`
 
-**Placar (ícones)**
-- FÍGADO QUE VOLTA — ok
-- CORTE QUE FECHA EM SEGUNDOS — x
-- BRAÇO QUE NASCE DE NOVO — x
-- Veredito: EM PARTE
+**Placar:** só o veredito EM PARTE (sem itens; ~5 s).
 
 ## FONTES
 

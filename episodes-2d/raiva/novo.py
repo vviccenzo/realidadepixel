@@ -7,6 +7,7 @@ import math, os, sys, json, pickle, subprocess
 import numpy as np
 from PIL import Image
 import epsm as E
+import padrao2 as P2
 import ep
 from ep import rect, line, disc, ease, cl, lerp, tw, draw_text, hx, wrap
 
@@ -40,22 +41,7 @@ def fim_cena(cena):
 
 
 def _chunks():
-    out, cur = [], []
-    def flush():
-        if cur: out.append(list(cur)); cur.clear()
-    for w in WORDS:
-        txt = w['w'].upper()
-        trial = ' '.join(x['txt'] for x in cur + [dict(txt=txt)])
-        if cur and (len(wrap(trial, 2, E.SUBW)) > 2 or len(cur) >= 5): flush()
-        cur.append(dict(txt=txt, t0=w['t0'], t1=w['t1']))
-        if txt.endswith(('.', '?', ':', '!')) or (txt.endswith('...') and len(cur) >= 2): flush()
-    flush()
-    res = []
-    for k, c in enumerate(out):
-        a = c[0]['t0'] - 0.05
-        nxt = out[k + 1][0]['t0'] - 0.05 if k + 1 < len(out) else DURATION
-        res.append((a, min(nxt, c[-1]['t1'] + 0.7), c))
-    return res
+    return P2.chunks(WORDS, tw, E.SUBW, DURATION)
 E.CHUNKS = _chunks()
 
 
@@ -76,11 +62,32 @@ def needle_from(lista):
     return f
 
 
-def finish(img, t, ch, accs, occ, wmood, needle, seals, lab, flash, check):
+WATT_XY = (238, 140)   # canto de cima à direita da cena (padrão v2)
+WATT_T0 = 1.0          # quando o Watt aparece (0 = desde o 1º quadro, para o loop emendar)
+WATT_JUMPS = []        # tempos em que o Watt dá um pulo (reação aos momentos grandes)
+SEAL_DUR = 1.6         # padrão v2: selo de capítulo na tela por pelo menos 1,5 s
+punch = P2.punch
+
+
+def watt_jump(t):
+    """deslocamento vertical do pulo do Watt (antecipa, sobe 12 px, cai com quique), a 12 fps"""
+    tq = math.floor(t * 12) / 12
+    for a in WATT_JUMPS:
+        k = tq - a
+        if 0 <= k < 0.6:
+            if k < 0.08: return 2                       # antecipação (agacha)
+            if k < 0.45: return -int(round(12 * math.sin(math.pi * (k - 0.08) / 0.37)))
+            return 1 if k < 0.52 else 0                 # pousa
+    return 0
+
+
+def finish(img, t, ch, accs, occ, wmood, needle, seals, lab, flash, check, tw_=None):
+    """tw_: tempo usado na animação do Watt (o loop final passa t - DURATION para emendar com o 1º quadro)"""
     acc = hx(accs[ch])
-    if t >= 1.0:
-        occ.append(ep.watt(img, 30, 146, t, wmood, 1, needle + 0.03 * math.sin(t * 3)))
-    sealt = [a for a in seals if a <= t < a + 1.2]
+    tw_ = t if tw_ is None else tw_
+    if t >= WATT_T0:
+        occ.append(ep.watt(img, WATT_XY[0], WATT_XY[1] + watt_jump(t), tw_, wmood, 1, needle + 0.03 * math.sin(tw_ * 3)))
+    sealt = [a for a in seals if a <= t < a + SEAL_DUR]
     if sealt:
         st_ = seals[sealt[0]]; w = tw(st_, 2) + 12; x = (30 + 225 - w) // 2; y = 96
         rect(img, x - 1, y - 1, w + 2, 22, K['ink']); rect(img, x, y, w, 20, acc)
@@ -91,7 +98,8 @@ def finish(img, t, ch, accs, occ, wmood, needle, seals, lab, flash, check):
                 E.title(img, m, acc if c == 'acc' else K['white'], s)
                 break
     E.subtitles(img, t, acc)
-    draw_text(img, '@realidadepixel', 31, 69, K['f2'], 1)
+    # padrão v2: @ com contorno (fica legível também em fundo claro)
+    ep.text(img, '@realidadepixel', (AW - tw('@realidadepixel', 2)) // 2, E.HANDLE_Y, K['f2'], 2, record=False)
     if flash:
         img = np.maximum(img, (img.astype(np.uint16) // 2 + 120).clip(0, 255).astype(np.uint8))
     img = ep.quantize(img, accs[ch])
@@ -111,7 +119,7 @@ def main(frame):
     if '--frames' in sys.argv:
         os.makedirs(os.path.join(HERE, 'stills'), exist_ok=True)
         for ts in sys.argv[sys.argv.index('--frames') + 1].split(','):
-            Image.fromarray(upscale(frame(float(ts)))).save(os.path.join(HERE, 'stills', f'f{float(ts):06.2f}.png'))
+            Image.fromarray(upscale(frame(int(float(ts) * 12) / 12))).save(os.path.join(HERE, 'stills', f'f{float(ts):06.2f}.png'))
         return
     a = float(sys.argv[1]); b = DURATION if sys.argv[2] == 'END' else min(DURATION, float(sys.argv[2])); tag = sys.argv[3]
     out = os.path.join(HERE, f'{tag}.mp4'); chk = []
@@ -119,8 +127,13 @@ def main(frame):
                           '-vf', 'scale=1080:1920:flags=neighbor', '-c:v', 'libx264', '-preset', 'veryfast', '-b:v', '12M', '-minrate', '12M',
                           '-maxrate', '12M', '-bufsize', '12M', '-x264-params', 'nal-hrd=cbr:force-cfr=1', '-pix_fmt', 'yuv420p', '-r', '30',
                           out + '.tmp.mp4'], stdin=subprocess.PIPE)
+    # animação em passos de pixel art: 12 poses por segundo (cada quadro calculado vale 2 ou 3 quadros de vídeo)
+    last_k, buf = None, None
     for f in range(int(round(a * 30)), int(round(b * 30))):
-        p.stdin.write(np.ascontiguousarray(frame(f / 30, chk)).tobytes())
+        k = int(f / 30 * 12 + 1e-6)
+        if k != last_k:
+            buf = np.ascontiguousarray(frame(k / 12, chk)).tobytes(); last_k = k
+        p.stdin.write(buf)
     p.stdin.close(); p.wait()
     if p.returncode == 0: os.replace(out + '.tmp.mp4', out)
     pickle.dump(chk, open(os.path.join(HERE, f'{tag}.pkl'), 'wb'))

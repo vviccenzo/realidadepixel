@@ -2,39 +2,41 @@
 
 - **Inspiração (só referência interna, não citar no vídeo):** o vilão roxo da luva com pedras que estala os dedos.
 - **Título no vídeo:** "O estalo que apaga tudo?" / "Ficção científica na vida real"
-- **Duração estimada:** ~115 s (288 palavras com a voz a +15%)
+- **Duração estimada:** ~102 s (269 palavras com a voz a +15%)
 - **Veredito:** impossível (com luva de metal, nem o estalo sai direito)
 
 ## ROTEIRO
 
 ```
 # gancho
-E se um estalar de dedos apagasse metade de tudo? Na ficção, um vilão de luva brilhante faz isso num segundo. Só que a ciência testou o estalo com luva de metal... e o resultado estraga o plano. O Remo, nosso cobaia, vai testar.
+E se um estalar de dedos apagasse metade de tudo? Na ficção, basta uma luva brilhante. Só que a ciência testou o estalo com dedais de metal... e o resultado estraga o plano. O Remo, nossa cobaia, testa... e o Uót, nosso medidor, dá a nota.
 
 # rapido
-Primeiro, a velocidade. Cientistas filmaram estalos com câmeras ultrarrápidas. Um estalo inteiro dura uns sete milésimos de segundo... vinte vezes mais rápido que uma piscada. Antes do seu olho terminar de fechar, o dedo já saiu do polegar, bateu na palma e fez o barulho.
+Primeiro, a velocidade. Filmado com câmera ultrarrápida, um estalo inteiro dura uns sete milésimos de segundo... vinte vezes mais rápido que uma piscada. Antes do seu olho fechar, o dedo já saiu do polegar, bateu na palma e fez o barulho.
 
 # aceleracao
-E é recorde. O dedo gira a sete mil e oitocentos graus por segundo. Se ele não parasse na palma, daria mais de vinte voltas num segundo. E a arrancada é quase três vezes maior que a do braço de um arremessador profissional. É o movimento mais acelerado do corpo humano já medido.
+E é recorde. O dedo gira a sete mil e oitocentos graus por segundo: se não parasse na palma, daria mais de vinte voltas num segundo. É a arrancada de giro mais forte já medida no corpo humano, maior que a do braço de um arremessador profissional.
 
 # atrito
-O segredo é o atrito. O dedo trava no polegar, acumula força e solta de uma vez, como um elástico. Com o dedo escorregadio, ele não trava. Com borracha, ele agarra demais e perde velocidade. O estalo só funciona com o atrito na medida certa.
+O segredo é o atrito. O dedo trava no polegar, acumula força e solta de uma vez, como um elástico. Escorregadio, ele não trava. Com borracha, agarra demais e perde velocidade. Só funciona com o atrito na medida certa.
 
 # luva
-E a luva? Os cientistas testaram com dedais de metal, pra imitar uma luva de armadura. O estalo perdeu velocidade de forma drástica. Ou seja: com a luva de metal, o estalo mal sai. Pra funcionar, a luva teria que ter a ponta dos dedos de pele.
+E a luva? Os cientistas puseram dedais de metal no dedo, pra imitar uma luva de armadura. A velocidade despencou. Ou seja: com luva de metal, o estalo mal sai. Pra funcionar, a luva teria que deixar a ponta dos dedos de pele.
 
 # placar
-Placar do Watt: estalo ultrarrápido, sim. Estalar de luva de metal, quase nada. Sumir com metade de tudo, não. Veredito: impossível... a luva que daria o poder é o que estraga o estalo.
+Nota do Uót: impossível. A luva que dá o poder estraga o estalo.
 
 # loop
-E o Remo? Estalou os dedos de luva... e ninguém ouviu nada. Nem o próprio Remo. A não ser que...
+E o Remo? Estalou de luva... e nada. Nem um tic. Então cortou a ponta dos dedos da luva e estalou de novo: estalo perfeito! E metade das coisas? Continuou tudo no lugar. O que você sumiria com um estalo?
 ```
 
 > **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: gancho antecipa o teste com luva de metal (era o melhor fato e só aparecia na cena 4); saiu "E no humano, tem algo mais rápido? Não."; "um milhão e meio de graus por segundo ao quadrado" virou "quase três vezes o braço de um arremessador" (o número certo é 1,6 milhão e ninguém visualiza a unidade); "já medido" no superlativo.
 > O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
 
 
-**Contagem de palavras:** 294 (contagem automática da versão revisada).
+> **Revisão padrão v2 (18/12/2026):** gancho com o Uót e "nossa cobaia"; saiu o "quase três vezes o arremessador", que não está nas fontes (fica "maior que"); placar de 5 s. O loop paga o "a não ser que": o Remo corta a ponta dos dedos da luva, o estalo sai e nada some. Termina com pergunta.
+
+**Contagem de palavras:** 269 (gancho:46, rapido:41, aceleracao:47, atrito:39, luva:43, placar:13, loop:40; padrão v2, sem os nomes de cena).
 
 **Pergunta de virada:** nenhuma "E no humano?". Na cena `aceleracao` a revisão tirou "E no humano, tem algo mais rápido? Não." e a cena começa direto no fato ("E é recorde."). Na cena `luva` a pergunta é "E a luva?", porque o assunto é o objeto.
 
@@ -62,8 +64,8 @@ E o Remo? Estalou os dedos de luva... e ninguém ouviu nada. Nem o próprio Remo
 
 **gancho**
 - Tela: o Remo na plataforma de pedra, planeta ao fundo, manopla brilhando.
-- Anima: em "estalar de dedos", close na mão (zap); em "metade de tudo", metade dos objetos da cena se desmancha em pixels que sobem; em "quão forte", corte seco para o Remo sem capa no laboratório, segurando a mão nua. Watt entra antes de 3 s.
-- Impacto: em "vai testar", flash e estalo seco (catch).
+- Anima: em "estalar de dedos", close na mão (zap); em "metade de tudo", metade dos objetos da cena se desmancha em pixels que sobem; em "dedais de metal", corte seco para o Remo sem capa no laboratório, segurando a mão nua. Watt entra antes de 3 s.
+- Impacto: em "dá a nota", estalo seco e o Watt pula no canto (catch).
 - LAB: `O ESTALO QUE` / `APAGA TUDO?`
 
 **rapido** — `1 RAPIDEZ`
@@ -76,8 +78,8 @@ E o Remo? Estalou os dedos de luva... e ninguém ouviu nada. Nem o próprio Remo
 **aceleracao** — `2 GIRO`
 - Tela: transferidor gigante atrás da mão; contador de graus girando; à direita, silhueta de um arremessador (boné sem logo) com o braço girando, barra comparativa.
 - Anima: em "sete mil e oitocentos", o contador de graus voa de 0 a 7800; em "vinte voltas", o dedo vira um ponteiro e dá 20 voltas rápidas (whoosh); em "arremessador", as duas barras sobem e a do dedo passa a do braço.
-- Impacto: em "mais acelerado do corpo", medalha "TOP 1" carimbada na ponta do dedo (stamp).
-- LAB: `7.800 GRAUS` / `POR SEGUNDO` ; `+1,5 MILHÃO` / `DE ACELERAÇÃO` ; `MAIS QUE UM` / `ARREMESSADOR`
+- Impacto: em "já medida no corpo humano", medalha "TOP 1" carimbada na ponta do dedo (stamp).
+- LAB: `7.800 GRAUS` / `POR SEGUNDO` ; `+20 VOLTAS` / `POR SEGUNDO` ; `MAIS QUE UM` / `ARREMESSADOR`
 - Watt: agulha 0,55.
 
 **atrito** — `3 ATRITO`
@@ -89,18 +91,17 @@ E o Remo? Estalou os dedos de luva... e ninguém ouviu nada. Nem o próprio Remo
 
 **luva** — `4 LUVA`
 - Tela: o Remo coloca dedais de cobre; gráfico de velocidade com duas barras (dedo nu, dedo com dedal), a segunda despencando.
-- Anima: em "dedais de metal", três dedais encaixam nos dedos com clique (step); em "perdeu velocidade de forma drástica", a barra cai como elevador (avalanche); em "mal sai", o Remo estala e só sai um "tic" fraco, com fumacinha.
+- Anima: em "dedais de metal", três dedais encaixam nos dedos com clique (step); em "a velocidade despencou", a barra cai como elevador (avalanche); em "mal sai", o Remo estala e só sai um "tic" fraco, com fumacinha.
 - Impacto: em "ponta dos dedos de pele", a manopla aparece em fantasma com as pontas dos dedos cortadas, mostrando pele (scan).
 - LAB: `DEDAIS DE METAL` ; `VELOCIDADE` / `DESPENCA` ; `LUVA PRECISA` / `DE PONTA NUA`
 - Watt: agulha cai para 0,1.
 
-**placar**
-- Itens: `ESTALO RÁPIDO` (ok) ; `COM LUVA` (meio, "quase nada") ; `SUMIR COM TUDO` (x).
-- Veredito `IMPOSSÍVEL` carimbado em vermelho.
+**placar** (~5 s)
+- Sem lista de itens: só o carimbo `IMPOSSÍVEL` em vermelho (stamp, 'big'); o título mostra `A LUVA ESTRAGA` / `O ESTALO`.
 
 **loop**
-- Tela: o Remo de manopla, plataforma de pedra. Ele estala com força: nenhum som, nada some. Um grilo (pixel) faz cri-cri ao fundo.
-- Impacto: em "nem o próprio Remo", ele encosta a orelha na manopla, confuso; em "A não ser que...", um dos cristais pisca.
+- Tela: o Remo de manopla, plataforma de pedra. Em "e nada", ele estala com força: nenhum som, nada some; um grilo (pixel) faz cri-cri ao fundo. Em "cortou a ponta dos dedos", tesoura corta as pontas da manopla e aparecem os dedos de pele. Em "estalo perfeito", estala de novo: anel de som saindo da mão (catch, 'big').
+- Impacto: em "continuou tudo no lugar", as pedras, o cone e a planta do gancho continuam inteiros, e o Remo olha em volta, decepcionado. Na pergunta, o Watt aponta para a câmera. Último quadro igual ao primeiro do gancho (loop), sem quadro preto nem clarão.
 
 ### Selos de capítulo
 `1 RAPIDEZ`, `2 GIRO`, `3 ATRITO`, `4 LUVA`

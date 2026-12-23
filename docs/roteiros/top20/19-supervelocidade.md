@@ -2,36 +2,38 @@
 
 - **Inspiração (não citar no vídeo):** o herói velocista de uniforme vermelho.
 - **Título genérico:** "O corredor mais rápido que o som".
-- **Duração estimada:** ~115 s (305 palavras, voz a +15%).
-- **Pergunta de virada:** "E no humano?" no trecho 3 (a frase seguinte é sobre o pé e o músculo do velocista). No trecho do ar não há pergunta de virada ("E o ar?" já é a pergunta).
+- **Duração estimada:** ~100 s (269 palavras, voz a +15%).
+- **Pergunta de virada:** "E o corpo aguenta?" no trecho 3 (v2: o "E no humano?" ficava vazio, porque o vídeo inteiro já é sobre o corpo humano). No trecho do ar não há pergunta de virada ("E o ar?" já é a pergunta).
 - **Por que é/não é possível e o que precisaria:** a energia sobe com o quadrado da velocidade (28x mais rápido = ~780x mais energia), o limite do corpo é o tempo de contato do pé (no máximo ~60 km/h) e, no som, o ar empurra com quase 7 toneladas e forma onda de choque. Precisaria de um pé que empurra mais rápido que qualquer músculo e de um corpo que aguente o vento de um avião supersônico.
 
 ## ROTEIRO
 
 ```
 # gancho
-E se você corresse mais rápido que o som? Atravessar a cidade num piscar de olhos e chegar antes do próprio grito. O Remo, nosso cobaia, vai testar.
+E se você corresse mais rápido que o som? Gritar, sair correndo... e chegar antes do próprio grito. O Remo, nossa cobaia, testa... e o Uót, nosso medidor, dá a nota.
 
 # recorde
 Primeiro, o recorde. O humano mais rápido já medido chegou a quarenta e quatro quilômetros por hora, no melhor trecho de uma corrida de cem metros. É a velocidade de um carro na rua do bairro. O som, no ar, anda a mil duzentos e trinta e cinco por hora... quase vinte e oito vezes mais.
 
 # energia
-E a energia? Ela cresce com o quadrado da velocidade. Duas vezes mais rápido pede quatro vezes mais energia. Vinte e oito vezes mais rápido pede umas setecentas e oitenta vezes mais. É como se o corpo tivesse que fazer, sozinho, o trabalho de setecentos e oitenta velocistas.
+E a energia? Ela cresce com o quadrado da velocidade. Duas vezes mais rápido pede quatro vezes mais energia. Vinte e oito vezes mais rápido pede vinte e oito vezes vinte e oito: umas setecentas e oitenta vezes mais.
 
 # pe
-E no humano? O freio está no pé. Um estudo de dois mil e dez mostrou que o velocista fica menos de um décimo de segundo com o pé no chão... e o limite é o tempo pra empurrar, não a força. No limite, a conta dá uns sessenta por hora. Pra ir além, o pé teria que empurrar mais rápido que o músculo consegue.
+E o corpo aguenta? O freio está no pé. Um estudo de dois mil e dez mostrou que o velocista fica menos de um décimo de segundo com o pé no chão... e o limite é o tempo pra empurrar, não a força. Pela conta dos cientistas, o máximo fica em uns sessenta por hora.
 
 # ar
-E o ar? No tiro de cem metros, quase toda a energia já vai pra empurrar o ar. Na velocidade do som, a força do vento no peito seria de quase sete toneladas... o peso de uns seis carros. E na frente do corpo nasceria uma onda de choque: o estrondo sônico.
+E o ar? Na velocidade do som, o vento no peito empurraria com quase sete toneladas... o peso de uns seis carros. E na frente do corpo nasceria uma onda de choque: o estrondo sônico.
 
 # placar
-Placar do Watt: correr como o recordista, quarenta e quatro por hora. Sessenta, talvez, no limite. Velocidade do som, não. Veredito: correr mais rápido que o som é impossível... pra passar do som, só sentado num avião.
+Nota do Uót: impossível. O corpo trava lá pelos sessenta por hora.
 
 # loop
-E o Remo? Correu mais rápido que o som... do despertador. Mas o despertador tinha tocado uma hora antes. A não ser que...
+E o Remo? Gritou e saiu correndo... e o grito chegou primeiro. A não ser que... ele pegue um avião mais rápido que o som. Aí, sim: chega antes do próprio barulho. Sentadinho. E você: com essa velocidade, ia pra onde?
 ```
 
-**Contagem:** 305 palavras (gancho 28, recorde 56, energia 48, pe 65, ar 52, placar 37, loop 23).
+> **Revisão padrão v2 (18/12/2026):** Gancho só promete "chegar antes do próprio grito"; "E no humano?" trocado por "E o corpo aguenta?"; a conta 28 × 28 é dita; o 60 km/h vem "pela conta dos cientistas"; cortados os 92% do arrasto (segundo número para o ar); placar de ~5 s; loop novo: o grito ganha, a não ser que ele pegue um avião mais rápido que o som (chega antes do próprio barulho), mais pergunta.
+
+**Contagem de palavras (v2):** 269 (gancho:31, recorde:56, energia:39, pe:55, ar:35, placar:12, loop:41)
 
 ## DESIGN
 
@@ -51,35 +53,30 @@ E o Remo? Correu mais rápido que o som... do despertador. Mas o despertador tin
 - Rastro de velocidade: **linhas retas verde-limão com pontilhado**, não raios elétricos.
 
 ### Cenas
-**gancho:** Remo na largada; dispara em "atravessar a cidade" (**whoosh** + rastro limão). Em "chegar antes do próprio grito", ele grita (balão com "AAH") e o balão chega depois dele, ele olha pra trás surpreso. Selo "SOM" com **stamp** em "vai testar".
+**gancho:** Remo na largada; grita em "Gritar" (balão com "AAH") e dispara em "sair correndo" (**whoosh** + rastro limão). Em "chegar antes do próprio grito", ele chega e olha pra trás esperando o balão "AAH". Selo "SOM" com **stamp** em "dá a nota".
 
 **1 recorde:** velocista genérico (silhueta azul-marinho) corre; velocímetro sobe até "44,7 KM/H" em "quarenta e quatro" (**scan**). Carrinho na rua do bairro ao lado no mesmo ritmo. Em "mil duzentos e trinta e cinco", uma onda de som (arcos concêntricos) passa por eles como um raio e o placar de barras mostra 1 bloco x 28 blocos (sobem em cascata, **avalanche**).
 - Títulos: `RECORDE: / 44,7 KM/H` / `SOM: / 1.235 KM/H` / `28 VEZES / MAIS RÁPIDO`.
 
-**2 energia:** gráfico de curva quadrática (y = x²) desenhando-se da esquerda pra direita. Marcadores: "2X = 4X" pisca em "quatro vezes", "28X = 780X" no topo em "setecentas e oitenta" (**zap** + tremida). Depois, fileira de velocistas idênticos se multiplicando até encher a tela (ícones pequenos) em "setecentos e oitenta velocistas".
-- Títulos: `2X MAIS RÁPIDO / = 4X ENERGIA` / `28X MAIS RÁPIDO / = 780X ENERGIA` / `780 VELOCISTAS`.
+**2 energia:** gráfico de curva quadrática (y = x²) desenhando-se da esquerda pra direita. Marcadores: "2X = 4X" pisca em "quatro vezes", "28 X 28 = 780X" no topo em "setecentas e oitenta" (**zap** + tremida).
+- Títulos: `2X MAIS RÁPIDO / = 4X ENERGIA` / `28X MAIS RÁPIDO / = 780X ENERGIA`.
 - Selo: `2 ENERGIA`.
 
 **3 pé:** câmera lenta: pé do Remo toca a pista, contador de tempo "0,1 S" aparece; anima o pé tocando e saindo (quadros-chave de pisada em 3 quadros). Em "o tempo pra empurrar, não a força", ícone de cronômetro grande vence um ícone de músculo (balança pende pro cronômetro, **step**). Velocímetro marca "60 KM/H" e trava (**seal**).
 - Títulos: `PÉ NO CHÃO: / MENOS DE 0,1 S` / `LIMITE: TEMPO, / NÃO FORÇA` / `MÁXIMO: / CERCA DE 60 KM/H`.
 
-**4 ar:** túnel de vento: linhas de ar batendo no Remo. Em "quase toda a energia", gráfico de pizza com 92 por cento roxo. Em "quase sete toneladas", seis carrinhos empilhados caem em cima de uma seta empurrando o peito do Remo (**avalanche** + tremida). Em "onda de choque", um cone branco se forma na frente dele e explode em anéis (**shatter** com flash de 1 quadro).
-- Títulos: `92 POR CENTO / VAI PRO AR` / `NO SOM: QUASE / 7 TONELADAS` / `= 6 CARROS` / `ONDA DE CHOQUE`.
+**4 ar:** túnel de vento: linhas de ar batendo no Remo. Em "quase sete toneladas", seis carrinhos empilhados caem em cima de uma seta empurrando o peito do Remo (**avalanche** + tremida). Em "onda de choque", um cone branco se forma na frente dele e explode em anéis (**shatter** com flash de 1 quadro).
+- Títulos: `NO SOM: QUASE / 7 TONELADAS` / `= 6 CARROS` / `ONDA DE CHOQUE`.
 
-**placar:** Itens: `CORRER 44 KM/H` (ok), `CORRER 60 KM/H` (meio, "talvez"), `VELOCIDADE DO SOM` (x). Veredito: **IMPOSSÍVEL** (**stamp**).
+**placar:** ~5 s, sem lista de itens (o placar não repete os capítulos). Em "Nota do Uót" cai o carimbo `IMPOSSÍVEL` (**stamp**, 'big') e o Watt reage.
 
-**loop:** quarto; Remo pula da cama em disparada (rastro limão) em "correu mais rápido", chega no despertador, mas o relógio mostra uma hora a mais; ele congela de susto (parado vivo, suor pingando). "A não ser que..." os ponteiros começam a girar pra trás.
+**loop:** avenida do gancho; Remo grita (balão "AAH") e dispara, mas o balão "AAH" passa por ele e chega primeiro na esquina (**whoosh**); ele para, bufando. Em "pegue um avião mais rápido que o som" corte para o céu: o Remo sentadinho na janela de um avião supersônico original (sem marca), que passa antes do próprio estrondo (cone branco atrás, **shatter** leve); ele acena. Último quadro emenda com a avenida do gancho.
 
 ### Selos de capítulo
 `1 RECORDE` · `2 ENERGIA` · `3 PÉ` · `4 AR`
 
-### Placar (ícones)
-| Item | Ícone |
-|---|---|
-| Correr como o recordista (44 km/h) | ok |
-| 60 km/h no limite | meio |
-| Velocidade do som | x |
-| Veredito | IMPOSSÍVEL |
+### Placar
+Só o carimbo `IMPOSSÍVEL` (~5 s). Sem lista de itens.
 
 ## FONTES
 - Velocidade máxima do recordista: 44,72 km/h no trecho mais rápido dos 100 m: [Physics Today](https://physicstoday.aip.org/news/the-physics-of-usain-bolts-world-record-sprint).

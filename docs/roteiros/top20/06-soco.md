@@ -2,36 +2,38 @@
 
 - **Inspiração (não citar no vídeo):** o herói de capa que vence qualquer luta com um único soco (anime de comédia e ação).
 - **Veredito:** impossível
-- **Duração estimada:** ~110 s (edge-tts a +15%, ~2,6 palavras por segundo, com as pausas das reticências)
+- **Duração estimada:** ~96 s (edge-tts a +15%, ~2,6 palavras por segundo, com as pausas das reticências)
 - **Slug:** `soco` · fatos em `conhecimento/episodios/soco.md`
 
 ## ROTEIRO
 
 ```
 # gancho
-E se um único soco seu acabasse com qualquer luta? Um soco só, e o inimigo voa pro outro lado da cidade. Só que o soco mais rápido da natureza não é de nenhum lutador... é de um camarão. O Remo, nosso cobaia, vai testar.
+E se um único soco seu acabasse com qualquer luta? Um soco só, e o inimigo voa pro outro lado da cidade. Só que o soco mais rápido da natureza... é de um camarão. O Remo, nossa cobaia, testa... e o Uót, nosso medidor, dá a nota.
 
 # boxe
-Na ficção, um soco derruba um monstro. E no humano? Pesquisadores puseram boxeadores olímpicos pra socar um boneco cheio de sensores. A média foi de três mil e quatrocentos newtons... como levar trezentos e cinquenta quilos num instante. E a mão chegou a nove metros por segundo... uns trinta e três quilômetros por hora.
+Primeiro, o soco de verdade. Pesquisadores puseram boxeadores olímpicos pra socar um boneco cheio de sensores. A média foi de três mil e quatrocentos newtons... como levar trezentos e cinquenta quilos num instante. E a mão chegou a nove metros por segundo, uns trinta e três quilômetros por hora.
 
 # elite
-E os melhores do mundo? Chegaram a quatro mil e oitocentos newtons... quase meia tonelada. Mas tem um problema: toda força volta. O que acerta o outro... acerta também a sua mão. Por isso boxeador usa faixa e luva. Um soco capaz de derrubar prédio... quebraria primeiro o seu braço.
+Os melhores do mundo chegam a quatro mil e oitocentos newtons... quase meia tonelada. E o inimigo voando? Pela física do arremesso, pra voar só um quilômetro, ele teria que sair a uns cem metros por segundo: mais de dez vezes a mão do boxeador. E toda força volta: um soco desses quebraria primeiro o seu braço.
 
 # camarao
-E o soco mais rápido da natureza? É de um camarão de poucos centímetros. A garra dele sai a vinte e três metros por segundo, mais que o dobro da mão do boxeador. O segredo: o martelo dele tem uma casca do mesmo mineral dos seus ossos e dentes, com amortecedor por dentro. Bate, bate... e não quebra.
+E o soco mais rápido da natureza? É de um camarão de poucos centímetros. A garra dele sai a vinte e três metros por segundo, mais que o dobro da mão do boxeador. E o martelo tem casca do mesmo mineral dos seus ossos, com amortecedor por dentro. Bate, bate... e não quebra.
 
 # placar
-Placar do Watt: soco de meia tonelada, só com anos de treino. Derrubar com um golpe, só às vezes. Soco que destrói prédio, não. Veredito: impossível... e o soco mais rápido ainda é de um camarão.
+Nota do Uót: impossível. O campeão do soco ainda é um camarão.
 
 # loop
-E o Remo? Deu o soco definitivo na parede... e a parede venceu. Agora ele luta de mão enfaixada. A não ser que...
+E o Remo? Deu o soco definitivo na parede... e a parede venceu. Agora ele luta de mão enfaixada, com um camarão de guarda-costas no aquário. E você: aposta no Remo ou no camarão?
 ```
 
 > **Revisão de 17/12/2026 aplicada ao roteiro.** Mudanças nesta revisão: correção: o camarão não tem o soco mais forte (1.000 N é menos que os 3.400 N do boxeador), tem o mais rápido; saiu o "mais de mil newtons"; gancho antecipa o camarão; placar encurtado.
 > O design segue o da primeira versão; as deixas de animação que mudaram com o texto devem ser conferidas na hora de montar o episódio.
 
 
-**Contagem de palavras:** 272 (contagem automática da versão revisada).
+> **Revisão padrão v2 (18/12/2026):** o gancho promete "o inimigo voa pro outro lado da cidade", e agora isso se fecha com conta em `elite`: pra voar 1 km, ele teria que sair a ~100 m/s, mais de 10 vezes a mão do boxeador. Saiu o "E no humano?" vazio de `boxe`; Uót e "nossa cobaia" no gancho; placar de 5 s. O loop paga com o camarão de guarda-costas e termina com pergunta.
+
+**Contagem de palavras:** 252 (gancho:47, boxe:49, elite:57, camarao:53, placar:12, loop:34; padrão v2, sem os nomes de cena).
 
 ## DESIGN
 
@@ -47,25 +49,21 @@ E o Remo? Deu o soco definitivo na parede... e a parede venceu. Agora ele luta d
 - Boneco de testes: manequim cinza com cabeça redonda e pontinhos amarelos (sensores).
 
 **Por cena**
-- **gancho** — Remo fantasiado, de costas pro robô; na palavra "soco só" o braço sai com mola (antecipação 3 quadros, estiramento, recuo). Robô voa em arco até sumir atrás dos prédios; brilho estrela no céu. Impacto: flash branco 2 quadros + tremida forte + `whoosh` > `shatter` (vidro de janela). Em "vai testar", carimbo do laboratório: `stamp`.
+- **gancho** — Remo fantasiado, de costas pro robô; na palavra "soco só" o braço sai com mola (antecipação 3 quadros, estiramento, recuo). Robô voa em arco até sumir atrás dos prédios; brilho estrela no céu. Impacto: flash branco 2 quadros + tremida forte + `whoosh` > `shatter` (vidro de janela). Em "dá a nota", o Watt pula no canto: `stamp`.
 - **boxe** — painel 1: boneco com sensores; boxeador (silhueta genérica, luva azul) soca em loop. Medidor de barra sobe até 3.427 N em "três mil e quatrocentos"; ao lado, uma pilha de sacos de cimento empilhando até "350 KG". Em "nove metros por segundo" um velocímetro gira até 33 km/h. Impacto: `zap` na batida do soco, tremida leve.
-- **elite** — painel 2: medidor sobe acima da barra anterior até 4.800 N ("meia tonelada" = ícone de carro pequeno na balança). Em "toda força volta", setas iguais e opostas (vermelha saindo do punho, azul voltando pro braço); a mão do Remo pisca vermelho. Em "faixa e luva", faixa se enrola na mão (`catch`). Final: prédio de cartolina e um braço com rachadura desenhada: `fail`.
+- **elite** — painel 2: medidor sobe acima da barra anterior até 4.800 N ("meia tonelada" = ícone de carro pequeno na balança). Em "toda força volta", setas iguais e opostas (vermelha saindo do punho, azul voltando pro braço); a mão do Remo pisca vermelho. Em "o inimigo voando?", mapa da cidade visto de cima com um arco de 1 km; velocímetro do inimigo pede 100 M/S ao lado da barra da mão (9 M/S), que fica mais de 10 vezes menor (`fail`). Em "quebraria primeiro o seu braço", braço com rachadura desenhada (`fail`).
 - **camarão** — painel 3: recife; camarão dobra a garra, trava (pausa 4 quadros, "clique") e dispara em "vinte e três metros por segundo" com bolha de cavitação branca. Comparativo em barras: MÃO 9 M/S x GARRA 23 M/S. Em "mesmo mineral dos seus ossos", zoom no martelo com camadas (casca dura clara, miolo listrado = amortecedor), dente e osso pequenos ao lado. Em "Bate, bate", 3 marteladas rápidas numa concha: `bounce` x2, `shatter` na concha (não no martelo).
-- **placar** — Watt no laboratório com prancheta; itens entram um a um com `scan`, carimbo do veredito `stamp`.
-- **loop** — Remo soca a parede de tijolo; a parede nem mexe, mão vira estrela de dor (`fail`), corte pra mão enfaixada com fita gigante e cara de orgulho. "A não ser que..." = Remo olha pro camarão num aquário em cima da mesa (`holo` suave).
+- **placar** (~5 s) — sem lista de itens: carimbo do veredito com `stamp` 'big' e o Watt reagindo. Título: `CAMPEÃO:` / `UM CAMARÃO`.
+- **loop** — Remo soca a parede de tijolo; a parede nem mexe, mão vira estrela de dor (`fail`). Em "mão enfaixada", corte pra mão enfaixada com fita gigante e cara de orgulho; em "camarão de guarda-costas", ele carrega um aquário debaixo do braço e o camarão dá uma martelada no vidro (`catch`). Na pergunta, Remo e camarão encaram a câmera lado a lado. Último quadro igual ao primeiro do gancho (loop), sem quadro preto nem clarão.
 
 **Títulos de tela (LAB)**
 - boxe: `3.427 NEWTONS` · `~350 KG` / `NUM INSTANTE` · `MÃO A 9 M/S` · `33 KM/H`
-- elite: `4.800 NEWTONS` · `MEIA TONELADA` · `TODA FORÇA` / `VOLTA` · `FAIXA E LUVA`
-- camarão: `GARRA 23 M/S` · `MAIS DE 1.000` / `NEWTONS` · `MINERAL DO` / `SEU OSSO` · `NÃO QUEBRA`
+- elite: `4.800 NEWTONS` · `MEIA TONELADA` · `VOAR 1 KM:` / `100 M/S` · `TODA FORÇA` / `VOLTA`
+- camarão: `GARRA 23 M/S` · `MAIS QUE O` / `DOBRO DA MÃO` · `MINERAL DO` / `SEU OSSO` · `NÃO QUEBRA`
 
 **Selos de capítulo:** `1 BOXE` · `2 ELITE` · `3 CAMARÃO` · `PLACAR`
 
-**Placar (ícones)**
-- SOCO DE MEIA TONELADA — meio (só com treino)
-- UM GOLPE DERRUBA — meio (só às vezes)
-- SOCO QUE DESTRÓI PRÉDIO — x
-- Veredito: IMPOSSÍVEL
+**Placar:** só o veredito IMPOSSÍVEL (sem itens; ~5 s).
 
 ## FONTES
 
@@ -75,6 +73,7 @@ E o Remo? Deu o soco definitivo na parede... e a parede venceu. Agora ele luta d
 - Camarão: golpe de mais de 1.000 N: [https://www.nationalgeographic.com/science/article/the-mantis-shrimp-has-the-worlds-fastest-punch](https://www.nationalgeographic.com/science/article/the-mantis-shrimp-has-the-worlds-fastest-punch)
 - Martelo do camarão: face de hidroxiapatita (mineral de ossos e dentes) e laterais que amortecem (Weaver et al., Science 2012): [https://physicsworld.com/a/secret-of-super-power-shrimp-revealed](https://physicsworld.com/a/secret-of-super-power-shrimp-revealed)
 - Conta: 3.427 N ÷ 9,81 = 349 kgf (~350 kg); 4.800 N ÷ 9,81 = 489 kgf (~meia tonelada); 9,14 m/s × 3,6 = 32,9 km/h (~33); 23 ÷ 9,14 = 2,5 (mais que o dobro) (conta, sem link)
+- Conta (padrão v2): "voar pro outro lado da cidade" = 1 km. Alcance máximo de um arremesso, sem resistência do ar, a 45°: d = v² ÷ g → v = √(9,8 × 1.000) ≈ 99 m/s ("uns cem metros por segundo"; com o ar, seria preciso ainda mais); 99 ÷ 9,14 ≈ 10,8 ("mais de dez vezes a mão do boxeador") (conta, sem link)
 - "Toda força volta": terceira lei de Newton (ação e reação), física básica (conta, sem link)
 
 **Números tirados por falta de fonte:** "Acelerações de 10 mil g" (só fonte secundária; o estudo original dá 6.300 a 8.000 g) e "um soco que derruba prédio precisaria de milhões de vezes mais energia" (sem conta confiável): ficaram fora.

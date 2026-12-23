@@ -229,9 +229,17 @@ def watt(img, x, y, t, mood='ok', s=1, needle=0.2):
         if mood == 'squint': rect(img, ex - 2 * s, y + 7 * s, 4 * s, s, K['ink'])
         elif mood == 'wow': rect(img, ex - 2 * s, y + 5 * s, 4 * s, 4 * s, K['ink']); rect(img, ex - s, y + 6 * s, s, s, K['white'])
         else: rect(img, ex - s, y + 5 * s, 2 * s, 3 * s, K['ink'])
+    # boca (padrão v2): sorriso no 'ok', reta no 'squint', aberta no 'wow' (o mostrador não pode parecer boca triste)
+    mx, my = x + 10 * s, y + 10 * s
+    if mood == 'wow': rect(img, mx - s, my, 3 * s, 2 * s, K['ink'])
+    elif mood == 'squint': rect(img, mx - 2 * s, my + s, 5 * s, s, K['ink'])
+    else: rect(img, mx - 2 * s, my, s, s, K['ink']); rect(img, mx - s, my + s, 3 * s, s, K['ink']); rect(img, mx + 2 * s, my, s, s, K['ink'])
     # mostrador
-    cx, cy, r = x + 11 * s, y + 20 * s, 7 * s
-    rect(img, cx - r - s, cy - r - s, 2 * r + 2 * s, r + s, K['ink'])
+    cx, cy, r = x + 11 * s, y + 21 * s, 6 * s
+    # padrão v2: o mostrador é uma telinha clara com moldura (antes era um bloco escuro em arco que parecia boca triste)
+    rect(img, cx - r - 2 * s, cy - r - 2 * s, 2 * r + 4 * s, r + 3 * s, K['ink'])
+    rect(img, cx - r - s, cy - r - s, 2 * r + 2 * s, r + s, K['white'])
+    rect(img, cx - s, cy - 2 * s, 2 * s, s + 1, K['ink'])   # pino da agulha
     for a in np.linspace(0, 1, 24 * s):
         ang = math.pi * (1 - a); col = K['blue2'] if a < 0.4 else K['sand4'] if a < 0.7 else None
         for rr in range(r - 2 * s, r):

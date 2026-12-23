@@ -126,8 +126,12 @@ def build(dur, segs, silences, events, final_t):
         if kind == 'toss':
             nn = int(0.1 * SR); tt = np.arange(nn) / SR; return np.sin(2 * np.pi * np.cumsum(600 + 900 * tt / tt[-1]) / SR) * env(nn, 0.002, 0.05) * 0.08
         return np.zeros(10)
-    for t0, kind, pan in events:
-        add(fx(kind), t0, pan)
+    # padrão v2: hierarquia. Momentos grandes (4º item 'big') sobem; cliques miúdos descem.
+    PEQ = {'step', 'scan', 'holo', 'toss', 'squeak', 'cough', 'gulp', 'seal'}
+    for ev in events:
+        t0, kind, pan = ev[:3]
+        g = 1.5 if (len(ev) > 3 and ev[3] == 'big') else (0.45 if kind in PEQ else 0.8)
+        add(fx(kind), t0, pan, g)
     st = np.stack([L, R], 1)
     st = np.tanh(st * 1.3) * 0.8
     w = wave.open('som2.wav', 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)

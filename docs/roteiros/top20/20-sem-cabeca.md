@@ -2,36 +2,38 @@
 
 - **Inspiração (não citar no vídeo como personagem de obra):** a mula sem cabeça do folclore brasileiro. É lenda popular de domínio público, sem franquia; o roteiro fala só em "a lenda da mula", sem contar a história original da lenda.
 - **Título genérico:** "Dá pra viver sem cabeça?".
-- **Duração estimada:** ~110 s (291 palavras, voz a +15%).
-- **Pergunta de virada:** "E na vida real, tem bicho que vai mais longe?" (a frase seguinte é sobre a barata, um bicho). Sem "E no humano?": o tema é um bicho.
+- **Duração estimada:** ~100 s (267 palavras, voz a +15%).
+- **Pergunta de virada:** "E tem bicho que vai mais longe?" (a frase seguinte é sobre a barata, um bicho; o "na vida real" saiu porque o galo já é real). Sem "E no humano?": o tema é um bicho.
 - **Por que é/não é possível e o que precisaria:** o galo viveu porque sobrou o tronco cerebral (respiração e coração) e alguém o alimentava; a barata vive semanas porque respira pelo corpo e tem nervos em cada parte. Fogo, nenhum bicho solta. Pra mula existir, teria que manter a base do cérebro e ter alguém cuidando dela todo dia.
 
 ## ROTEIRO
 
 ```
 # gancho
-E se um bicho vivesse sem cabeça? Como na lenda da mula que galopa pelo campo à noite, sem cabeça e com fogo no lugar dela. O Remo, nosso cobaia, vai testar.
+E se um bicho vivesse sem cabeça? Como a mula da lenda, que galopa à noite sem cabeça e com fogo no lugar dela. O Remo, nossa cobaia, testa... e o Uót, nosso medidor, dá a nota.
 
 # galo
-Parece impossível. Mas em mil novecentos e quarenta e cinco, nos Estados Unidos, um fazendeiro cortou a cabeça de um galo pro jantar... e o galo não morreu. Ele viveu mais dezoito meses, viajou o país como atração e foi parar no livro dos recordes.
+Em mil novecentos e quarenta e cinco, um fazendeiro cortou a cabeça de um galo pro jantar... e o galo não morreu. Ele viveu mais dezoito meses, viajou o país como atração e foi parar no livro dos recordes.
 
 # como
-Mas como? O machado passou longe da veia grossa do pescoço e deixou quase todo o tronco cerebral, a base do cérebro. É ela que manda respirar e bater o coração. O galo andava, se equilibrava no poleiro... e comia por um conta-gotas, direto na garganta. Ele até engordou: de um quilo pra mais de três e meio.
+Mas como? O machado passou longe da veia grossa do pescoço e deixou quase todo o tronco cerebral, a base do cérebro. É ela que manda respirar e bater o coração. O galo comia por um conta-gotas, direto na garganta. Ele até engordou: de um quilo pra mais de três e meio.
 
 # barata
-E na vida real, tem bicho que vai mais longe? Tem: a barata. Sem cabeça, ela vive semanas. Ela respira por furinhos no corpo todo, o sangue tem pouca pressão e fecha o corte... e cada parte do corpo tem seus próprios nervos. No fim, ela morre de fome... ou de infecção.
+E tem bicho que vai mais longe? Tem: a barata. Sem cabeça, ela vive semanas. Respira por furinhos no corpo todo, o corte fecha sozinho... e cada parte do corpo tem seus próprios nervos. No fim, ela morre de fome.
 
 # fogo
-E o fogo no pescoço? Nenhum bicho solta fogo. E viver sem cabeça tem preço: o galo dependia de alguém pra comer... e morreu engasgado, num quarto de hotel. Pra mula da lenda viver, ela teria que manter a base do cérebro... e ter alguém cuidando dela todo dia.
+E o fogo no pescoço? Nenhum bicho solta fogo. E viver sem cabeça tem preço: o galo dependia de alguém pra comer... e morreu engasgado. Pra mula da lenda viver, ela teria que manter a base do cérebro... e ter alguém cuidando dela todo dia.
 
 # placar
-Placar do Watt: viver sem cabeça, só com a base do cérebro e muita ajuda. Barata sem cabeça, semanas. Fogo no pescoço, não. Veredito: possível em parte... a mula é lenda, mas o galo sem cabeça foi real.
+Nota do Uót: em parte. A mula é lenda, mas o galo foi real.
 
 # loop
-E o Remo? Perdeu a cabeça... de raiva, só isso. E ficou soltando fumaça pelas orelhas. A não ser que...
+E o Remo? Perdeu a cabeça... de raiva, só isso. E soltou fumaça pelas orelhas. A não ser que... o Uót cuide dele, igual ao galo: água no conta-gotas, e a fumaça apaga. E você: qual lenda a gente testa?
 ```
 
-**Contagem:** 291 palavras (gancho 32, galo 45, como 58, barata 52, fogo 49, placar 38, loop 20).
+> **Revisão padrão v2 (18/12/2026):** Galo sem o "Estados Unidos" e barata enxuta; "E na vida real, tem bicho..." virou "E tem bicho que vai mais longe?" (o galo já era real); placar de ~5 s; loop paga o "a não ser que" (o Uót cuida do Remo com conta-gotas, como no galo, e a fumaça apaga) e termina com pergunta. Gancho com "nossa cobaia" e o Uót.
+
+**Contagem de palavras (v2):** 267 (gancho:37, galo:39, como:52, barata:40, fogo:45, placar:14, loop:40)
 
 ## DESIGN
 
@@ -52,7 +54,7 @@ E o Remo? Perdeu a cabeça... de raiva, só isso. E ficou soltando fumaça pelas
 - **Barata:** estilizada, marrom-caramelo, "fofa" (olhos não existem, ela já está sem cabeça; desenhar um curativo no lugar).
 
 ### Cenas
-**gancho:** a mula atravessa o campo galopando da direita pra esquerda (ciclo de galope em 6 quadros), faíscas nas ferraduras (**step** a cada pisada). Em "fogo no lugar dela", a chama cresce (**whoosh**). Remo atrás da porteira treme. Selo `SEM CABEÇA` (10 caracteres) com **stamp** em "vai testar".
+**gancho:** a mula atravessa o campo galopando da direita pra esquerda (ciclo de galope em 6 quadros), faíscas nas ferraduras (**step** a cada pisada). Em "fogo no lugar dela", a chama cresce (**whoosh**). Remo atrás da porteira treme. Selo `SEM CABEÇA` (10 caracteres) com **stamp** em "dá a nota".
 
 **1 galo:** cena sépia com moldura de foto antiga. O galo anda pelo terreiro sem cabeça em "não morreu" (**squeak** cômico). Calendário vira 18 folhas rápido em "dezoito meses" (**toss**). Mapa dos Estados Unidos com pontinhos acendendo em "viajou o país"; troféu/livro grosso com selo em "livro dos recordes" (**stamp**).
 - Títulos: `1945: GALO / SEM CABEÇA` / `VIVEU MAIS / 18 MESES` / `VIROU RECORDE`.
@@ -66,20 +68,15 @@ E o Remo? Perdeu a cabeça... de raiva, só isso. E ficou soltando fumaça pelas
 **4 fogo:** volta a mula de fogo; um X vermelho cruza a chama em "nenhum bicho solta fogo" (**fail**), a chama apaga numa fumacinha. Corte para o quarto de hotel: silhueta do galo no escuro, tosse em "engasgado" (**cough**), abajur se apaga (sem mostrar morte de forma gráfica). Em "alguém cuidando dela todo dia", a mula aparece com o Remo segurando um conta-gotas gigante.
 - Títulos: `FOGO? / NENHUM BICHO` / `MORREU / ENGASGADO` / `PRECISA DE / CUIDADO DIÁRIO`.
 
-**placar:** Itens: `VIVER SEM CABEÇA` (meio, "só com a base do cérebro"), `BARATA SEM CABEÇA` (ok, "semanas"), `FOGO NO PESCOÇO` (x). Veredito: **EM PARTE** (**stamp**).
+**placar:** ~5 s, sem lista de itens (o placar não repete os capítulos). Em "Nota do Uót" cai o carimbo `EM PARTE` (**stamp**, 'big') e o Watt reage.
 
-**loop:** Remo discute com o computador travado, fica vermelho em "de raiva", sai fumaça pelas orelhas (partículas cinza subindo, **laugh** curto). "A não ser que..." a fumaça vira uma chaminha laranja em cima da cabeça dele.
+**loop:** Remo discute com o computador travado, fica vermelho em "de raiva", sai fumaça pelas orelhas (partículas cinza subindo, **laugh** curto). Em "o Uót cuide dele" o Watt flutua até o Remo com um conta-gotas e pinga água na boca dele (**gulp**); a fumaça apaga com um chiado e o Remo sorri. Último quadro emenda com o campo do gancho.
 
 ### Selos de capítulo
 `1 GALO` · `2 COMO` · `3 BARATA` · `4 FOGO`
 
-### Placar (ícones)
-| Item | Ícone |
-|---|---|
-| Viver sem cabeça | meio (só com a base do cérebro e ajuda) |
-| Barata sem cabeça | ok (semanas) |
-| Fogo no pescoço | x |
-| Veredito | EM PARTE |
+### Placar
+Só o carimbo `EM PARTE` (~5 s). Sem lista de itens.
 
 ## FONTES
 - 1945, EUA: galo que viveu 18 meses sem cabeça; recorde do Guinness; alimentado com conta-gotas direto na garganta; morreu engasgado num hotel/motel no Arizona: [Guinness](https://www.guinnessworldrecords.com/news/2024/2/the-unbelievable-tale-of-the-chicken-that-lived-headless-for-over-a-year-764825.html); [Guinness, recorde](https://guinnessworldrecords.com/world-records/74471-longest-surviving-headless-chicken).

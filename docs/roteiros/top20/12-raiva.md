@@ -10,31 +10,33 @@
 
 ```
 # gancho
-E se a raiva te transformasse num gigante verde? Ficar com três metros, levantar um carro... e depois voltar ao normal. O problema não é a raiva: é de onde vêm quatrocentos quilos de corpo. O Remo, nosso cobaia, vai testar.
+E se a raiva te transformasse num gigante verde? Três metros, levantando um carro... e depois voltando ao normal. O problema não é a raiva: é de onde vêm quatrocentos e trinta quilos de corpo. O Remo, nossa cobaia, testa... e o Uót, nosso medidor, dá a nota.
 
 # adrenalina
-Primeiro, a raiva. E no humano? Quando você fica bravo, o cérebro manda as glândulas soltarem adrenalina no sangue. O coração dispara e a pressão sobe, tudo pronto pra briga. Só que o corpo não cresce nem um milímetro. E tem um preço: uma raiva forte mais que dobra o risco de infarto nas duas horas seguintes.
+Primeiro, a raiva. Quando você fica bravo, o corpo solta adrenalina: o coração dispara, a pressão sobe, tudo pronto pra briga. Mas crescer? Nem um milímetro.
 
 # massa
-E o tamanho? Um adulto de setenta quilos virando um gigante de quinhentos precisa de quatrocentos e trinta quilos novos. É o peso de seis pessoas... aparecendo em segundos. Nenhum corpo cria matéria do nada. Ele teria que engolir esse peso todo antes... e ainda achar onde guardar.
+E o tamanho? Um gigante parrudo de três metros pesa uns quinhentos quilos. Saindo de setenta, faltam quatrocentos e trinta quilos: o peso de seis pessoas, aparecendo em segundos. Nenhum corpo cria matéria do nada. O Remo teria que comer esse peso antes: uns mil e setecentos hambúrgueres.
 
 # forca
-E a força? O recorde no levantamento terra é de quinhentos e onze quilos, de dois mil e vinte e seis. É como erguer mais de sete adultos de uma vez. E quem fez isso foi um atleta enorme, depois de anos de treino... não num acesso de raiva.
+E o carro? Um carro pequeno pesa uns mil quilos. O recorde humano no levantamento terra é de quinhentos e onze quilos: metade de um carro. E quem levantou foi um atleta enorme, depois de anos de treino... não num acesso de raiva.
 
 # volta
-E voltar ao normal? Os quatrocentos e trinta quilos teriam que sumir em segundos também. Pra onde? Não dá pra evaporar carne num estalo. Pra ser possível, o gigante teria que ser uma armadura que infla... e aí já não é raiva, é engenharia.
+E voltar ao normal? Os quatrocentos e trinta quilos teriam que sumir em segundos. Pra onde? Não dá pra evaporar carne num estalo. Pra ser possível, o gigante teria que ser uma armadura com motores, vestida por fora... e aí já não é raiva, é engenharia.
 
 # placar
-Placar do Watt: raiva acelera o coração, sim. Força de recorde, só com anos de treino. Quatrocentos quilos em segundos, não. Veredito: impossível... a raiva te deixa vermelho, não verde.
+Nota do Uót: impossível. A raiva te deixa vermelho, não verde.
 
 # loop
-E o Remo? Ficou com muita raiva... e só ficou vermelho. A camisa nem rasgou, só suou. A não ser que...
+E o Remo? Ficou com muita raiva... e só ficou vermelho. A camisa nem rasgou: só suou. E você: qual poder a gente testa no próximo? Comenta aí.
 ```
 
 > **Revisão de 17/12/2026:** cenas até `volta` com o texto revisado pelo usuário (chegou cortado no placar). Em 18/12/2026 o placar foi encurtado para 30 palavras; o loop ficou como na primeira versão. O recorde do levantamento terra foi atualizado para 511 kg (setembro de 2026, com cinta e macacão de competição): [Wikipedia, lista de recordes](https://en.wikipedia.org/wiki/List_of_national_deadlift_record_holders); [Mexico Times](https://x.com/mexicotimes/article/2096507254673424659).
 
 
-**Contagem de palavras:** 291 (gancho:35, adrenalina:57, massa:51, forca:53, volta:44, placar:30, loop:21)
+> **Revisão padrão v2 (18/12/2026):** roteiro refeito a partir da análise do usuário: 430 kg em todo o vídeo, carro fechado com conta (1.000 kg contra o recorde de 511), capítulo da raiva sem o desvio do infarto, hambúrgueres para dar escala, armadura com motores, placar de ~5 s, Watt apresentado no gancho, "nossa cobaia" e final com pergunta para os comentários.
+
+**Contagem de palavras (v1):** 291 (gancho:35, adrenalina:57, massa:51, forca:53, volta:44, placar:30, loop:21)
 
 ## DESIGN
 
