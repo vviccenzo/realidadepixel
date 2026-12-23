@@ -14,7 +14,7 @@ from ep import hx, draw_text, tw
 
 C = dict(ink='#160c1c', pn='#23262e', pn1='#3a3f4a', pn2='#5a616e', a0='#6f7885', a1='#98a2ae', a2='#c2cad2', a3='#e6ebef', w='#fff8e7',
          v0='#121a2c', v1='#26385a', v2='#5f86b8', az0='#2a6ad8', az1='#58b8ff', az2='#c8f0ff', am='#ffb040', am2='#ffe28a', vm='#c8303a',
-         vm2='#ff6a5a', lar='#ff7a2a', vd='#58e070', cb='#8a5a34')
+         vm2='#ff6a5a', lar='#ff7a2a', vd='#58e070', cb='#8a5a34', br='#e0a47c')
 CORES = list(dict.fromkeys(C.values()))
 c = lambda n: tuple(int(v) for v in hx(C[n]))
 
@@ -49,17 +49,19 @@ def _fogo(T, x0, x1, t, y=0):
         T.poly([(x - 2, y), (x + 3, y), (x + 1, y + h * .7)], 'lar'); T.poly([(x - 1, y), (x + 1, y), (x, y + h * .4)], 'am2')
 
 
-def lado(img, x, yb, t=0., spin=0., glow=0., porta=0., fogo=0., fusao=True, farol=True):
-    """glow 0..1 acende as bobinas; porta 0..1 abre a asa de gaivota; fogo = comprimento do rastro atrás"""
+def lado(img, x, yb, t=0., spin=0., glow=0., porta=0., fogo=0., fusao=True, farol=True, maquina=True, piloto=False):
+    """glow 0..1 acende as bobinas; maquina=False = carro de fábrica (sem as peças do filme); piloto = o Remo ao volante; porta 0..1 abre a asa de gaivota; fogo = comprimento do rastro atrás"""
     T = _T(img, x, yb); W = 168
     if fogo > 0: _fogo(T, 20, 20 - fogo, t)
     # sombra
     T.box(6, -1, W - 6, 1, 'ink')
+    if not maquina: fusao = False
     # ---- saída de ar traseira (as duas turbinas ficam alinhadas de perfil)
-    T.poly([(-3, 33), (-6, 47), (1, 51), (17, 41), (20, 31)], 'pn1', 'ink')
-    T.poly([(-6, 47), (1, 51), (4, 48), (-3, 44)], 'pn')
-    for k in range(4): T.line([(0 + k * 4, 34), (-1 + k * 4, 47 - k * 2)], 'pn2')
-    T.line([(1, 50), (16, 40)], 'a1')
+    if maquina:
+        T.poly([(-3, 33), (-6, 47), (1, 51), (17, 41), (20, 31)], 'pn1', 'ink')
+        T.poly([(-6, 47), (1, 51), (4, 48), (-3, 44)], 'pn')
+        for k in range(4): T.line([(0 + k * 4, 34), (-1 + k * 4, 47 - k * 2)], 'pn2')
+        T.line([(1, 50), (16, 40)], 'a1')
     # ---- carroceria
     corpo = [(1, 13), (0, 27), (4, 32), (24, 34), (66, 45), (90, 45), (121, 30), (146, 26), (165, 21), (168, 17), (167, 10), (152, 7), (14, 7)]
     T.poly(corpo, 'a2', 'ink')
@@ -88,16 +90,19 @@ def lado(img, x, yb, t=0., spin=0., glow=0., porta=0., fogo=0., fusao=True, faro
         if h > 10:
             T.poly([(69, 47), (88, 47), (103, 45 + h * .55), (67, 45 + h * .55)], 'v1', 'ink')
             T.line([(64, 43 + h), (111, 43 + h)], 'a3'); T.line([(66, 45 + h * .7), (110, 45 + h * .7)], 'pn')
+    if piloto:
+        T.disc(84, 36, 4, 'br', 'ink'); T.box(80, 37, 87, 40, 'pn', 'ink'); T.poly([(76, 31), (90, 31), (87, 33), (79, 33)], 'pn')
     # ---- máquina do tempo: bobinas e cabos por fora da lataria
-    b0, b1 = ('az0', 'az2') if glow > .5 and int(t * 12) % 3 else (('az0', 'az1') if glow > .15 else ('pn1', 'a1'))
-    T.line([(8, 34), (24, 36), (60, 46), (91, 47), (122, 32), (150, 27)], 'pn', 3)                # tubo que contorna o teto
-    T.line([(8, 35), (24, 37), (60, 47), (91, 48), (122, 33), (150, 28)], b1 if glow > .15 else 'pn2')
-    for k, (px, py) in enumerate([(12, 36), (22, 37), (34, 40), (46, 43), (58, 47), (70, 48), (82, 48), (94, 47), (104, 42), (114, 37), (124, 33), (136, 30), (147, 28)]):
-        T.box(px, py - 2, px + 2, py + 1, b1, b0 if glow > .15 else 'ink')
-    T.line([(54, 12), (56, 15), (124, 15)], 'pn', 3); T.line([(56, 15), (124, 15)], b1)           # faixa de bobinas na lateral
-    for k in range(12): T.box(57 + k * 5.6, 13, 59 + k * 5.6, 17, b0 if k % 2 else b1)
-    T.line([(24, 32), (30, 27), (50, 27), (56, 16)], 'cb', 2); T.line([(20, 31), (28, 25), (52, 25)], 'vm')   # cabos soltos
-    T.box(27, 24, 36, 30, 'pn1', 'ink'); T.box(29, 26, 30, 28, 'am'); T.box(33, 26, 34, 28, 'vd')
+    if maquina:
+        b0, b1 = ('az0', 'az2') if glow > .5 and int(t * 12) % 3 else (('az0', 'az1') if glow > .15 else ('pn1', 'a1'))
+        T.line([(8, 34), (24, 36), (60, 46), (91, 47), (122, 32), (150, 27)], 'pn', 3)                # tubo que contorna o teto
+        T.line([(8, 35), (24, 37), (60, 47), (91, 48), (122, 33), (150, 28)], b1 if glow > .15 else 'pn2')
+        for k, (px, py) in enumerate([(12, 36), (22, 37), (34, 40), (46, 43), (58, 47), (70, 48), (82, 48), (94, 47), (104, 42), (114, 37), (124, 33), (136, 30), (147, 28)]):
+            T.box(px, py - 2, px + 2, py + 1, b1, b0 if glow > .15 else 'ink')
+        T.line([(54, 12), (56, 15), (124, 15)], 'pn', 3); T.line([(56, 15), (124, 15)], b1)           # faixa de bobinas na lateral
+        for k in range(12): T.box(57 + k * 5.6, 13, 59 + k * 5.6, 17, b0 if k % 2 else b1)
+        T.line([(24, 32), (30, 27), (50, 27), (56, 16)], 'cb', 2); T.line([(20, 31), (28, 25), (52, 25)], 'vm')   # cabos soltos
+        T.box(27, 24, 36, 30, 'pn1', 'ink'); T.box(29, 26, 30, 28, 'am'); T.box(33, 26, 34, 28, 'vd')
     # ---- reator no convés
     if fusao:
         T.box(24, 36, 34, 41, 'pn1', 'ink'); T.box(25, 41, 33, 50, 'w', 'ink'); T.box(26, 42, 27, 49, 'a2')
@@ -115,7 +120,7 @@ def lado(img, x, yb, t=0., spin=0., glow=0., porta=0., fogo=0., fusao=True, faro
             for _k in range(3): q.append((q[-1][0] + rng.uniform(-6, 8), q[-1][1] + rng.uniform(-7, 7)))
             T.line(q, 'az2' if rng.random() < .5 else 'az1')
     T.fim()
-    return (int(x - 7), int(yb - (56 if fusao else 52) - (30 * porta)), int(x + W), int(yb + 1))
+    return (int(x - (7 if maquina else 1)), int(yb - (56 if fusao else 50) - (30 * porta)), int(x + W), int(yb + 1))
 
 
 def tras(img, cx, yb, t=0., glow=0., fogo=0., placa='OUTATIME'):

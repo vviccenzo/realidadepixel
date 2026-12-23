@@ -20,7 +20,7 @@ UNID = {'zero': 0, 'um': 1, 'uma': 1, 'dois': 2, 'duas': 2, 'três': 3, 'quatro'
 MULT = {'mil': 1000, 'milhão': 10 ** 6, 'milhões': 10 ** 6, 'bilhão': 10 ** 9, 'bilhões': 10 ** 9}
 UNIDADES = {'quilos': 'KG', 'quilo': 'KG', 'metros': 'M', 'metro': 'M', 'centímetros': 'CM', 'centímetro': 'CM',
             'graus': 'GRAUS', 'segundos': 'S', 'segundo': 'S', 'quilômetros': 'KM', 'gramas': 'G', 'grama': 'G',
-            'toneladas': 'T', 'tonelada': 'T', 'litros': 'L', 'litro': 'L', 'por cento': '%'}
+            'gigawatts': 'GW', 'gigawatt': 'GW', 'toneladas': 'T', 'tonelada': 'T', 'litros': 'L', 'litro': 'L', 'por cento': '%'}
 PONT = '.,?:!;…'
 
 
@@ -71,6 +71,13 @@ def numerar(words):
             out.append(dict(w=txt + pont, t0=words[i]['t0'], t1=t1, num=True)); i = last + 1
         else:
             out.append(dict(words[i])); i += 1
+    # decimal: "um vírgula vinte e um gigawatts" -> "1,21 GW"
+    k = 1
+    while k < len(out) - 1:
+        a, b = out[k - 1], out[k + 1]; ca = _core(a['w'])
+        if _core(out[k]['w']) == 'vírgula' and b.get('num') and (a.get('num') or ca in ('um', 'uma')):
+            out[k - 1:k + 2] = [dict(w=('1' if ca in ('um', 'uma') else a['w']) + ',' + b['w'], t0=a['t0'], t1=b['t1'], num=True)]
+        else: k += 1
     return out
 
 
@@ -119,7 +126,7 @@ def linhas(itens, tw, maxw):
         if cur and tw(' '.join(cur + [it]), 2) > maxw:
             carry = []
             # só leva a palavra solta pra baixo se a linha de baixo ainda couber (senão a legenda sai da zona segura)
-            while len(cur) > 1 and _solta(cur[-1]) and tw(' '.join([cur[-1]] + carry + [it]), 2) <= maxw: carry.insert(0, cur.pop())
+            while len(cur) > 1 and _solta(cur[-1]) and not all(_solta(x) for x in cur[:-1]) and tw(' '.join([cur[-1]] + carry + [it]), 2) <= maxw: carry.insert(0, cur.pop())
             ls.append(cur); cur = carry
         cur.append(it)
     if cur: ls.append(cur)

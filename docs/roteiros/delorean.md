@@ -4,7 +4,7 @@
 - **Pedido do usuário (23/12/2026):** carro igual ao do filme. É uma exceção, só deste episódio, à regra "nada de franquias". O nome do filme e os personagens continuam fora do vídeo.
 - **Duração estimada:** ~100 s (275 palavras, voz a +15%)
 - **Veredito:** em parte
-- **Status:** aguardando aprovação do roteiro e do desenho do carro
+- **Status:** roteiro e desenho aprovados em 23/12/2026; vídeo gerado (`episodes-2d/delorean/`)
 
 ## ROTEIRO
 

@@ -65,3 +65,9 @@ Duração: o Instagram aceita Reels de até 3 minutos, então 100 a 120 s não �
 ## Articulações em escala diferente de ~0,8 (raiva, 18/12/2026)
 - Erro: o `info` de `rig.render` não multiplica as posições das articulações pela escala; a correção de +15 px do `kit.J` só acerta perto da escala 0,8. Em personagem inflado (gigante) ou encolhido, objeto preso na mão sai do lugar.
 - Solução: calcular a posição real da articulação na escala usada (ver `putc()` em `episodes-2d/raiva/ep_raiva.py`).
+
+## DeLorean (23/12/2026)
+
+- **Número decimal na legenda:** "um vírgula vinte e um gigawatts" virava "UM VÍRGULA 21 GW". `numerar()` em `episodes-2d/delorean/padrao2.py` agora junta em "1,21 GW". Copiar esse arquivo para os próximos episódios.
+- **Palavra solta na linha de cima:** "E / SÓ 130 CAVALOS" acontecia quando só sobravam palavras de ligação. Corrigido em `linhas()` no mesmo arquivo.
+- **Render em 4 partes paralelas** (`render.sh`) leva cerca de 50 s para 103 s de vídeo.

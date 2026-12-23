@@ -20,3 +20,9 @@ O desenho e o nome **têm dono**; não é domínio público.
 - A DeLorean Motor Company (Texas) processou a NBCUniversal em 2022 por marca e trade dress; acordo confidencial em março de 2024: [Justia](https://news.justia.com/delorean-motor-company-and-nbcuniversal-settle-lawsuit-over-back-to-the-future-car/), [RTE](https://www.rte.ie/news/business/2024/0327/1440326-back-to-the-future-delorean-trademark-case-settled/).
 - No Brasil, a Lei 9.279, art. 132, IV, permite citar marca em publicação "sem conotação comercial"; o conceito não tem definição fechada: [texto](https://www.admdireito.com.br/legislacao/art/LEI_00092791996-132), [Migalhas](https://www.migalhas.com.br/depeso/352927/os-limites-a-utilizacao-de-marcas-em-pecas-publicitarias).
 - Cuidados: desenho próprio em pixel art, sem trecho, música, logo ou nome do filme; não usar o carro em produto, anúncio ou capa patrocinada.
+
+## Decisões do vídeo (23/12/2026)
+
+- Pedido do usuário: o carro aparece **com as peças da máquina do tempo do começo ao fim**, inclusive no capítulo 1 (nada de versão de fábrica).
+- Arrancada com corte para a traseira (placa e trilhas de fogo), flash azul e placa girando no chão.
+- Código em `episodes-2d/delorean/`; `bash render.sh` faz tudo (áudio, 4 partes em paralelo, checagens, mix e medição).
