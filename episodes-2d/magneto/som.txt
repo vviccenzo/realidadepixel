@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 whoosh; =3.75 avalanche !; =9.09 bounce; =12.76 holo; =15.71 laugh 0.4
+sapo | =18.01 holo; =22.01 avalanche !; =25.84 bounce
+agua | =31.13 bounce; =37.05 holo; =41.41 avalanche !; =43.31 bounce; =47.00 avalanche !
+gente | =51.76 seal; =54.24 bounce; =56.66 avalanche !
+ferro | =62.89 bounce; =65.83 stamp; =70.09 bounce
+placar | =78.61 stamp !; =79.80 holo; =81.55 fail
+loop | =87.26 avalanche !; =92.67 laugh 0.3

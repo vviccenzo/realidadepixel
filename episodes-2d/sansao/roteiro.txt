@@ -1,0 +1,30 @@
+arquivo: turma-da-monica-sansao-coelhada-narrado
+titulo: A COELHADA / TURMA DA MÔNICA
+mundo: campo, papel, cidade
+heroi: vermelha
+traje vermelha: preto2=vermelho, preto=vermelho; saiote('vermelho', 12, False); cabelo('breu', 'espeto'); luvas('branco_', None, .1); botas('branco_', None, .2); cinto('vermelho', 'ouro_m')
+cena giro: O GIRO
+cena soco: A CONTA
+cena macio: O PROBLEMA
+cena forca: E A MÔNICA?
+
+# gancho #ff5a6a
+[@campo; coelho(1)>118,230*1.2] A Mônica gira o Sansão pela orelha... e nocauteia! [@papel; coelho*1.2; "É DE PELÚCIA!"; ~squint] Só que ele é um coelho de pano! [@papel; coelho(1)>66,230*.8; luva-boxe>166,240; "IGUAL A UM SOCO?"; !; t"QUE VELOCIDADE?*"] A que velocidade ele teria que girar pra bater igual a um boxeador? [@campo; vermelha:festa*1.45; coelho>186,230*.6] O Remo, nossa cobaia, amarrou as orelhas... [@campo; vermelha:recua*1.45] e o Uót pôs o capacete.
+
+# giro #5cb8ff
+[@papel; coelho>118,230; "MEIO QUILO"; t"O PESO DELE*"] Vamos dizer que ele pesa meio quilo, igual a um pacote de macarrão. [@papel; coelho(1); "1 METRO"; t"O TAMANHO DO GIRO"] E que o braço mais o coelho dão um metro de giro. [@papel; pendulo-giro; "PONTA = RÁPIDA"; !; t"O TRUQUE DO GIRO*"] Girar ajuda: a ponta anda muito mais rápido que a sua mão.
+
+# soco #ffb040
+[@ginasio; luva-boxe*1.3; "SOCO OLÍMPICO"; t"JÁ MEDIRAM*"] O soco de um boxeador olímpico já foi medido em laboratório: a mão chega a trinta e três por hora. [@papel; barras(MÃO=33, COELHO=79); "79 KM/H"; !; t"A COELHADA*"] Pra ter a mesma energia, o Sansão precisa de setenta e nove por hora! [@papel; coelho(1); "3 VOLTAS E MEIA"; t"POR SEGUNDO*"] São três voltas e meia... por segundo. [@ginasio; saco-pancada; vermelha:segura>60*1.2; "25 KG NA ORELHA"; !; t"NÃO SOLTA!"] E a orelha puxa a sua mão com vinte e cinco quilos.
+
+# macio #c0a0ff
+[@papel; coelho>118,240; "ELE É MACIO"; t"O PROBLEMA*"] Então nocauteia? Tem um problema: pelúcia amassa. [@papel; ovo-macio; "DEMORA MAIS"; t"A PANCADA SE ESPALHA"] O soco bate de uma vez. O travesseiro bate devagar, e espalha. [@quarto; vermelha:surpresa>64*1.3; travesseiro>196,250>160,235*.9; "TRAVESSEIRADA!"; xis; t"JÁ BRINCOU DISSO?*"] É por isso que guerra de travesseiro termina em risada, e não no hospital. [@campo; coelho(1); "TONTO, SIM"; t"NOCAUTE, NÃO*"] Dava um belo susto e uma dor na orelha.
+
+# forca #58d090
+[@campo; vermelha:flex*1.45; "ELA LEVANTA CARRO"; t"E A FORÇA DELA?"] E a Mônica? Nos quadrinhos, ela é forte de levantar móvel e gente. [@papel; coelho(1); "RÁPIDO DEMAIS"; !; t"QUEM PERDE?*"] Se ela usasse tudo isso no giro... [@campo; coelho>118,250; explosao>118,250*.7; "RASGA!"; !; t"COITADO DELE*"] quem ia perder era a costura do Sansão!
+
+# placar #ffd34d
+Nota do Uót: impossível! [@papel; coelho*1.; xis] De pano, não derruba ninguém. [@campo; vermelha:cruza*1.4; "SEGREDO, HEIN?"] Mas você que não conte isso pra ela.
+
+# loop #ff5a6a
+[@campo; vermelha:ergue>70*1.35; coelho(1)>176,220*.7] E o Remo? Girou, girou, girou o coelho... [@campo; vermelha:desmaia*1.25; "TUDO RODANDO"; !; t"FICOU TONTO!*"] e quem caiu foi ele, de tontura! [@campo; vermelha:pensa*1.45] E você: qual plano infalível ia tentar? [@campo; vermelha:camera*1.45] Comenta aí.

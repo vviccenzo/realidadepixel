@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 whoosh; =2.35 bounce; =4.07 avalanche !; =12.83 laugh 0.4
+teto | =15.23 bounce; =19.04 bounce; =21.63 avalanche !; =24.51 scan
+vesna | =29.19 avalanche !; =32.89 stamp; =37.57 avalanche !; =40.57 bounce
+rede | =46.70 seal; =50.33 scan; =52.83 avalanche !; =55.62 holo
+dica | =58.21 bounce; =62.06 bounce; =65.37 bounce
+placar | =71.99 stamp !; =73.42 thud
+loop | =80.32 whoosh; =83.75 avalanche !; =88.86 laugh 0.3

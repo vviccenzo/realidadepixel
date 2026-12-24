@@ -1,0 +1,31 @@
+arquivo: jetsons-carro-voador-narrado
+titulo: O CARRO VOADOR / OS JETSONS
+grafia: DJÉTSONS=JETSONS
+mundo: cidade, campo, papel
+heroi: motorista
+traje motorista: preto2=azul, preto=cinza_; gola('branco_', True); lapela('branco_'); cinto('ouro_m', 'vermelho'); luvas('branco_'); botas('vermelho', 'branco_', .4); cabelo('vermelho', 'espeto')
+cena existe: JÁ EXISTE!
+cena vira: ABRE AS ASAS
+cena pista: O PROBLEMA
+cena rua: E NA SUA RUA?
+
+# gancho #5cd0ff
+[@cidade; carro-voador>-60,240>118,240] Os Djétsons iam trabalhar de carro voador, [@quarto; tv; motorista:ombros>176*1.2; "CADÊ O NOSSO?"; ~squint] e a gente está esperando até hoje. [@campo; carro-voador; "JÁ VOOU!"; !; t"DE VERDADE!*"] Só que ele já existe! E tem até documento. [@campo; motorista:festa*1.45; chave>180,230] O Remo, nossa cobaia, pegou a chave... [@campo; motorista:treme*1.45] e o Uót apertou o cinto.
+
+# existe #58d090
+[@campo; carro-voador(0)>-40,300>118,300; "ESLOVÁQUIA"; t"UM CARRO NORMAL"] Na Eslováquia, um inventor fez um carro que anda na rua... [@tarde; carro-voador>118,240>140,220; "E VOA"; !; t"E VIRA AVIÃO!*"] e vira avião. [@papel; diario*1.2; ok; "2022"; t"TEM CERTIFICADO"] Em dois mil e vinte e dois, ele ganhou o certificado oficial pra voar. [@papel; conta(200, POUSOS)>118,180; carro-voador>118,286*.8; t"FOI TESTADO*"] Antes, foram mais de setenta horas de teste e duzentas decolagens e pousos.
+
+# vira #ffc040
+[@campo; carro-voador(0)>118,300; relogio(.5)>190,196*.55; "2 MIN E 15 S"; t"NÃO É NA HORA"] Pra virar avião, ele leva uns dois minutos e quinze segundos. [@campo; carro-voador>118,250; "ABRE AS ASAS"; !] A cauda estica, as asas saem da lateral e se abrem. [@sala; pipoca*1.4; "TEMPO DA PIPOCA"; t"DÁ PRA COMPARAR*"] É menos que uma pipoca de micro-ondas!
+
+# pista #ff8a5a
+[@cidade; carro-voador>118,240; xis; "DA GARAGEM?"; t"NÃO DÁ*"] Mas esquece sair voando da garagem. [@tarde; carro-voador>-40,300>170,270; "PRECISA DE PISTA"; t"IGUAL AVIÃO"] Ele precisa correr numa pista, igual a um avião. [@quarto; motorista:segura*1.35; diario>176,230*.8; "2 CARTEIRAS"; t"E MAIS ISSO"] E o motorista precisa ser piloto também!
+
+# rua #c080f0
+[@cidade; carro-voador>76,214*.62; carro-voador>150,262*.62; carro-voador>84,310*.62; t"IMAGINA A CENA"] Agora imagina a sua rua com todo mundo voando. [@cidade; carro-voador>160,290*.7; fumaca>160,250; motorista:recua>50*1.15; "PEÇA CAINDO"; !; t"QUEBROU? CAIU*"] Carro que quebra, para no acostamento. Carro voador que quebra... cai. [@papel; barras(CARRO=20, HELICÓPTERO=90); "BARULHO"; t"E O VIZINHO?"] E cada decolagem faz barulho de avião na janela do vizinho. [@campo; motorista:ombros*1.4; "FALTA O RESTO*"] O carro já está pronto. A cidade é que não está!
+
+# placar #ffd34d
+Nota do Uót: já existe! [@campo; carro-voador; ok] Voa, tem documento... e ainda pega engarrafamento até a pista.
+
+# loop #5cd0ff
+[@tarde; carro-voador>-60,250>118,220] E o Remo? Voou por cima do trânsito inteiro... [@cidade; motorista:ombros>66*1.35; multa>170,240; "SEM VAGA!"; !; t"E PRA PARAR?*"] e levou uma multa por estacionar no telhado! [@noite; motorista:pensa*1.45] E você: pra onde ia no primeiro voo? [@noite; motorista:camera*1.45] Comenta aí.

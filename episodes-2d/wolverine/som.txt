@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 step; =3.33 bounce; =7.10 avalanche !; =14.62 laugh 0.4
+peso | =16.81 scan; =20.34 avalanche !; =25.46 bounce
+sangue | =28.66 bounce; =33.06 scan; =36.83 avalanche !; =42.70 bounce
+mola | =48.28 bounce; =53.41 bounce; =56.51 avalanche !
+real | =62.89 bounce; =67.20 bounce; =69.98 avalanche !
+placar | =74.68 stamp !; =76.11 fail; =77.98 bounce
+loop | =81.44 whoosh; =84.78 avalanche !; =91.36 laugh 0.3

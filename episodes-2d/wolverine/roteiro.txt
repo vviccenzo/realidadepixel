@@ -1,0 +1,31 @@
+arquivo: wolverine-esqueleto-de-metal-narrado
+titulo: OSSOS DE METAL / WOLVERINE
+grafia: UÔLVERIN=WOLVERINE
+mundo: lab, papel, ginasio
+heroi: mutante
+traje mutante: preto2=amarelo, preto=azul; ombreiras('azul', 'amarelo', 6); luvas('azul', 'amarelo'); botas('azul', 'amarelo', .9); cinto('vermelho', 'ouro_m'); listra('azul', -1); cabelo('breu', 'espeto')
+cena peso: O PESO EXTRA
+cena sangue: A FÁBRICA
+cena mola: OSSO É BOM
+cena real: JÁ EXISTE
+
+# gancho #ffd040
+[@lab; mutante:cruza>62*1.3; esqueleto(1)>176*.9] O Uôlverin tem todos os ossos cobertos de metal! [@papel; garras*1.2; "SÓ VANTAGEM?"; ~squint] Osso que não quebra, garra que não gasta... parece ótimo. [@papel; medula(1); "SEM SANGUE!"; !; t"UM DETALHE GRAVE*"] Só que o seu osso é uma fábrica. E o metal fecha a porta! [@ginasio; mutante:flex*1.45] O Remo, nossa cobaia, vestiu a armadura... [@ginasio; mutante:cansado*1.45] e o Uót quebrou a balança.
+
+# peso #ff8a5a
+[@papel; esqueleto(1)>66; conta(45, KG A MAIS)>150,200; t"NOS QUADRINHOS*"] Nos quadrinhos, o metal pesa uns quarenta e cinco quilos. [@campo; mutante:anda>50>150*1.3; mochila>190,250*.6; "2 SACOS A MAIS"; !; t"O DIA INTEIRO*"] É quase um saco de cimento em cada ombro, o dia inteiro. Até dormindo! [@piscina; mutante:cai>118,270*1.2; "AFUNDA"; xis; t"PRAIA? ESQUECE"] Na piscina, ele vai direto pro fundo.
+
+# sangue #ff5a6a
+[@papel; medula; "A FÁBRICA"; t"DENTRO DO OSSO*"] E dentro do osso mora a medula. É ela que faz o seu sangue. [@papel; medula; conta(2, MILHÕES)>118,170; t"POR SEGUNDO!*"] São dois milhões de glóbulos vermelhos... por segundo! [@papel; medula(1); xis; "PORTA FECHADA"; !; t"NÃO SAI NADA*"] Eles saem por buraquinhos no osso. Cobriu tudo de metal? Fechou a saída. [@papel; folhinha(120, DIAS); gota(verm)>186,240*.7; t"O ESTOQUE DURA"] O sangue que sobra dura uns cento e vinte dias. Depois, acabou.
+
+# mola #5cc8ff
+[@papel; osso-vivo; "OSSO É VIVO"; t"ELE SE REFAZ*"] E osso não é pedra: ele é vivo. Quebrou, ele mesmo se conserta. [@ginasio; mutante:pula*1.35; "AMORTECE"; t"E TEM MOLA"] Ele também dobra um tiquinho e amortece a pancada. [@papel; esqueleto(1); cerebro(.4)>180,206*.6; "VAI PRA DENTRO"; !; t"O METAL NÃO CEDE*"] Metal duro não quebra. Só que a pancada vai toda pro que está em volta... tipo o cérebro.
+
+# real #58d090
+[@hospital; raio-x; ok; "TITÂNIO"; t"JÁ EXISTE METAL!*"] Mas metal no corpo já existe: placa, pino e quadril de titânio. [@papel; barras(AÇO=100, TITÂNIO=57); "QUASE METADE"; t"BEM MAIS LEVE"] Ele pesa pouco mais da metade do aço. [@papel; osso-vivo; ok; "O OSSO GRUDA"; !; t"VIRAM UM SÓ*"] E o osso gosta tanto dele que cresce grudado!
+
+# placar #ffd34d
+Nota do Uót: impossível! [@papel; esqueleto(1); xis] Um pino, dá. [@papel; medula; "PORTA ABERTA"] O esqueleto todo, só com o poder de cura.
+
+# loop #ffd040
+[@cidade; mutante:festa*1.4; garras>186,250*.6] E o Remo? Foi viajar com os ossos de metal... [@cidade; detector; mutante:maos>66*1.2; "PIIII!"; !; t"3 HORAS NA FILA*"] e ficou três horas no detector do aeroporto! [@noite; mutante:pensa*1.45] E você: ia querer as garras ou o poder de cura? [@noite; mutante:camera*1.45] Comenta aí.

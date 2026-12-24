@@ -1,0 +1,31 @@
+arquivo: san-andreas-terremoto-narrado
+titulo: O TERREMOTO 9,6 / SAN ANDREAS
+grafia: SAN=SAN; ANDRÉAS=ANDREAS
+mundo: cidade, canyon, papel
+heroi: resgate
+traje resgate: preto2=laranja, preto=azul; capa('laranja', .3, .6); chapeu('laranja', 'branco_', 8, 6); correias('couro_', 'ferro_'); luvas('couro_'); botas('breu', 'couro_', .8); cinto('couro_', 'ferro_', 3)
+cena falha: A FALHA
+cena limite: O LIMITE
+cena onda: E A ONDA?
+cena abre: O CHÃO ABRE?
+
+# gancho #ff8a4a
+[@cidade; falha>118,336; !] No filme San Andréas, a Califórnia racha num terremoto de nove vírgula seis! [@papel; sismografo; "9,6?"; ~squint; t"ISSO CABE ALI?*"] Isso pode acontecer naquele lugar? [@canyon; falha; "A FALHA EXISTE"; !; t"MAS TEM LIMITE*"] A falha é real, e está atrasada. Só que ela tem um limite. [@cidade; resgate:olha*1.45] O Remo, nossa cobaia, foi medir... [@cidade; resgate:treme*1.45] e o Uót nem precisou se mexer.
+
+# falha #ffc040
+[@papel; falha(0); "DOIS BLOCOS"; t"O CHÃO TEM EMENDA*"] O chão da Terra é feito de placas, igual a um quebra-cabeça. [@papel; falha; "DESLIZAM"; t"UM PRA CADA LADO"] Ali, duas delas passam raspando, uma pra cada lado. [@sala; armario; resgate:puxa>66*1.25; "TRAVOU..."; t"IGUAL MÓVEL PESADO"] É como arrastar um armário pesado: ele trava, trava... [@sala; armario(1)>150; resgate:recua>50*1.25; "SOLTOU!"; !; t"É O TERREMOTO*"] e solta de uma vez. Isso é o terremoto!
+
+# limite #ff6a5a
+[@papel; falha(0); regua>118,240; "TAMANHO = FORÇA"; t"A REGRA*"] E a força depende do tamanho do pedaço que solta. [@papel; sismografo(.7); "MÁXIMO: 8,3"; t"O LIMITE DALI*"] Essa falha, inteira, dá no máximo uns oito vírgula três. [@papel; barras(SAN ANDREAS=1, FILME=90); "90 VEZES MAIS!"; !; t"PARECE POUCO? NÃO É"] Parece pertinho de nove vírgula seis? O do filme solta noventa vezes mais energia! [@papel; sismografo(1.3); "CHILE, 1960"; t"O MAIOR DA HISTÓRIA"] O maior já medido, no Chile, foi nove vírgula cinco.
+
+# onda #5cb8ff
+[@mar; tsunami; "E A ONDA?"; ~squint] E a onda gigante do filme? [@sala; banheira(1); "PRA CIMA = ONDA"; t"TESTA NA BANHEIRA*"] Pra fazer onda, o fundo do mar tem que subir, igual a mão empurrando a água da banheira. [@papel; falha; xis; "DE LADO, NÃO"; !; t"SÓ RASPA*"] Mas essa falha mexe de lado, e quase toda em terra. Não levanta aquela parede de água.
+
+# abre #c0a0ff
+[@canyon; falha(0); "ABRE UM BURACO?"; t"A CENA CLÁSSICA"] E o chão abre e engole gente? [@papel; falha; xis; "ELE RASPA"; t"NÃO SE AFASTA*"] Também não. Os dois lados ficam apertados, um contra o outro. [@quarto; resgate:tocaf>62*1.3; estante>176; "O PERIGO É ISSO"; !; t"O QUE CAI EM CIMA*"] O perigo de verdade é o que cai: vidro, móvel, parede. [@quarto; mesa-abrigo; ok; t"AGACHA E SEGURA*"] Por isso, a dica é entrar embaixo da mesa e segurar.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; sismografo(.7); ok] Um grande vem um dia. [@papel; tsunami; xis] Nove vírgula seis, com onda gigante, não.
+
+# loop #ff8a4a
+[@quarto; mesa-abrigo] E o Remo? Sentiu tudo tremer e pulou debaixo da mesa... [@sala; maquina-lavar>66; resgate:ombros>170*1.2; "ERA A MÁQUINA!"; !; t"ALARME FALSO*"] mas era só a máquina de lavar! [@noite; resgate:pensa*1.45] E você: já sentiu um terremoto? [@noite; resgate:camera*1.45] Comenta aí.

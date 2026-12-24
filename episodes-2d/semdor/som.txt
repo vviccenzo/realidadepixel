@@ -1,0 +1,8 @@
+silencio existe
+gancho | =1.99 avalanche; =3.87 avalanche !; =8.79 stamp; =15.45 laugh 0.4
+gene | =18.18 seal; =22.69 avalanche !; =27.53 bounce; =30.98 bounce
+alarme | =35.72 bounce; =38.77 avalanche !; =44.12 stamp; =46.92 avalanche !
+gigante | =49.77 scan; =53.53 bounce; =55.87 avalanche !; =59.38 stamp
+remedio | =65.38 holo; =67.71 bounce; =72.14 avalanche !
+placar | =77.49 stamp !; =78.74 bounce
+loop | =83.27 step; =86.32 avalanche !; =92.75 laugh 0.3

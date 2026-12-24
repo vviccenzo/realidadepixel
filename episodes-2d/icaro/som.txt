@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 whoosh; =2.12 avalanche !; =4.00 bounce; =8.52 whoosh; =11.58 laugh 0.4
+sol | =13.98 bounce; =17.12 scan; =19.66 scan; =23.14 avalanche !
+bracos | =26.86 seal; =29.38 bounce; =32.88 avalanche !; =39.23 bounce
+pedal | =42.09 avalanche !; =45.41 stamp; =49.39 bounce; =52.30 avalanche !
+mar | =57.49 seal; =60.68 avalanche !; =63.60 bounce
+placar | =69.66 stamp !; =70.85 holo; =73.10 fail
+loop | =75.64 whoosh; =78.29 avalanche !; =84.19 laugh 0.3

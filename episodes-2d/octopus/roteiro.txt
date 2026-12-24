@@ -1,0 +1,30 @@
+arquivo: homem-aranha-doutor-octopus-bracos-narrado
+titulo: 4 BRAÇOS A MAIS / HOMEM-ARANHA
+mundo: lab, papel, cidade
+heroi: doutor
+traje doutor: preto2=verde, preto=marrom; oculos('breu', 'ouro_m'); capa('marrom', 1., .9); correias('couro_', 'ouro_m'); cinto('ferro_', 'ouro_m', 2); luvas('couro_'); botas('breu', None, .6)
+cena polegar: MAIS UM DEDO
+cena mapa: O MAPA
+cena piano: OS PIANISTAS
+cena braco: E QUATRO?
+
+# gancho #70e090
+[@cidade; bracos-mec>118,330*1.; doutor:cruza>118*1.2] O Doutor Octopus controla quatro braços mecânicos com a cabeça. [@papel; cerebro(.6); "DÁ CONTA?"; ~squint; t"O SEU CONSEGUE?*"] Será que o seu cérebro dava conta? [@lab; polegar-robo; "JÁ TESTARAM!"; !; t"COM UM DEDO A MAIS*"] Já testaram, com gente de verdade... e um dedo a mais! [@lab; doutor:maos*1.45] O Remo, nossa cobaia, já tem dois braços pra derrubar coisa... [@lab; doutor:surpresa*1.45] e o Uót pensou no estrago com seis.
+
+# polegar #5cb8ff
+[@lab; polegar-robo; "TERCEIRO POLEGAR"; t"UM ROBÔ NA MÃO*"] Cientistas de Londres criaram um polegar robô, preso do lado do dedo mindinho. [@papel; dedao; "MANDA COM O PÉ"; !; t"QUEM CONTROLA?"] E quem manda nele são os dedões do pé! Aperta um, ele abre. Aperta o outro, ele fecha. [@quarto; polegar-robo>66,240*.9; garrafa>174*.9; t"SÓ COM UMA MÃO"] Vinte pessoas treinaram por cinco dias. No fim, abriam garrafa e empilhavam bloco com uma mão só!
+
+# mapa #c0a0ff
+[@papel; cerebro(.5); "TEM UM MAPA"; t"DENTRO DA CABEÇA*"] E mudou uma coisa lá dentro. Seu cérebro tem um mapa do corpo, com um cantinho pra cada dedo. [@papel; cerebro(1., tudo); polegar-robo>182,310*.4; "O MAPA MUDOU!"; !; t"EM 5 DIAS*"] Depois do treino, o mapa da mão tinha mudado! [@sala; doutor:maos*1.45; "VIROU PARTE DELE"; t"JÁ ERA MEU"] E muita gente disse que o dedo novo já parecia parte do corpo.
+
+# piano #ffc050
+[@palco; piano; polegar-robo>118,210*.5; t"E NO PIANO?"] Outro grupo testou com pianistas. [@palco; piano; "11 DEDOS"; !; t"TOCARAM COM 11*"] Eles tocaram com onze dedos! [@palco; relogio(1.); "1 HORA"; ok; t"APRENDERAM RÁPIDO"] E pegaram o jeito em uma hora. [@papel; dedao; "PÉ JÁ TREINADO"; t"POR QUÊ?"] Quem já usa os pés no pedal saiu na frente? Nem precisou. Quem não tocava piano também aprendeu.
+
+# braco #ff8a5a
+[@lab; bracos-mec; "E 4 BRAÇOS?"; t"AGORA MULTIPLICA"] Então dava pra ter quatro braços? [@papel; polegar-robo>62,250*.7; doutor:maos>166*1.3; "ROUBA O PÉ"; !; t"NADA É DE GRAÇA*"] O problema é: pra mandar no dedo novo, você gasta o dedão do pé. Pra quatro braços, ia faltar corpo! [@papel; cerebro(.9); bracos-mec>118,336*.6; t"DIRETO DO CÉREBRO?"] Mandar direto do cérebro já é possível, mas com fios implantados na cabeça, e bem devagar.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@lab; polegar-robo; ok] Um dedo a mais, dá. [@lab; bracos-mec; xis] Quatro braços, ainda não.
+
+# loop #70e090
+[@quarto; bracos-mec>118,330; doutor:festa>118*1.2] E o Remo? Ligou os quatro braços pra se coçar, comer, varrer e acenar... [@quarto; bracos-mec>118,330; doutor:cansado>118*1.2; "NÓ!"; !; t"DEU NÓ!*"] e deu um nó! [@noite; doutor:pensa*1.45] E você: o que ia fazer com uma mão a mais? [@noite; doutor:camera*1.45] Comenta aí.

@@ -1,0 +1,30 @@
+arquivo: dracula-viver-de-sangue-narrado
+titulo: VIVER DE SANGUE / DRÁCULA
+mundo: castelo, caverna, papel
+heroi: conde
+traje conde: preto2=breu, preto=breu; capa('breu', 1.15, 1.2, 'vermelho'); gola('vermelho', True); lapela('branco_'); emblema('vermelho', 'circulo', 2, .8); luvas('branco_'); cabelo('breu', 'espeto'); cinto('vermelho', 'ouro_m')
+cena morcego: QUEM CONSEGUE
+cena amigo: O AMIGO
+cena conta: A CONTA
+cena ferro: O VENENO
+
+# gancho #ff4a5a
+[@castelo; conde:cruza*1.45; morcego>186,200*.7] O Drácula vive séculos bebendo só sangue. [@castelo; taca*1.4; "SÓ SANGUE?"; ~squint; t"DÁ PRA VIVER ASSIM?*"] Dá pra viver assim? [@caverna; morcego*1.4; "UM BICHO VIVE!"; !] Um bicho consegue! Mas ele vive sempre a duas noites da morte. [@castelo; conde:festa*1.45; taca>186,300*.6] O Remo, nossa cobaia, encheu a taça de suco de tomate... [@castelo; conde:ombros*1.45] e o Uót agradeceu por ser de metal.
+
+# morcego #c080c0
+[@caverna; morcego*1.5; t"MORCEGO-VAMPIRO*"] É o morcego-vampiro. Ele só come sangue, a vida toda. [@noite; vaca; morcego>170,214*.7; "UM CORTINHO"; t"NEM ACORDA"] Faz um cortinho num bicho dormindo... e lambe. [@papel; morcego(1)*1.5; "+60%"; !; t"VOLTA PESADO*"] Numa refeição, bebe até sessenta por cento do próprio peso! [@papel; conta(42, LITROS)>118,180; balde-sangue; t"SE FOSSE VOCÊ*"] Em você, seriam uns quarenta litros. Por noite!
+
+# amigo #ffb040
+[@caverna; morcego>118,250*1.2; ampulheta>186*.7; "2 NOITES"; t"SEM RESERVA*"] E sangue enche, mas quase não dá energia. Duas noites sem comer, e ele morre. [@caverna; morcego(1)>66,240*.9; morcego>170,240*.9; t"PEDE AJUDA"] Aí acontece uma coisa linda: quem comeu bem divide com o amigo que passou fome. [@caverna; morcego>66,240*.9; morcego>170,240*.9; ok; "UM AJUDA O OUTRO"; !; t"HOJE EU, AMANHÃ VOCÊ*"] E o outro devolve o favor depois!
+
+# conta #ff7a5a
+[@castelo; conde:olha*1.45; t"E VOCÊ?"] E no humano? Vamos fazer a conta do Drácula. [@papel; sangue-corpo; "5 LITROS"; t"UMA PESSOA TEM"] Uma pessoa tem uns cinco litros de sangue. [@papel; barras(PRECISA=42, UMA PESSOA=5); "8 POR NOITE!"; !; t"A CONTA DO CONDE*"] Pra comer igual ao morcego, ele precisava de oito pessoas... por noite! [@cidade; conde:cansado*1.45; "CIDADE VAZIA"] Em um ano, acabava com uma cidadezinha.
+
+# ferro #ffd050
+[@papel; taca>66; prego>160,240; "MUITO FERRO"; t"E TEM VENENO*"] E tem um problema pior: sangue é cheio de ferro. [@papel; dna; morcego>184,200*.6; "MUDOU O CORPO"; t"O MORCEGO JOGA FORA"] O corpo do morcego mudou pra jogar esse ferro fora. [@hospital; coracao(1); "NÃO SAI!"; !; t"O NOSSO GUARDA*"] O nosso guarda. E ferro demais estraga o fígado e o coração.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@castelo; taca*1.2; xis] Pra gente, sangue não é comida. [@castelo; morcego*1.2; ok] É veneno com gosto de prego.
+
+# loop #ff4a5a
+[@castelo; conde:tocaf>70*1.4; taca>166] E o Remo? Passou uma semana só no suco de tomate... [@quarto; conde:surpresa*1.35; tomate>186*1.; "NOJO!"; !; t"NUNCA MAIS*"] e agora foge do tomate, não do alho! [@noite; conde:pensa*1.45] E você: qual comida aguentava pra sempre? [@noite; conde:camera*1.45] Comenta aí.

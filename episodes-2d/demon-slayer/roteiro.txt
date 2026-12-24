@@ -1,0 +1,31 @@
+arquivo: demon-slayer-demonio-sol-regenera-narrado
+titulo: O DEMÔNIO E O SOL / DEMON SLAYER
+grafia: DÍMON=DEMON; SLÊIER=SLAYER
+mundo: noite-lua, papel, selva
+heroi: cacador
+traje cacador: preto2=breu, preto=breu; capa('verde', .9, 1.1, 'breu'); cinto('branco_', 'ferro_'); cabelo('vermelho', 'espeto'); saiote('breu', 11); botas('branco_', 'breu', .8); luvas('breu', None, .2); espada('ferro_', 'breu', 'ouro_m')
+cena cresce: CRESCE DE NOVO
+cena sol: O SOL ATACA
+cena reparo: A EQUIPE
+cena espada: A ESPADA
+
+# gancho #ff6a4a
+[@noite-lua; oni>70*1.1; cacador:recua>176*1.2] Em Dímon Slêier, o demônio perde o braço... e cresce outro na hora! [@campo; sol>46,186*.55; oni(1); "SÓ O SOL MATA"; !; t"VIRA CINZA!*"] Só uma coisa acaba com ele: a luz do sol. [@papel; axolote>118,250; "OS DOIS EXISTEM!"; t"NA VIDA REAL*"] Na vida real, existe quem refaz o braço. E o sol ataca mesmo... até você! [@noite-lua; cacador:cruza*1.45] O Remo, nossa cobaia, puxou a espada... [@noite-lua; cacador:surpresa*1.45] e o Uót passou protetor solar.
+
+# cresce #ff90b0
+[@fundo-rio; axolote; "AXOLOTE"; t"O DEMÔNIO FOFO*"] Esse é o axolote, uma salamandra que parece estar sempre sorrindo. [@fundo-rio; axolote(1); "PATA NOVA!"; !; t"CRESCE DE NOVO*"] Perdeu uma pata? Em algumas semanas, nasce outra: com osso, músculo e dedinho. [@papel; cerebro(.4)>66,250*.7; coracao(0)>172,250*.8; ok; "E SEM CICATRIZ"; t"ATÉ ISSO!"] Ele refaz até pedaço do coração e do cérebro!
+
+# sol #ffc040
+[@campo; sol>46,186*.55; cacador:olha*1.4; t"E O SOL?"] E o sol? Agora mesmo, ele quebra o seu DNA. [@papel; dna(1); sol>46,186*.5; "PÁ! PÁ! PÁ!"; !; t"BATE NO DNA*"] A luz ultravioleta bate nele e amassa os degraus da escadinha. [@papel; conta(100000, DEFEITOS)>118,190; dna(1)>118,286*.6; t"EM CADA CÉLULA!*"] Num dia inteiro de sol, são uns cem mil defeitos em cada célula da pele! [@lab; lampada-uv; "MATA MICRÓBIO"; t"USAM ATÉ EM HOSPITAL"] É tão forte que hospital usa essa luz pra matar micróbio.
+
+# reparo #58d090
+[@papel; dna; martelo>180,300*.6; ok; "CONSERTO 24 HORAS"; t"VOCÊ NÃO VIRA CINZA*"] E por que você não vira cinza? Porque tem uma equipe consertando o DNA o tempo todo. [@papel; dna(1); xis; "SEM A EQUIPE"; t"UMA DOENÇA RARA"] Só que existe uma doença rara em que essa equipe não funciona. [@quarto; janela-sol; "ATÉ PELA JANELA"; t"TODO DIA*"] Pra essas pessoas, até o sol pela janela machuca. [@noite-lua; cacador:festa*1.4; ok; "VIVEM À NOITE"; !; t"HERÓIS DE VERDADE*"] Elas saem com roupa e máscara especial, ou esperam a noite pra brincar. Isso, sim, é coragem.
+
+# espada #ff8a4a
+[@noite-lua; espada-sol*1.1; "GUARDA O SOL"; t"E A ESPADA?*"] E a espada que guarda a luz do sol? [@papel; plaquinha; "GUARDA LUZ"; ok; t"ISSO EXISTE"] Tem material que guarda luz: é a estrelinha que brilha no teto do quarto. [@quarto; estrelinhas; "SÓ O BRILHO"; xis; t"NÃO A FORÇA*"] Mas ela devolve só um brilhinho fraco. Do sol mesmo, da parte que queima, não sobra nada.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@fundo-rio; axolote(1); ok] Refazer o braço, um bichinho faz. [@noite-lua; oni; xis] Virar cinza no sol, ninguém.
+
+# loop #ff6a4a
+[@campo; sol>46,186*.55; cacador:corre*1.35] E o Remo? Passou o dia caçando demônio no sol... [@quarto; pimentao; "PIMENTÃO!"; !; t"ESQUECEU O PROTETOR*"] e voltou parecendo um pimentão! [@noite-lua; cacador:pensa*1.45] E você: ia querer refazer o braço ou vencer o sol? [@noite-lua; cacador:camera*1.45] Comenta aí.

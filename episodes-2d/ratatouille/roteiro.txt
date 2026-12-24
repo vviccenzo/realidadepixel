@@ -1,0 +1,31 @@
+arquivo: ratatouille-rato-que-trabalha-narrado
+titulo: O RATO CHEF / RATATOUILLE
+grafia: RATATÚI=RATATOUILLE
+mundo: cozinha, lab, papel
+heroi: chef
+traje chef: preto2=branco_, preto=cinza_; saiote('branco_', 12); chapeu('branco_', 'branco_', 6, 12); cachecol('vermelho'); bolso('branco_'); cinto('branco_', 'ouro_m'); botas('breu', None, .4)
+cena carro: ELE DIRIGE
+cena feliz: ELE GOSTA
+cena esconde: PIQUE-ESCONDE
+cena chef: E NA COZINHA?
+
+# gancho #ffb050
+[@cozinha; ratinho>66*1.2; panela>160] Em Ratatúi, um rato vira chef de restaurante! [@papel; ratinho*1.6; "SÓ NO FILME?"; ~squint] Parece coisa de desenho... [@lab; carrinho-rato; "ELE DIRIGE!"; !; t"SÉRIO MESMO!*"] mas na vida real um rato já aprendeu a dirigir! [@cozinha; chef:festa*1.45] O Remo, nossa cobaia, pôs o avental... [@cozinha; chef:surpresa*1.45; ratinho>190*.7] e o Uót subiu na cadeira.
+
+# carro #5cc8ff
+[@lab; carrinho-rato*1.1; t"UM POTE COM RODAS"] Cientistas fizeram um carrinho elétrico com pote de plástico. [@lab; carrinho-rato>-20>160*.95; "17 RATOS"; !; t"TIRARAM CARTEIRA*"] Dezessete ratos aprenderam a dirigir: seguravam uma barra pra andar e escolhiam o lado. [@papel; cereal*1.3; "O SALÁRIO"; ok; t"PAGO EM CEREAL*"] O pagamento? Cereal colorido!
+
+# feliz #58d090
+[@lab; carrinho-rato*1.1; medidor(20)>180,220*.6; "MENOS ESTRESSE"; t"UMA SURPRESA"] E dirigir acalmava os ratos. [@papel; barras(DIRIGE=80, CARONA=40); "QUEM DIRIGE GANHA"; !; t"NÃO É O PASSEIO*"] Mais do que só ir de carona! [@quarto; chef:festa*1.4; ok; "APRENDI SOZINHO!"; t"VOCÊ CONHECE ISSO"] É aquela sensação boa de aprender uma coisa difícil. Rato também sente.
+
+# esconde #ffd050
+[@sala; caixa-rato; "JÁ POSSO IR?"; t"BRINCANDO*"] Outros cientistas ensinaram ratos a brincar de esconde-esconde. [@sala; chef:agacha>174*1.2; ratinho>60*1.1; "SEIS PROCURAM"; ok] Seis aprenderam a procurar a pessoa escondida... [@sala; caixa-rato; "CINCO SE ESCONDEM"; !; t"E FICAM QUIETINHOS*"] e cinco aprenderam a se esconder. E ficavam quietinhos! [@papel; coracao(0); ratinho>184*.8; "SEM COMIDA"; t"O PRÊMIO ERA CÓCEGA*"] O prêmio nem era comida. Era cócega e brincadeira.
+
+# chef #ff8a6a
+[@cozinha; panela*1.2; ratinho>186*.8; t"E COZINHAR?"] E cozinhar? Farejar, ele fareja muito melhor que você. [@papel; pratos-ordem; "RECEITA = PASSOS"; t"UM PASSO POR VEZ"] E decorar uma sequência curtinha, ele decora. [@cozinha; panela; ratinho>180*.8; xis; "FALTA A IDEIA"; !; t"NÃO INVENTA PRATO*"] O que falta é inventar: imaginar um sabor novo antes de provar. [@cozinha; chef:recua*1.4; multa>186,230*.8; "VIGILÂNCIA!"] E passar na vigilância sanitária.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@lab; carrinho-rato; ok] Rato trabalhador, existe. [@cozinha; panela; xis] Rato chef, só no filme.
+
+# loop #ffb050
+[@cozinha; chef:cruza>70*1.4; panela>170; ratinho>170,262*.6] E o Remo? Deixou o rato mandar na cozinha... [@cozinha; queijo; ratinho>186*.9; "SÓ QUEIJO!"; !; t"CARDÁPIO COMPLETO*"] e o cardápio inteiro virou queijo! [@noite; chef:pensa*1.45] E você: que bicho contratava pra ajudar em casa? [@noite; chef:camera*1.45] Comenta aí.

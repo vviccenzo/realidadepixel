@@ -1,6 +1,6 @@
 """folha com tudo o que o diretor sabe desenhar:  cd PASTA && PYTHONPATH=../_motor python3 ../_motor/vitrine.py objetos|cenarios|poses saida.png"""
 import sys, traceback; from PIL import Image
-sys.argv, (q, out) = ['v'], sys.argv[1:3]
+sys.argv, (q, out, *SO) = ['v'], sys.argv[1:]
 from diretor import *; from diretor import _LER; import catalogo as CT
 T = []
 if q == 'cenarios':
@@ -8,7 +8,7 @@ if q == 'cenarios':
         try: T.append((n, f()[140:400]))
         except Exception as e: print('CENARIO', n, repr(e)[:150])
 else:
-    L = list(CT.CAT.items()) if q == 'objetos' else [(p, None) for p in re.findall(r"'([\w-]+)': lambda", _LER(CT.__file__))]; F = CT.f_liso('#1c2c4c', (112, 140, 176), (92, 104, 132), (110, 124, 150))
+    L = [(k, v) for k, v in CT.CAT.items() if not SO or k in SO] if q == 'objetos' else [(p, None) for p in re.findall(r"'([\w-]+)': lambda", _LER(CT.__file__))]; F = CT.f_liso('#1c2c4c', (112, 140, 176), (92, 104, 132), (110, 124, 150))
     for n, c in L:
         im = F.copy()
         try:

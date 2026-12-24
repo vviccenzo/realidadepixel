@@ -1,0 +1,31 @@
+arquivo: harry-potter-capa-invisibilidade-narrado
+titulo: A CAPA INVISÍVEL / HARRY POTTER
+grafia: RÉRI=HARRY; PÓTER=POTTER
+mundo: castelo, lab, papel
+heroi: bruxinho
+traje bruxinho: preto2=breu, preto=cinza_; capa('breu', 1.1, 1.15, 'vermelho'); cachecol('vermelho'); oculos('breu', 'branco_'); cinto('couro_', 'ouro_m'); botas('breu', None, .5); cabelo('breu', 'espeto')
+cena ver: COMO SE VÊ
+cena onda: A PRIMEIRA
+cena cristal: O CRISTAL
+cena falta: O QUE FALTA
+
+# gancho #c080ff
+[@castelo; capa-inv; bruxinho:olha>186*1.1] O Réri Póter joga uma capa por cima... e some! [@papel; desvio(0)*1.; "JÁ FUNCIONOU!"; !; t"UMA CAPA DE VERDADE*"] Em laboratório, uma capa dessas já escondeu uma coisa. Só que não dos seus olhos! [@lab; antena; "DO RADAR"; ~squint; t"ENTÃO DE QUEM?"] De micro-ondas, parentes do sinal de celular. [@castelo; bruxinho:segura*1.45; capa-inv(0)>186,320*.5] O Remo, nossa cobaia, vestiu a capa... [@castelo; bruxinho:ombros*1.45] e o Uót continua vendo tudo.
+
+# ver #5cc8ff
+[@papel; lanterna-olho; "BATE E VOLTA"; t"COMO VOCÊ VÊ*"] Você só enxerga uma coisa porque a luz bate nela e volta pro seu olho. [@fundo-rio; pedra-rio; "IGUAL RIO"; t"E SE ELA DESVIASSE?*"] E se a luz desse a volta, como a água do rio passa em volta de uma pedra? [@papel; desvio; "DÁ A VOLTA"; !; t"NINGUÉM PERCEBE*"] Do outro lado, ela segue como se nada estivesse ali. Isso é ficar invisível!
+
+# onda #ffb040
+[@lab; desvio*1.; "2006"; t"A PRIMEIRA CAPA"] Em dois mil e seis, cientistas fizeram isso com anéis de um material especial. [@papel; desvio(0); "UM CILINDRO"; ok; t"ESCONDEU COBRE*"] Eles esconderam um cilindro de cobre... de micro-ondas. [@papel; formiga>70*1.2; onda-tam; "TEM QUE SER MENOR"; !; t"POR QUE NÃO DE LUZ?*"] Com luz, é bem mais difícil. As pecinhas da capa têm que ser menores que a onda. E a onda da luz é minúscula: cabem mais de cem na largura de um fio de cabelo.
+
+# cristal #70f0d8
+[@lab; cristal*1.2; "2011"; !; t"AÍ SIM, DOS OLHOS*"] Em dois mil e onze, outro grupo usou um cristal transparente... [@papel; cristal*1.3; ok; "A OLHO NU"; t"SUMIU DE VERDADE*"] e escondeu, a olho nu, um objeto pequeno embaixo dele! [@papel; cristal>118; clipe>118,330*.8; "TAMANHO DE CLIPE"; t"SÓ QUE..."] Só que era do tamanho de um clipe... e a capa era um bloco de pedra.
+
+# falta #ff8a8a
+[@castelo; capa-inv(0); "TODAS AS CORES"; t"O QUE FALTA*"] Falta uma que seja mole, funcione com todas as cores e de qualquer lado. [@papel; olho*.8; xis; "NO ESCURO TOTAL"; !; t"E TEM UM PORÉM!*"] E tem um porém que ninguém conta: se a luz dá a volta em você... não entra no seu olho. [@castelo; bruxinho:cego*1.45; "VOCÊ NÃO VÊ NADA"; t"INVISÍVEL E CEGO*"] Embaixo da capa perfeita, você ficava no escuro!
+
+# placar #ffd34d
+Nota do Uót: em parte! [@lab; desvio; ok] Esconder de micro-ondas, dá. [@castelo; capa-inv; xis] Escapar do castelo, ainda não.
+
+# loop #c080ff
+[@castelo; bruxinho:ninja*1.35] E o Remo? Entrou escondido na cozinha, debaixo da capa... [@cozinha; bruxinho:cego>66*1.35; panela>170; "BLÉIM!"; !; t"NÃO VIA NADA!*"] e trombou em todas as panelas! [@noite; bruxinho:pensa*1.45] E você: o primeiro lugar que ia invisível? [@noite; bruxinho:camera*1.45] Comenta aí.

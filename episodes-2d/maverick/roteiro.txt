@@ -1,0 +1,31 @@
+arquivo: top-gun-maverick-sr71-mach3-narrado
+titulo: CUSPIDO A MACH 3 / TOP GUN
+grafia: TÓP=TOP; GÂN=GUN; MÉRVERIK=MAVERICK; MÉK=MACH
+mundo: ceu-alto, papel
+heroi: piloto
+traje piloto: preto2=verde, preto=verde; correias('couro_', 'ferro_', True, True); chapeu('branco_', 'vermelho', 7, 8); oculos('breu', 'ouro_m'); mochila_gas('laranja', 'ferro_'); luvas('couro_'); botas('breu', None, .9); cinto('couro_', 'ferro_', 2)
+cena aviao: O AVIÃO
+cena quebra: UM SEGUNDO
+cena traje: A BOLHA
+cena chao: O CHÃO
+
+# gancho #ff9a4a
+[@ceu-alto; jato] Em Tóp Gân, o avião do Mérverik se desmancha a dez vezes a velocidade do som... [@campo; piloto:anda>40>130*1.4; "SÓ SUJOU A CARA"; ~squint] e ele sai andando. [@ceu-alto; jato(1); "JÁ ACONTECEU!"; !; t"DE VERDADE!*"] Parece mentira. Mas um piloto de verdade já foi cuspido de um avião a mais de três vezes a velocidade do som! [@campo; piloto:olha*1.45] O Remo, nossa cobaia, fechou o capacete... [@campo; piloto:surpresa*1.45] e o Uót escondeu o rosto.
+
+# aviao #5cb8ff
+[@ceu-alto; jato*1.; "1966"; t"O AVIÃO ESPIÃO*"] Foi em mil novecentos e sessenta e seis, num avião espião preto, o mais rápido da época. [@papel; medidor(100, 3400, KM/H)*1.1; "MAIS QUE UMA BALA"; !; t"UM KM POR SEGUNDO*"] Ele voava a quase um quilômetro... por segundo! [@papel; altura(AVIÃO COMUM=11KM, ESPIÃO=24KM); t"O CÉU FICA PRETO"] E a vinte e quatro quilômetros de altura, o dobro de um avião comum.
+
+# quebra #ff6a5a
+[@ceu-alto; jato>118,230>130,250; "O MOTOR FALHOU"; !; t"NUMA CURVA"] Numa curva, um motor falhou. [@ceu-alto; jato(1); "SE DESFEZ"; !; t"EM SEGUNDOS*"] Em poucos segundos, o avião se partiu em pedaços em volta dele. [@ceu-alto; piloto:cai>118,264*1.15; "NEM APERTOU NADA"; t"O AVIÃO FOI EMBORA*"] Ele nem chegou a apertar o botão de ejetar. O avião simplesmente... sumiu!
+
+# traje #ffd050
+[@papel; termometro(.05, azul2)>60; piloto:boia>160,250*1.; "AR QUASE ZERO"; t"LÁ FORA"] Lá em cima quase não tem ar, e o frio passa de cinquenta negativos. [@ceu-alto; traje-bolha; "O TRAJE INFLOU"; !; t"VIROU UMA BOLHA*"] Quem salvou foi a roupa: ela inflou igual a uma bolha, com ar pra respirar. [@ceu-alto; paraquedas(0)>118,190*.5; piloto:cai>118,270*1.1; "DESMAIADO"; t"PEQUENO, PRA NÃO GIRAR"] Ele caiu desmaiado, e um paraquedinhas não deixou o corpo girar. [@ceu-alto; piloto:maos>118,336*1.3; "TUDO BRANCO"; t"SERÁ QUE MORRI?*"] Quando acordou, não via nada. Pensou que tinha morrido! Era só gelo no visor.
+
+# chao #58d090
+[@ceu-alto; paraquedas; ok; "ABRIU SOZINHO"; !; t"O GRANDE, NA HORA CERTA*"] O paraquedas grande abriu sozinho, e ele pousou inteiro. [@noite; vela; t"O COLEGA NÃO TEVE SORTE"] O colega que voava com ele não sobreviveu. [@tarde; jato; "VOLTOU A VOAR"; t"EM POUCAS SEMANAS*"] E o piloto? Voltou a voar no mesmo tipo de avião, pouco tempo depois!
+
+# placar #ffd34d
+Nota do Uót: em parte! [@ceu-alto; jato(1); ok; "A MACH 3"] A três vezes o som, já aconteceu. [@ceu-alto; piloto:cai>118,250*1.2; xis] A dez, o ar virava uma parede de fogo.
+
+# loop #ff9a4a
+[@campo; piloto:tocaf>60*1.35; botao] E o Remo? Achou um botão vermelho no painel... [@quarto; piloto:cai>118,240*1.2; "ERA O DE EJETAR!"; !; t"LÁ SE FOI ELE*"] e foi parar no teto! [@noite; piloto:pensa*1.45] E você: apertava ou não apertava? [@noite; piloto:camera*1.45] Comenta aí.

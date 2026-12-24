@@ -1,0 +1,31 @@
+arquivo: frozen-castelo-de-gelo-calor-narrado
+titulo: O GELO DA ELSA / FROZEN
+grafia: FRÔUZEN=FROZEN
+mundo: neve, polo, papel
+heroi: gelada
+traje gelada: preto2=azul, preto=azul; capa('branco_', 1.1, 1.2, 'azul'); ombreiras('branco_', 'azul', 6); cabelo('amarelo', 'longo'); luvas('branco_', 'azul'); saiote('azul', 15, False); emblema('branco_', 'circulo', 3, .8)
+cena calor: PRA ONDE FOI?
+cena corpo: SE FOSSE NELA
+cena reino: O REINO TODO
+cena truque: O TRUQUE REAL
+
+# gancho #8cdcff
+[@neve; castelo-gelo] A Elsa, de Frôuzen, ergue um castelo de gelo em segundos! [@papel; castelo-gelo*.9; "E O CALOR?"; ~squint; t"FALTOU UMA COISA*"] Mas ninguém pergunta: pra onde foi todo o calor? [@neve; gelada:treme>62*1.3; termometro(.95)>170; "+131°C"; !; t"NELA?!"] Se fosse pra ela... ela ia ferver! [@neve; gelada:festa*1.45] O Remo, nossa cobaia, pôs a capa... [@neve; gelada:cruza*1.45; floco>186,220*.7] e o Uót trouxe um termômetro.
+
+# calor #ffb040
+[@papel; cubo-agua(0); "FRIO NÃO EXISTE"; t"O FRIO É FALTA*"] Fazer gelo não é colocar frio. É tirar calor! [@papel; cubo-agua(1); calor(118,190,50); "O CALOR SAI"; t"E VAI PRA ALGUM LUGAR"] E o calor não some. Ele vai pra outro lugar. [@sala; geladeira*1.; "ATRÁS É QUENTE"; !; t"IGUAL GELADEIRA*"] Põe a mão atrás da geladeira: está quente! É o calor que saiu da comida.
+
+# corpo #ff6a5a
+[@neve; castelo-gelo*.8; gelada:ergue>60*1.1; t"FIZERAM A CONTA"] Estudantes de física fizeram a conta do castelo. [@papel; termometro(.98)>60; conta(131, GRAUS A MAIS, 0, 1.6)>150,210; t"SE FOSSE PRA ELA*"] Se o calor fosse pro corpo dela, ela esquentava cento e trinta e um graus! [@neve; gelada:recua*1.45; vapor2(118,200); "VIRAVA SOPA"; !; t"A RAINHA FERVIA"] A rainha do gelo ia ferver... antes de terminar a música.
+
+# reino #c0a0ff
+[@neve; castelo-gelo>66*.7; floco>170,220*1.; "O REINO TODO"; t"E NÃO É SÓ O CASTELO"] E ela congelou o reino inteiro. [@papel; conta(99, BILHÕES DE KG, 0, 1.6)>118,190; gelo(118, .5); t"É MUITO GELO*"] Um estudante calculou: uns noventa e nove bilhões de quilos de gelo. [@cidade; sol>46,186*.55; gelada:olha*1.4; "O VIZINHO ASSOU"; !; t"ALGUÉM ESQUENTOU*"] Todo esse calor tinha que ir pra algum lugar. O reino vizinho ia virar um forno!
+
+# truque #58d0b0
+[@lab; garrafa-gela*1.1; t"DÁ PRA IMITAR?"] Mas gelo que aparece na hora... existe! [@papel; termometro(.18, azul2); garrafa-gela(0)>66*.9; "-5°C E LÍQUIDA"; t"ÁGUA ENGANADA*"] Água bem limpa e bem quieta pode passar de zero grau e continuar líquida. [@papel; garrafa-gela*1.2; "TOC!"; !; t"CONGELA NA HORA*"] Aí basta um toque, um pedacinho de gelo... e ela congela na sua frente! [@neve; gelada:toca*1.4; floco>184,230*.8] Parece mágica. É só água esperando uma desculpa.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; garrafa-gela; ok] Uma garrafa, dá. [@papel; castelo-gelo*.9; xis] Um castelo, só com magia.
+
+# loop #8cdcff
+[@neve; gelada:ergue*1.35; castelo-gelo>180*.5] E o Remo? Fez o castelo de gelo dele... [@praia; sol>46,186*.55; gelada:cansado>70*1.35; poca>170,320; "DERRETEU!"; !; t"NA PRAIA?!*"] na praia! Durou menos que um picolé. [@neve; gelada:pensa*1.45] E você: o que ia congelar primeiro? [@neve; gelada:camera*1.45] Comenta aí.

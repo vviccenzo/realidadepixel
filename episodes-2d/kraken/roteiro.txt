@@ -1,0 +1,30 @@
+arquivo: kraken-lula-colossal-narrado
+titulo: O KRAKEN EXISTE? / PIRATAS DO CARIBE
+mundo: mar, fundo-mar, papel
+heroi: pirata
+traje pirata: preto2=marrom, preto=breu; capa('marrom', 1., 1.); chapeu('breu', 'ouro_m', 11, 6); faixa('vermelho'); lapela('branco_'); cinto('couro_', 'ouro_m', 1, 2.4); botas('couro_', 'ouro_m', .9); espada('ferro_', 'couro_', 'ouro_m', False)
+cena bicho: O BICHO
+cena olho: O OLHO
+cena video: FILMARAM!
+cena navio: E O NAVIO?
+
+# gancho #ff6a6a
+[@mar-tarde; navio-pirata>112,336*.9; lula>186,336*.5] O Kraken, de Piratas do Caribe, abraça um navio... e afunda. [@fundo-mar; lula; "ELE EXISTE!"; !; t"O MONSTRO É REAL*"] E o monstro existe! Meia tonelada, com ganchos nos braços. [@papel; olho*1.; t"E QUE OLHO!"] E ele tem o maior olho do mundo. [@mar; pirata:cima*1.4; pier] O Remo, nossa cobaia, içou a vela... [@mar; pirata:treme*1.4; pier] e o Uót vestiu a boia.
+
+# bicho #ff8a6a
+[@fundo-mar; lula*1.05; "LULA-COLOSSAL"; t"NOME DE VERDADE*"] É a lula-colossal, que vive no mar gelado em volta da Antártida. [@papel; barras(VOCÊ=70, LULA=495); "495 KG"; !; t"SETE DE VOCÊ*"] A maior já pesada tinha quase quinhentos quilos. É mais que uma moto grandona... com tentáculo! [@papel; gancho*1.3; "TEM GANCHO!"; !; t"NOS BRAÇOS*"] E, em vez de só ventosa, os braços dela têm ganchos, igual a uma garra.
+
+# olho #ffd050
+[@papel; olho>118,240*1.; "27 CM"; t"O OLHO DELA"] O olho mede uns vinte e sete centímetros. [@papel; bola-fut*1.6; "MAIOR QUE A BOLA"; !; t"DE FUTEBOL!*"] É maior que uma bola de futebol! [@fundo-mar; baleia; "É PRA FUGIR"; t"PRA VER QUEM VEM*"] E pra que serve? Lá no escuro, pra ver a baleia chegando. O monstro também tem medo de alguém!
+
+# video #5cc8ff
+[@papel; diario; "100 ANOS"; t"A GENTE SÓ TINHA PISTA"] Por cem anos, a gente só conhecia ela morta, ou no estômago de baleia. [@fundo-mar; lula>118,240*.5; "2025"; !; t"VIVA, EM VÍDEO!*"] Só em dois mil e vinte e cinco filmaram uma viva, a seiscentos metros de fundura. [@papel; regua>118,300; lula>118,220*.5; "30 CM"; t"ERA UM BEBÊ!*"] E era um filhote de trinta centímetros, transparente como vidro!
+
+# navio #c0a0ff
+[@mar; navio-pirata; "E O NAVIO?"; ~squint; t"DÁ PRA AFUNDAR?"] E dá pra ela afundar um navio? [@papel; barras(LULA=7, NAVIO=30); "7 X 30 METROS"; t"OLHA O TAMANHO"] Ela chega a uns sete metros. Um navio pirata tinha uns trinta. [@mar; navio-pirata>118; lula>190,336*.35; xis; "NEM COÇA"; !; t"NÃO AFUNDA*"] Era como você tentar derrubar um ônibus com um abraço. [@fundo-mar; lula*.8; "PREGUIÇOSA"; t"E GASTA POUCO"] E ela é mais de esperar a comida passar do que de caçar navio.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@fundo-mar; lula; ok] O monstro existe. [@mar; navio-pirata; xis] O navio afundando, não.
+
+# loop #ff6a6a
+[@mar; pirata:puxa*1.35; pier] E o Remo? Jogou a isca pra pegar o Kraken... [@mar; pirata:segura>70*1.35; sapatao>170,260*.7; pier; "SÓ ISSO?"; !; t"UMA BOTA!*"] e pescou uma bota! [@mar-tarde; pirata:pensa*1.4; pier] E você: entrava nesse mar à noite? [@mar-tarde; pirata:camera*1.4; pier] Comenta aí.

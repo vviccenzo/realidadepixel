@@ -5,7 +5,7 @@ heroi: motorista
 traje motorista: preto2=limao, preto=azul; lapela('branco_'); cinto('couro_', 'ouro_m'); oculos(); botas('branco_', 'vermelho', .2); emblema('ouro_m', 'circulo', 1, .6)
 cena teste: O TESTE
 cena vapor: O SEGREDO
-cena tanque: DENTRO DO TANQUE
+cena tanque: E NO TANQUE?
 cena cinema: E NO FILME?
 
 # gancho #ff9a40

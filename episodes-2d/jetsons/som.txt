@@ -1,0 +1,8 @@
+silencio existe
+gancho | =0.00 whoosh; =2.35 bounce; =4.58 avalanche !; =8.46 holo; =11.28 laugh 0.4
+existe | =13.41 bounce; =16.52 avalanche !; =17.95 holo; =21.91 scan
+vira | =27.05 scan; =30.89 avalanche !; =34.31 bounce
+pista | =37.60 bounce; =40.27 bounce; =43.60 scan
+rua | =46.98 seal; =50.17 avalanche !; =55.21 bounce; =58.92 bounce
+placar | =64.67 stamp !; =65.93 holo
+loop | =70.60 whoosh; =73.90 avalanche !; =79.69 laugh 0.3

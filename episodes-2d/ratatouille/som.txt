@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 squeak; =3.42 bounce; =4.97 avalanche !; =10.63 squeak; =10.91 laugh 0.4
+carro | =13.09 engine; =16.85 avalanche !; =22.12 bounce
+feliz | =25.92 bounce; =28.18 avalanche !; =30.44 bounce
+esconde | =36.11 bounce; =39.83 bounce; =42.24 avalanche !; =46.50 bounce
+chef | =51.06 seal; =55.53 bounce; =58.56 avalanche !; =62.55 bounce
+placar | =66.73 stamp !; =67.92 engine; =70.34 fail
+loop | =73.21 squeak; =76.35 avalanche !; =81.98 laugh 0.3

@@ -1,0 +1,31 @@
+arquivo: mario-galaxy-planeta-minusculo-narrado
+titulo: O PLANETINHA / MARIO GALAXY
+grafia: GÁLAKSI=GALAXY
+mundo: espaco, papel
+heroi: encanador
+traje encanador: preto2=vermelho, preto=azul; chapeu('verde', 'branco_', 9, 6); saiote('azul', 10, False); correias('azul', 'ouro_m', False); luvas('branco_'); botas('marrom', None, .4); bolso('azul'); cinto('couro_', 'ouro_m')
+cena volta: UMA VOLTA
+cena corre: CORREU, VOOU
+cena peso: O MATERIAL
+cena bum: ACABOU MAL
+
+# gancho #ffd84a
+[@espaco; planetinha*1.1] No Mario Gálaksi, você dá a volta num planeta inteiro em dez segundos! [@papel; planetinha(0)>66,240*.7; terra>170,240*.7; "TÃO PEQUENO?"; ~squint; t"DÁ PRA EXISTIR?*"] Dá pra existir um planeta desse tamanho, que segura você no chão? [@espaco; planetinha*1.; explosao>118,240; "EXPLODIA!"; !; t"MAIS OU MENOS...*"] Existir, até dá. Por um instante... antes de explodir. [@espaco; encanador:boia>118,250*1.4] O Remo, nossa cobaia, pousou... [@espaco; encanador:nada>118,250*1.4] e o Uót nem achou lugar pra estacionar.
+
+# volta #58d090
+[@papel; planetinha; "50 METROS DE RAIO"; t"O TAMANHO*"] Vamos imaginar um planetinha com cinquenta metros do centro até o chão. [@papel; estadinho; "UM ESTÁDIO"; t"DÁ PRA COMPARAR"] É do tamanho de um estádio de futebol. [@papel; planetinha; conta(314, METROS)>118,170; t"A VOLTA COMPLETA*"] A volta inteira tem uns trezentos metros. É menos que uma pista de atletismo!
+
+# corre #5cb8ff
+[@espaco; planetinha; "80 KM/H"; !; t"CUIDADO PRA CORRER*"] Agora, cuidado. Se você passar de oitenta por hora ali... entra em órbita! [@espaco; encanador:voa>70,250>140,220*1.15; "VIROU LUA!"; t"VOCÊ É O SATÉLITE*"] Fica dando voltas sem cair, igual à Lua. [@papel; bola-fut>118,240>170,170*1.; "113 KM/H"; !; t"CHUTOU? PERDEU"] E uma bola chutada a cento e treze por hora nunca mais volta. [@papel; encanador:olha>118*1.5; "CABEÇA MAIS LEVE"; t"SENSAÇÃO ESTRANHA"] Até sua cabeça ia pesar menos que o pé!
+
+# peso #c0a0ff
+[@papel; planetinha>118,240*.9; "PUXAR = MASSA"; t"O PROBLEMA*"] O problema é a gravidade. Pra puxar igual à Terra, ele tem que ser absurdamente pesado. [@papel; colher*1.3; "3,5 TONELADAS"; !; t"1 COLHERZINHA!*"] Uma colherzinha de chá dele ia pesar três toneladas e meia! [@cidade; pilha-carros(3)*1.; "3 CARROS"; t"NUMA COLHER*"] São uns três carros... numa colher. [@espaco; brilho(118,240,50,azul2); "ESTRELA MORTA"; t"ONDE EXISTE ISSO"] Matéria assim só existe dentro de estrela morta.
+
+# bum #ff6a5a
+[@papel; mola-solta; "ESPREMIDO"; t"IGUAL MOLA*"] E ela só fica assim porque a estrela espreme. [@espaco; planetinha*1.; explosao>118,240*1.3; "BUM!"; !; t"SOLTOU A MOLA*"] Num planetinha, não tem quem segure. Ele ia se abrir igual a uma mola solta... e explodir!
+
+# placar #ffd34d
+Nota do Uót: impossível! [@espaco; planetinha*.9; xis; "FICA NO VIDEOGAME"] Esse planeta só funciona com controle na mão.
+
+# loop #ffd84a
+[@espaco; planetinha*1.] E o Remo? Correu tão rápido no planetinha... [@espaco; encanador:corre>60*1.2; encanador:olha>176*1.2; "OI?"; !; t"ALCANÇOU A SI MESMO*"] que quase alcançou as próprias costas! [@noite; encanador:pensa*1.45] E você: o que ia ter no seu planetinha? [@noite; encanador:camera*1.45] Comenta aí.

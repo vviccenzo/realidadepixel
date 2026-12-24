@@ -1,0 +1,30 @@
+arquivo: magneto-sapo-que-flutua-narrado
+titulo: O SAPO QUE VOA / MAGNETO
+mundo: lab, papel, cidade
+heroi: vilao
+traje vilao: preto2=vermelho, preto=roxo; capa('roxo', 1.1, 1.15); ombreiras('roxo', 'vermelho', 6); chapeu('vermelho', 'roxo', 7, 9); luvas('roxo', 'vermelho'); botas('roxo', 'vermelho', .8); cinto('ouro_m', 'vermelho')
+cena sapo: O SAPO
+cena agua: COMO PODE?
+cena gente: E NO HUMANO?
+cena ferro: O SEU FERRO
+
+# gancho #c080ff
+[@cidade; vilao:ergue>56*1.2; carro>160,214*.8] O Magneto levanta carro, ponte e estádio só com ímã! [@lab; sapo; "FLUTUOU!"; !; t"SEM TRUQUE!*"] Na vida real, cientistas já fizeram um sapo flutuar. Um sapo vivo! [@papel; sapo; ima>118,320*.5; ~squint; "SAPO É DE METAL?"] Só que sapo não é de metal. Como pode? [@lab; vilao:segura*1.45; ima>184,240*.7] O Remo, nossa cobaia, pôs o capacete... [@lab; vilao:recua*1.45] e o Uót grudou na geladeira.
+
+# sapo #58d090
+[@lab; bobina>118; sapo>118,186*.55; t"UM ÍMÃ GIGANTE"] O sapo ficou dentro de um tubo, com um ímã muito forte em volta. [@papel; barras(GELADEIRA=.01, LABORATÓRIO=16); "MAIS DE 1.000X"; !; t"FORÇA DO ÍMÃ*"] Era mais de mil vezes mais forte que o ímã da sua geladeira! [@lab; sapo>118,220; ok; "PASSA BEM"; t"E O SAPO?"] E o sapo? Flutuou, desceu e voltou pra casa sem um arranhão.
+
+# agua #5cc8ff
+[@papel; ima>118,206*.9; gota(azul2)>118,310*.6; "A ÁGUA FOGE"; t"O SEGREDO*"] O segredo é a água. Ela é empurrada por qualquer ímã, só que muito, muito fraquinho. [@papel; sapo>118,290*.9; ima>118,200*.8; t"SAPO É QUASE SÓ ÁGUA"] Como o sapo é quase só água, um ímã forte o bastante empurra o corpo dele todo... [@papel; sapo>118,290>118,220; "SOBE!"; !; t"POR IGUAL*"] pra cima, por igual. [@palco; medalha*1.1; "NOBEL DA PIADA"; t"E GANHOU PRÊMIO"] A ideia ganhou o prêmio de pesquisa mais engraçada do ano. [@palco; medalha>66,250; medalha>170,250; "E O DE VERDADE!"; !; t"SÓ ELE TEM OS DOIS*"] E dez anos depois, o mesmo cientista ganhou o Nobel de verdade!
+
+# gente #ffb040
+[@lab; vilao:olha*1.45; t"E VOCÊ?"] E no humano? Também funcionaria: [@papel; gota(azul2)*1.2; ok; "VOCÊ É ÁGUA"; t"MESMA REGRA*"] você também é quase todo água. [@lab; bobina*1.1; "TINHA QUE CABER"; !; t"FALTA O TUBO"] Falta um ímã desse, só que com um buraco do tamanho de uma pessoa. Ninguém construiu.
+
+# ferro #ff7a6a
+[@papel; coracao(0); "TEM FERRO AÍ"; t"E O FERRO DO SANGUE?"] E o Magneto puxar você pelo ferro do sangue? [@papel; prego*1.1; "4 GRAMAS"; t"É SÓ ISSO*"] Você tem uns quatro gramas. É o peso de um preguinho! [@hospital; ressonancia; "ÍMÃ FORTE"; ok; t"NO EXAME, NADA*"] E ele está misturado de um jeito que ímã quase não puxa. Por isso, o exame de ressonância não arranca seu sangue.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@lab; sapo>118,220; ok] Flutuar, dá. [@cidade; vilao:ergue*1.3; xis] Mandar no metal com a mente, não.
+
+# loop #c080ff
+[@lab; vilao:ergue*1.35; t"LIGOU O ÍMÃ!"] E o Remo? Ligou o ímã gigante... [@quarto; vilao:surpresa*1.35; panela>40,220*.6; chave>190,214*.7; martelo>186,300*.6; "TUDO!"; !; t"A COZINHA VEIO JUNTO*"] e a cozinha inteira veio junto! [@noite; vilao:pensa*1.45] E você: o que ia fazer flutuar primeiro? [@noite; vilao:camera*1.45] Comenta aí.

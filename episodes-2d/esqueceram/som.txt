@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 step; =4.44 bounce; =6.20 scan; =8.80 avalanche !; =11.65 coin; =14.42 coin; =14.72 laugh 0.4
+ferro | =16.84 seal; =21.03 avalanche !; =23.18 bounce
+lata | =29.12 bounce; =33.24 stamp; =35.81 avalanche !
+fogo | =41.75 avalanche !; =47.44 bounce; =51.73 avalanche !
+medico | =57.42 bounce; =61.13 bounce; =64.32 avalanche !; =67.61 bounce
+placar | =72.47 stamp !; =73.90 fail
+loop | =77.65 stamp; =81.01 avalanche !; =86.56 laugh 0.3

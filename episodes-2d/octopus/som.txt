@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 ratchet; =4.01 bounce; =6.42 avalanche !; =14.31 laugh 0.4
+polegar | =17.10 bounce; =22.04 avalanche !; =29.22 bounce
+mapa | =36.36 bounce; =42.47 avalanche !; =45.69 bounce
+piano | =49.99 holo; =52.43 avalanche !; =54.79 holo; =56.98 bounce
+braco | =64.69 ratchet; =67.19 avalanche !; =74.62 holo
+placar | =82.07 stamp !; =83.26 holo; =85.35 fail
+loop | =87.95 ratchet; =92.99 avalanche !; =97.63 laugh 0.3

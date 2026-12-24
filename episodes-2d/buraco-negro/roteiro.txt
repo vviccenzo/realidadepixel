@@ -1,0 +1,29 @@
+arquivo: interestelar-buraco-negro-narrado
+titulo: CAIR NO BURACO / INTERESTELAR
+mundo: espaco, papel
+heroi: astronauta
+cena pequeno: O PEQUENO
+cena grande: O GIGANTE
+cena tempo: O RELÓGIO
+cena perto: O MAIS PERTO
+
+# gancho #ffa040
+[@espaco; buraco-negro; naveta>40,196>84,214*.45] Em Interestelar, o astronauta cai num buraco negro... e volta pra contar. [@espaco; espaguete; "VIRA MACARRÃO"; !; t"NA VIDA REAL...*"] Na vida real, você ia virar macarrão. É quase o nome oficial! [@espaco; buraco-negro; ~squint; t"DEPENDE DO TAMANHO"] Mas, no buraco certo... você passava da borda sem sentir nada. [@espaco; astronauta:boia>118,250*1.4] O Remo, nossa cobaia, vestiu o traje... [@espaco; astronauta:nada>118,250*1.4] e o Uót amarrou uma corda.
+
+# pequeno #ff7a5a
+[@papel; buraco-negro; "PUXA MUITO"; t"A GRAVIDADE*"] Buraco negro é um lugar que puxa tanto que nem a luz escapa. [@papel; espaguete(0)>60,250; buraco-negro>160,310*.45; t"PÉS E CABEÇA"] Se você cai de pé, os pés ficam mais perto, e são puxados com mais força que a cabeça. [@papel; elastico-puxa; "ESTICA!"; t"IGUAL CHICLETE"] Aí o corpo estica, igual a chiclete. [@espaco; espaguete*1.1; "ESPAGUETIFICAÇÃO"; !; t"O NOME É SÉRIO*"] O nome disso é espaguetificação. Sério!
+
+# grande #5cb8ff
+[@papel; barras(PEQUENO=100, GIGANTE=1); "O PEQUENO É PIOR"; !; t"É O CONTRÁRIO*"] E o pequeno é pior que o gigante! [@papel; escada-ruim; t"BORDA PERTINHO"] No pequeno, a borda fica pertinho do centro. É um degrau alto: o puxão muda de repente. [@papel; rampa-boa; "RAMPA SUAVE"; t"BORDA LONGE*"] No gigante, é uma rampa bem comprida. [@espaco; buraco-negro; astronauta:boia>118,200*.7; "NEM PERCEBE"; ok; t"PASSOU DA BORDA"] Você passava da borda inteiro, sem nem perceber! [@espaco; buraco-negro; xis; "SÓ NÃO VOLTA"; !; t"SEM SAÍDA*"] Só que, dali, nada volta. Nem um grito, nem uma luz.
+
+# tempo #c0a0ff
+[@espaco; relogio(.25); buraco-negro>180,300*.4; "MAIS DEVAGAR"; t"E O TEMPO?*"] E tem o relógio. Perto dele, o tempo passa mais devagar. [@espaco; astronauta:acena>118,320*1.2; "CONGELOU?"; t"PRA QUEM ESTÁ FORA"] Pra quem olha de longe, você ia ficando lento... [@espaco; astronauta:acena>118,320*1.; brilho(118,250,40,verm); "FOTO VERMELHA"; !; t"PARADO PRA SEMPRE*"] até parecer congelado na borda, cada vez mais vermelho e apagado. [@espaco; relogio(1.)*.9; "PRA VOCÊ, NORMAL"] Pra você, o relógio andava normal.
+
+# perto #58d090
+[@espaco; terra>66,250*.7; buraco-negro>170,220*.45; "1.560 ANOS-LUZ"; t"O MAIS PERTO*"] O mais perto que a gente conhece está a mil, quinhentos e sessenta anos-luz. [@espaco; naveta>-40,250>150,240; t"MESMO NA LUZ"] Na velocidade da luz, eram mil, quinhentos e sessenta anos de viagem. [@campo; astronauta:festa*1.4; ok; "PODE DORMIR"] Pode dormir tranquilo.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@espaco; buraco-negro; xis; "SÓ IDA"] Entrar, até dá. Voltar pra contar, não.
+
+# loop #ffa040
+[@espaco; astronauta:nada>60,240>150,260*1.2] E o Remo? Jogou uma meia lá dentro, pra testar... [@quarto; maquina-lavar; astronauta:ombros>170*1.2; "IGUALZINHO!"; !; t"A MEIA SUMIU*"] e descobriu que tem um em casa: a máquina de lavar! [@noite; astronauta:pensa*1.45] E você: o que ia jogar no buraco negro? [@noite; astronauta:camera*1.45] Comenta aí.

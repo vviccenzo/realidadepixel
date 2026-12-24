@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 step; =2.52 bounce; =4.90 avalanche !; =8.79 squeak; =12.02 laugh 0.4
+ritmo | =14.49 avalanche !; =17.45 scan; =20.79 scan; =24.83 avalanche !
+mito | =29.57 bounce; =33.88 scan; =38.72 avalanche !; =43.84 stamp
+segredo | =47.95 bounce; =52.29 avalanche !; =55.34 bounce; =57.87 holo
+gente | =62.89 seal; =64.20 scan; =67.80 avalanche !; =71.92 bounce
+placar | =75.64 stamp !; =77.07 bounce
+loop | =82.28 squeak; =85.17 avalanche !; =91.48 laugh 0.3

@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 step; =2.95 bounce; =4.64 avalanche !; =9.57 splash; =13.35 laugh 0.4
+morcego | =16.05 seal; =20.49 bounce; =23.59 avalanche !; =27.61 scan
+amigo | =32.31 scan; =38.31 step; =43.15 avalanche !
+conta | =46.29 seal; =49.90 splash; =52.77 avalanche !; =57.39 bounce
+ferro | =60.68 bounce; =63.89 bounce; =67.27 avalanche !
+placar | =73.41 stamp !; =74.83 fail; =77.37 holo
+loop | =80.10 splash; =83.71 avalanche !; =89.86 laugh 0.3

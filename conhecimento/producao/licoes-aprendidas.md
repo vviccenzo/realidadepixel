@@ -94,3 +94,13 @@ Duração: o Instagram aceita Reels de até 3 minutos, então 100 a 120 s não �
 - **Personagem em pé em cima do rio ou do mar:** usar `pier`, `selva` ou `praia`; `rio`, `lago` e `mar` são só água.
 - **Painel com mais de umas 16 letras** encolhe até ficar ilegível: encurtar o texto.
 - **Trança, corda e gancho** precisam encostar no ponto de onde saem (janela, parede).
+
+## Diretor e catálogo (ondas 1 e 2, dez/2026)
+
+- **Canto do Watt:** o diretor desvia sozinho objetos e personagens do canto do medidor; não precisa mais acertar isso no roteiro.
+- **Título de capítulo:** até 14 letras. **Painel:** até 17; acima disso a letra encolhe e fica ilegível no celular.
+- **Mexeu no motor com fila rodando?** Importar o módulo antes de sair (`python3 _motor/valida.py <ep>`): um erro de sintaxe derruba todos os renders seguintes.
+- **`_motor/valida.py`** desenha cada objeto e pose do roteiro sem precisar da voz e pega argumento errado em segundos. Não testa os cenários: isso só aparece na folha de contato.
+- **Cenário de água** (`mar`, `rio`, `lago`): personagem de pé precisa de `pier`; o diretor já o coloca em cima dele.
+- **Aspas na fala** viram "?" na legenda (a fonte não tem o sinal). Escrever sem aspas.
+- **Objeto genérico engana:** uma lista de compras no papel de laudo médico passou no roteiro e só foi vista na folha. Conferir se o desenho diz a mesma coisa que a fala.

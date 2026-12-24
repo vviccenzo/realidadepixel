@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 rumble; =4.40 avalanche !; =7.43 bounce; =16.49 laugh 0.4
+cresce | =18.88 bounce; =22.98 avalanche !; =29.14 bounce
+sol | =32.88 seal; =37.01 avalanche !; =40.70 holo; =45.31 bounce
+reparo | =49.36 holo; =54.88 bounce; =58.49 bounce; =61.94 avalanche !
+espada | =69.10 bounce; =71.52 bounce; =75.77 bounce
+placar | =83.68 stamp !; =84.86 bubble; =87.61 fail
+loop | =90.59 step; =93.96 avalanche !; =100.07 laugh 0.3

@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 zap; =3.37 bounce; =5.66 avalanche !; =10.63 zap; =13.54 laugh 0.4
+rato | =16.98 bounce; =19.61 bounce; =22.81 avalanche !; =25.22 bounce; =29.67 avalanche !
+salva | =35.26 bounce; =40.28 bounce; =44.89 avalanche !
+aranha | =48.71 seal; =51.71 bounce; =54.72 avalanche !; =58.71 bounce
+flash | =63.08 seal; =65.00 bounce; =68.92 avalanche !
+placar | =76.02 stamp !; =77.21 coin; =79.34 fail
+loop | =82.14 zap; =85.30 avalanche !; =90.15 laugh 0.3

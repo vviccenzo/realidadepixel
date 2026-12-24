@@ -1,0 +1,30 @@
+arquivo: tocha-humana-comida-energia-narrado
+titulo: EM CHAMAS! / TOCHA HUMANA
+mundo: cidade, papel, cozinha
+heroi: fogueira
+traje fogueira: preto2=azul, preto=azul; faixa('laranja'); cabelo('laranja', 'espeto'); listra('branco_', 2); emblema('branco_', 'circulo', 3, 1.); luvas('laranja', 'amarelo'); botas('laranja', 'amarelo', .8); cinto('branco_', 'ouro_m')
+cena quente: QUÃO QUENTE?
+cena comida: A CONTA
+cena fogo: O FOGO COME
+cena real: QUEM PEGA FOGO
+
+# gancho #ff8a3a
+[@cidade; fogo(118); fogueira:ergue>118*1.3] O Tocha Humana grita em chamas e sai voando! [@cozinha; hamburguer*1.5; "QUANTA COMIDA?"; ~squint; t"DE ONDE VEM O FOGO?*"] Mas fogo precisa de energia. Quanta comida ele tem que comer pra acender uma vez? [@papel; pilha-hamb; "MAIS DE 4 MIL!"; !; t"UM CAMINHÃO!*"] Mais de quatro mil hambúrgueres! [@campo; fogueira:festa*1.45] O Remo, nossa cobaia, trouxe um fósforo... [@campo; fogueira:surpresa*1.45; extintor>186*.8] e o Uót, o extintor.
+
+# quente #ff6a4a
+[@papel; termometro(1.)>66; "10 MIL GRAUS"; !; t"NO GIBI*"] Nos quadrinhos, ele passa de dez mil graus. [@espaco; sol; "MAIS QUE O SOL"; t"NA SUPERFÍCIE*"] É mais quente que a superfície do Sol! [@papel; gas-plasma; "VIRA PLASMA"; t"NEM É MAIS CORPO"] Nesse calor, ninguém pega fogo. A pessoa inteira vira um gás que brilha, igual ao de um raio.
+
+# comida #ffd050
+[@lab; cientista:aponta>62*1.3; calor(160,240,50); t"FIZERAM A CONTA"] Estudantes de física calcularam a energia pra isso. [@papel; pratos-ordem; conta(3, ANOS E MEIO)>118,180; t"EM COMIDA*"] A gente transformou em comida: dá três anos e meio de refeições! [@papel; pilha-hamb; "4.700"; !; t"TUDO DE UMA VEZ*"] Ou uns quatro mil e setecentos hambúrgueres. Só pra acender uma vez!
+
+# fogo #5cc8ff
+[@papel; fogo(76); triangulo; "AR + COMBUSTÍVEL"; t"FOGO COME*"] E fogo de verdade come duas coisas: ar e combustível. [@papel; vela*1.3; "A CERA SOME"; t"OLHA A VELA"] Na vela, quem queima é a cera. Ela vai sumindo. [@cidade; fogo(118); fogueira:maos>118*1.3; "ELE É A CERA"; !; t"QUEIMA ELE!*"] No Tocha, o combustível é ele!
+
+# real #58d090
+[@estudio; fogueira:olha*1.45; t"MAS TEM GENTE QUE..."] Mas tem gente que pega fogo de propósito: dublê de cinema! [@papel; gota(azul2)>66,220; luva>166; "GEL GELADO"; t"O TRUQUE*"] O truque é um gel bem frio na pele, com várias roupas por cima. [@estudio; fogo(118); fogueira:corre>118*1.2; "POUCOS SEGUNDOS"; !; t"QUEIMA O GEL"] O fogo queima o que está por fora, por poucos segundos, com bombeiro do lado. [@estudio; extintor; bombeiro:aponta>66*1.3; "NÃO TENTE EM CASA*"] E ninguém faz isso em casa!
+
+# placar #ffd34d
+Nota do Uót: impossível! [@cidade; fogo(118); xis; "VIRA FUMAÇA"] Dá pra ficar em chamas. Só não dá pra continuar sendo você.
+
+# loop #ff8a3a
+[@cozinha; pilha-hamb>150*.9; fogueira:segura>50*1.2] E o Remo? Comeu, comeu, comeu, pra virar tocha... [@quarto; fogueira:deita*1.25; "SÓ AZIA"; !; t"O FOGO VEIO*"] e só conseguiu uma queimação... de azia! [@noite; fogo(60); fogueira:pensa>160*1.35] E você: ia querer voar pegando fogo? [@noite; fogo(60); fogueira:camera>160*1.35] Comenta aí.

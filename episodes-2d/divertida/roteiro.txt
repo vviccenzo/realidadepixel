@@ -1,0 +1,30 @@
+arquivo: divertida-mente-emocoes-narrado
+titulo: A SALA DA CABEÇA / DIVERTIDA MENTE
+mundo: sala-mente, papel, quarto
+heroi: alegre
+traje alegre: preto2=amarelo, preto=azul; cabelo('azul', 'espeto'); saiote('amarelo', 12); emblema('branco_', 'circulo', 3, .8); cinto('azul', 'branco_'); luvas('azul', None, .2); botas('azul', 'branco_', .4)
+cena quantas: QUANTAS SÃO?
+cena mesa: TEM CHEFE?
+cena triste: A TRISTEZA
+cena sono: DE NOITE
+
+# gancho #ffd84a
+[@sala-mente; controle; emocoes>118,214*.8] Em Divertida Mente, cinco emoções apertam botões dentro da sua cabeça. [@papel; emocoes(27)*1.; "SÃO MAIS!"; !; t"BEM MAIS QUE CINCO!*"] Os cientistas contaram... e deu muito mais que cinco! [@sala-mente; controle; ~squint; t"E QUEM MANDA?"] E a sala de controle? Também não é bem assim. [@sala-mente; alegre:maos*1.45] O Remo, nossa cobaia, sentou na cadeira do chefe... [@sala-mente; alegre:surpresa*1.45] e o Uót gritou: não aperta nada!
+
+# quantas #58d090
+[@lab; tv; "2.000 VÍDEOS"; t"O TESTE*"] Numa universidade da Califórnia, mostraram uns dois mil vídeos curtinhos pra mais de oitocentas pessoas: [@papel; coracao(0)>60,250*.8; aranha>160*.8; t"DE TODO TIPO"] nascimento, aranha, tombo, abraço. [@papel; emocoes(27)*1.; "27 EMOÇÕES"; !; t"DEU VINTE E SETE*"] E apareceram vinte e sete tipos de emoção! [@papel; emocoes(5); "MISTURADAS"; t"IGUAL TINTA"] E elas se misturam, igual a tinta: dá pra sentir susto com risada.
+
+# mesa #5cb8ff
+[@sala-mente; controle; "TEM CHEFE?"; t"UMA MESA SÓ?"] E existe um lugar só que manda em tudo? Não. [@papel; cerebro(1., turnos)*1.2; "VÁRIOS CANTOS"; !; t"TODO MUNDO PALPITA*"] Cada emoção usa vários cantos do cérebro ao mesmo tempo. [@palco; orquestra(0); "SEM MAESTRO"; t"TIPO UMA BANDA*"] É mais uma banda tocando junto do que um chefe apertando botão.
+
+# triste #8ca0ff
+[@quarto; alegre:cansado*1.45; "PRA QUE SERVE?"; t"A TRISTEZA*"] No filme, ninguém entende pra que serve a tristeza. [@noite; alegre:senta>66*1.25; alegre:toca>170*1.25; "CHAMA AJUDA"; ok; t"ELA TEM FUNÇÃO"] Aí o filme acertou: ela avisa os outros de que você precisa de ajuda. [@papel; diario*1.2; "TINHA CIENTISTA"; !; t"DOIS PROFESSORES*"] Não foi sorte. Dois professores de psicologia ajudaram na história!
+
+# sono #c0a0ff
+[@noite; alegre:dorme*1.25; t"ENQUANTO VOCÊ DORME*"] E de noite, as memórias do dia vão mesmo pro arquivo? [@papel; bolinhas-mem; "ARQUIVANDO"; ok; t"ISSO É QUASE CERTO"] Em boa parte, sim! Dormindo, o cérebro repassa o dia e guarda o que importa. [@papel; bolinhas-mem; xis; "NÃO É VÍDEO"; !; t"MUDA CADA VEZ*"] Só que a lembrança não fica guardada igual a um vídeo. Cada vez que você lembra, ela muda um pouquinho.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; emocoes; ok] As emoções são de verdade. [@sala-mente; controle; xis] A salinha, não.
+
+# loop #ffd84a
+[@sala-mente; controle>118; alegre:ergue>118,300*1.; t"TODOS OS BOTÕES!"] E o Remo? Apertou todos os botões de uma vez... [@quarto; alegre:danca*1.4; gota(azul2)>186,220*.6; "RI E CHORA!"; !; t"TUDO JUNTO*"] e ficou rindo e chorando no comercial de margarina! [@noite; alegre:pensa*1.45] E você: qual emoção manda mais aí dentro? [@noite; alegre:camera*1.45] Comenta aí.

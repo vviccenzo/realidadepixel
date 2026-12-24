@@ -1,0 +1,31 @@
+arquivo: deadpool-sem-dor-narrado
+titulo: NUNCA SENTIR DOR / DEADPOOL
+grafia: DÉD=DEAD; PUL=POOL
+mundo: cidade, hospital, papel
+heroi: mascarado
+traje mascarado: preto2=vermelho, preto=breu; faixa('breu', True); correias('couro_', 'ferro_'); luvas('breu', 'vermelho'); botas('breu', 'vermelho', .8); cinto('couro_', 'ouro_m', 3); espada()
+cena gene: O FIO CORTADO
+cena alarme: O ALARME
+cena gigante: O GIGANTE
+cena remedio: O LADO BOM
+
+# gancho #ff5a5a
+[@cidade; mascarado:cruza*1.45] O Déd Pul leva tiro, soco... [@cidade; mascarado:ombros*1.45; bomba>180,300; explosao>180,290] e segue fazendo piada. [@papel; nervo(1); "SEM DOR!"; !; t"TEM GENTE ASSIM*"] Na vida real, existe gente que nunca sentiu dor. Nenhuma! [@papel; dedo-prego; ~squint; t"PARECE BOM..."] Parece um superpoder. É quase uma maldição. [@quarto; mascarado:olha*1.45] O Remo, nossa cobaia, quer testar... [@quarto; mascarado:surpresa*1.45; panela>184] e o Uót já escondeu a panela quente.
+
+# gene #5cb8ff
+[@papel; nervo; t"COMO A DOR ANDA"] Quando você se machuca, um sinal corre pelo nervo até o cérebro: ai! [@papel; dna(1); "1 GENE SÓ"; !; t"O DEFEITO*"] Numas famílias do Paquistão, um gene veio com defeito. Um só! [@papel; nervo(1)>118,250; "NÃO CHEGA"; t"O FIO CORTADO*"] Aí o sinal da dor não passa, como um fio cortado. [@hospital; mascarado:maos*1.4; "SENTE O TOQUE"; ok] O resto funciona: a pessoa sente o toque, sente calor e frio.
+
+# alarme #ffb040
+[@quarto; mascarado:ombros*1.45; "SÓ VANTAGEM?"; t"PENSA BEM"] Então é só vantagem? Não. [@noite; casa; fogo(118); "ALARME DESLIGADO"; !; t"A DOR AVISA*"] A dor é o alarme do corpo. Sem ela, a casa pega fogo e ninguém avisa. [@sala; panela>70; dedo-prego>150,220*.75; t"QUEIMA SEM VER"] A pessoa se queima, quebra um osso, morde a língua... [@sala; mascarado:danca*1.4; "NEM PERCEBE"; !] e continua como se nada fosse.
+
+# gigante #c0a0ff
+[@papel; altura(GENTE=1.7, GIGANTE=2.72); "2,72 METROS"; t"O MAIS ALTO*"] O homem mais alto da história tinha dois metros e setenta e dois. [@papel; sapatao; "PÉ DORMENTE"; t"POUCO SENTIA OS PÉS"] E ele quase não sentia os pés. [@hospital; dedo-prego; "UMA BOLHA"; !; t"NINGUÉM VIU*"] Um aparelho na perna fez uma bolha... e ele não percebeu. [@noite; vela; "22 ANOS"; t"INFECCIONOU"] Infeccionou. Ele morreu com vinte e dois anos, por causa de uma ferida que não doeu.
+
+# remedio #58d090
+[@lab; cientista:aponta>66*1.3; dna>172,250*.9; t"O LADO BOM"] Mas esse gene ensinou uma coisa. [@papel; nervo(1)>118,240; "DESLIGAR A DOR"; ok; t"NOVOS REMÉDIOS*"] Se dá pra bloquear esse mesmo sinal, dá pra criar remédio novo contra dor. [@hospital; mascarado:festa*1.4; "SÓ NA HORA CERTA"; !] Aí sim: desligar o alarme só quando a gente precisa!
+
+# placar #ffd34d
+Nota do Uót: já existe! [@papel; nervo(1); ok; "MAS NÃO QUEIRA"] Só que, sem se curar igual a ele, é o pior poder da lista.
+
+# loop #ff5a5a
+[@quarto; mascarado:anda>40>150*1.35] E o Remo? Passou um dia sem sentir nada... [@quarto; mascarado:surpresa*1.35; "O DEDINHO!"; !; t"NA QUINA!*"] e aí a dor voltou, bem na hora da quina da cama! [@noite; mascarado:pensa*1.45] E você: trocava a dor por esse perigo? [@noite; mascarado:camera*1.45] Comenta aí.

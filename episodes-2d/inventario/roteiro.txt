@@ -7,7 +7,7 @@ traje minerador: preto2=celeste, preto=azul; gola('celeste'); cinto('couro_', 'o
 cena bloco: UM BLOCO
 cena mochila: A MOCHILA
 cena chao: O CHÃO
-cena leve: E SE FOR TERRA?
+cena leve: SE FOR TERRA?
 
 # gancho #ffd34d
 [@blocos; minerador:anda>76*1.35; mochila(1)>166*1.] O Steve, do Máincréft, carrega um mundo inteiro na mochila! [+ "QUANTO PESA?"; ~squint] Quanto será que pesa? [@caverna; cubo-ouro*1.5; brilho(118,270,60)] Eu fiz a conta com ouro... [@mar; navio*1.15; "QUASE UM TITANIC!"; !; t"É SÉRIO!*"] e deu quase um Titanic! [@blocos; minerador:ergue*1.35; mochila>118,216*.6] O Remo, nossa cobaia, vai pôr nas costas... [@blocos; minerador:aponta*1.4] e o Uót pede pra ele não fazer isso.

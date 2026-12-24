@@ -11,7 +11,7 @@ cena trava: E NA FORÇA?
 cena limite: O LIMITE
 
 # gancho #70e0f0
-[@bambu; cacador:maos; espada-agua>118,250*1.5] Em Dímon Slêier, os caçadores respiram de um jeito especial... [@bambu; cacador:socou>86*1.5; espada-agua>166,254*1.0; !] e ficam superfortes! [@papel; pulmao*1.15; "SÓ COM ISSO?"; ~squint] Dá pra ganhar força só respirando? [@cidade; pedala; "JÁ TESTARAM!"] A ciência treinou o pulmão de ciclistas pra descobrir. [@bambu; cacador:maos*1.45] O Remo, nossa cobaia, enche o peito... [@bambu; cacador:aponta*1.4] e o Uót marca.
+[@bambu; cacador:maos; espada-agua>112,250*1.3] Em Dímon Slêier, os caçadores respiram de um jeito especial... [@bambu; cacador:socou>86*1.5; espada-agua>166,254*1.0; !] e ficam superfortes! [@papel; pulmao*1.15; "SÓ COM ISSO?"; ~squint] Dá pra ganhar força só respirando? [@cidade; pedala; "JÁ TESTARAM!"] A ciência treinou o pulmão de ciclistas pra descobrir. [@bambu; cacador:maos*1.45] O Remo, nossa cobaia, enche o peito... [@bambu; cacador:aponta*1.4] e o Uót marca.
 
 # treino #ff9ab0
 [@lab; remo:maos*1.4; aparelho; t"PUXA O AR!"] O treino foi assim: puxar o ar por um aparelho que dificulta. [@ginasio; pulmao>118,262*1.05; halter(3)>118,186; t"ACADEMIA DO PULMÃO*"] É tipo musculação... só que pro pulmão! [@quarto; ciclista:cruza*1.3; folhinha(6, SEMANAS); t"6 SEMANAS DEPOIS"] Depois de seis semanas, [@cidade; pedala; "40 KM"] os ciclistas fizeram a prova de quarenta quilômetros [+ "+5%"; !] quase cinco por cento mais rápido.

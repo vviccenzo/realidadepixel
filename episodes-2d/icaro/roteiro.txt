@@ -1,0 +1,30 @@
+arquivo: icaro-asas-de-cera-narrado
+titulo: AS ASAS DE CERA / ÍCARO
+mundo: praia, mar, papel
+heroi: grego
+traje grego: preto2=branco_, preto=branco_; saiote('branco_', 13); cinto('ouro_m', 'vermelho'); faixa('ouro_m'); luvas('couro_', None, .3); botas('couro_', 'ouro_m', .8); capa('vermelho', .6, .8)
+cena sol: O SOL DERRETE?
+cena bracos: SÓ COM O BRAÇO
+cena pedal: O TRUQUE
+cena mar: O FINAL IGUAL
+
+# gancho #ffc040
+[@mar; asas>118,240>118,210; sol>46,186*.5] Ícaro voou com asas de pena e cera... [@mar; asas(1)>118,220>118,280; "DERRETEU!"; !] e o sol derreteu tudo. [@papel; asas*1.; "ESTÁ ERRADO?"; ~squint; t"TEM UM ERRO AÍ*"] Essa história tem um erro. E tem uma parte que virou verdade! [@praia; asas>118,226*.8; grego:festa*1.4] O Remo, nossa cobaia, já colou as penas... [@praia; grego:cima*1.45] e o Uót está olhando pra cima.
+
+# sol #8cc8ff
+[@neve; altura(MONTE=9KM); "MAIS ALTO = FRIO"; t"O ERRO É ESSE*"] Quanto mais alto você sobe, mais frio fica. [@papel; termometro(.12, azul2); "-6°C A CADA KM"; t"CAI RÁPIDO"] Cada quilômetro tira uns seis graus. [@papel; vela*1.2; termometro(.9)>176; "62°C"; t"PRA DERRETER"] E a cera de abelha só derrete perto dos sessenta e dois. [@neve; asas>118,226*.8; grego:treme*1.45; "CONGELAVA!"; !; t"ERA O CONTRÁRIO*"] Ícaro ia congelar... muito antes de derreter!
+
+# bracos #ff8a5a
+[@praia; asas>118,216*.8; grego:pula*1.4; t"BATENDO OS BRAÇOS"] E batendo os braços, dá pra voar? [@papel; halter(2)>118,210; "FALTA MÚSCULO"; xis; t"NÃO SAI DO CHÃO*"] Não. Falta músculo no braço e no peito. [@papel; onibus>64,330*.6; onibus>172,330*.6; "24 METROS"; !; t"O TAMANHO DA ASA*"] Mesmo usando as pernas, a asa precisava ter uns vinte e quatro metros. É mais que dois ônibus! [@praia; grego:cansado*1.45; "E SER LEVE"] E ainda pesar menos que você.
+
+# pedal #58d090
+[@campo; aviao-pedal; "SÓ A PERNA"; !; t"ALGUÉM CONSEGUIU*"] Mas teve gente que voou só com a força do corpo! [@papel; aviao-pedal; "1988"; t"UM CICLISTA"] Em mil novecentos e oitenta e oito, um ciclista pedalou um avião levíssimo... [@mar; aviao-pedal>-40,240>118,230; "SAIU DE CRETA"; t"A ILHA DO ÍCARO*"] saindo de Creta, a mesma ilha da lenda! [@mar; aviao-pedal; "115 KM"; !; t"QUASE 4 HORAS"] Foram cento e quinze quilômetros sobre o mar, por quase quatro horas, sem motor.
+
+# mar #ff6a6a
+[@praia; aviao-pedal>118,220; "FALTAVAM 7 METROS"; t"AÍ, NO FINAL..."] E sabe como acabou? A sete metros da praia... [@mar-tarde; aviao-pedal>118,210>118,290; fumaca>70,200*.7; "O VENTO!"; !; t"QUEBROU A CAUDA*"] o vento quebrou a cauda, e ele caiu no mar. [@praia; grego:ombros*1.4; "SAIU NADANDO"; ok] Igual ao Ícaro! Só que esse saiu nadando, inteiro.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; aviao-pedal; ok] Com pedal e hélice, dá. [@papel; asas; xis] Com braço e cera, não.
+
+# loop #ffc040
+[@praia; asas>118,216*.8; grego:pula*1.4] E o Remo? Pulou batendo as asas... [@praia; grego:deita*1.2; "TODAS AS PENAS!"; !; t"SÓ AS GAIVOTAS*"] e quem levantou voo foram as penas! [@mar; grego:pensa*1.45; pier] E você: ia voar pra onde só com a perna? [@praia; grego:camera*1.45] Comenta aí.

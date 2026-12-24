@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 coin; =4.45 avalanche !; =8.19 holo; =15.39 laugh 0.4
+quantas | =18.23 scan; =23.48 bounce; =26.83 avalanche !; =29.83 bounce
+mesa | =34.76 bounce; =38.48 avalanche !; =42.08 bounce
+triste | =46.27 bounce; =49.64 bounce; =53.83 avalanche !
+sono | =59.24 seal; =62.75 bounce; =68.42 avalanche !
+placar | =76.43 stamp !; =77.62 coin; =79.79 fail
+loop | =82.09 holo; =85.49 avalanche !; =91.94 laugh 0.3

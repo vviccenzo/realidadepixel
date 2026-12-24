@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 shatter; =4.08 bounce; =7.38 avalanche !; =12.67 holo; =12.97 laugh 0.4
+calor | =15.25 bounce; =19.27 bounce; =23.11 avalanche !
+corpo | =28.83 seal; =32.06 scan; =36.39 avalanche !
+reino | =40.51 bounce; =42.70 scan; =46.73 avalanche !
+truque | =52.33 seal; =55.40 scan; =59.75 avalanche !; =64.57 holo
+placar | =70.23 stamp !; =71.42 holo; =73.41 fail
+loop | =76.33 shatter; =79.32 avalanche !; =85.64 laugh 0.3

@@ -55,7 +55,7 @@ def _partes(s, sep=';'):
 
 if __name__ != '__main__' and os.path.exists('words.json'):
     from roda import *
-    import catalogo as CT
+    import catalogo as CT, catalogo2
     CORES = ['#ffd840', '#5cd0ff', '#58d070', '#ff8a4a', '#ff7098', '#a8c0ff', '#ffd34d', '#ffd840']
     VERED = [('impossivel', 'IMPOSSÍVEL', .05), ('em parte', 'EM PARTE', .5), ('ja existe', 'JÁ EXISTE', .95), ('possivel', 'POSSÍVEL', .85), ('da sim', 'DÁ SIM', .85)]
     PASSOS = [84, 132, 176, 204, 60, 40]
@@ -113,7 +113,7 @@ if __name__ != '__main__' and os.path.exists('words.json'):
             for p in _partes(m):
                 if p.startswith('@'): q.fundo = p[1:]; CT.fundo_ok(p[1:])
                 elif p.startswith('t"'): d.lab.append((t, p[2:-1].rstrip('*'), 'acc' if p.endswith('*"') else 'white', cn))
-                elif p.startswith('"'): m2 = re.match(r'"([^"]*)"(?::(\w+))?(?:\*(\d))?', p); q.it.append(Item('painel', m2[1], t, (), dict(cor=m2[2], sc=int(m2[3] or 0)))); d.sons.append((t, 'stamp' if any(c.isdigit() for c in m2[1]) else 'bounce', 0, False))
+                elif p.startswith('"'): m2 = re.match(r'"([^"]*)"(?::(\w+))?(?:\*(\d))?', p); q.it.append(Item('painel', m2[1].rstrip('*'), t, (), dict(cor=m2[2], sc=int(m2[3] or 0)))); d.sons.append((t, 'stamp' if any(c.isdigit() for c in m2[1]) else 'bounce', 0, False))
                 elif p == '!': q.trem.append(t); d.sons.append((t, 'avalanche', 0, True)); d.pulos.append(t)
                 elif p[0] == '~': q.humor.append((t, p[1:]))
                 elif p[0] == '$': d.sons.append((t, p[1:], 0, False))
@@ -171,6 +171,9 @@ if __name__ != '__main__' and os.path.exists('words.json'):
                 c = CT.dims(x); x.c = c
                 if c.fixo: x.x, x.y, x.s = 135, GROUND, 1.; continue      # peça que já sabe o próprio lugar (raios, gelo, chuva)
                 F.append(x)
+            if any(x.nome == 'pier' for x in L):                # em cima da água, só fica de pé quem está no píer
+                for x in F:
+                    if x.tipo == 'ator' and x.c.chao and not x.op.get('lug'): x.op['lug'] = [(56., 300.)]; x.op['tam'] = min(x.op.get('tam') or 1.3, 1.3)
             n = len(F); soltos = [x for x in F if not x.op.get('lug')]
             for x in F:
                 t_ = x.op.get('tam'); base = (1.42 if n == 1 else 1.26 if n == 2 else 1.1) if x.tipo == 'ator' else 1.25 if n == 1 else 1.; x.s = t_ if t_ and x.tipo == 'ator' else base * (t_ or 1.)
@@ -186,6 +189,14 @@ if __name__ != '__main__' and os.path.exists('words.json'):
                 g = x.op.get('lug') or []
                 if g: x.x = [g[0][0], g[-1][0]]; x.y = [g[0][1], g[-1][1]] if len(g[0]) > 1 and len(g[-1]) > 1 else None
                 if not x.y: yy_ = GROUND if x.c.chao else max(topo + x.c.h * x.s / 2 + 2, 254); x.y = [yy_, yy_]
+            for x in F:                                         # nada passa por cima do Watt (canto x >= 232, y 136-166)
+                if x.tipo != 'obj' and x.c.chao: continue
+                for i in range(len(x.x)):
+                    fo = 1 if x.tipo == 'obj' else 1.22; w, h = x.c.w * x.s / 2 * fo, x.c.h * x.s * fo; tp = x.y[i] - (h if x.c.chao else h / 2)
+                    if x.x[i] + w <= 229 or tp >= 169: continue
+                    if x.x[0] == x.x[-1] and 229 - 2 * w >= 4: x.x = [229 - w] * len(x.x)
+                    elif not x.c.chao and 170 + h <= GROUND + 8: x.y[i] = 170 + h / 2
+                    else: x.s *= min(1, (GROUND - 170) / h); x.y[i] = x.y[i] if x.c.chao else (170 + GROUND) / 2
         # ---------- desenho ----------
         def quadro_em(d, t): r = [q for q in d.Q if q.t0 <= t + 1e-6]; return r[-1] if r else d.Q[0]
         def desenha(d, s, t, q=None, ab=False):
@@ -205,6 +216,7 @@ if __name__ != '__main__' and os.path.exists('words.json'):
             if any(a < t < a + .32 for a in q.trem): s.tremer = 3
         def peca(d, s, x, t, q, ab):
             u = max(0., t - x.t0) if not ab else t % 60 + 2.; dur = max(.6, min(q.t1 - x.t0, 6.)); k = cl(u / dur) if x.x is None or isinstance(x.x, (int, float)) or x.x[0] == x.x[-1] else ease(cl(u / dur)); X, Y = (x.x, x.y) if x.c.fixo else (lerp(x.x[0], x.x[-1], k), lerp(x.y[0], x.y[-1], k)); anda = not x.c.fixo and abs(x.x[0] - x.x[-1]) > 4; entra = 1. if ab or x.c.fixo or (anda) or u > .3 else CT.mola(u / .3)
+            if entra > 1 and X + x.c.w * x.s * entra / 2 > 222: entra = 1.      # a mola não passa por cima do Watt
             if x.tipo == 'ator': CT.ator(s, x, X, Y, t, u, entra, x.s)
             else:
                 b = 0 if x.c.chao or x.c.fixo else 1.6 * math.sin(t * 2.4 + x.t0); s.d(x.c.f, X, Y + b, t, u, x.s * entra, *(x.arg or x.c.arg))

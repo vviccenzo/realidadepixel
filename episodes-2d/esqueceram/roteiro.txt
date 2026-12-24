@@ -1,0 +1,30 @@
+arquivo: esqueceram-de-mim-armadilhas-narrado
+titulo: AS ARMADILHAS / ESQUECERAM DE MIM
+mundo: sala-natal, neve, papel
+heroi: ladrao
+traje ladrao: preto2=marrom, preto=breu; cachecol('verde'); chapeu('breu', 'cinza_', 7, 6); capa('marrom', .7, .8); luvas('couro_'); botas('couro_', None, .6); cinto('couro_', 'ferro_', 1)
+cena ferro: O FERRO
+cena lata: A LATA
+cena fogo: O MAÇARICO
+cena medico: O MÉDICO DIZ
+
+# gancho #ff5a5a
+[@neve; casa; ladrao:anda>-10>40*.9] Em Esqueceram de Mim, dois ladrões levam ferro, tijolo e lata de tinta na cara... [@sala-natal; ladrao:ergue*1.4; "DE PÉ?!"; ~squint] e levantam de novo! [@hospital; cientista:aponta>66*1.3; ecg>172,240*.7; t"UM MÉDICO ANALISOU*"] Médicos analisaram golpe por golpe. [@papel; ferro-passar*1.1; xis; "TEM PIOR!"; !; t"TEM UM PIOR...*"] E o pior de todos não é o que você pensa. [@sala-natal; ladrao:olha*1.45; arvore-natal>40*.5] O Remo, nossa cobaia, tocou a campainha... [@sala-natal; ladrao:treme*1.45; arvore-natal>40*.5] e o Uót ficou lá fora.
+
+# ferro #8cc8ff
+[@sala-natal; ferro-passar(1)>118,250; t"PRIMEIRO GOLPE"] Primeiro, o ferro de passar. Ele cai uns quatro metros e meio... [@papel; ferro-passar>118,220; "34 KM/H"; !; t"DIRETO NO ROSTO*"] e chega a trinta e quatro por hora! [@hospital; ladrao:senta*1.35; "QUEBRA O ROSTO"; ok; t"MAS SOBREVIVE"] Quebra os ossos em volta do olho. Dói só de pensar, mas dava pra sobreviver.
+
+# lata #ff8a5a
+[@sala-natal; lata-tinta>118,240; "BALANÇO"; t"SEGUNDO GOLPE"] Depois, a lata de tinta na ponta da corda, igual a um pêndulo. [@papel; lata-tinta(0)>66,240; halter(1)>160,240*.6; "5 KG CHEIA"; t"PESA MUITO*"] Uma lata cheia tem uns cinco quilos. [@papel; capacete>66,250; lata-tinta>160,240; "SEM CAPACETE"; !; t"NA CABEÇA*"] É como levar uma marretada devagar, na testa. Aqui já vira caso de cirurgia.
+
+# fogo #ffb030
+[@sala-natal; chapeu-fogo; "7 SEGUNDOS"; !; t"TERCEIRO GOLPE*"] E o maçarico na cabeça? No filme, ele fica uns sete segundos embaixo do fogo. [@papel; osso-queima; "CHEGA NO OSSO"; t"NÃO É SÓ CABELO*"] Não queima só o cabelo. Passa da pele e estraga o osso! [@hospital; ladrao:deita*1.2; ecg(1)>150,220*.7; "ESSE É O PIOR"; !; t"PERDEU OSSO!*"] Pra um dos médicos, esse era dos piores: ele ia precisar de um pedaço novo de crânio.
+
+# medico #58d090
+[@papel; laudo(4)*1.15; "MÉDICOS DIVERGEM"; t"E MORRIAM?"] E eles morriam? Os médicos não concordam. [@hospital; jaleco:aponta>66*1.3; coracao(0)>172,240*.8; "UM DIZ: DAVA"; ok] Um acha que dava pra escapar, com muita sorte. [@hospital; jaleco:cruza>66*1.3; cama>170*.7; "OUTRO: UM MÊS"; !; t"NO HOSPITAL*"] Outro diz: um mês de hospital, se escapar. [@sala-natal; ladrao:ombros*1.4; xis; "EM PÉ, NENHUM"; t"NISSO CONCORDAM*"] Mas levantar e continuar correndo... nenhum acha.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@sala-natal; lata-tinta>118,240; xis] Na vida real, o filme acabava na primeira lata.
+
+# loop #ff5a5a
+[@sala-natal; ladrao:toca>70*1.35; lata-tinta>180,230*.8] E o Remo? Montou a armadilha perfeita na sala... [@sala-natal; ladrao:cansado*1.45; tinta-cara; "ESQUECEU!"; !; t"CAIU NA PRÓPRIA*"] esqueceu onde pôs... e caiu nela! [@neve; ladrao:pensa*1.45] E você: qual armadilha ia montar? [@neve; ladrao:camera*1.45] Comenta aí.

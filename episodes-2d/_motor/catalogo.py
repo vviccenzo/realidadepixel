@@ -18,7 +18,7 @@ class G:
     def P(g, c, *p, borda='ink'): return P2(g.i, [g.q(*a) for a in p], c, borda)
     def l(g, c, w, *p, ink=0):
         for W_, C_ in (((w + ink) * g.s, 'ink'), (w * g.s, c)) if ink else ((w * g.s, c),): [line(g.i, *g.q(*a), *g.q(*b), k_(C_), max(1, int(round(W_)))) for a, b in zip(p, p[1:])]
-    def o(g, c, *L, tex=None, borda=True): return organico(g.i, [(*g.q(a, b), r * g.s, *g.q(e, f), k * g.s) for a, b, r, e, f, k in L], c, tex, borda)
+    def o(g, c, *L, tex=None, borda=True): return organico(g.i, [(*g.q(a, b), r * g.s, *g.q(e, f), k * g.s) for a, b, r, e, f, k in ((*q, *q) if len(q) == 3 else q for q in L)], c, tex, borda)
     def t(g, s, x, y, c='ink', sc=1, ol=False): return texto(g.i, str(s), *g.q(x, y), c, max(1, int(round(sc * g.s))), ol)
     def h(g, x, y, r, c, k=.45): halo(g.i, *g.q(x, y), r * g.s, k_(c), k)
     def z(g, x, y, r, olha=.25, pisca=False): olho_(g.i, *g.q(x, y), r * g.s, olha, pisca)
@@ -199,7 +199,11 @@ def _(g, t, u, v=80, vmax=100, lbl=''): cx_medidor(g.i, g.x, g.y, v * eout(cl(u 
 def _(g, t, u, *a):
     """altura(OBJETO=metros, ...): coisas lado a lado na mesma escala, com régua"""
     un = 'KM' if 'KM' in str(a[-1]) else 'M'; V = [(str(q).split('=')[0].strip(), float(str(q).split('=')[1].replace('KM', ''))) for q in a] or [('GELO', 10.)]; m = max(v for _, v in V); n = len(V); [(g.r(-98, -8 - 146 * k / 10, 7 if k % 5 == 0 else 4, 1, 'white')) for k in range(11)]; g.l('white', 1, (-98, -6), (-98, -156))
-    for i, (nm, v) in enumerate(V): x = -84 + 184 * (i + .5) / n; h = 146 * v / m * eout(cl((u - i * .4) / .7)); ({'GELO': lambda: muro_gelo(g, x, h, 62), 'PRÉDIO': lambda: h > 8 and predio(g.i, *g.q(x, 0), 44 * g.s, h * g.s), 'TORRE': lambda: g.b(x - 14, -h, 28, h, 'pedra'), 'MONTE': lambda: g.P('rocha' if 'rocha' in K else 'pedra', (x - 44, 0), (x - 8, -h), (x + 6, -h * .92), (x + 44, 0)), 'BURACO': lambda: g.b(x - 7, -h, 14, h, 'ink')}.get(nm, lambda: g.b(x - 16, -h, 32, h, ['verm', 'azul', 'ouro'][i % 3])))(); g.t(f'{v:.0f} {un}', x, -h - 18, 'white', 2, True)
+    for i, (nm, v) in enumerate(V): x = -84 + 184 * (i + .5) / n; h = 146 * v / m * eout(cl((u - i * .4) / .7)); ({'GELO': lambda: muro_gelo(g, x, h, 62), 'PRÉDIO': lambda: h > 8 and predio(g.i, *g.q(x, 0), 44 * g.s, h * g.s), 'TORRE': lambda: g.b(x - 14, -h, 28, h, 'pedra'), 'MONTE': lambda: g.P('rocha' if 'rocha' in K else 'pedra', (x - 44, 0), (x - 8, -h), (x + 6, -h * .92), (x + 44, 0)), 'BURACO': lambda: g.b(x - 7, -h, 14, h, 'ink')
+        , **{k: (lambda: gente_(g, x, h, ['verm', 'azul', 'ouro'][i % 3])) for k in ('GENTE', 'VOCÊ', 'GIGANTE')}, **{k: (lambda: (g.l('white', 1, (x, 0), (x, -h)), g.o('branco', (x - 26, -h, 6, x + 22, -h, 6)), g.P('verm', (x - 34, -h - 16), (x - 26, -h - 16), (x - 16, -h - 4), (x - 30, -h - 3)), g.P('aco2', (x - 2, -h + 2), (x + 10, -h + 2), (x - 6, -h + 16), (x - 14, -h + 16)))) for k in ('AVIÃO', 'AVIÃO COMUM', 'ESPIÃO')}}.get(nm, lambda: g.b(x - 16, -h, 32, h, ['verm', 'azul', 'ouro'][i % 3])))(); g.t(f'{v:,.2f}'.rstrip('0').rstrip('.').translate(str.maketrans(',.', '.,')) + ' ' + un, x, -h - 18 - 14 * ('AVI' in nm or nm == 'ESPIÃO'), 'white', 2, True)
+def gente_(g, x, h, c):
+    if h < 12: return
+    k = h / 100; g.o('sk2', (x, -h + 11 * k, 11 * k)); g.o(c, (x, -h + 34 * k, 12 * k, x, -h + 52 * k, 11 * k)); [(g.o(c, (x + z * 15 * k, -h + 30 * k, 5 * k, x + z * 19 * k, -h + 56 * k, 4 * k)), g.o('ink', (x + z * 6 * k, -h + 64 * k, 6 * k, x + z * 7 * k, -6 * k, 6 * k))) for z in (-1, 1)]
 def muro_gelo(g, x, h, w):
     if h < 6: return
     c = (170, 214, 240); g.P(c, (x - w / 2, 0), (x - w * .44, -h * .97), (x - w * .2, -h), (x + w * .1, -h * .98), (x + w * .42, -h), (x + w / 2, 0)); [g.l(tons(c)[1 + 2 * (k % 2)], 1, (x - w * .4 + k * w * .16, -h * .95), (x - w * .43 + k * w * .165, -3)) for k in range(6)]; [g.l(tons(c)[1], 1, (x - w * .47, -h * q), (x + w * .46, -h * q - 3)) for q in (.25, .5, .75)]; g.P('white', (x - w * .45, -h * .95), (x - w * .2, -h - 3), (x + w * .12, -h - 1), (x + w * .43, -h - 2), (x + w * .44, -h * .95 + 1), borda=None)

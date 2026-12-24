@@ -1,0 +1,8 @@
+silencio existe
+gancho | =0.00 squeak; =3.18 avalanche !; =7.90 avalanche !; =13.35 laugh 0.4
+vespa | =16.21 seal; =19.40 avalanche !; =24.28 bounce
+dentro | =28.78 bounce; =31.29 avalanche !; =35.16 bounce
+guarda | =39.79 avalanche !; =44.63 bounce; =47.99 avalanche !; =51.33 bounce; =55.01 holo
+bem | =59.38 seal; =64.11 avalanche !
+placar | =71.58 stamp !; =72.84 holo
+loop | =76.79 squeak; =80.04 avalanche !; =86.05 laugh 0.3

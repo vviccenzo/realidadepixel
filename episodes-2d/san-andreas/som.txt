@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 avalanche !; =4.91 rumble; =7.24 avalanche !; =14.48 laugh 0.4
+falha | =17.08 bounce; =20.88 bounce; =24.71 bounce; =27.78 avalanche !
+limite | =31.78 bounce; =34.93 rumble; =38.94 avalanche !; =44.87 rumble
+onda | =49.00 bounce; =51.14 bounce; =56.13 avalanche !
+abre | =62.70 bounce; =64.92 bounce; =69.87 avalanche !; =73.89 holo
+placar | =78.90 stamp !; =80.09 holo; =81.95 fail
+loop | =85.74 rumble; =89.47 avalanche !; =94.46 laugh 0.3

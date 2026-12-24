@@ -1,0 +1,31 @@
+arquivo: alien-vespa-lagarta-guarda-costas-narrado
+titulo: O ALIEN REAL / ALIEN
+grafia: ÊILIEN=ALIEN
+mundo: selva, papel, nave-in
+heroi: tripulante
+traje tripulante: preto2=cinza_, preto=verde; correias('couro_', 'ferro_'); lapela('cinza_'); mochila_gas('amarelo', 'ferro_'); luvas('couro_'); botas('breu', 'cinza_', .8); cinto('couro_', 'ferro_', 3)
+cena vespa: A VESPA
+cena dentro: LÁ DENTRO
+cena guarda: O GUARDA
+cena bem: O LADO BOM
+
+# gancho #80ff70
+[@nave-in; tripulante:recua*1.45; ovo-alien>180] Em Êilien, um bicho nasce de dentro da pessoa. [@selva; lagarta(1); "ISSO EXISTE!"; !; t"NO SEU QUINTAL*"] Isso existe... no seu quintal! E o final é mais estranho que o do filme: [@selva; lagarta(0, 1)>66,330*.9; casulos>176; "ELA DEFENDE!"; !; t"A VÍTIMA PROTEGE!*"] a vítima vira guarda-costas do monstro. [@selva; tripulante:olha*1.45] O Remo, nossa cobaia, foi ver de perto... [@selva; tripulante:treme*1.45] e o Uót agradeceu por não ser lagarta.
+
+# vespa #ffd040
+[@selva; vespa*1.6; t"O MONSTRO É PEQUENO*"] O monstro é uma vespinha menor que um grão de arroz. [@selva; vespa>150,230; lagarta>100,330; "80 OVOS"; !; t"EM SEGUNDOS*"] Ela pousa numa lagarta e, em segundos, coloca até oitenta ovos lá dentro. [@papel; diario; "XENOMORPH"; ok; t"O NOME É DO FILME"] Tem espécie que os cientistas batizaram com o nome do bicho do filme!
+
+# dentro #ff8a5a
+[@papel; lagarta(1)*1.2; "DUAS SEMANAS"; t"LANCHONETE VIVA*"] As larvas crescem ali por umas duas semanas... [@papel; lagarta(1); coracao(0)>186,220*.5; "SÓ O QUE SOBRA"; !; t"SEM MATAR*"] e comem só o que não faz falta, pra lagarta continuar viva. [@selva; casulos>118; lagarta>118,286*.8; "SAEM TODAS"; t"UM DIA..."] Um dia, saem todas juntas e fazem casulos do lado de fora.
+
+# guarda #80e0ff
+[@selva; lagarta(0, 1)*1.2; "E ELA FICA"; !; t"AGORA O ESTRANHO*"] Agora a parte mais estranha. A lagarta não foge: ela fica! [@selva; lagarta(0, 1)>66,330*.9; casulos>176; "SEGURANÇA"; t"PARA ATÉ DE COMER*"] Para de comer, sobe nos casulos e vira segurança. [@selva; lagarta(0, 1)>90,330; formiga>190,320; "CABEÇADA!"; !; t"QUEM CHEGA, LEVA*"] Chega um inseto? Leva cabeçada! [@papel; barras(COM GUARDA=1, SEM GUARDA=2); ok; "FUNCIONA"; t"SALVA AS VESPAS"] E funciona: sem ela, morre o dobro de vespinhas. [@papel; lagarta(1); cerebro(.3)>180,220*.5; "FICARAM 2 OU 3"; t"A SUSPEITA*"] A suspeita é que umas larvas ficam lá dentro... mandando nela.
+
+# bem #58d090
+[@quarto; tripulante:surpresa*1.45; t"E NO HUMANO?"] E no humano? Pode respirar: essas vespas não ligam pra gente. [@campo; vespa>170,220; tomate>70*1.2; ok; "AMIGA DA HORTA"; !; t"TRABALHA PRA VOCÊ*"] E elas ajudam! Agricultor solta vespinha pra proteger a plantação, sem veneno.
+
+# placar #ffd34d
+Nota do Uót: já existe! [@selva; vespa*1.4; ok] Só que o Alien da vida real cabe na ponta do lápis.
+
+# loop #80ff70
+[@selva; tripulante:tocaf>66*1.35; lagarta(0, 1)>170,330*.7] E o Remo? Chegou perto demais dos casulos... [@selva; tripulante:recua>60*1.35; lagarta(0, 1)>164,330*.8; "TÓIM!"; !; t"LEVOU CABEÇADA*"] e levou uma cabeçada da lagarta! [@noite; tripulante:pensa*1.45] E você: qual bicho real dá mais medo que o do filme? [@noite; tripulante:camera*1.45] Comenta aí.

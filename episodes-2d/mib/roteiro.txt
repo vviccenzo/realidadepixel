@@ -1,0 +1,30 @@
+arquivo: homens-de-preto-apagar-memoria-narrado
+titulo: APAGAR A MEMÓRIA / HOMENS DE PRETO
+mundo: cidade, lab, papel
+heroi: agente
+traje agente: preto2=breu, preto=breu; lapela('branco_'); gola('branco_'); oculos('breu', 'breu'); botas('breu', None, .3); cinto('breu', 'ferro_'); emblema('breu', 'faixa', 2, .7)
+cena rato: O RATINHO
+cena salva: LEMBRAR MUDA
+cena aranha: O MEDO
+cena flash: E O FLASH?
+
+# gancho #ff5a6a
+[@noite; agente:cruza>60*1.3; apagador>172,240*1.2] Os Homens de Preto apagam sua memória com um flash! [@noite; brilho(118,240,90,white); "O QUE EU FAZIA?"; ~squint] Dá pra apagar uma lembrança só? [@lab; ratinho>66; cerebro(.3)>166,240*.8; "JÁ APAGARAM!"; !; t"NUM RATO, SIM*"] Num rato, já conseguiram. E depois... trouxeram de volta! [@cidade; agente:segura*1.45; apagador>182,220*.7] O Remo, nossa cobaia, achou o aparelho... [@cidade; agente:olha*1.45] e o Uót anotou tudo num papel, por garantia.
+
+# rato #ffc040
+[@lab; ratinho(1)>70*1.3; "PIIII!"; t"O SOM DO SUSTO"] Um rato aprendeu a ter medo de um som. [@papel; cerebro(.12)*1.3; "POUCAS CÉLULAS"; t"ONDE MORA O MEDO*"] Esse medo fica guardado num grupinho de neurônios. [@papel; cerebro(0)*1.3; "PUF!"; !; t"SUMIU!*"] Os cientistas desligaram só aquelas células... [@lab; ratinho*1.7; ok; "QUE SOM?"] e ele esqueceu aquele medo. O resto da memória continuou ali. [@papel; cerebro(1., tudo)*1.; raios(118,200,30,2); "VOLTOU!"; !; t"COM LUZ*"] Em outro teste, com luz no cérebro, uma lembrança que parecia perdida voltou!
+
+# salva #5cb8ff
+[@quarto; agente:pensa*1.45; "E EM GENTE?"; t"E NO HUMANO?"] E no humano? Ninguém abre a sua cabeça pra isso. Mas tem um truque: [@papel; bolinhas-mem; "ABRE E SALVA"; t"IGUAL ARQUIVO*"] cada vez que você lembra, o cérebro abre aquele arquivo... e salva de novo. [@papel; caderno*1.3; lapis>176,230; "DÁ PRA MEXER"; !; t"NA HORA DE SALVAR*"] E, na hora de salvar, dá pra mexer um pouquinho.
+
+# aranha #c080f0
+[@lab; aranha>66*1.1; agente:treme>174*1.25; "2 MINUTOS"; t"O TESTE*"] Pessoas com medo de aranha encararam uma por dois minutos... [@papel; comprimido; "UM COMPRIMIDO"; t"LOGO DEPOIS"] e tomaram um remédio que segura o alarme do corpo. [@lab; aranha>66*1.; agente:tocaf>174*1.25; ok; "O MEDO BAIXOU"; !; t"NÃO ESQUECERAM*"] Elas não esqueceram a aranha. Esqueceram o pavor! [@papel; medidor(50); "NEM SEMPRE DÁ"; t"CALMA LÁ"] Só que, em testes seguintes, nem sempre deu certo.
+
+# flash #ff8a5a
+[@noite; apagador*1.2; t"E COM UM FLASH?"] E com um flash de luz? [@papel; olho*.9; xis; "SÓ CEGA"] Ele só entra pelo olho. Não chega nas memórias. [@papel; orquestra(0); "ESPALHADA"; !; t"NÃO TEM UMA GAVETA*"] E uma lembrança de gente fica espalhada: o cheiro num canto, a voz no outro, a cara em outro.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; comprimido; ok] Baixar um medo, dá. [@noite; apagador; xis] Apagar a noite de ontem, não.
+
+# loop #ff5a6a
+[@noite; agente:segura>66*1.35; apagador>166,240*1.1] E o Remo? Apontou o flash pro lado errado... [@noite; brilho(118,240,90,white); agente:surpresa*1.45; "QUEM SOU EU?"; !; t"APONTOU ERRADO*"] e esqueceu por que estava ali! [@cidade; agente:pensa*1.45] E você: qual mico ia apagar? [@cidade; agente:camera*1.45] Comenta aí.

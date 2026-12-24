@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 bounce; =3.55 avalanche !; =7.38 bounce; =14.01 laugh 0.4
+teste | =16.36 seal; =19.88 avalanche !; =23.40 bounce; =25.91 avalanche !
+longe | =32.21 bounce; =34.52 bounce; =39.29 avalanche !; =45.79 bounce
+linha | =50.95 avalanche !; =54.41 bounce; =58.75 bounce
+medo | =63.39 bounce; =68.81 avalanche !
+placar | =75.23 stamp !; =76.42 bounce; =78.67 fail
+loop | =81.20 step; =84.83 avalanche !; =90.07 laugh 0.3

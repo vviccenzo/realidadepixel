@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 holo; =4.36 bounce; =8.27 avalanche; =15.50 laugh 0.4
+volta | =18.30 holo; =22.45 bounce; =25.04 holo
+corre | =30.96 avalanche !; =36.67 bounce; =39.92 avalanche !; =43.58 bounce
+peso | =47.13 bounce; =52.96 avalanche !; =56.78 bounce; =59.44 bounce
+bum | =63.03 bounce; =65.84 avalanche
+placar | =73.55 stamp !; =74.98 bounce
+loop | =78.49 holo; =81.52 avalanche !; =87.38 laugh 0.3

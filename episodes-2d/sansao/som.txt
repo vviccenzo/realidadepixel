@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 squeak; =3.42 bounce; =5.72 avalanche !; =9.60 squeak; =12.51 laugh 0.4
+giro | =14.80 bounce; =18.91 squeak; =21.96 avalanche !
+soco | =26.36 bounce; =31.77 avalanche !; =36.09 squeak; =38.98 avalanche !
+macio | =42.67 bounce; =46.90 bounce; =51.74 bounce; =55.95 bounce
+forca | =59.02 bounce; =64.04 avalanche !; =66.00 avalanche
+placar | =70.17 stamp !; =71.59 fail; =74.00 bounce
+loop | =77.15 squeak; =80.68 avalanche !; =86.33 laugh 0.3

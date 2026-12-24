@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 whoosh; =3.50 avalanche !; =9.16 bounce; =12.44 whoosh; =15.23 laugh 0.4
+ver | =17.65 bounce; =21.71 bounce; =26.05 avalanche !
+onda | =32.16 holo; =36.81 bounce; =40.34 avalanche !
+cristal | =51.07 avalanche !; =54.16 bounce; =58.27 bounce
+falta | =62.79 bounce; =67.23 avalanche !; =72.23 bounce
+placar | =77.34 stamp !; =78.53 holo; =81.05 fail
+loop | =88.12 avalanche !; =93.80 laugh 0.3

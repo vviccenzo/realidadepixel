@@ -1,0 +1,31 @@
+arquivo: pica-pau-bicada-dor-de-cabeca-narrado
+titulo: A BICADA / PICA-PAU
+grafia: GÊ=G
+mundo: selva, papel, campo
+heroi: passaro
+traje passaro: preto2=azul, preto=azul; cabelo('vermelho', 'espeto'); luvas('branco_'); botas('amarelo', None, .4); cinto('branco_', 'ouro_m')
+cena ritmo: O RITMO
+cena mito: O MITO
+cena segredo: O SEGREDO
+cena gente: E NO HUMANO?
+
+# gancho #ff6a5a
+[@selva; picapau] O Pica-Pau bate a cabeça na madeira o dia inteiro... [@selva; picapau>70,250; passaro:cansado>176*1.3; "E NÃO DÓI?"; ~squint] e não fica com dor de cabeça! [@papel; cerebro(.4); picapau>176,250*.7; "TODO MUNDO ERROU"; !; t"NÃO É AMORTECEDOR*"] Por muito tempo, a explicação que todo mundo dava estava errada. [@campo; passaro:toca*1.35; tronco>180] O Remo, nossa cobaia, quer testar com a testa... [@campo; passaro:surpresa*1.45; capacete>186*.6] e o Uót já trouxe o capacete.
+
+# ritmo #ffc040
+[@selva; picapau*1.; "20 POR SEGUNDO"; !; t"RÁPIDO DEMAIS*"] Ele dá até vinte bicadas... por segundo! [@quarto; relogio(1.)*1.1; passaro:surpresa>66*1.3; t"PISCOU, PERDEU"] Enquanto você pisca um olho, já foram umas seis. [@papel; conta(400, G, 0, 1.4)>118,190; picapau>118,284*.7; t"A PANCADA"] Em cada uma, o cérebro dele aguenta uma freada de quatrocentos gê. [@cidade; carro-bate; "FREADA"; !; t"400 VEZES O PESO*"] É como se, por um instante, ele pesasse quatrocentas vezes mais.
+
+# mito #8cc8ff
+[@papel; capacete*1.4; "TEM ESPUMA?"; ~squint; t"A LENDA"] A lenda dizia que a cabeça dele tem um amortecedor, tipo capacete. [@lab; picapau>70,250*.95; tv>172*.8; "2022"; t"FILMARAM TUDO*"] Aí, em dois mil e vinte e dois, cientistas filmaram as bicadas em câmera lenta. [@papel; martelo*1.5; "É UM MARTELO!"; !; t"NADA AMORTECE*"] E a cabeça não amortece nada. Ela funciona igual a um martelo duro! [@papel; prego>66; martelo>150,236; t"FAZ SENTIDO"] Faz sentido: martelo de espuma não fura madeira.
+
+# segredo #c0a0ff
+[@papel; cerebro(.5)*.55; "BEM PEQUENO"; t"ENTÃO QUAL É?*"] Então, qual é o segredo? O cérebro dele é minúsculo. [@papel; barras(GENTE=700, PICA-PAU=1); "700 VEZES MENOR"; !] É umas setecentas vezes menor que o seu! [@cidade; formiga(0, 1, ink)*1.3; "LEVE = SE SALVA"; t"IGUAL FORMIGA"] É como a formiga que cai do prédio e sai andando: [@papel; cerebro(.5)>62,250*.45; cerebro(.5)>160,250*1.; t"O GRANDE SE ESMAGA*"] coisa pequena e leve aguenta a freada. Coisa grande se esmaga.
+
+# gente #ff8a8a
+[@campo; passaro:olha*1.45; t"E VOCÊ?"] E no humano? [@papel; barras(PICA-PAU=400, GENTE=95); "LIMITE: 100 G"; t"4 VEZES MENOS*"] Uma pancada de uns noventa a cem gê já pode dar concussão. [@campo; passaro:desmaia*1.25; tronco>190; "UMA BICADA"; !; t"E JÁ ERA"] Ou seja: você dava uma bicada só, e acabava no chão. [@hospital; passaro:senta*1.35; "E FALTA O BICO"] E olha que ainda falta o bico.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@papel; cerebro(.4)*1.1; xis; "GRANDE DEMAIS"] Seu cérebro é grande demais pra isso. Pode encarar como elogio.
+
+# loop #ff6a5a
+[@selva; passaro:cansado>70*1.35; tronco>176] E o Remo? Deu uma bicada na árvore... [@selva; passaro:recua>60*1.35; picapau>172,250*.9; "OCUPADO!"; !; t"JÁ TINHA DONO*"] e o dono da árvore reclamou do barulho! [@campo; passaro:pensa*1.45] E você: que bicho tem o superpoder mais estranho? [@campo; passaro:camera*1.45] Comenta aí.

@@ -1,0 +1,30 @@
+arquivo: um-lugar-silencioso-ouvido-narrado
+titulo: O MELHOR OUVIDO / LUGAR SILENCIOSO
+mundo: campo, papel, noite
+heroi: quieto
+traje quieto: preto2=marrom, preto=azul; capa('couro_', .5, .7); cachecol('cinza_'); mochila_gas('verde', 'couro_'); luvas('cinza_', None, .2); cinto('couro_', 'ferro_', 2); cabelo('marrom', 'espeto')
+cena dono: O CAMPEÃO
+cena guerra: A GUERRA
+cena sala: A SALA MUDA
+cena voce: E VOCÊ?
+
+# gancho #80e0a0
+[@noite; quieto:ninja*1.35; "SHHH..."] Em Um Lugar Silencioso, qualquer barulhinho chama o monstro. [@papel; orelha*1.2; "EXISTE?"; ~squint] Existe na vida real um ouvido tão bom? [@papel; mariposa*1.3; "É ESSA AQUI!"; !; t"O MONSTRO É FOFO*"] Existe! E o dono é uma mariposa. [@noite; quieto:olha*1.45] O Remo, nossa cobaia, tirou o sapato... [@noite; quieto:recua*1.45; pipoca>186*.7] e o Uót abriu um pacote de salgadinho.
+
+# dono #ffd050
+[@noite; mariposa*1.4; "MARIPOSA-DA-CERA"; t"O MELHOR OUVIDO*"] É a mariposa-da-cera, um bichinho de dois centímetros. [@papel; barras(VOCÊ=20, CACHORRO=45, MARIPOSA=300); "15 VEZES VOCÊ!"; !; t"SOM AGUDO*"] Você ouve sons até uns vinte mil. Ela chega a trezentos mil! É o som mais agudo que um bicho já provou ouvir. [@papel; apito; cachorro>176; "NEM O CACHORRO"; t"SABE O APITO?"] Sabe aquele apito que só cachorro escuta? Pra ela, isso é som grave!
+
+# guerra #c080f0
+[@noite; morcego*1.4; "ELE GRITA"; t"PRA QUE TANTO?*"] E pra que tanto ouvido? Por causa do morcego. [@noite; morcego>56,220; mariposa>180,250*.7; "GRITO + ECO"; t"RADAR DE SOM"] Ele caça no escuro, gritando bem agudo e ouvindo o eco. [@noite; mariposa>90,240>190,180*.9; morcego>40,230*.9; "OUVIU, CAIU FORA"; !; t"ELA ESCUTA ANTES*"] Se ela escuta o grito, ainda dá tempo de fugir! [@papel; mariposa>60,240*.8; morcego>170,240*.9; t"QUEM GRITA MAIS ALTO?*"] E o ouvido dela vai além do grito de qualquer morcego. Já está pronta pro próximo!
+
+# sala #5cc8ff
+[@sala-muda; quieto:olha*1.4; "O MAIS QUIETO"; t"EXISTE UM RECORDE*"] E o lugar mais silencioso do mundo é uma sala nos Estados Unidos. [@sala-muda; quieto:maos*1.4; "ESPUMA"; t"O SOM NÃO VOLTA"] A espuma na parede engole todo o som. [@sala-muda; coracao(0); "TUM, TUM"; !; t"O BARULHO É VOCÊ!*"] Lá dentro, dá pra ouvir o próprio coração e até a barriga. O barulho passa a ser você!
+
+# voce #ff8a6a
+[@noite; quieto:ninja*1.35; t"DAVA PRA SE ESCONDER?"] Então, dava pra se esconder de um monstro assim? [@papel; pulmao; coracao(0)>180,206*.5; "VOCÊ FAZ BARULHO"; xis; t"PARADO, JÁ FAZ*"] Parado, você já faz barulho: respira, engole, o coração bate. [@fundo-rio; cachoeira; ok; "FICA NO BARULHO"; !; t"O FILME ACERTOU!*"] O truque é o do filme: ficar perto de uma cachoeira, que é mais barulhenta que você.
+
+# placar #ffd34d
+Nota do Uót: já existe! [@papel; mariposa*1.2; ok] Só que o monstro de orelha perfeita... come cera de abelha.
+
+# loop #80e0a0
+[@noite; quieto:ninja*1.35] E o Remo? Atravessou a casa sem fazer um pio... [@quarto; quieto:recua>60*1.35; pecinha; "AI!!!"; !; t"PISOU NA PECINHA*"] e pisou num bloquinho de montar! [@noite; quieto:pensa*1.45] E você: quanto tempo ia aguentar calado? [@noite; quieto:camera*1.45] Comenta aí.
