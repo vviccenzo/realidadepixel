@@ -1,0 +1,30 @@
+arquivo: doutor-estranho-parar-o-tempo-narrado
+titulo: PARAR O TEMPO / DOUTOR ESTRANHO
+mundo: cidade, papel, sala-escura
+heroi: mago
+traje mago: preto2=azul, preto=breu; capa('vermelho', 1.1, 1.1, 'vinho'); gola('vermelho', True); cinto('couro_', 'ouro_m', 4); emblema('ouro_m', 'circulo', 3, 1.3); luvas('amarelo', None, .4); botas('couro_', None, .7)
+cena olho: OS OLHOS
+cena ar: A PAREDE
+cena som: O SILÊNCIO
+cena truque: O MAIS PERTO
+
+# gancho #58d090
+[@cidade; relogio-magico; $magic] O Doutor Estranho mexe no tempo com um amuleto. Imagina parar tudo e sair passeando! [@sala-escura; mago:cego*1.4; "TUDO PRETO!"; !; t"A PRIMEIRA SURPRESA*"] Só que você não ia ver nada. Nada mesmo! [@papel; ar-parado; ~squint; t"E A SEGUNDA É PIOR"] E o ar em volta ia virar uma parede. [@sala; mago:maos*1.4] O Remo, nossa cobaia, parou o relógio... [@sala; mago:surpresa*1.4; relogio>184*.5; ~squint] e o Uót lembrou que faltava tirar a pilha.
+
+# olho #ffb040
+[@papel; lampada; "A LUZ PAROU"; t"POR QUE ESCURO?*"] Você enxerga porque a luz viaja até o seu olho. [@papel; olho; "NADA CHEGA"; xis; t"PAROU O TEMPO...*"] Se o tempo para, a luz para no meio do caminho. Nenhuma entra no olho. Fica tudo escuro.
+
+# ar #5cd0ff
+[@papel; ar-parado; "AR DURO"; !; t"E PRA ANDAR?*"] O ar é um monte de bolinhas que saem da frente quando você anda. Paradas, elas não saem! [@sala; mago:gruda*1.35; "PRESO EM PEDRA"; xis; t"VOCÊ NO MEIO*"] É como estar dentro de um bloco de vidro. Não dá pra andar, nem levantar o braço. [@papel; pulmao; "NEM RESPIRAR"; xis; t"E TEM MAIS UMA"] E nem respirar, porque o ar não entra.
+
+# som #c0a0ff
+[@papel; orelha; "SILÊNCIO TOTAL"; t"E O BARULHO?*"] E o som? Som é o ar balançando. Ar parado, silêncio total. [@papel; termometro; "FRIO? CALOR?"; t"NEM ISSO*"] Nem calor você sentia, porque calor também é bolinha se mexendo.
+
+# truque #58d090
+[@papel; relogio-magico; "DEVAGAR, DÁ"; t"E O MAIS PERTO DISSO?*"] Parar, não dá. Mas atrasar, dá! Quanto mais rápido você anda, mais devagar o seu relógio bate. [@espaco; satelite; "RELÓGIO AJUSTADO"; !; t"O SEU MAPA USA ISSO*"] O satélite do mapa do seu celular precisa corrigir o relógio todo dia, por causa disso!
+
+# placar #ffd34d
+Nota do Uót: impossível! [@papel; ar-parado; xis; "PARAR, NÃO"] Você ia ficar cego e preso. [@espaco; satelite; ok; "ATRASAR, SIM"] Atrasar um pouquinho, acontece todo dia.
+
+# loop #58d090
+[@quarto; mago:dorme>110*1.3] E o Remo? Achou um jeito de parar o tempo... [@quarto; mago:surpresa*1.4; relogio>178*.6; "MAIS 5 MINUTOS"; !; t"ACORDOU ATRASADO*"] apertou o botão de soneca! [@noite; mago:pensa*1.45] E você: parava o tempo em qual dia? [@noite; mago:camera*1.45] Comenta aí.

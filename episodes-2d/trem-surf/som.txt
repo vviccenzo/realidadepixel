@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 step; =4.23 avalanche !; =8.96 whoosh; =14.88 laugh 0.4
+vento | =17.92 seal; =22.22 avalanche !
+pulo | =28.28 bounce; =33.43 avalanche !
+teto | =40.43 bounce; =45.34 avalanche !
+moeda | =52.33 bounce; =58.14 bounce
+placar | =65.22 stamp !; =66.65 fail; =68.56 bounce
+loop | =74.63 avalanche !; =80.01 laugh 0.3

@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 freeze; =3.93 avalanche !; =8.16 freeze; =14.58 laugh 0.4
+sapo | =16.98 bounce; =24.60 bounce
+cristal | =33.82 bounce; =37.93 avalanche !
+bebe | =44.27 freeze; =49.89 bounce
+grande | =56.74 bounce; =63.25 bounce
+placar | =68.27 stamp !; =70.48 bounce; =72.91 bounce
+loop | =75.59 holo; =79.16 avalanche !; =83.58 laugh 0.3

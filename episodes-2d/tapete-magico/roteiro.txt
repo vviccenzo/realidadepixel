@@ -1,0 +1,31 @@
+arquivo: aladdin-tapete-que-voa-narrado
+titulo: O TAPETE VOADOR / ALADDIN
+grafia: ALADIM=ALADDIN
+mundo: deserto, papel, lab
+heroi: ladino
+traje ladino: preto2=branco_, preto=branco_; faixa('vermelho'); cinto('vermelho', 'ouro_m', 5); cabelo('breu', 'topete'); botas('marrom', None, .3); correias('roxo', 'ouro_m', False, True)
+cena folha: O DE VERDADE
+cena arraia: A IDEIA
+cena gente: COM VOCÊ
+cena chao: PERTO DO CHÃO
+
+# gancho #ffb040
+[@deserto; tapete>118,240; $whoosh] O tapete do Aladim ondula e sai voando com duas pessoas em cima. [@papel; folha-onda; "UM JÁ SAIU!"; !; t"FEITO NUM LABORATÓRIO*"] E um cientista já fez um tapete que se mexe sozinho no ar! [@papel; regua; ~squint; t"SÓ TEM UM PROBLEMA"] Só tem um problema: ele mede dez centímetros. [@sala; ladino:senta*1.35] O Remo, nossa cobaia, sentou no tapete da sala... [@sala; ladino:pensa*1.4; ~squint] e o Uót ligou o aspirador.
+
+# folha #5cd0ff
+[@lab; folha-onda; "UMA FOLHINHA"; t"DO QUE ELE É FEITO?*"] Ele é uma folha de plástico bem fininha, cheia de fios. A eletricidade faz ela ondular. [@papel; folha-onda; "EMPURRA O AR"; ok; t"A ONDA FAZ O TRABALHO*"] A onda vai puxando o ar pra baixo dela, e empurra pra trás. E a folha anda!
+
+# arraia #58d090
+[@fundo-mar; arraia-voa; "IGUAL À ARRAIA"; ok; t"QUEM JÁ FAZ ISSO*"] É o mesmo jeito que a arraia nada no mar. Ela ondula a borda do corpo. [@papel; tapete; "UM MATEMÁTICO"; t"E A CONTA FECHOU"] Um matemático fez a conta: com a onda certa, dá pra flutuar mesmo.
+
+# gente #ff8a8a
+[@papel; jato; "MOTOR ENORME"; xis; t"E COM VOCÊ EM CIMA?*"] E com você em cima? Aí precisa de um motor muito forte e de um tapete levíssimo. Hoje não existe. [@deserto; ladino:treme*1.4; "ENJOO GARANTIDO"; !; t"E TEM O BALANÇO*"] E pra ir rápido, a onda tem que ser grande. Ia ser pior que montanha-russa!
+
+# chao #c0a0ff
+[@papel; folha-onda; "SÓ PERTINHO"; t"E VOAR ALTO?*"] E voar alto, nem pensar. O truque é apertar o ar contra o chão. [@ceu-alto; tapete>118,240; "NO CÉU, CAI"; xis; t"SEM CHÃO, SEM TRUQUE*"] Longe do chão, o ar escapa pros lados e o tapete desce.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; folha-onda; ok; "10 CENTÍMETROS"] Um de dez centímetros já se mexeu. [@ceu-alto; tapete>118,240; xis; "COM GENTE, NÃO"] Pra passear, só no desenho.
+
+# loop #ffb040
+[@sala; tapete>118,300*.9; ladino:pula*1.2] E o Remo? Falou a palavra mágica e pulou... [@sala; ladino:deita>110*1.3; "ESCORREGOU"; !; t"ELE FOI PRO CHÃO*"] e o tapete voou. Sem ele! [@noite; ladino:pensa*1.45] E você: ia pra onde de tapete? [@noite; ladino:camera*1.45] Comenta aí.

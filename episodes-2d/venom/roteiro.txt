@@ -1,0 +1,31 @@
+arquivo: venom-alguem-mora-em-voce-narrado
+titulo: MORA GENTE EM VOCÊ / VENOM
+grafia: VÉNON=VENOM
+mundo: cidade, papel, cozinha
+heroi: hospedeiro
+traje hospedeiro: preto2=roxo, preto=breu; ombreiras('breu', 'roxo', 1); luvas('roxo', 'breu', .6); botas('roxo', 'breu', .6); listra('limao', 0); cinto('breu', 'limao', 3)
+cena quantos: QUANTOS SÃO
+cena paga: O ALUGUEL
+cena manda: QUEM MANDA
+cena poder: E O PODER?
+
+# gancho #c0a0ff
+[@noite; gosma-boca; $squish] O Vénon é um bicho que mora dentro do herói e dá poder pra ele. [@papel; intestino; "JÁ TEM GENTE!"; !; t"DENTRO DE VOCÊ*"] E você já tem inquilino agora. São trilhões deles! [@papel; rato-gato; ~squint; t"E UM DELES MANDA"] E tem um bichinho que entra no cérebro e muda o que o dono sente. [@cozinha; hospedeiro:segura*1.4] O Remo, nossa cobaia, foi ver quem morava nele... [@cozinha; hospedeiro:surpresa*1.4; ~squint] e o Uót ouviu a barriga responder.
+
+# quantos #5cd0ff
+[@papel; barras(VOCÊ=30, ELAS=38); "30 TRILHÕES"; t"QUANTAS CÉLULAS?*"] Você tem uns trinta trilhões de células. E mais ou menos o mesmo tanto de bactérias. [@papel; intestino; "SÓ 200 GRAMAS"; !; t"E QUANTO PESA?*"] Só que elas são minúsculas. Todas juntas pesam duzentos gramas, igual a uma maçã.
+
+# paga #58d090
+[@papel; intestino; "PAGAM ALUGUEL"; ok; t"E ELAS AJUDAM*"] E elas pagam aluguel. Você come feijão e salada, elas quebram o que o seu corpo não consegue. [@papel; comprimido; "FAZEM VITAMINA"; ok; t"E TEM MAIS"] Também fazem vitamina, e ocupam o lugar pra bactéria ruim não entrar.
+
+# manda #ff8a8a
+[@papel; rato-gato; "SEM MEDO"; !; t"O INQUILINO RUIM*"] Agora, o inquilino ruim. Um parasita entra no rato e tira o medo de gato! [@papel; rato-gato; "ERA O PLANO"; t"POR QUÊ?*"] E por quê? Porque ele precisa ir parar no gato pra ter filhotes. O rato é só o ônibus. [@papel; folhinha(4, MESES); "4 MESES DEPOIS"; ~squint; t"E NÃO PASSOU"] Num teste, o rato continuou sem medo quatro meses depois.
+
+# poder #ffb040
+[@cidade; hospedeiro:forca*1.4; "FORÇA? NÃO"; xis; t"E DÁ PODER?*"] E dar força, igual no filme? Isso não. Ninguém mora em você e te faz subir em prédio. [@papel; hamburguer; "A CONTA É SUA"; t"QUEM PAGA A ENERGIA*"] Toda a energia dele ia sair da sua comida. Por isso o Vénon vive com fome!
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; intestino; ok; "MORAR, SIM"] Morar em você, já moram. [@noite; gosma-boca; xis; "SUPERFORÇA, NÃO"] Virar monstro, não.
+
+# loop #c0a0ff
+[@cozinha; hospedeiro:pensa*1.4] E o Remo? Perguntou pra barriga quem mandava ali... [@cozinha; hospedeiro:surpresa*1.4; hamburguer>180*.6; "ELA RONCOU"; !; t"E ELE OBEDECEU*"] ela roncou, e ele obedeceu! [@noite; hospedeiro:pensa*1.45] E você: ia dar que nome pro seu inquilino? [@noite; hospedeiro:camera*1.45] Comenta aí.

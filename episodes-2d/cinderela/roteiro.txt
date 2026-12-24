@@ -1,0 +1,30 @@
+arquivo: cinderela-sapatinho-de-vidro-narrado
+titulo: SAPATO DE VIDRO / CINDERELA
+mundo: escadaria, papel, oficina
+heroi: baile
+traje baile: preto2=celeste, preto=azul; lapela('azul'); cinto('branco_', 'ouro_m', 3); luvas('branco_', None, .5); emblema('ouro_m', 'losango', 4, 1.); botas('branco_', None, .3); gola('branco_', True)
+cena pe: EM PÉ
+cena corre: CORRENDO
+cena forte: O VIDRO CERTO
+cena serve: SÓ NELA?
+
+# gancho #5cd0ff
+[@escadaria; sapato-vidro; $sparkle] À meia-noite, a Cinderela desce a escada correndo num sapato de vidro. [@papel; sapato-vidro(1); "1 CENTÍMETRO!"; !; t"O SALTO MÁXIMO*"] Fizeram a conta. Pra não quebrar, o salto só podia ter um centímetro! [@papel; sapato-vidro; ~squint; t"MAS TEM UM VIDRO QUE..."] Mas existe um vidro que talvez salvasse o baile. [@escadaria; baile:danca*1.4] O Remo, nossa cobaia, calçou o par... [@escadaria; baile:cansado*1.4; ambulancia>184*.6; ~squint] e o Uót já chamou a ambulância.
+
+# pe #ffb040
+[@escadaria; baile:parado*1.45; "METADE EM CADA"; ok; t"PARADA, TUDO BEM*"] Parada, tudo bem. O peso se divide nos dois sapatos, e vidro aguenta muito aperto. [@papel; vidro-racha; "NÃO AGUENTA DOBRA"; xis; t"O PONTO FRACO*"] O que o vidro não aguenta é ser dobrado. Aí ele racha de uma vez.
+
+# corre #ff8a8a
+[@escadaria; baile:corre>40>160*1.3; "TUDO NUM PÉ"; !; t"E CORRENDO?*"] E correndo? O peso todo cai num pé só, com uma pancada, na ponta do salto. [@papel; sapato-vidro(1); "O SALTO DOBRA"; xis; t"NA ESCADA, PIOR*"] O salto é empurrado de lado e se quebra. Com salto alto, ela não passava do primeiro degrau.
+
+# forte #58d090
+[@oficina; forno; "ESQUENTA E ESFRIA"; t"O VIDRO QUE SALVA*"] Mas tem o vidro temperado. Ele é aquecido e depois esfriado bem rápido. [@papel; box-banheiro; "IGUAL AO BOX"; ok; t"VOCÊ TEM EM CASA*"] É o do box do banheiro. Um engenheiro calculou que esse aguentaria o salto. [@papel; muitos-cubos(azul2); "VIRA GRÃOZINHO"; !; t"E SE QUEBRAR?*"] E se quebrar, vira um monte de grãozinho, em vez de faca.
+
+# serve #c0a0ff
+[@papel; sapatao; "VIDRO NÃO CEDE"; t"E SÓ SERVIA NELA?*"] E como só servia nela? Faz sentido! Couro cede no pé. Vidro, não. Ou serve certinho, ou machuca.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; sapato-vidro; ok; "DANÇAR, SIM"] Dançar devagar, dá. [@papel; sapato-vidro(1); xis; "FUGIR, NÃO"] Fugir na escada, só de tênis.
+
+# loop #5cd0ff
+[@escadaria; baile:corre>40>160*1.3] E o Remo? Perdeu o sapato na escada e ficou esperando a princesa... [@escadaria; baile:segura*1.35; "ERA O 44"; !; t"NINGUÉM TROUXE DE VOLTA*"] só apareceu o moço da limpeza! [@noite; baile:pensa*1.45] E você: de que material era o seu sapato mágico? [@noite; baile:camera*1.45] Comenta aí.

@@ -556,9 +556,9 @@ def _(g, t, u):
     """nariz de madeira gigante saindo da cara, com veios e um raminho na ponta"""
     n = 170 * eout(cl(u / .8)); g.o((214, 156, 100), (-85, 0, 9, -85 + n, -2, 7)); [g.l((168, 108, 62), 1, (-80 + k * 17, -3 + k % 3 * 3), (-70 + k * 17, -3 + k % 3 * 3)) for k in range(int(n / 17.1))]; n > 150 and (g.l((168, 108, 62), 2, (62, -6), (68, -20)), g.e(74, -23, 7, 4, 'verde'))
 @obj('estatua', 80, 190, 'estatua', som='stamp')
-def _(g, t, u):
-    """o rei virando ouro da cabeça aos pés"""
-    base = g.i.copy(); C.putc(g.i, pose_('tocaf', 2., 9.), g.x, g.y, 1.45 * g.s, build=TRAJES['rei'], shadow=False); m = np.any(g.i != base, 2); k = cl((u - .2) / .8); w = m & (yy < g.y - 200 + 210 * k); L = g.i[..., :3].mean(2); T = np.array([tm('ouro', q) for q in range(5)] if False else [(120, 72, 24), (196, 132, 36), (240, 188, 56), (255, 224, 110), (255, 246, 190)]); g.i[w] = T[np.clip((L[w] / 46).astype(int), 0, 4)]
+def _(g, t, u, mat='ouro'):
+    """o rei virando ouro (ou chocolate, mat='choco') da cabeça aos pés"""
+    base = g.i.copy(); C.putc(g.i, pose_('tocaf', 2., 9.), g.x, g.y, 1.45 * g.s, build=TRAJES['rei'], shadow=False); m = np.any(g.i != base, 2); k = cl((u - .2) / .8); w = m & (yy < g.y - 200 + 210 * k); L = g.i[..., :3].mean(2); T = np.array([(44, 24, 18), (84, 48, 32), (120, 70, 44), (156, 98, 62), (206, 150, 108)] if mat == 'choco' else [(120, 72, 24), (196, 132, 36), (240, 188, 56), (255, 224, 110), (255, 246, 190)]); g.i[w] = T[np.clip((L[w] / 46).astype(int), 0, 4)]
 @obj('tampa-chao', 1, 1, fixo=True)
 def _(g, t, u, cen_='campo'):
     """redesenha o chão por cima: quem está atrás parece enterrado"""

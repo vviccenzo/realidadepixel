@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 laser; =5.58 avalanche !; =9.27 holo; =16.88 laugh 0.4
+pulo | =19.53 magic; =26.55 avalanche !
+vento | =34.42 avalanche !; =39.73 bounce
+foton | =46.96 avalanche !; =56.31 bounce
+buraco | =63.87 bounce; =69.83 bounce
+placar | =76.98 stamp !; =78.88 fail; =80.91 bounce
+loop | =83.84 laser; =87.19 avalanche !; =92.37 laugh 0.3

@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 whoosh; =4.33 avalanche !; =7.60 squeak; =15.98 laugh 0.4
+rato | =18.64 bounce; =23.31 avalanche !
+neto | =29.76 avalanche !; =34.02 bounce
+filme | =41.27 bounce; =45.91 bounce
+gente | =51.58 bounce; =57.26 bounce
+placar | =66.18 stamp !; =68.19 bounce; =70.20 bounce
+loop | =76.98 avalanche !; =81.60 laugh 0.3

@@ -1,0 +1,31 @@
+arquivo: indiana-jones-geladeira-e-bomba-narrado
+titulo: NA GELADEIRA / INDIANA JONES
+grafia: DJÔNS=JONES
+mundo: deserto, papel, cozinha
+heroi: explorador
+traje explorador: preto2=couro_, preto=marrom; chapeu('marrom', 'breu', 12, 6); correias('couro_', 'ouro_m', False, True); cinto('couro_', 'ouro_m', 3); bolso('couro_'); botas('marrom', None, .6)
+cena calor: O CLARÃO
+cena chumbo: O CHUMBO
+cena tombo: O TOMBO
+cena porta: A PORTA
+
+# gancho #ffb040
+[@deserto; cogumelo-bomba; $boom] O Indiana Djôns se esconde numa geladeira, a bomba explode, e ele sai voando inteiro. [@papel; geladeira-voa; "NOTA ZERO!"; !; t"UM CIENTISTA CORRIGIU*"] O diretor disse que a chance era meio a meio. Um cientista fez a conta e deu zero! [@papel; geladeira-voa; ~squint; t"E NÃO É PELA BOMBA"] E o que acaba com ele talvez nem seja a bomba. [@cozinha; explorador:agacha*1.4] O Remo, nossa cobaia, foi medir a geladeira... [@cozinha; explorador:surpresa*1.4; ~squint] e o Uót não deixou ele entrar.
+
+# calor #ff5a5a
+[@deserto; cogumelo-bomba; "PRIMEIRO, A LUZ"; t"O QUE CHEGA ANTES?*"] O que chega primeiro é o clarão. Ele queima tudo em volta antes de o vento chegar. [@papel; forno; "VIRA FORNO"; xis; t"A GELADEIRA...*"] A tinta pega fogo, e a caixa de metal vira um forno.
+
+# chumbo #5cd0ff
+[@papel; raio-x; "CHUMBO AJUDA"; ok; t"MAS ERA DE CHUMBO!*"] No filme, ela é forrada de chumbo. E chumbo segura radiação, igual ao avental do raio-x. [@papel; chapa-fina; "FINO DEMAIS"; xis; t"SÓ QUE...*"] Mas uma camada fininha segura pouco. Tão perto, ainda passava demais.
+
+# tombo #ff8a8a
+[@papel; geladeira-voa; "O PIOR É PARAR"; !; t"E AÍ ELA VOA*"] Agora ela voa e bate no chão. A geladeira para. Você lá dentro, não! [@papel; ovo-lata; "OVO NA LATA"; xis; t"FAZ A IMAGEM*"] É um ovo dentro de uma lata. A lata chega inteira. O ovo, não.
+
+# porta #c0a0ff
+[@cozinha; geladeira-trinco; "SÓ ABRIA POR FORA"; !; t"O PERIGO DE VERDADE*"] E tem um perigo que é real. Geladeira antiga tinha trinco, e só abria por fora! [@papel; ima; "HOJE É ÍMÃ"; ok; t"MUDARAM A LEI*"] Tanta gente ficou presa que os Estados Unidos fizeram uma lei. Por isso a sua fecha com ímã. Nunca entre numa!
+
+# placar #ffd34d
+Nota do Uót: impossível! [@deserto; cogumelo-bomba; xis] O calor, a radiação ou o tombo. [@papel; ima; ok; "O ÍMÃ SALVA"] Mas o ímã da porta já salvou muita gente.
+
+# loop #ffb040
+[@cozinha; explorador:toca>60*1.25; geladeira>172*.8] E o Remo? Abriu a geladeira pra pensar no assunto... [@cozinha; explorador:segura*1.4; "ESQUECEU POR QUÊ"; !; t"ACONTECE COM TODOS*"] e esqueceu o que foi fazer lá! [@noite; explorador:pensa*1.45] E você: qual cena de filme é a mais mentirosa? [@noite; explorador:camera*1.45] Comenta aí.

@@ -1,0 +1,30 @@
+arquivo: zootopia-preguica-do-guiche-narrado
+titulo: A PREGUIÇA LENTA / ZOOTOPIA
+mundo: guiche, papel, selva
+heroi: cliente
+traje cliente: preto2=laranja, preto=marrom; lapela('laranja'); cachecol('verde'); cinto('couro_', 'ouro_m'); bolso('marrom'); botas('couro_', None, .4)
+cena passo: O PASSO
+cena barriga: A BARRIGA
+cena banheiro: O BANHEIRO
+cena esperta: É ESPERTEZA
+
+# gancho #58d090
+[@guiche; preguica>118,226*.95; $boop] Em Zootopia, a preguiça atende no guichê e leva um ano pra carimbar um papel. [@papel; folhinha(30, DIAS); "UM MÊS!"; !; t"PRA DIGERIR UMA FOLHA*"] Na vida real, ela leva até um mês pra digerir uma folha! [@selva; preguica; ~squint; t"E NÃO É PREGUIÇA"] Só que ela não é preguiçosa. Ela é genial. [@guiche; cliente:cansado*1.4] O Remo, nossa cobaia, pegou a senha... [@guiche; cliente:senta*1.35; ~squint] e o Uót já trouxe o travesseiro.
+
+# passo #ffb040
+[@selva; preguica; "38 METROS"; t"QUANTO ELA ANDA?*"] Ela anda uns trinta e oito metros. Não por minuto. Por dia! [@papel; onibus; "3 ÔNIBUS"; !; t"PRA COMPARAR*"] É o comprimento de três ônibus em fila. Você faz isso em meio minuto.
+
+# barriga #ff8a8a
+[@papel; intestino; "FOLHA É RUIM"; t"POR QUE TÃO DEVAGAR?*"] O motivo está no prato. Folha tem pouca energia e é dura de digerir. [@papel; pilhas; "PILHA FRACA"; t"O MENOR GASTO*"] Então ela economiza tudo. É o mamífero que menos gasta energia no mundo, tirando os que hibernam.
+
+# banheiro #5cd0ff
+[@selva; preguica; "1 VEZ POR SEMANA"; !; t"E O BANHEIRO?*"] E o banheiro? Uma vez por semana! E ela desce da árvore só pra isso. [@selva; folhinha(7, DIAS); "O DIA PERIGOSO"; ~squint; t"NO CHÃO, ELA SOFRE"] É o dia mais perigoso, porque no chão ela mal consegue andar.
+
+# esperta #c0a0ff
+[@selva; aguia-gigante; "NÃO VEEM ELA"; ok; t"A VANTAGEM*"] E ser lenta salva a vida dela. A águia caça o que se mexe. [@papel; preguica; "PELO VERDE"; ok; t"E TEM CAMUFLAGEM*"] E no pelo cresce uma plantinha verde. Ela vira parte da árvore! [@rio; cliente:nada>60,250>150,250*1.3; "E NADA BEM"; !; t"SURPRESA*"] Ah, e na água ela é bem mais rápida.
+
+# placar #ffd34d
+Nota do Uót: possível! [@selva; preguica; ok; "LENTA, SIM"] Lenta de verdade. [@guiche; preguica>118,226*.95; xis; "PREGUIÇOSA, NÃO"] Preguiçosa, nunca.
+
+# loop #58d090
+[@guiche; cliente:dorme>110*1.3] E o Remo? Esperou tanto que dormiu na fila... [@guiche; cliente:surpresa*1.4; "SENHA 848"; !; t"PASSOU A VEZ DELE*"] e a preguiça chamou o próximo! [@noite; cliente:pensa*1.45] E você: em que fila já envelheceu? [@noite; cliente:camera*1.45] Comenta aí.

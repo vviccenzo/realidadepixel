@@ -1,0 +1,30 @@
+arquivo: portal-pistola-de-portais-narrado
+titulo: ENTRA AQUI, SAI ALI / PORTAL
+mundo: lab, papel, espaco
+heroi: teste
+traje teste: preto2=laranja, preto=cinza_; botas('branco_', 'ferro_', .9); cinto('branco_', 'ferro_', 3); emblema('branco_', 'circulo', 3, 1.2); luvas('cinza_', None, .3)
+cena pulo: O PULO
+cena vento: O VENTO
+cena foton: O DE VERDADE
+cena buraco: O BURACO
+
+# gancho #5cd0ff
+[@lab; pistola-portal; $laser] No jogo Portal, você atira numa parede, atira em outra, e entra por uma e sai pela outra. [@papel; portal-duplo; "VIRA CANHÃO!"; !; t"SE VOCÊ CAIR NELE*"] Se você cair num portal no chão, sai voando da parede! [@papel; satelite; ~squint; t"E JÁ MANDARAM ALGO"] E uma coisa já foi teletransportada de verdade, da Terra até o espaço. [@lab; teste:olha*1.4] O Remo, nossa cobaia, pôs um pé de cada lado... [@lab; teste:surpresa*1.4; ~squint] e o Uót viu ele chegando por trás.
+
+# pulo #ffb040
+[@papel; portal-duplo; "50 POR HORA"; t"A CONTA DO PULO*"] Cai de dez metros e você entra a cinquenta por hora. Do outro lado, sai a cinquenta por hora, só que de lado. [@ceu-alto; teste:cai>118,250*1.3; "200 POR HORA"; !; t"E UM EM CIMA DO OUTRO?*"] E com um portal no teto e outro no chão? Você cai pra sempre. Em segundos, passa de cento e oitenta!
+
+# vento #58d090
+[@papel; vento-empurra; "UM FURACÃO"; !; t"O JOGO ESQUECEU*"] E o jogo esqueceu do vento. Abre um portal na praia e outro no alto da montanha. [@neve; teste:recua*1.35; "O AR CORRE"; t"DE LÁ PRA CÁ"] O ar da praia corre todo pra lá, com força de furacão. E se o outro for na Lua, ele não para mais.
+
+# foton #c0a0ff
+[@papel; satelite; "1.400 KM"; !; t"O TELETRANSPORTE REAL*"] E o de verdade? Em dois mil e dezessete, cientistas mandaram o estado de uma partícula de luz até um satélite. Mil e quatrocentos quilômetros! [@papel; caixa-regra(COPIA E COLA); "SÓ A INFORMAÇÃO"; t"MAS NÃO FOI A COISA*"] Só que não viajou a partícula. Viajou a receita dela. É como mandar a foto, não a pessoa.
+
+# buraco #ff8a8a
+[@espaco; buraco-verme; "NAS CONTAS, SIM"; t"E UM PORTAL MESMO?*"] E um portal de atravessar? Ele existe nas contas de Einstein, com o nome de buraco de minhoca. [@espaco; telescopio; "NUNCA VISTO"; xis; t"NO CÉU, NADA*"] Mas ninguém nunca viu um. E, pela conta, ele fecharia antes de você passar.
+
+# placar #ffd34d
+Nota do Uót: impossível pra gente! [@papel; portal-duplo; xis] Portal, só no jogo. [@papel; satelite; ok; "INFORMAÇÃO, SIM"] Mandar informação, já deu.
+
+# loop #5cd0ff
+[@sala; pistola-portal>70*.6; teste:aponta>160*1.25] E o Remo? Abriu um portal do sofá pra geladeira... [@sala; teste:cansado*1.4; "ENTROU FRIO"; !; t"ESQUECEU ABERTO*"] e agora a sala virou um freezer! [@noite; teste:pensa*1.45] E você: ligava a sua casa com onde? [@noite; teste:camera*1.45] Comenta aí.

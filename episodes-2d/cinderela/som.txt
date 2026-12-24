@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 sparkle; =4.12 avalanche !; =9.34 sparkle; =15.51 zap; =15.80 laugh 0.4
+pe | =18.37 bounce; =24.49 bounce
+corre | =29.62 avalanche !; =35.42 bounce
+forte | =41.90 bounce; =46.86 bounce; =51.75 avalanche !
+serve | =55.93 bounce
+placar | =67.38 stamp !; =68.57 bounce; =70.76 bounce
+loop | =73.81 step; =77.89 avalanche !; =83.63 laugh 0.3

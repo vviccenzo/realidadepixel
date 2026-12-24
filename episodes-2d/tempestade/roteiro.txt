@@ -1,0 +1,30 @@
+arquivo: tempestade-controlar-raios-e-chuva-narrado
+titulo: MANDAR NO RAIO / TEMPESTADE
+mundo: tempestade, papel, campo
+heroi: clima
+traje clima: preto2=breu, preto=breu; capa('branco_', 1., 1.1, 'cinza_'); cabelo('branco_', 'longo'); cinto('ouro_m', 'amarelo', 3); botas('branco_', None, .7); luvas('branco_', None, .4)
+cena chuva: A CHUVA
+cena raio: O RAIO
+cena perigo: O TAMANHO
+cena limite: O LIMITE
+
+# gancho #c0a0ff
+[@tempestade; clima:ergue*1.4; raios; $crash] A Tempestade levanta a mão e o raio cai onde ela quer. [@papel; foguete-fio; "JÁ FAZEM ISSO!"; !; t"COM UM FOGUETE*"] Cientistas também fazem isso, com um foguetinho e um fio! [@papel; aviao-semeia; ~squint; t"E COM A CHUVA?"] E a chuva? Tem avião que ajuda ela a cair. [@campo; clima:ergue*1.4] O Remo, nossa cobaia, mandou chover... [@campo; clima:surpresa*1.4; extintor>184*.8; ~squint] e o Uót já trouxe o extintor.
+
+# chuva #5cd0ff
+[@papel; aviao-semeia; "SEMEAR NUVEM"; t"O AVIÃO JOGA UM PÓ*"] O avião solta um pó fininho dentro da nuvem. A água gruda nele, fica pesada e cai. [@papel; floco; "NEVE A MAIS"; ok; t"JÁ FOI MEDIDO*"] Já mediram isso no radar: fez nevar onde não estava nevando. [@deserto; clima:ergue*1.35; "SEM NUVEM, NADA"; xis; t"SÓ QUE...*"] Mas só funciona se a nuvem já estiver lá. Num céu limpo, não adianta nada.
+
+# raio #ffb040
+[@campo; foguete-fio; "O FIO GUIA"; t"COMO CHAMAR UM RAIO*"] E o raio? Eles esperam a nuvem ficar carregada e soltam um foguete com um fio de cobre até o chão. [@papel; foguete-fio; "DESCE PELO FIO"; !; t"O CAMINHO PRONTO*"] O raio acha o caminho pronto e desce por ele. O fio derrete na hora!
+
+# perigo #ff5a5a
+[@papel; tomada; "300 MILHÕES"; !; t"QUANTOS VOLTS?*"] Um raio tem uns trezentos milhões de volts. A sua tomada tem duzentos e vinte. [@papel; sol; "5 VEZES O SOL"; t"E O CALOR*"] E o ar em volta fica cinco vezes mais quente que a superfície do Sol.
+
+# limite #58d090
+[@papel; supercelula; "NÃO DÁ PRA CRIAR"; xis; t"O QUE NINGUÉM FAZ*"] O que ninguém consegue é criar uma tempestade do nada. Falta força no mundo pra isso. [@campo; clima:agacha*1.35; "BARULHO? ENTRE!"; t"E SE TROVEJAR"] E se você ouvir trovão, entra em casa. Raio cai até longe da nuvem.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; foguete-fio; ok; "CHAMAR, SIM"] Chamar o raio, dá. [@papel; supercelula; xis; "MANDAR, NÃO"] Mandar no céu, não.
+
+# loop #c0a0ff
+[@campo; clima:danca*1.4] E o Remo? Fez a dança da chuva a tarde toda... [@campo; clima:cansado>70*1.3; chuveiro>172*.8; "ERA O VIZINHO"; !; t"CHOVEU SÓ NELE*"] e molhou! Era o vizinho com a mangueira. [@noite; clima:pensa*1.45] E você: mandava chover em quem? [@noite; clima:camera*1.45] Comenta aí.

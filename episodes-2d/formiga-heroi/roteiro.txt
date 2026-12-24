@@ -1,0 +1,30 @@
+arquivo: homem-formiga-forca-de-formiga-narrado
+titulo: FORÇA DE FORMIGA / HOMEM-FORMIGA
+mundo: campo, papel, cidade
+heroi: miudo
+traje miudo: preto2=vermelho, preto=breu; correias('cinza_', 'ferro_', True, True); cinto('cinza_', 'ferro_', 3); luvas('vermelho', None, .5); botas('vermelho', None, .6); mascara('cinza_'); mochila_gas('cinza_', 'vermelho')
+cena pescoco: O PESCOÇO
+cena voce: EM VOCÊ
+cena cresce: E SE CRESCER
+cena encolhe: SE ENCOLHER
+
+# gancho #ff5a5a
+[@campo; formiga-forte; $tap] O Homem-Formiga tem a força de uma formiga. E isso é muita força! [@cidade; formiga-forte(carro); "350 TONELADAS!"; !; t"SE FOSSE VOCÊ*"] Se fosse você, o seu pescoço aguentaria trezentas e cinquenta toneladas! [@papel; formiga-forte; ~squint; t"MAS HÁ UMA PEGADINHA"] Só que uma formiga do seu tamanho não conseguia nem ficar em pé. [@campo; miudo:ergue*1.35] O Remo, nossa cobaia, foi levantar um carro... [@campo; miudo:cansado*1.4; ~squint] e o Uót pediu pra ele começar por uma folha.
+
+# pescoco #ffb040
+[@papel; formiga; "TESTE DO PESCOÇO"; t"COMO MEDIRAM?*"] Colaram uma formiga num disco que gira muito rápido, pra ver quanto o pescoço aguenta. [@papel; barras(PESO=1, PESCOÇO=100); "5 MIL VEZES"; !; t"O RESULTADO*"] Aguentou até cinco mil vezes o peso dela!
+
+# voce #5cd0ff
+[@papel; aviao; "UM AVIÃO CHEIO"; t"PRA VOCÊ, SERIA...*"] Setenta quilos vezes cinco mil dá trezentas e cinquenta toneladas. É quase um avião gigante, cheio de gente, pendurado no pescoço. [@papel; halter; "510 QUILOS"; t"E O RECORDE HUMANO?"] O homem mais forte levantou quinhentos e dez quilos. Sete vezes o seu peso, não cinco mil.
+
+# cresce #ff8a8a
+[@papel; barras(FORÇA=4, PESO=8); "O PESO GANHA"; xis; t"POR QUE NÃO FUNCIONA*"] E por que não funciona em gente? Dobra o tamanho de um bicho: a força fica quatro vezes maior. [@papel; muitos-cubos; "MAS O PESO, 8"; !; t"QUATRO CONTRA OITO*"] Só que o peso fica oito! Quanto maior, mais fraco pro próprio tamanho. [@cidade; formiga; "CAI NO CHÃO"; xis; t"FORMIGA GIGANTE*"] Uma formiga do tamanho de um carro ia quebrar as próprias pernas.
+
+# encolhe #58d090
+[@papel; mini-gente; "VOCÊ, PEQUENO"; ok; t"E O CONTRÁRIO?*"] E o contrário? Você, do tamanho de uma formiga, ia ser fortão também. [@campo; formiga-forte>70*.8; miudo:flex>172*1.1; "10 COLEGAS"; ok; t"SÓ PELO TAMANHO*"] Ia carregar uns dez colegas nas costas. Ser pequeno é o superpoder!
+
+# placar #ffd34d
+Nota do Uót: impossível do seu tamanho! [@papel; muitos-cubos; xis] O peso cresce mais que a força. [@papel; formiga-forte; ok; "PEQUENO, SIM"] Pequenininho, dava.
+
+# loop #ff5a5a
+[@campo; miudo:ergue*1.35] E o Remo? Desafiou uma formiga pra ver quem levava mais comida... [@campo; miudo:cansado>60*1.2; formigueiro>164; "LEVARAM O LANCHE"; !; t"ELA CHAMOU AS AMIGAS*"] e o formigueiro levou o lanche inteiro! [@noite; miudo:pensa*1.45] E você: o que ia levantar primeiro? [@noite; miudo:camera*1.45] Comenta aí.

@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 whoosh; =4.12 avalanche !; =14.51 laugh 0.4
+folha | =16.79 bounce; =22.70 bounce
+arraia | =28.80 bounce; =33.58 bounce
+gente | =38.59 bounce; =45.81 avalanche !
+chao | =51.70 bounce; =56.54 bounce
+placar | =61.79 stamp !; =62.98 holo; =65.51 bounce
+loop | =68.32 whoosh; =71.38 avalanche !; =77.24 laugh 0.3

@@ -1,0 +1,30 @@
+arquivo: duna-verme-gigante-do-deserto-narrado
+titulo: O VERME DO DESERTO / DUNA
+mundo: deserto, papel, rio
+heroi: areeiro
+traje areeiro: preto2=cinza_, preto=marrom; correias('couro_', 'cinza_', True, True); gola('cinza_', True); cachecol('marrom'); cinto('couro_', 'ferro_', 3); botas('couro_', 'cinza_', .6); luvas('marrom', None, .3)
+cena tamanho: O TAMANHO
+cena ar: SEM NARIZ
+cena nadar: NADAR NA AREIA
+cena real: O MAIOR REAL
+
+# gancho #ffb040
+[@deserto; verme-areia; $rumble] Em Duna, um verme de quatrocentos metros sai da areia e engole tudo. [@papel; verme-areia*.8; "SEM NARIZ!"; !; t"COMO ELE RESPIRA?*"] Só que verme não tem nariz nem pulmão. Como é que ele respira? [@deserto; lagarto-areia; ~squint; t"E NADAR NA AREIA EXISTE"] E tem um bicho de verdade que nada na areia mesmo! [@deserto; areeiro:anda>50>140*1.35] O Remo, nossa cobaia, foi pisando de mansinho... [@deserto; areeiro:surpresa*1.35; sismografo>184*.6; ~squint] e o Uót sentiu o chão tremer.
+
+# tamanho #ff8a8a
+[@papel; campo-fut; "4 CAMPOS"; t"QUANTO É ISSO?*"] Quatrocentos metros são quatro campos de futebol, em fila. [@papel; navio; "500 MIL TONELADAS"; !; t"E O PESO?*"] Com quarenta de largura, ele pesa como os maiores navios de petróleo do mundo, cheios!
+
+# ar #5cd0ff
+[@papel; minhoca-mede; "PELA PELE"; t"COMO VERME RESPIRA*"] Minhoca respira pela pele. O oxigênio entra por fora e vai passando pra dentro. [@papel; verme-areia*.85; "O MEIO SUFOCA"; xis; t"SÓ QUE...*"] Isso funciona num corpo fino. Num verme gordo assim, o ar nunca chega no meio. Ele sufoca por dentro.
+
+# nadar #58d090
+[@deserto; lagarto-areia; "PEIXE-DE-AREIA"; ok; t"ESSE NADA MESMO*"] Mas nadar na areia, dá! Esse lagarto mergulha, cola as patas no corpo e vai ondulando. [@papel; mao; "DO TAMANHO DA MÃO"; t"O TRUQUE É SER PEQUENO"] Só que ele cabe na sua mão. Quanto maior o bicho, mais areia ele tem que empurrar. O verme ia derreter de tanto esfregar!
+
+# real #c0a0ff
+[@papel; minhoca-mede; "6,7 METROS"; t"O MAIOR DE VERDADE*"] E a maior minhoca que já disseram ter achado? Quase sete metros, na África do Sul. [@papel; regua; "MUITOS DUVIDAM"; ~squint; t"MAS..."] Mas tem cientista que duvida dessa medida. O normal dela é um metro e meio.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@papel; verme-areia*.8; xis] Grande demais pra respirar. [@deserto; lagarto-areia; ok; "NADAR, SIM"] Nadar na areia, já tem quem faça.
+
+# loop #ffb040
+[@deserto; areeiro:ninja*1.35] E o Remo? Andou sem fazer barulho nenhum... [@deserto; areeiro:surpresa>60*1.3; celular-chat>166*.8; "TOCOU O CELULAR"; !; t"ERA A MÃE*"] até o celular tocar! [@noite; areeiro:pensa*1.45] E você: atravessava esse deserto? [@noite; areeiro:camera*1.45] Comenta aí.

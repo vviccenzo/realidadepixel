@@ -1,0 +1,8 @@
+silencio possível
+gancho | =0.00 rumble; =4.20 avalanche !; =7.80 hiss; =15.44 laugh 0.4
+filme | =17.75 bounce; =21.29 bounce
+real | =28.59 avalanche !; =32.42 bounce
+cobra | =39.14 bounce; =45.12 avalanche !
+mira | =51.08 avalanche !; =56.84 bounce
+placar | =64.23 stamp !; =65.58 bounce; =67.77 bounce
+loop | =74.33 avalanche !; =79.69 laugh 0.3

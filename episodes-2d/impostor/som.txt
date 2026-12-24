@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 pop; =4.51 avalanche !; =9.96 bounce; =15.36 laugh 0.4
+moeda | =18.04 seal; =22.47 boop
+olho | =28.56 avalanche !; =36.18 bounce
+policia | =40.36 avalanche !; =45.63 bounce
+dica | =52.11 bounce; =57.64 bounce
+placar | =66.82 stamp !; =68.20 boop; =69.88 bounce
+loop | =75.68 avalanche !; =81.54 laugh 0.3

@@ -1,0 +1,31 @@
+arquivo: assassins-creed-memoria-dos-avos-narrado
+titulo: MEMÓRIA DO AVÔ / ASSASSINS CREED
+grafia: ASSÁSSINS=ASSASSINS; CRID=CREED
+mundo: torre, papel, sala
+heroi: capuz
+traje capuz: preto2=branco_, preto=cinza_; cinto('vermelho', 'ferro_', 4); correias('couro_', 'ferro_', True, True); luvas('couro_', 'ferro_', .6); botas('couro_', 'ferro_', .7); saiote('branco_', 10, True); mascara('branco_'); capa('vermelho', .8, 1.1, 'vinho')
+cena rato: O CHEIRO
+cena neto: ATÉ O NETO
+cena filme: NÃO É FILME
+cena gente: E EM VOCÊ
+
+# gancho #ff8a8a
+[@torre; capuz:pula>118*1.35; $whoosh] Em Assássins Crid, o herói entra numa máquina e vive a memória dos avós. [@papel; maquina-dna; "DENTRO DO DNA?"; !; t"A MEMÓRIA FICA...*"] A ideia é que a memória fica guardada no D N A. [@papel; ratinho; ~squint; t"E UM TESTE ASSUSTOU"] Parece absurdo. Até um teste com ratinhos dar um susto em todo mundo. [@sala; capuz:senta*1.35] O Remo, nossa cobaia, foi ver o passado do avô... [@sala; capuz:surpresa*1.4; ~squint] e o Uót achou só receita de bolo.
+
+# rato #ffb040
+[@papel; flor-cheiro; "CHEIRO DE FLOR"; t"O TESTE*"] Cientistas ensinaram ratinhos a ter medo de um cheiro que lembra flor de cerejeira. [@papel; ratinho(1); "O FILHO SENTIU"; !; t"AÍ NASCERAM FILHOTES*"] Os filhotes nunca tinham sentido aquele cheiro. E mesmo assim ficaram assustados com ele!
+
+# neto #5cd0ff
+[@papel; ratinho>66*.7; ratinho(1)>166*.6; "E O NETO TAMBÉM"; !; t"NÃO PAROU NO FILHO*"] E os netos também! Mesmo sem nunca encontrar o avô. [@papel; dna; "UMA MARQUINHA"; t"COMO PASSOU?*"] A suspeita é uma marquinha química em cima do D N A, como um marca-texto num livro. O texto é o mesmo.
+
+# filme #c0a0ff
+[@papel; tv(pensa); "NENHUMA CENA"; xis; t"MAS ATENÇÃO*"] Só que não é lembrança. O ratinho não viu nenhuma cena do pai. [@papel; nariz; "NARIZ MAIS ATENTO"; ok; t"O QUE PASSOU FOI..."] Passou só um nariz mais atento. É como nascer já desconfiando daquele cheiro.
+
+# gente #58d090
+[@papel; cerebro; "MEMÓRIA MORA AQUI"; t"E EM VOCÊ?*"] As suas lembranças moram nas ligações do cérebro. E o cérebro não vai junto pro filho. [@papel; caderno-receita; "NUNCA PROVARAM"; xis; t"EM GENTE*"] Em gente, ninguém provou nada parecido. Memória de avó passa de outro jeito: na conversa e no caderno de receita.
+
+# placar #ffd34d
+Nota do Uót: impossível como no jogo! [@papel; maquina-dna; xis; "FILME, NÃO"] Ver o passado, não. [@papel; flor-cheiro; ok; "UM SUSTO, TALVEZ"] Um sustinho herdado, em ratinho, sim.
+
+# loop #ff8a8a
+[@sala; capuz:pensa*1.4] E o Remo? Descobriu o que herdou do avô... [@sala; capuz:dorme>110*1.3; "O RONCO"; !; t"HERANÇA DE FAMÍLIA*"] o ronco! [@noite; capuz:pensa*1.45] E você: qual dia da vida da sua avó queria ver? [@noite; capuz:camera*1.45] Comenta aí.

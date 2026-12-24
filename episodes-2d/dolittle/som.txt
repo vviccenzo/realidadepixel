@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 bounce; =4.06 avalanche !; =7.25 boop; =13.69 bounce; =13.98 laugh 0.4
+baleia | =16.21 bounce; =20.27 avalanche !; =25.17 bounce
+marmota | =31.06 boop; =36.26 avalanche !
+traduz | =42.28 bounce; =49.01 bounce
+casa | =55.98 bounce; =61.55 avalanche !
+placar | =65.77 stamp !; =66.96 bounce; =68.56 bounce
+loop | =74.51 avalanche !; =82.00 laugh 0.3

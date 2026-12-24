@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 tap; =4.95 avalanche !; =9.60 tap; =16.46 laugh 0.4
+pescoco | =19.50 bounce; =24.40 avalanche !
+voce | =28.08 bounce; =36.54 stamp
+cresce | =43.53 bounce; =49.88 avalanche !; =54.91 bounce
+encolhe | =59.12 bounce; =64.55 holo
+placar | =71.23 stamp !; =73.30 bounce; =75.67 bounce
+loop | =82.15 avalanche !; =87.40 laugh 0.3

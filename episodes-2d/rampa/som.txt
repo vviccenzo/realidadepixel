@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 engine; =4.92 avalanche !; =8.64 shatter; =15.45 laugh 0.4
+recorde | =17.70 bounce; =23.74 bounce
+conta | =27.77 scan; =32.25 avalanche !
+pouso | =38.78 fail; =44.00 avalanche !
+nariz | =49.86 bounce; =56.37 bounce
+placar | =64.21 stamp !; =65.40 bounce; =68.49 bounce
+loop | =70.88 step; =74.15 avalanche !; =78.74 laugh 0.3

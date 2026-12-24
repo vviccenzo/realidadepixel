@@ -1,0 +1,31 @@
+arquivo: among-us-descobrir-o-mentiroso-narrado
+titulo: QUEM MENTE? / AMONG US
+grafia: AMÔNG ÂS=AMONG US
+mundo: nave-in, papel, sala
+heroi: suspeito
+traje suspeito: preto2=vermelho, preto=vermelho; mochila_gas('cinza_', 'vermelho'); gola('ferro_', True); cinto('breu', 'ferro_', 3); luvas('vermelho', None, .2); botas('breu', None, .4); emblema('branco_', 'circulo', 3, 1.)
+cena moeda: CARA OU COROA
+cena olho: O OLHAR
+cena policia: E A POLÍCIA?
+cena dica: O QUE AJUDA
+
+# gancho #ff5a5a
+[@nave-in; tripulante>58*.8; tripulante(azul, 1)>118*.8; tripulante(ouro)>178*.8; $pop] Em Amông Âs, tem um impostor na nave, e você precisa achar quem mente. [@papel; barras(ACERTO=54, SORTE=50); "54 EM 100!"; !; t"TESTARAM GENTE DE VERDADE*"] Testaram isso com gente de verdade. A gente acerta cinquenta e quatro em cada cem! [@papel; moeda-gira; ~squint; t"É QUASE JOGAR MOEDA"] É quase igual a jogar uma moeda. [@nave-in; suspeito:maos*1.4] O Remo, nossa cobaia, jurou que não foi ele... [@nave-in; suspeito:recua*1.4; ~squint] e o Uót viu a tinta na mão dele.
+
+# moeda #ffb040
+[@papel; pilha-papel; "206 PESQUISAS"; t"DE ONDE VEM ISSO?*"] Juntaram mais de duzentas pesquisas, com milhares de pessoas julgando vídeos. [@papel; rosto-mente; "QUASE NO CHUTE"; xis; t"O RESULTADO*"] Uns diziam a verdade, outros mentiam. E quase todo mundo errou perto da metade.
+
+# olho #5cd0ff
+[@papel; rosto-mente; "OLHO NÃO ENTREGA"; !; t"E OLHAR PRO LADO?*"] E quem olha pro lado está mentindo? Não! Isso não funciona. Muito mentiroso encara você. [@sala; suspeito:treme*1.4; "SÓ NERVOSO"; xis; t"O ERRO MAIS COMUM*"] E tem muita gente honesta que fica nervosa só de ser acusada.
+
+# policia #c0a0ff
+[@papel; distintivo; "O MESMO CHUTE"; !; t"E QUEM É DO RAMO?*"] E a polícia, que faz isso todo dia? Na média, acerta igual a você. [@papel; ecg; "MEDE NERVOSO"; xis; t"E A MÁQUINA?*"] A máquina da verdade mede coração e suor. Ou seja, mede nervoso, não mentira.
+
+# dica #58d090
+[@papel; quadro-pistas; "PROVA, NÃO CARA"; ok; t"ENTÃO COMO ACHAR?*"] O que ajuda é prova. Faz pergunta, pede detalhe e confere com o que você sabe. [@nave-in; tripulante>70; tripulante(azul, 1)>168; "ONDE VOCÊ ESTAVA?"; ok; t"NO JOGO É IGUAL*"] No jogo é igual. Quem ganha não é quem lê rosto. É quem lembra onde cada um estava.
+
+# placar #ffd34d
+Nota do Uót: pelo rosto, quase impossível! [@papel; rosto-mente; xis] O rosto engana. [@papel; quadro-pistas; ok; "PELA PROVA, SIM"] A prova, não.
+
+# loop #ff5a5a
+[@cozinha; suspeito:pensa*1.4] E o Remo? Negou até o fim que comeu o último bolo... [@cozinha; suspeito:surpresa*1.4; "COM A BOCA SUJA"; !; t"ERA ELE O IMPOSTOR*"] com a boca cheia de chocolate! [@noite; suspeito:pensa*1.45] E você: qual a pior mentira que já contou no jogo? [@noite; suspeito:camera*1.45] Comenta aí.

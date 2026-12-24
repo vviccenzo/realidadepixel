@@ -1,0 +1,30 @@
+arquivo: quarteto-fantastico-homem-que-estica-narrado
+titulo: O HOMEM ELÁSTICO / QUARTETO FANTÁSTICO
+mundo: cidade, papel, sala
+heroi: elastico
+traje elastico: preto2=azul, preto=azul; emblema('branco_', 'circulo', 4, 1.3); cinto('breu', 'ferro_'); luvas('breu', None, .5); botas('breu', None, .6)
+cena recorde: O RECORDE
+cena pele: A PELE
+cena osso: O RESTO
+cena cresce: O TRUQUE REAL
+
+# gancho #5cd0ff
+[@cidade; braco-estica; $boing] O Senhor Fantástico estica o braço e pega um café do outro lado da rua. [@papel; pele-puxa; "15,8 CENTÍMETROS!"; !; t"O RECORDE DE VERDADE*"] Existe um homem que puxa a pele da barriga quase dezesseis centímetros! [@papel; esqueleto; ~squint; t"MAS FALTA UMA COISA"] Só que a pele é a parte fácil. O problema é o que tem dentro. [@sala; elastico:puxa*1.4] O Remo, nossa cobaia, foi alongar... [@sala; elastico:surpresa*1.4; ~squint] e o Uót ouviu um estalo.
+
+# recorde #ffb040
+[@papel; pele-puxa; "UMA CONDIÇÃO RARA"; t"COMO ELE FAZ?*"] Ele nasceu com uma condição rara, em que a cola do corpo é frouxa. [@hospital; elastico:cansado*1.35; "NÃO É PODER"; ~squint; t"E TEM UM PREÇO*"] Parece um poder, mas não é. A pele dele machuca fácil, e as juntas doem.
+
+# pele #ff8a8a
+[@papel; pele-camadas; "MOLINHAS"; t"DENTRO DA SUA PELE*"] A sua pele tem fibras enroladas, igual a molinhas. Puxou, elas desenrolam. [@papel; barras(NORMAL=100, ESTICADA=150); "MAIS METADE"; !; t"ATÉ QUANTO?*"] Ela aguenta crescer mais ou menos metade do tamanho. Depois disso, rasga.
+
+# osso #c0a0ff
+[@papel; osso-perna; "OSSO NÃO ESTICA"; xis; t"E O RESTO?*"] E o osso? Não estica nada. Ele quebra. [@papel; nervo; "NEM O NERVO"; xis; t"O FIO DO CORPO"] O nervo também reclama: puxou um pouquinho além, a mão formiga e apaga. [@papel; braco-estica; "2 METROS"; t"PRA PEGAR O CAFÉ*"] Um braço de dois metros precisa de osso, nervo e veia de dois metros.
+
+# cresce #58d090
+[@papel; balao-pele; "PELE NOVA"; ok; t"MAS TEM UM TRUQUE REAL*"] Mas o corpo sabe fazer pele nova! Médicos põem um balãozinho embaixo da pele e enchem bem devagar. [@hospital; pele-camadas; "EM SEMANAS"; ok; t"PRA QUEM SE QUEIMOU*"] Em semanas, nasce pele a mais, usada pra cobrir uma queimadura. É esticar com paciência!
+
+# placar #ffd34d
+Nota do Uót: impossível! [@papel; osso-perna; xis; "O OSSO MANDA"] O osso não deixa. [@papel; pele-puxa; ok; "A PELE, UM POUCO"] A pele, até que tenta.
+
+# loop #5cd0ff
+[@sala; elastico:toca*1.4] E o Remo? Queria pegar o controle sem levantar do sofá... [@sala; elastico:dorme>110*1.3; "DESISTIU"; !; t"FALTOU UM PALMO*"] faltou um palmo, e ele preferiu dormir! [@noite; elastico:pensa*1.45] E você: o que ia pegar sem levantar? [@noite; elastico:camera*1.45] Comenta aí.

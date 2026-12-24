@@ -1,0 +1,8 @@
+silencio possível
+gancho | =0.00 rumble; =3.03 avalanche !; =7.42 rumble; =13.82 pop; =14.11 laugh 0.4
+alto | =16.62 scan; =22.51 avalanche !
+longe | =26.96 boom; =33.82 avalanche !
+corda | =38.90 bounce; =45.09 bounce; =50.28 avalanche !
+porque | =55.28 bounce; =59.87 bounce
+placar | =66.80 stamp !; =68.15 bounce; =70.24 bounce
+loop | =77.09 avalanche !; =82.10 laugh 0.3

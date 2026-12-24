@@ -1,0 +1,30 @@
+arquivo: capitao-america-congelar-e-acordar-narrado
+titulo: 70 ANOS NO GELO / CAPITÃO AMÉRICA
+mundo: polo, papel, selva
+heroi: soldado
+traje soldado: preto2=azul, preto=azul; emblema('branco_', 'estrela', 4, 1.4); cinto('couro_', 'ferro_', 3); luvas('vermelho', None, .5); botas('vermelho', None, .6); correias('couro_', 'couro_', False, True); faixa('azul')
+cena sapo: O SAPO
+cena cristal: O CRISTAL
+cena bebe: O MAIS VELHO
+cena grande: O TAMANHO
+
+# gancho #5cd0ff
+[@polo; bloco-gelo; $freeze] O Capitão América ficou setenta anos no gelo e acordou inteiro. [@selva; sapo-gelo; "ESSE FAZ ISSO!"; !; t"TODO INVERNO*"] Pois existe um sapo que congela e volta. Todo ano! [@papel; embriao-tubo; ~squint; t"E GENTE TAMBÉM, QUASE"] E já nasceu um bebê que ficou mais de trinta anos no gelo. [@neve; soldado:treme*1.4] O Remo, nossa cobaia, deitou na neve... [@neve; soldado:deita>110*1.3; ~squint] e o Uót marcou o despertador.
+
+# sapo #58d090
+[@selva; sapo-gelo; "CORAÇÃO PARADO"; t"UMA RÃ DO GELO*"] É uma rã da América do Norte. No inverno, até dois terços da água dela viram gelo. O coração para! [@papel; acucar; "AÇÚCAR NO SANGUE"; ok; t"O SEGREDO*"] O segredo é açúcar. Ela enche o sangue de açúcar, que protege as células por dentro. Na primavera, o coração volta sozinho.
+
+# cristal #ff8a8a
+[@papel; floco; "PONTA DE FACA"; xis; t"E NO HUMANO?*"] E no humano? A água da célula vira cristal com ponta. [@papel; tomate; "VIRA PAPA"; !; t"FAZ O TESTE*"] É igual a tomate no congelador: descongelou, virou papa. As células rasgam.
+
+# bebe #ffb040
+[@papel; embriao-tubo; "DE 1994"; t"O MAIS VELHO DO MUNDO*"] Mas em dois mil e vinte e cinco nasceu um bebê que era um embrião guardado desde mil novecentos e noventa e quatro! [@papel; dedo-prego; "MENOR QUE UM GRÃO"; t"POR QUE DEU CERTO?*"] Deu certo porque um embrião é menor que um grão de areia. Dá pra congelar ele inteiro, bem rápido.
+
+# grande #c0a0ff
+[@polo; bloco-gelo; "DEVAGAR DEMAIS"; xis; t"O SEU PROBLEMA*"] Você é grande. O frio leva horas pra chegar no meio. Aí dá tempo do cristal crescer. [@papel; coracao; "NENHUM ADULTO"; xis; t"ATÉ HOJE*"] Até hoje, ninguém congelou um adulto e trouxe de volta.
+
+# placar #ffd34d
+Nota do Uót: impossível, por enquanto! [@selva; sapo-gelo; ok; "PRO SAPO, SIM"] Pro sapo, é todo inverno. [@polo; bloco-gelo; xis; "PRA VOCÊ, NÃO"] Pra você, só casaco.
+
+# loop #5cd0ff
+[@cozinha; soldado:recua*1.35; geladeira>180*.7] E o Remo? Entrou na cozinha pra treinar no congelador... [@cozinha; soldado:festa*1.35; "SORVETE"; !; t"ESQUECEU O PLANO*"] e achou o sorvete! [@noite; soldado:pensa*1.45] E você: acordava em que ano? [@noite; soldado:camera*1.45] Comenta aí.

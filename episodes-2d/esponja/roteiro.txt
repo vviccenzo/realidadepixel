@@ -1,0 +1,31 @@
+arquivo: bob-esponja-esponja-que-se-monta-narrado
+titulo: PICOU E VOLTOU / BOB ESPONJA
+grafia: BÓB=BOB
+mundo: fundo-mar, papel, cozinha
+heroi: bobo
+traje bobo: preto2=marrom, preto=branco_; cinto('breu', 'ferro_'); lapela('branco_'); botas('breu', None, .3); listra('amarelo', 0); cabelo('amarelo', 'topete')
+cena sede: A PENEIRA
+cena nada: SEM CÉREBRO
+cena casa: A DA COZINHA
+cena gente: E O REMO?
+
+# gancho #ffd34d
+[@fundo-mar; esponja-mar; $bubble] O Bób Esponja se rasga, se pica, e volta inteiro na cena seguinte. [@papel; peneira-esponja; "ISSO É REAL!"; !; t"FIZERAM O TESTE*"] E isso é verdade! Um cientista passou uma esponja na peneira, e ela se montou de novo. [@papel; cerebro; ~squint; t"SEM CÉREBRO NENHUM"] E olha que ela não tem cérebro pra lembrar como era. [@fundo-mar; bobo:danca*1.4] O Remo, nossa cobaia, vestiu uma calça quadrada... [@cozinha; bobo:segura*1.4; ~squint] e o Uót confundiu ele com a pia.
+
+# sede #ffb040
+[@papel; peneira-esponja; "EM 1907"; t"MAIS DE 100 ANOS*"] Foi em mil novecentos e sete. Ele espremeu a esponja numa peneira de seda, até virar uma sopa de células. [@papel; bolinhas-junta; "ELAS SE ACHARAM"; !; t"E ESPEROU*"] Aí ele esperou. As células andaram, se acharam e grudaram. E nasceu uma esponja nova!
+
+# nada #5cd0ff
+[@fundo-mar; esponja-mar; "SEM CORAÇÃO"; t"O QUE ELA TEM?*"] A esponja é um animal, mas não tem cérebro, coração nem músculo. [@papel; esponja-mar; "É UM FILTRO"; ok; t"O QUE ELA FAZ O DIA TODO"] O trabalho dela é um só: puxar a água pelos furinhos, comer o que vem junto e soltar pelo buraco de cima. [@papel; pecas-lego; "PEÇAS IGUAIS"; ok; t"POR ISSO ELA VOLTA*"] Ela volta porque é simples. Cada célula sabe fazer quase tudo, igual a pecinha de montar.
+
+# casa #58d090
+[@cozinha; esponja-pia; "É DE PLÁSTICO"; t"E A DA SUA PIA?*"] E a esponja da sua pia? Aquela é plástico. Mas a dos tempos antigos era o bicho mesmo, seco. [@papel; banheira; "BANHO COM BICHO"; !; t"NOS TEMPOS ANTIGOS*"] Já tomaram banho com esponja do mar por milhares de anos!
+
+# gente #ff8a8a
+[@papel; esqueleto; "200 TIPOS"; t"E NO HUMANO?*"] E no humano? Você tem uns duzentos tipos de célula, cada uma no seu lugar. [@papel; quebra-cabeca; "NÃO SE ACHAM"; xis; t"PICOU, ACABOU*"] É um quebra-cabeça de trilhões de peças. Se misturar, nenhuma sabe voltar.
+
+# placar #ffd34d
+Nota do Uót: pra esponja, possível! [@papel; peneira-esponja; ok] Passou na peneira e voltou. [@papel; esqueleto; xis; "PRO REMO, NÃO"] O Remo, melhor não.
+
+# loop #ffd34d
+[@fundo-mar; bobo:anda>50>150*1.35] E o Remo? Foi pedir emprego de cozinheiro no fundo do mar... [@fundo-mar; bobo:cansado>70*1.3; hamburguer>170*.8; "MOLHOU O PÃO"; !; t"PRIMEIRO DIA*"] e o pão chegou molhado! [@noite; bobo:pensa*1.45] E você: qual desenho ia sobreviver na vida real? [@noite; bobo:camera*1.45] Comenta aí.

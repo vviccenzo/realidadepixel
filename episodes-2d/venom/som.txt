@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 squish; =3.60 avalanche !; =7.79 pop; =14.43 holo; =14.71 laugh 0.4
+quantos | =17.29 scan; =23.15 avalanche !
+paga | =29.50 bounce; =35.82 bounce
+manda | =40.55 avalanche !; =45.93 bounce; =52.55 stamp
+poder | =57.10 bounce; =63.79 bounce
+placar | =70.88 stamp !; =72.07 bounce; =74.44 bounce
+loop | =80.27 avalanche !; =85.91 laugh 0.3

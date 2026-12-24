@@ -1,0 +1,30 @@
+arquivo: chapolin-pilula-que-encolhe-narrado
+titulo: A PÍLULA QUE ENCOLHE / CHAPOLIN
+mundo: sala, papel, campo
+heroi: polegar
+traje polegar: preto2=vermelho, preto=vermelho; saiote('amarelo', 6, False); emblema('amarelo', 'circulo', 4, 1.3); botas('amarelo', None, .5); cinto('amarelo', 'amarelo'); mascara('vermelho')
+cena guarda: SE GUARDAR
+cena some: SE SUMIR
+cena ar: O AR
+cena frio: A FOME
+
+# gancho #ffd34d
+[@sala; pilula-encolhe; $pop] O Chapolin toma uma pílula e fica do tamanho de um boneco. [@papel; piso-afunda; "CADÊ O PESO?"; !; t"ELE ENCOLHEU E...*"] Mas e o peso dele? Foi pra onde? [@papel; mini-gente; ~squint; t"DUAS RESPOSTAS RUINS"] Tem duas respostas possíveis. E as duas são péssimas pra ele. [@sala; polegar:segura*1.4] O Remo, nossa cobaia, engoliu a pílula... [@sala; polegar:surpresa*1.4; comprimido>184*.6; ~squint] e o Uót escondeu o resto do vidro.
+
+# guarda #ffb040
+[@papel; piso-afunda; "70 KG AINDA"; t"SE O PESO FICAR*"] Primeira: o peso fica. Setenta quilos num boneco de dezessete centímetros. [@papel; cubo-ouro; "50 VEZES O OURO"; !; t"MAIS PESADO QUE...*"] Ele ia ser cinquenta vezes mais pesado que ouro do mesmo tamanho! [@campo; polegar:cai>118,250*.8; "AFUNDA"; xis; t"O PÉ VIRA UM PREGO"] Com o pezinho tão pequeno, ele afunda na grama feito salto fino.
+
+# some #ff5a5a
+[@papel; mini-gente; "70 GRAMAS"; t"SE O PESO SUMIR*"] Segunda: o peso some. Aí ele pesa setenta gramas, igual a uma barra de chocolate. [@papel; cogumelo-bomba; "VIRA ENERGIA"; !; t"SÓ QUE MATÉRIA NÃO SOME*"] Só que matéria não some. Se ela virasse energia, era pior que trinta das maiores bombas já testadas!
+
+# ar #5cd0ff
+[@papel; pulmao; "AR DE MONTANHA"; t"E PRA RESPIRAR?*"] Fizeram essa conta com heróis do tamanho de um inseto. Pra eles, respirar é como estar no topo da montanha mais alta do mundo. [@neve; polegar:cansado*1.35; "SEM FÔLEGO"; xis; t"POR ISSO, CAPACETE"] Falta ar o tempo todo. Capacete, nesse caso, não é enfeite.
+
+# frio #58d090
+[@papel; ratinho; "COME SEM PARAR"; t"O PROBLEMA DO PEQUENO*"] E bicho pequeno perde calor muito rápido. Por isso o camundongo vive comendo. [@cozinha; polegar:segura>60*1.2; panela>166*.9; "SÓ COMENDO"; t"O DIA INTEIRO"] Encolhido, você ia passar o dia inteiro só procurando comida.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@papel; piso-afunda; xis; "PESADO DEMAIS"] Ou você afunda no chão... [@papel; cogumelo-bomba; xis; "OU EXPLODE"] ou explode a cidade.
+
+# loop #ffd34d
+[@campo; polegar:corre>50>150*.7] E o Remo? Ficou pequenininho e saiu correndo... [@campo; polegar:surpresa>60*.7; galinha>160*.9; "UMA GALINHA"; !; t"QUEM ACHOU ELE*"] e quem achou ele primeiro foi a galinha! [@noite; polegar:pensa*1.45] E você: encolhia pra fazer o quê? [@noite; polegar:camera*1.45] Comenta aí.

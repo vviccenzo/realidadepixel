@@ -1,0 +1,31 @@
+arquivo: jurassic-park-dinossauro-que-cospe-veneno-narrado
+titulo: CUSPIR VENENO / JURASSIC PARK
+grafia: DJURÁSSIC=JURASSIC
+mundo: selva-noite, papel, deserto
+heroi: guarda
+traje guarda: preto2=couro_, preto=marrom; chapeu('couro_', 'marrom', 12, 6); cachecol('vermelho'); cinto('marrom', 'ouro_m', 3); botas('marrom', None, .6); luvas('couro_', None, .3)
+cena filme: O DO FILME
+cena real: O DE VERDADE
+cena cobra: QUEM COSPE
+cena mira: A MIRA
+
+# gancho #58d090
+[@selva-noite; dino-crista(1); $rumble] Em Djurássic Park, um dinossauro abre a gola e cospe veneno no olho. [@papel; dino-crista(1); "TUDO INVENTADO!"; !; t"A GOLA E O VENENO*"] A gola foi inventada. O veneno também! [@deserto; naja; ~squint; t"MAS ESSE BICHO EXISTE"] Só que existe um bicho que faz isso hoje. E quase nunca erra. [@selva-noite; guarda:olha*1.4] O Remo, nossa cobaia, foi fazer carinho... [@selva-noite; guarda:recua*1.4; ~squint] e o Uót já pôs os óculos.
+
+# filme #ffb040
+[@papel; altura(FILME=1.2, VOCÊ=1.7); "BAIXINHO"; t"O DO FILME*"] No filme, ele é baixinho, do tamanho de uma criança. [@papel; fossil; "UM ERRO DE OSSO"; t"DE ONDE VEIO A IDEIA?*"] A ideia do veneno veio de um pedaço da mandíbula. Acharam que era uma glândula. Era só osso.
+
+# real #5cd0ff
+[@selva-noite; dino-crista; "6 METROS"; !; t"O DE VERDADE*"] O de verdade era muito pior: seis metros de comprimento! [@papel; dino-crista; "O MAIOR DALI"; ok; t"E A CRISTA É REAL"] Era o maior bicho da América do Norte no tempo dele. E as duas cristas na cabeça são de verdade.
+
+# cobra #ff8a8a
+[@deserto; naja; "NAJA CUSPIDEIRA"; t"QUEM COSPE DE VERDADE*"] Quem cospe mesmo é uma naja da África e da Ásia. O dente dela tem um furinho virado pra frente. [@papel; regua; "2 METROS"; !; t"ATÉ ONDE CHEGA?*"] Ela aperta a glândula, e o jato passa de dois metros. É a altura de uma porta!
+
+# mira #c0a0ff
+[@papel; olho; "8 EM CADA 10"; !; t"ELA MIRA NO OLHO*"] E ela mira no olho. Nos testes, acertou de oito a dez vezes em cada dez! [@deserto; naja>70*.85; guarda:recua>174*1.1; "BALANÇA A CABEÇA"; t"O TRUQUE DELA"] O truque é balançar a cabeça enquanto cospe. O veneno vira um spray, e arde demais.
+
+# placar #ffd34d
+Nota do Uót: possível! [@deserto; naja; ok; "PRA COBRA"] Pra cobra, todo dia. [@papel; dino-crista(1); xis; "PRO DINO, NÃO"] Pro dinossauro, só no cinema.
+
+# loop #58d090
+[@campo; guarda:aponta*1.4] E o Remo? Treinou a mira cuspindo semente de melancia... [@campo; guarda:surpresa>60*1.2; galinha>164*.9; "A GALINHA GOSTOU"; !; t"ACERTOU A PLATEIA*"] e ganhou uma fã! [@noite; guarda:pensa*1.45] E você: qual dinossauro do filme queria ver de verdade? [@noite; guarda:camera*1.45] Comenta aí.

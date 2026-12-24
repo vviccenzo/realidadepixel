@@ -18,7 +18,7 @@ cena fabrica: O DE VERDADE
 [@papel; mede-grosso; "MIL VEZES"; !; t"MAIS GROSSO QUE ÁGUA*"] Agora, o de verdade. Chocolate derretido é umas mil vezes mais grosso que a água. [@rio-chocolate; doceiro:boia>118,300*1.25; "VOCÊ BOIA"; ok; t"A BOA NOTÍCIA*"] A boa notícia: ele também é mais pesado que a água. Então você boia fácil, igual no Mar Morto. [@rio-chocolate; doceiro:nada>70,300>150,300*1.25; "BRAÇO DE CHUMBO"; xis; t"A MÁ NOTÍCIA*"] A má: cada braçada puxa um tijolo mole. Em dois metros, você cansou.
 
 # quente #ff5a5a
-[@papel; termometro; "UNS 32 GRAUS"; t"PRA FICAR MOLE"] E ele tem que ficar morno, senão endurece com você dentro! [@rio-chocolate; estatua; "VIROU BOMBOM"; !; t"E SE ESFRIAR?*"] Você vira recheio de bombom. [@papel; pulmao; "ENGOLIR, NÃO"; xis; t"O PERIGO REAL*"] E o perigo é a cara afundar: líquido grosso entope, e tossir não resolve.
+[@papel; termometro; "UNS 32 GRAUS"; t"PRA FICAR MOLE"] E ele tem que ficar morno, senão endurece com você dentro! [@rio-chocolate; estatua(choco); "VIROU BOMBOM"; !; t"E SE ESFRIAR?*"] Você vira recheio de bombom. [@papel; pulmao; "ENGOLIR, NÃO"; xis; t"O PERIGO REAL*"] E o perigo é a cara afundar: líquido grosso entope, e tossir não resolve.
 
 # fabrica #58d090
 [@cozinha; chafariz-choco; "MANTEIGA DE CACAU"; t"E CACHOEIRA?*"] E a cachoeira? Essa existe, na festa! A fonte de chocolate leva gordura a mais, pra ficar fininho e escorrer liso.

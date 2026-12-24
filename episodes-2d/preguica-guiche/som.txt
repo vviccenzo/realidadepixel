@@ -1,0 +1,8 @@
+silencio possível
+gancho | =0.00 boop; =4.45 avalanche !; =8.31 boop; =15.04 laugh 0.4
+passo | =17.44 boop; =22.66 avalanche !
+barriga | =28.01 bounce; =32.91 bounce
+banheiro | =39.62 avalanche !; =45.41 bounce
+esperta | =49.69 bounce; =54.28 boop; =59.03 avalanche !
+placar | =63.30 stamp !; =64.65 boop; =66.33 boop
+loop | =71.90 avalanche !; =76.98 laugh 0.3

@@ -1,0 +1,30 @@
+arquivo: rei-leao-rugido-do-mufasa-narrado
+titulo: O RUGIDO DO REI / O REI LEÃO
+mundo: savana, papel, palco
+heroi: guardiao
+traje guardiao: preto2=amarelo, preto=couro_; cabelo('vermelho', 'longo'); saiote('marrom', 8, True); cinto('couro_', 'ouro_m', 3); luvas('couro_', None, .3); botas('couro_', None, .4)
+cena alto: O VOLUME
+cena longe: A DISTÂNCIA
+cena corda: O SEGREDO
+cena porque: POR QUE RUGE
+
+# gancho #ffb040
+[@savana; leao; $rumble] O Mufasa ruge na pedra e o reino inteiro escuta. [@savana; leao; "8 QUILÔMETROS!"; !; t"DE VERDADE?*"] É verdade! O rugido de um leão chega a oito quilômetros. [@papel; prega-voz; ~squint; t"E O TRUQUE É QUADRADO"] E o segredo está numa coisa quadrada dentro da garganta. [@savana; guardiao:ergue*1.4] O Remo, nossa cobaia, subiu na pedra e rugiu... [@savana; guardiao:surpresa>60*1.3; galinha>164*.9; ~squint] e o Uót ouviu uma galinha responder.
+
+# alto #ff8a8a
+[@papel; barras(CONVERSA=60, LEÃO=114); "114 DECIBÉIS"; t"QUÃO ALTO?*"] De perto, dá cento e catorze decibéis. É como estar colado na caixa de som de um show. [@palco; guardiao:recua*1.35; "O PEITO TREME"; !; t"VOCÊ SENTE*"] Você não só ouve. O seu peito treme junto!
+
+# longe #5cd0ff
+[@papel; som-grosso; "SOM GROSSO"; t"POR QUE VAI LONGE?*"] E vai longe porque é grave. Som grosso passa por mato e pedra. O fininho se perde no caminho. [@cidade; leao*.8; "NO OUTRO BAIRRO"; !; t"NA SUA CIDADE*"] É como alguém gritar no centro e você ouvir em outro bairro, a duas horas a pé.
+
+# corda #58d090
+[@papel; prega-voz; "PREGAS QUADRADAS"; ok; t"O SEGREDO*"] A sua corda vocal é um triângulo. A do leão é quadrada e larga, com uma almofada de gordura. [@papel; leao; "POUCO ESFORÇO"; ok; t"MUITO SOM*"] Assim ela balança fácil. Ele faz um barulhão sem precisar soprar forte. [@papel; bebe-chora; "IGUAL A BEBÊ"; !; t"UM PARENTE ESTRANHO"] E o cientista comparou com choro de bebê: áspero, pra ninguém ignorar!
+
+# porque #c0a0ff
+[@savana; leao; "AQUI É MEU"; t"E PRA QUE SERVE?*"] E pra que tanto barulho? É um recado: esse lugar tem dono. [@savana; leao>74*.75; guardiao:corre>150>200*1.1; "NINGUÉM BRIGA"; ok; t"MAIS BARATO QUE LUTAR"] Gritar é mais barato que lutar. Quem escuta vai embora, e ninguém se machuca.
+
+# placar #ffd34d
+Nota do Uót: possível! [@savana; leao; ok; "PRO LEÃO"] Pro leão, é bom dia. [@palco; guardiao:maos*1.35; xis; "PRA VOCÊ, NÃO"] Pra você, dor de garganta.
+
+# loop #ffb040
+[@sala; guardiao:ergue*1.4] E o Remo? Rugiu na janela, dizendo que a rua era dele... [@sala; guardiao:cansado*1.4; "RECLAMARAM"; !; t"ERAM DUAS DA MANHÃ*"] e levou multa do condomínio! [@noite; guardiao:pensa*1.45] E você: até onde chega o seu grito? [@noite; guardiao:camera*1.45] Comenta aí.

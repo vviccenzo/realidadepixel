@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 rumble; =4.20 avalanche !; =8.85 whoosh; =12.01 step; =14.96 rumble; =15.24 laugh 0.4
+tamanho | =17.56 seal; =21.38 avalanche
+ar | =27.17 bounce; =32.45 bounce
+nadar | =40.43 bounce; =46.64 bounce
+real | =55.26 pop; =61.04 bounce
+placar | =67.79 stamp !; =69.22 fail; =71.33 bounce
+loop | =77.52 avalanche !; =82.23 laugh 0.3

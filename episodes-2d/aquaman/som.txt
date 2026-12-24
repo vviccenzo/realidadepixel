@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 splash; =3.70 avalanche !; =9.30 boop; =14.75 laugh 0.4
+recorde | =17.27 scan; =20.51 bounce
+aperto | =26.96 avalanche !; =32.53 boop; =37.05 bounce
+subida | =41.68 bounce; =48.62 avalanche !
+bicho | =54.87 bounce; =62.12 bounce
+placar | =70.79 stamp !; =71.98 bounce; =74.10 boop
+loop | =79.78 avalanche !; =85.80 laugh 0.3

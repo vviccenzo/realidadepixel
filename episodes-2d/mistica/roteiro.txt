@@ -1,0 +1,30 @@
+arquivo: x-men-mistica-mudar-de-aparencia-narrado
+titulo: MUDAR DE CARA / MÍSTICA
+mundo: cidade, papel, fundo-mar
+heroi: camaleao
+traje camaleao: preto2=azul, preto=azul; cabelo('vermelho', 'tras'); cinto('ouro_m', 'amarelo', 3); botas('branco_', None, .6); luvas('branco_', None, .5); listra('celeste', 0)
+cena cor: A TINTA
+cena forma: A TEXTURA
+cena gente: E NO HUMANO?
+cena copia: COPIAR ROSTO
+
+# gancho #5cd0ff
+[@cidade; camaleao:anda>50>160*1.35; $magic] A Mística vira qualquer pessoa num piscar de olhos. [@fundo-mar; siba; "ESSA MUDA!"; !; t"TEM BICHO QUE FAZ*"] No mar tem um bicho que troca de cor quase tão rápido! [@fundo-mar; polvo-pedra; ~squint; t"E OUTRO MUDA A PELE"] E outro que muda até a pele, e vira uma pedra. [@sala; camaleao:maos*1.4] O Remo, nossa cobaia, tentou virar outra pessoa... [@sala; camaleao:camera*1.4; espelho-mao>184*.6; ~squint] e o Uót mostrou o espelho.
+
+# cor #ffb040
+[@fundo-mar; siba; "MENOS DE 1 S"; t"ESSA É A SIBA*"] Essa é a siba, prima da lula. Ela troca de roupa em menos de um segundo. [@papel; bolsa-cor; "BOLSAS DE TINTA"; !; t"COMO ELA FAZ?*"] A pele dela tem milhares de bolsinhas de tinta. O músculo puxa, a bolsinha abre e a cor aparece. Soltou, some!
+
+# forma #58d090
+[@fundo-mar; polvo-pedra; "PELE COM RELEVO"; t"O POLVO VAI ALÉM*"] O polvo vai além da cor. Ele levanta pontinhas na pele e fica áspero feito uma pedra. [@papel; cerebro; "O CÉREBRO MANDA"; ok; t"DIRETO NO MÚSCULO*"] E tudo é controlado pelo cérebro, direto no músculo. Por isso é tão rápido.
+
+# gente #ff8a8a
+[@papel; rosto-cora; "SÓ VERMELHO"; t"E NO HUMANO?*"] E no humano? A nossa pele só sabe um truque: ficar vermelha de vergonha. [@papel; sol; "BRONZE DEMORA"; xis; t"E TROCAR DE COR?"] A sua cor muda também, no Sol. Só que leva dias, não um segundo.
+
+# copia #c0a0ff
+[@papel; esqueleto; "O OSSO É O MOLDE"; xis; t"E O ROSTO?*"] E copiar o rosto de alguém é pior. O rosto é o osso embaixo dele. Pra mudar, só mudando a caveira. [@papel; tv(festa); "SÓ NA TELA"; !; t"ONDE JÁ DÁ*"] O único lugar em que isso já acontece é na tela, com vídeo falso. Desconfia do que você vê!
+
+# placar #ffd34d
+Nota do Uót: pra gente, impossível! [@papel; esqueleto; xis] A caveira não deixa. [@fundo-mar; siba; ok; "PRA SIBA, SIM"] Pra siba, é terça-feira.
+
+# loop #5cd0ff
+[@sala; camaleao:agacha*1.4] E o Remo? Se disfarçou de sofá pra fugir da louça... [@sala; camaleao:surpresa*1.4; cachorro>176*.8; "O CACHORRO DEITOU"; !; t"DEU CERTO DEMAIS*"] e o cachorro dormiu em cima dele! [@noite; camaleao:pensa*1.45] E você: virava quem por um dia? [@noite; camaleao:camera*1.45] Comenta aí.

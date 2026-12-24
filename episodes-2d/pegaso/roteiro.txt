@@ -1,0 +1,30 @@
+arquivo: pegaso-cavalo-com-asas-narrado
+titulo: CAVALO COM ASAS / PÉGASO
+mundo: ceu-alto, papel, campo
+heroi: grego
+traje grego: preto2=branco_, preto=couro_; saiote('branco_', 9, True); cinto('ouro_m', 'amarelo', 3); botas('couro_', 'amarelo', .6); luvas('ouro_m', 'amarelo', .4); capa('vermelho', .9, 1.1, 'vinho'); correias('ouro_m', 'amarelo', False, True)
+cena peso: O PESO
+cena campeao: O MAIOR
+cena musculo: O MOTOR
+cena pata: ONDE VAI A ASA
+
+# gancho #5cd0ff
+[@ceu-alto; cavalo-asas; $whoosh] O Pégaso é um cavalo com asas que voa carregando um herói. [@papel; pterossauro; "15 METROS!"; !; t"DE UMA PONTA À OUTRA*"] Pra isso, a asa dele teria uns quinze metros de ponta a ponta! [@papel; pterossauro; ~squint; t"JÁ VOOU UM GIGANTE"] E já voou neste planeta um bicho com metade do peso de um cavalo. [@campo; grego:corre>50>150*1.35] O Remo, nossa cobaia, colou asa num cavalo... [@campo; cavalo-asas>80*.8; grego:surpresa>180*1.1; ~squint] e o Uót ouviu o cavalo rir.
+
+# peso #ffb040
+[@papel; barras(CAVALO=500, CONDOR=15); "500 QUILOS"; t"O TAMANHO DO PROBLEMA*"] Um cavalo pesa uns quinhentos quilos. As maiores aves que voam hoje não passam de vinte. [@papel; carro; "7 METROS CADA"; t"E A ASA?*"] Por isso a asa ia ter mais de sete metros de cada lado. Mais que um carro comprido!
+
+# campeao #58d090
+[@ceu-alto; pterossauro; "UNS 220 QUILOS"; t"O MAIOR QUE JÁ VOOU*"] O maior bicho que já voou foi um réptil do tempo dos dinossauros. Pesava uns duzentos e vinte quilos. [@papel; altura(ELE=5, GIRAFA=5, VOCÊ=1.7); "ALTO COMO GIRAFA"; !; t"NO CHÃO*"] No chão, ele ficava da altura de uma girafa! E a asa media uns doze metros.
+
+# musculo #ff8a8a
+[@papel; aguia-gigante; "O MOTOR É O PEITO"; t"ONDE FICA A FORÇA?*"] E asa sem motor não serve. Na ave, o motor é o peito, enorme. [@papel; cavalo-asas; "O MOTOR É A PERNA"; xis; t"E NO CAVALO?*"] No cavalo, a força toda está na perna. O Pégaso ia precisar de um peito do tamanho de um barril gigante.
+
+# pata #c0a0ff
+[@papel; esqueleto; "SÓ 4 MEMBROS"; t"E TEM MAIS UMA*"] E tem mais. Todo bicho com osso tem quatro membros. Você, o sapo e a águia. [@papel; morcego; "ASA É UM BRAÇO"; !; t"ENTÃO...*"] A asa do morcego é o braço dele. Se o cavalo ganha asa, perde a pata da frente!
+
+# placar #ffd34d
+Nota do Uót: impossível! [@papel; cavalo-asas; xis] Pesado demais e sem motor. [@ceu-alto; pterossauro; ok; "METADE DISSO, JÁ"] Metade disso já voou, e com braço.
+
+# loop #5cd0ff
+[@campo; cavalo-asas>76*.8; grego:puxa>180*1.1] E o Remo? Empurrou o cavalo do morrinho... [@campo; grego:deita>110*1.3; "QUEM VOOU FOI ELE"; !; t"UM COICE*"] e quem voou foi ele! [@noite; grego:pensa*1.45] E você: qual bicho devia ganhar asa? [@noite; grego:camera*1.45] Comenta aí.

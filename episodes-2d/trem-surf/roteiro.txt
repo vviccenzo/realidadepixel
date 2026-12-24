@@ -1,0 +1,31 @@
+arquivo: subway-surfers-correr-em-cima-do-trem-narrado
+titulo: EM CIMA DO TREM / SUBWAY SURFERS
+grafia: SÂBUEI=SUBWAY; SÂRFERS=SURFERS
+mundo: trem-topo, papel, cidade
+heroi: corredor
+traje corredor: preto2=azul, preto=celeste; chapeu('vermelho', None, 9, 5); mochila_gas('laranja', 'amarelo'); botas('branco_', 'vermelho', .4); cinto('couro_', 'ferro_'); listra('branco_', 0); luvas('vermelho', None, .2)
+cena vento: O VENTO
+cena pulo: O PULO
+cena teto: O TETO
+cena moeda: E O TREM?
+
+# gancho #5cd0ff
+[@trem-topo; corredor:corre>50>150*1.3; $whoosh] Em Sâbuei Sârfers, você corre em cima do trem e pula de um pro outro. [@papel; vento-empurra; "65 POR HORA!"; !; t"É SÓ ISSO PRA CAIR*"] Na vida real, um vento de sessenta e cinco por hora já derruba uma pessoa leve! [@papel; metro; ~squint; t"E O TREM ANDA A 80"] E o trem passa fácil de oitenta. [@campo; corredor:pula*1.35] O Remo, nossa cobaia, treinou em cima do banco da praça... [@campo; corredor:surpresa*1.4; ~squint] e o Uót nem deixou ele chegar perto do trem.
+
+# vento #ffb040
+[@papel; vento-empurra; "23 QUILOS"; t"QUANTO ELE EMPURRA?*"] A oitenta por hora, o vento empurra o seu peito com uns vinte e três quilos. [@trem-topo; corredor:recua*1.35; "SEM PARAR"; !; t"E NÃO DÁ TRÉGUA*"] É como um cachorro grande encostado em você, sem parar. E o chão é liso e balança!
+
+# pulo #58d090
+[@papel; metro; "DE FRENTE, NÃO"; xis; t"E PULAR PRO OUTRO?*"] E pular pro outro trem? Se ele vem ao contrário, as velocidades se somam. [@papel; metro-cruza; "160 POR HORA"; !; t"A SOMA*"] Pra você, o teto dele passa a cento e sessenta por hora. Isso não é pulo. É batida.
+
+# teto #ff5a5a
+[@papel; fio-trem; "O FIO DE CIMA"; xis; t"O QUE O JOGO ESCONDE*"] E o jogo esconde o pior. O fio de cima do trem tem milhares de volts. [@papel; fio-trem; "SEM ENCOSTAR"; !; t"E ELE PULA EM VOCÊ*"] Em alguns, a eletricidade pula no ar, e pega você sem encostar. E tem ponte baixa e túnel.
+
+# moeda #c0a0ff
+[@cidade; corredor:maos*1.4; "NUNCA TENTE"; xis; t"ACONTECE DE VERDADE*"] Gente de verdade se machuca feio todo ano tentando isso. Não existe jeito certo. [@papel; celular-jogo; "NO CELULAR, PODE"; ok; t"LUGAR DE CORRER*"] No jogo, você perde e começa de novo. No trilho, não tem botão de voltar.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@papel; vento-empurra; xis] O vento ganha de você. [@papel; celular-jogo; ok; "NO JOGO, SIM"] Lugar de trem é por dentro.
+
+# loop #5cd0ff
+[@sala; corredor:pula*1.3] E o Remo? Correu em cima do sofá catando moeda... [@sala; corredor:festa*1.35; moedas>180*.6; "25 CENTAVOS"; !; t"NOVO RECORDE*"] e achou vinte e cinco centavos! [@noite; corredor:pensa*1.45] E você: qual o seu recorde no jogo? [@noite; corredor:camera*1.45] Comenta aí.

@@ -1,0 +1,30 @@
+arquivo: aquaman-mergulho-mais-fundo-narrado
+titulo: O MAIS FUNDO / AQUAMAN
+mundo: fundo-mar, papel, mar
+heroi: marinho
+traje marinho: preto2=laranja, preto=verde; cinto('ouro_m', 'amarelo', 3); luvas('verde', 'amarelo', .5); botas('verde', 'amarelo', .6); listra('amarelo', 0); cabelo('amarelo', 'longo'); emblema('amarelo', 'losango', 3, 1.2)
+cena recorde: O RECORDE
+cena aperto: O APERTO
+cena subida: A SUBIDA
+cena bicho: O CAMPEÃO
+
+# gancho #5cd0ff
+[@fundo-mar; marinho:nada>50,240>170,240*1.3; $splash] O Aquaman mergulha até o fundo do mar como quem vai na padaria. [@papel; treno-mergulho; "253 METROS!"; !; t"UM HOMEM FOI ATÉ...*"] Um homem de verdade já desceu duzentos e cinquenta e três metros. Com um fôlego só! [@papel; pulmao-esmaga; ~squint; t"MAS PAGOU CARO"] Só que o mar cobrou o preço na volta. [@praia; marinho:flex*1.4] O Remo, nossa cobaia, encheu o peito... [@praia; marinho:olha*1.4; boia>184; ~squint] e o Uót trouxe a boia de patinho.
+
+# recorde #ffb040
+[@papel; predio(170, 60)>70; altura(FUNDO=253, TORRE=93)>164*.7; "80 ANDARES"; t"QUANTO É ISSO?*"] É um prédio de oitenta andares, só que pra baixo. [@papel; treno-mergulho; "DESCE DE CARONA"; t"NÃO FOI NADANDO*"] E ninguém nada tudo isso. Ele desceu agarrado num peso, igual a um elevador sem freio.
+
+# aperto #ff8a8a
+[@papel; dedao; "25 QUILOS"; !; t"EM CADA UNHA*"] Lá embaixo, a água aperta. É um saco de cimento em cima de cada unha sua! [@papel; pulmao-esmaga; "VIRA UM COPINHO"; t"E O PULMÃO?*"] E o ar do peito encolhe. Seis litros viram menos de um copo. [@papel; sangue-corpo; "O TRUQUE DO CORPO"; ok; t"POR QUE NÃO ESMAGA"] O peito só não esmaga porque o sangue corre pra lá e ocupa o lugar vazio.
+
+# subida #c0a0ff
+[@fundo-mar; marinho:boia>118,250*1.3; bolhas; "BOLHA NO SANGUE"; xis; t"O PERIGO É SUBIR*"] O perigo maior é a subida. Subiu rápido, o gás do sangue vira bolha, igual a refrigerante aberto. [@hospital; marinho:deita>110*1.3; "FOI GRAVE"; !; t"FOI O QUE ACONTECEU*"] Foi o que aconteceu com ele. Passou muito mal, e levou muito tempo pra se recuperar.
+
+# bicho #58d090
+[@fundo-mar; cachalote; "MAIS DE MIL"; t"O AQUAMAN DE VERDADE*"] E quem é o Aquaman de verdade? A baleia cachalote. Ela passa de mil metros, só pra almoçar. [@papel; lula; "SEM AR NO PEITO"; ok; t"O SEGREDO DELA"] O segredo: ela guarda oxigênio no sangue e no músculo, não no pulmão. Aí come lula gigante no escuro.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@fundo-mar; treno-mergulho*.9; ok; "UMA VEZ, SIM"] Um humano foi lá uma vez. [@papel; pulmao-esmaga; xis; "MORAR, NÃO"] Passear lá, só o Aquaman.
+
+# loop #5cd0ff
+[@piscina; marinho:nada>60,262>150,262*1.3] E o Remo? Bateu o recorde da piscina... [@piscina; marinho:festa*1.35; "1 METRO E 20"; !; t"DEU PÉ*"] de um metro e vinte. Dava pé! [@noite; marinho:pensa*1.45] E você: até que fundo você já foi? [@noite; marinho:camera*1.45] Comenta aí.

@@ -1,0 +1,31 @@
+arquivo: dr-dolittle-falar-com-os-animais-narrado
+titulo: FALAR COM BICHO / DR. DOLITTLE
+grafia: DULITOL=DOLITTLE
+mundo: campo, papel, fundo-mar
+heroi: doutor
+traje doutor: preto2=marrom, preto=cinza_; lapela('marrom'); cachecol('verde'); chapeu('breu', 'vermelho', 11, 12); botas('couro_', None, .6); cinto('couro_', 'ouro_m')
+cena baleia: O CLIQUE
+cena marmota: O FOFOQUEIRO
+cena traduz: A TRADUÇÃO
+cena casa: O SEU CACHORRO
+
+# gancho #58d090
+[@campo; doutor:segura>66*1.3; cachorro>170*.9; $pop] O doutor Dulitol fala com cachorro, com pato e até com baleia. [@fundo-mar; cachalote; "TEM ALFABETO!"; !; t"ELAS CONVERSAM MESMO*"] E descobriram que a baleia tem um tipo de alfabeto! [@campo; marmota; ~squint; t"E ESSE AQUI FAZ FOFOCA"] E tem um bichinho que avisa os amigos até da cor da sua camisa. [@campo; doutor:agacha*1.4] O Remo, nossa cobaia, latiu pro cachorro... [@campo; doutor:surpresa>66*1.3; cachorro>170*.9; ~squint] e o Uót acha que ele xingou.
+
+# baleia #5cd0ff
+[@fundo-mar; cachalote; "CLIQUES"; t"PARECE CÓDIGO*"] A cachalote fala por cliques, em grupinhos, igual a um código. [@papel; computador-velho; "156 CONVERSAS"; !; t"A INTELIGÊNCIA ARTIFICIAL AJUDOU*"] Um computador ouviu milhares de gravações e achou cento e cinquenta e seis tipos diferentes. [@papel; teclado-simbolos; "PEÇAS QUE MUDAM"; ok; t"COMO LETRAS*"] Eles mudam o ritmo e a velocidade, e combinam as peças, como a gente faz com os sons.
+
+# marmota #ffb040
+[@campo; marmota; "CÃO-DA-PRADARIA"; t"O VIGIA*"] Já o cão-da-pradaria é o vigia da vizinhança. Quando vê perigo, ele grita. [@campo; marmota>70*.9; doutor:anda>150>190*1.1; "MUDA COM A COR"; !; t"TESTARAM COM CAMISETAS*"] Pesquisadoras passaram andando de camisa azul e de camisa amarela. E o grito mudou!
+
+# traduz #c0a0ff
+[@papel; caderno-receita(BALEIA); "FALTA O SENTIDO"; xis; t"E JÁ DÁ PRA TRADUZIR?*"] E já dá pra traduzir? Ainda não. A gente conhece as peças, mas não sabe o que elas dizem. [@papel; quebra-cabeca; "SEM DICIONÁRIO"; ~squint; t"É COMO..."] É como ouvir uma rádio de outro país. Dá pra ver que é conversa. Só não dá pra entender.
+
+# casa #58d090
+[@sala; cachorro>70; doutor:ajoelha>168*1.2; "ELE LÊ VOCÊ"; ok; t"E O SEU CACHORRO?*"] E o seu cachorro? Ele aprende palavras, e lê o seu rosto e o seu tom de voz. [@sala; cachorro; "PASSEAR?"; !; t"UMA ELE SABE BEM*"] Uma ele nunca erra: passear!
+
+# placar #ffd34d
+Nota do Uót: em parte! [@fundo-mar; cachalote; ok; "ELES FALAM"] Eles conversam. [@papel; quadro-pistas; xis; "FALTA ENTENDER"] A gente é que não entende.
+
+# loop #58d090
+[@campo; doutor:pensa*1.4] E o Remo? Passou a tarde miando pro gato do vizinho... [@campo; doutor:surpresa>60*1.2; rato-gato>160*.8; "FOI IGNORADO"; !; t"ISSO É FALAR GATO*"] e o gato virou as costas. Quer dizer que falou certo! [@noite; doutor:pensa*1.45] E você: o que ia perguntar pro seu bicho? [@noite; doutor:camera*1.45] Comenta aí.

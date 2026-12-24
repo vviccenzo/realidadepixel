@@ -1,0 +1,30 @@
+arquivo: x-men-lince-negra-atravessar-parede-narrado
+titulo: ATRAVESSAR PAREDE / LINCE NEGRA
+mundo: sala, papel, cidade
+heroi: fantasma
+traje fantasma: preto2=roxo, preto=breu; emblema('amarelo', 'losango', 3, 1.2); cinto('amarelo', 'amarelo'); botas('amarelo', None, .6); luvas('amarelo', None, .4); cabelo('marrom', 'longo')
+cena bolso: NO SEU BOLSO
+cena mao: POR QUE PARA
+cena chance: A CHANCE
+cena chao: E O CHÃO?
+
+# gancho #c0a0ff
+[@sala; fantasma:anda>50>170*1.35; $magic] A Lince Negra atravessa a parede como se ela não existisse. [@papel; pendrive; "JÁ ACONTECE!"; !; t"AGORA, NO SEU BOLSO*"] E tem coisa atravessando parede agora mesmo, dentro do seu bolso! [@papel; mao-parede; ~squint; t"ENTÃO POR QUE VOCÊ NÃO?"] Então por que a sua mão não passa? [@cidade; fantasma:corre>40>150*1.35] O Remo, nossa cobaia, pegou distância... [@cidade; fantasma:surpresa*1.4; capacete>184; ~squint] e o Uót veio com o capacete.
+
+# bolso #5cd0ff
+[@papel; pendrive; "MEMÓRIA"; t"ONDE ISSO ACONTECE*"] É na memória de um pendrive. Pra guardar uma foto, o elétron passa por uma paredinha que devia segurar ele. [@papel; atomo; "EFEITO TÚNEL"; ok; t"O NOME DISSO*"] Isso se chama efeito túnel. Coisa muito, muito pequena não é bolinha, é meio onda. E a onda vaza pro outro lado.
+
+# mao #ffb040
+[@papel; mao-parede; "ELES SE EMPURRAM"; t"E A SUA MÃO?*"] A sua mão para porque os elétrons dela e os da parede não aceitam o mesmo lugar. Eles se empurram. [@papel; mao-parede; "NUNCA ENCOSTOU"; !; t"ENTÃO, NA VERDADE...*"] De perto, a sua mão nem encosta de verdade. Ela para um pouquinho antes!
+
+# chance #ff8a8a
+[@papel; atomos-passam; "TODOS JUNTOS"; t"E SE DESSE SORTE?*"] E se todos os seus átomos passassem ao mesmo tempo? A conta existe, e a chance não é zero. [@papel; caixa-regra(1 EM 1000000000000...); "ZERO DEMAIS"; xis; t"MAS É QUASE*"] Só que pra escrever ela, você ia precisar de mais zeros do que cabem em todos os livros do mundo.
+
+# chao #58d090
+[@papel; buraco; "E O CHÃO?"; !; t"O PROBLEMA DELA*"] E tem uma coisa que ninguém pergunta. Se ela atravessa a parede, por que não cai pelo chão? [@papel; terra; "ATÉ O CENTRO"; xis; t"PARA ONDE IA?"] Ia cair direto pro centro da Terra. E sem ar, porque o ar também passava por ela.
+
+# placar #ffd34d
+Nota do Uót: impossível pra gente! [@papel; atomos-passam; xis] São átomos demais. [@papel; pendrive; ok; "PRO ELÉTRON, SIM"] Pro elétron, é rotina.
+
+# loop #c0a0ff
+[@cidade; fantasma:corre>40>150*1.35] E o Remo? Correu com tudo e fechou o olho... [@sala; porta-magica>168*.9; fantasma:festa>70*1.3; "ERA A PORTA"; !; t"PASSOU!*"] e passou! A porta estava aberta. [@noite; fantasma:pensa*1.45] E você: qual parede atravessava primeiro? [@noite; fantasma:camera*1.45] Comenta aí.

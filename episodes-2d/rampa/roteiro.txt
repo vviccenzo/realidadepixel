@@ -1,0 +1,31 @@
+arquivo: gta-6-carro-que-salta-predios-narrado
+titulo: SALTAR DE CARRO / GTA 6
+grafia: GÊ TÊ A=GTA
+mundo: cidade, papel, canyon
+heroi: piloto
+traje piloto: preto2=rosa_, preto=celeste; oculos('breu', 'laranja'); cinto('branco_', 'ouro_m'); botas('branco_', None, .3); cabelo('marrom', 'tras'); luvas('breu', None, .2); lapela('rosa_')
+cena recorde: O RECORDE
+cena conta: A VELOCIDADE
+cena pouso: O POUSO
+cena nariz: O NARIZ
+
+# gancho #ff8a8a
+[@cidade; rampa-salto; $engine] Em Gê Tê A, você acha uma rampa, acelera e passa voando por cima do prédio. [@papel; rampa-salto; "115 METROS!"; !; t"O SALTO DE VERDADE*"] E um piloto de verdade já saltou cento e quinze metros! [@papel; carro-bate; ~squint; t"MAS O JOGO ESQUECE..."] Só que o jogo esquece o que acontece na hora de descer. [@cidade; piloto:segura*1.4] O Remo, nossa cobaia, montou uma rampa de caixote... [@cidade; piloto:surpresa*1.4; ~squint] e o Uót escondeu a chave.
+
+# recorde #ffb040
+[@canyon; rampa-salto; "UM CAMPO INTEIRO"; t"QUANTO É ISSO?*"] É um campo de futebol inteiro, no ar! Foi em dois mil e dezesseis, com uma picape de corrida. [@oficina; carro; "NÃO É CARRO COMUM"; t"E ELA ERA ESPECIAL*"] Ela tinha molas enormes, feitas pra aguentar pancada.
+
+# conta #5cd0ff
+[@papel; medidor(140, 200, KM/H); "140 POR HORA"; t"DE QUANTO PRECISA?*"] Pra voar isso tudo, a conta dá uns cento e quarenta por hora na ponta da rampa. [@papel; predio; "10 ANDARES"; !; t"E POR CIMA DO PRÉDIO?*"] E pra passar por cima de dez andares? Aí precisa de mais, e de uma rampa muito em pé.
+
+# pouso #ff5a5a
+[@papel; carro-bate; "90 POR HORA"; xis; t"E A DESCIDA?*"] E a descida? Cair de dez andares é bater no chão a quase noventa por hora. [@papel; coluna; "A COLUNA PAGA"; !; t"SEM RAMPA NA CHEGADA*"] Sem rampa na chegada, o carro para de uma vez. E a sua coluna também!
+
+# nariz #58d090
+[@cidade; carro-bico; "PESADO NA FRENTE"; t"E TEM O MOTOR*"] E tem mais uma. O motor fica na frente. No ar, o carro comum vai caindo de bico. [@papel; carro-bate; "DE NARIZ NO CHÃO"; xis; t"POR ISSO, EM FILME..."] Por isso, em filme, o dublê põe peso no porta-malas. E o carro vai pro lixo depois.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@canyon; rampa-salto; ok; "DE RAMPA A RAMPA"] De rampa a rampa, com profissional, sim. [@cidade; carro-bate; xis; "NA RUA, NUNCA"] Na rua, nunca.
+
+# loop #ff8a8a
+[@cidade; piloto:anda>50>150*1.35] E o Remo? Saltou uma lombada a vinte por hora... [@cidade; piloto:festa>60*1.2; carro>160*.9; "QUE SALTO!"; !; t"UM CENTÍMETRO DE VOO*"] e comemorou! [@noite; piloto:pensa*1.45] E você: o que quer fazer primeiro no jogo? [@noite; piloto:camera*1.45] Comenta aí.

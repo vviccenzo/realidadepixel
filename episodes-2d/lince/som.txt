@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 magic; =3.52 avalanche !; =7.65 stamp; =10.10 step; =12.96 laugh 0.4
+bolso | =15.40 bounce; =21.86 bounce
+mao | =30.63 bounce; =36.67 avalanche !
+chance | =42.57 bounce; =48.77 bounce
+chao | =54.87 avalanche; =60.66 bounce
+placar | =67.86 stamp !; =69.76 fail; =71.72 bounce
+loop | =74.27 step; =77.46 avalanche !; =83.78 laugh 0.3

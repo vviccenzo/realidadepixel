@@ -1,0 +1,31 @@
+arquivo: angry-birds-estilingue-gigante-narrado
+titulo: O ESTILINGUE REAL / ANGRY BIRDS
+grafia: ÉNGRI=ANGRY; BÂRDS=BIRDS
+mundo: campo, papel, oficina
+heroi: atirador
+traje atirador: preto2=vermelho, preto=marrom; mascara('vermelho'); correias('couro_', 'ferro_', True, True); cinto('couro_', 'ferro_', 3); luvas('amarelo', None, .4); botas('marrom', None, .6)
+cena tamanho: O TAMANHO
+cena passaro: O PÁSSARO
+cena bate: A PANCADA
+cena voce: E COM VOCÊ
+
+# gancho #ff5a5a
+[@campo; estilingue; $whoosh] Em Éngri Bârds, você puxa o estilingue e o pássaro derruba uma casa. [@papel; estilingue; "5 METROS!"; !; t"MEDIRAM O ESTILINGUE*"] Um físico mediu pelo jeito que ele cai. O estilingue teria cinco metros de altura! [@papel; passaro-bola; ~squint; t"E O PÁSSARO?"] E o pássaro é bem maior do que você pensa. [@campo; atirador:puxa*1.4] O Remo, nossa cobaia, se ofereceu pra voar... [@campo; atirador:surpresa>66*1.2; estilingue>170*.8; ~squint] e o Uót está esticando o elástico.
+
+# tamanho #ffb040
+[@papel; queda-tela; "A QUEDA ENTREGA"; t"COMO MEDIR UM JOGO?*"] Na Terra, tudo cai no mesmo ritmo. Se você mede a queda na tela, descobre o tamanho do resto. [@papel; altura(ARMA=5, VOCÊ=1.7); "UM SOBRADO"; ok; t"O RESULTADO*"] E deu isso: um estilingue da altura de um sobrado.
+
+# passaro #5cd0ff
+[@papel; altura(ELE=0.7, VOCÊ=1.7); "70 CENTÍMETROS"; t"O PÁSSARO VERMELHO*"] E o pássaro tem setenta centímetros. É uma bola que bate na sua coxa. [@papel; passaro-bola; "UNS 90 QUILOS"; !; t"E ELE PESA...*"] Redondo assim, com a densidade de um pássaro, ele pesa uns noventa quilos!
+
+# bate #ff8a8a
+[@campo; estilingue; "80 POR HORA"; t"A VELOCIDADE*"] E ele sai a uns oitenta por hora. [@papel; carro-bate; "PANCADA DE MOTO"; !; t"É COMO LEVAR...*"] É como levar uma moto na parede. Casa de madeira e vidro ia pro chão mesmo!
+
+# voce #c0a0ff
+[@campo; atirador:cai>118,250*1.25; "10 VEZES SEU PESO"; xis; t"E SE FOSSE VOCÊ?*"] E se fosse você? O puxão do elástico ia te apertar com dez vezes o seu peso. [@papel; jato; "PILOTO DE CAÇA"; t"QUEM AGUENTA ISSO"] Piloto de caça aguenta nove, com roupa especial. E ele não termina numa parede de tijolo.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; estilingue; ok; "O ESTILINGUE, SIM"] Construir, dá. [@campo; atirador:maos*1.35; xis; "O PASSAGEIRO, NÃO"] Ser o pássaro, não.
+
+# loop #ff5a5a
+[@campo; atirador:puxa*1.4] E o Remo? Esticou tudo e soltou... [@campo; atirador:deita>110*1.3; "LADO ERRADO"; !; t"O ELÁSTICO VOLTOU*"] e quem levou foi ele! [@noite; atirador:pensa*1.45] E você: ia lançar o quê no estilingue? [@noite; atirador:camera*1.45] Comenta aí.

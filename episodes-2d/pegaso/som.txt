@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 whoosh; =3.46 avalanche !; =7.45 whoosh; =11.23 step; =14.13 whoosh; =14.41 laugh 0.4
+peso | =16.72 scan; =22.82 stamp
+campeao | =28.90 seal; =35.47 avalanche !
+musculo | =41.49 bounce; =46.91 bounce
+pata | =54.18 seal; =60.88 avalanche !
+placar | =68.20 stamp !; =69.63 fail; =71.89 bounce
+loop | =75.30 whoosh; =78.28 avalanche !; =83.15 laugh 0.3
