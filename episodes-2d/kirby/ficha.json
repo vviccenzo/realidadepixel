@@ -1,3 +1,34 @@
 {
- "arquivo": "kirby-engolir-algo-maior-que-voce-narrado"
+ "arquivo": "kirby-engolir-algo-maior-que-voce-narrado",
+ "titulo": "Kirby",
+ "pergunta": "dá pra engolir algo maior que você?",
+ "tags": "#kirby #games #natureza #ciencia #curiosidades #pixelart #shorts",
+ "tema": 412,
+ "onda": 7,
+ "fatos": [
+  {
+   "t": "O engolidor-negro tem uns 25 cm e engole peixe com o dobro do comprimento e dez vezes o peso",
+   "s": [
+    {
+     "n": "Woods Hole",
+     "u": "https://www.whoi.edu/ocean-learning-hub/ocean-facts/black-swallower"
+    },
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Black_swallower"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Em 2007 acharam um de 19 cm com um peixe de 86 cm dentro; a comida apodreceu antes de digerir",
+   "s": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Black_swallower"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

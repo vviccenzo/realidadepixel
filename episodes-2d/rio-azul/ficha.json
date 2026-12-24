@@ -1,3 +1,34 @@
 {
- "arquivo": "rio-a-arara-azul-que-nao-tem-azul-narrado"
+ "arquivo": "rio-a-arara-azul-que-nao-tem-azul-narrado",
+ "titulo": "Rio",
+ "pergunta": "a ararinha-azul é mesmo azul?",
+ "tags": "#rio #ararinhaazul #brasil #ciencia #curiosidades #pixelart #shorts",
+ "tema": 420,
+ "onda": 7,
+ "fatos": [
+  {
+   "t": "Nenhuma ave faz tinta azul: a cor vem da estrutura da pena, que contra a luz fica marrom",
+   "s": [
+    {
+     "n": "Smithsonian",
+     "u": "https://insider.si.edu/2016/04/blue-bird-not-blue/"
+    },
+    {
+     "n": "Cornell",
+     "u": "https://academy.allaboutbirds.org/how-birds-make-colorful-feathers/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Vinte ararinhas foram soltas em 2022 em Curaçá, na Bahia, e já nasceram filhotes na natureza",
+   "s": [
+    {
+     "n": "Smithsonian",
+     "u": "https://www.smithsonianmag.com/science-nature/brazil-beautiful-blue-bird-star-animated-hit-rio-real-life-bringing-species-back-from-brink-180989841"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

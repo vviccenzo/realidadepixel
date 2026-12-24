@@ -1,3 +1,40 @@
 {
- "arquivo": "tetris-o-jogo-que-entra-no-sonho-narrado"
+ "arquivo": "tetris-o-jogo-que-entra-no-sonho-narrado",
+ "titulo": "Tetris",
+ "pergunta": "por que o jogo entra no seu sonho?",
+ "tags": "#tetris #games #cerebro #ciencia #curiosidades #pixelart #shorts",
+ "tema": 367,
+ "onda": 7,
+ "fatos": [
+  {
+   "t": "Aos 13 anos, Willis Gibson foi o primeiro a travar o jogo, no nível 157, em dezembro de 2023",
+   "s": [
+    {
+     "n": "NPR",
+     "u": "https://npr.org/2024/01/03/1222737191/beat-tetris-willis-gibson-oklahoma-kill-screen"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "De cinco pessoas com amnésia, três viram os blocos ao adormecer sem lembrar do jogo (2000)",
+   "s": [
+    {
+     "n": "Harvard",
+     "u": "https://news.harvard.edu/gazette/story/2000/10/just-sleep-on-it-and-empty-the-brains-in-box"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "De 71 pacientes de acidente, quem jogou até seis horas depois teve menos lembranças ruins na semana",
+   "s": [
+    {
+     "n": "Oxford",
+     "u": "https://www.ox.ac.uk/news/2017-03-28-tetris-used-prevent-post-traumatic-stress-symptoms"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

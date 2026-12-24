@@ -1,3 +1,38 @@
 {
- "arquivo": "os-simpsons-radiacao-brilha-verde-narrado"
+ "arquivo": "os-simpsons-radiacao-brilha-verde-narrado",
+ "titulo": "Os Simpsons",
+ "pergunta": "lixo nuclear brilha verde?",
+ "tags": "#ossimpsons #energia #ciencia #ciencia #curiosidades #pixelart #shorts",
+ "tema": 402,
+ "onda": 7,
+ "fatos": [
+  {
+   "t": "O brilho verde era de tinta com rádio, usada em relógio antigo; não é o rádio que brilha verde, é a tinta",
+   "s": [
+    {
+     "n": "MIT",
+     "u": "https://oge.mit.edu/glowing-green-goo"
+    },
+    {
+     "n": "Mental Floss",
+     "u": "https://www.mentalfloss.com/article/541196/where-did-myth-radiation-glows-green-come"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Um peixe de três olhos foi pescado em 2011 no lago de uma usina na Argentina; a causa nunca foi confirmada",
+   "s": [
+    {
+     "n": "Infobae",
+     "u": "https://www.infobae.com/2011/10/26/613506-el-pez-tres-ojos-los-simpson-era-argentino/"
+    },
+    {
+     "n": "Grist",
+     "u": "https://grist.org/article/2011-10-28-great-we-have-three-eyed-fish-now/"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

@@ -1,3 +1,30 @@
 {
- "arquivo": "os-caca-fantasmas-o-som-que-assombra-narrado"
+ "arquivo": "os-caca-fantasmas-o-som-que-assombra-narrado",
+ "titulo": "Os Caça-Fantasmas",
+ "pergunta": "um som pode criar um fantasma?",
+ "tags": "#cacafantasmas #misterio #som #ciencia #curiosidades #pixelart #shorts",
+ "tema": 418,
+ "onda": 7,
+ "fatos": [
+  {
+   "t": "Em 1998 um engenheiro ligou o vulto do laboratório a um ventilador de 19 hertz; ele mesmo disse que faltava prova",
+   "s": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Vic_Tandy"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Em 1921, a casa assombrada de um relato médico tinha a fornalha vazando monóxido de carbono",
+   "s": [
+    {
+     "n": "IFLScience",
+     "u": "https://www.iflscience.com/100yearold-haunted-house-mystery-solved-by-professor-and-ophthalmologist-59607"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

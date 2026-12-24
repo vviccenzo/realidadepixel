@@ -1,3 +1,44 @@
 {
- "arquivo": "a-pequena-sereia-as-sereias-existem-narrado"
+ "arquivo": "a-pequena-sereia-as-sereias-existem-narrado",
+ "titulo": "A Pequena Sereia",
+ "pergunta": "sereia existe?",
+ "tags": "#apequenasereia #disney #mar #ciencia #curiosidades #pixelart #shorts",
+ "tema": 414,
+ "onda": 7,
+ "fatos": [
+  {
+   "t": "Nunca acharam prova de sereia",
+   "s": [
+    {
+     "n": "NOAA",
+     "u": "https://oceanservice.noaa.gov/facts/mermaids.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Em janeiro de 1493 Colombo anotou três; eram peixes-boi",
+   "s": [
+    {
+     "n": "Smithsonian",
+     "u": "https://ocean.si.edu/ocean-life/marine-mammals/mermaids-manatees-myth-and-reality"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O povo Bajau passa até cinco horas por dia mergulhando e tem o baço uns 50% maior",
+   "s": [
+    {
+     "n": "UC Berkeley",
+     "u": "https://news.berkeley.edu/2018/04/19/enlarged-spleen-key-to-diving-endurance-of-sea-nomads/"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/sections/goatsandsoda/2018/04/24/604059598/the-secret-to-deep-diving-may-lie-in-the-spleen"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

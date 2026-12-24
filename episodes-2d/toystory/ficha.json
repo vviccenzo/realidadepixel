@@ -1,3 +1,20 @@
 {
- "arquivo": "toy-story-seu-brinquedo-vai-viver-mais-que-voce-narrado"
+ "arquivo": "toy-story-seu-brinquedo-vai-viver-mais-que-voce-narrado",
+ "titulo": "Toy Story",
+ "pergunta": "quanto tempo dura um brinquedo?",
+ "tags": "#toystory #pixar #plastico #ciencia #curiosidades #pixelart #shorts",
+ "tema": 405,
+ "onda": 7,
+ "fatos": [
+  {
+   "t": "Uma pecinha de montar dura de 100 a 1.300 anos no mar, por conta feita com 50 peças achadas na praia",
+   "s": [
+    {
+     "n": "Univ. de Plymouth",
+     "u": "https://www.plymouth.ac.uk/news/study-suggests-lego-bricks-could-survive-in-ocean-for-up-to-1300-years"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

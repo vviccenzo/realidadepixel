@@ -1,3 +1,48 @@
 {
- "arquivo": "harry-potter-planta-que-grita-narrado"
+ "arquivo": "harry-potter-planta-que-grita-narrado",
+ "titulo": "Harry Potter",
+ "pergunta": "uma planta pode gritar?",
+ "tags": "#harrypotter #plantas #natureza #ciencia #curiosidades #pixelart #shorts",
+ "tema": 421,
+ "onda": 7,
+ "fatos": [
+  {
+   "t": "Tomateiro com sede estala umas 35 vezes por hora; regado, menos de uma",
+   "s": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.1101/507590.full.pdf"
+    },
+    {
+     "n": "Univ. de Tel Aviv",
+     "u": "https://english.tau.ac.il/node/3334"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O som é agudo demais pra gente, e lembra plástico-bolha",
+   "s": [
+    {
+     "n": "Smithsonian",
+     "u": "https://www.smithsonianmag.com/smart-news/plants-make-noises-when-stressed-study-finds-180981920/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A mandrágora existe, e a raiz é venenosa",
+   "s": [
+    {
+     "n": "Serviço Florestal dos EUA",
+     "u": "https://www.fs.usda.gov/wildflowers/ethnobotany/Mind_and_Spirit/mandrake.shtml"
+    },
+    {
+     "n": "Royal College of Physicians",
+     "u": "https://history.rcplondon.ac.uk/blog/charlatanical-knavery"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

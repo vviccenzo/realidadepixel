@@ -1,3 +1,40 @@
 {
- "arquivo": "monstro-do-lago-ness-procuraram-o-dna-dele-narrado"
+ "arquivo": "monstro-do-lago-ness-procuraram-o-dna-dele-narrado",
+ "titulo": "Lago Ness",
+ "pergunta": "o DNA da água acha o monstro?",
+ "tags": "#lagoness #misterio #dna #ciencia #curiosidades #pixelart #shorts",
+ "tema": 416,
+ "onda": 7,
+ "fatos": [
+  {
+   "t": "De 250 amostras de água saiu DNA de enguia em quase todas e nada de réptil (2019); o tamanho da enguia não dá pra saber",
+   "s": [
+    {
+     "n": "Univ. de Otago",
+     "u": "https://www.otago.ac.nz/news/newsroom/first-edna-study-of-loch-ness-points-to-something-fishy"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A foto famosa de 1934 era um submarino de brinquedo com uma cabeça moldada",
+   "s": [
+    {
+     "n": "PBS NOVA",
+     "u": "https://www.pbs.org/wgbh/nova/lochness/legend3.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O lago ficou debaixo de geleira na última era do gelo, e o plesiossauro sumiu há 66 milhões de anos",
+   "s": [
+    {
+     "n": "CBC",
+     "u": "https://www.cbc.ca/lite/story/1.6542710"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

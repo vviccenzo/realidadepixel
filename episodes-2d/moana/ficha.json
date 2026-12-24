@@ -1,3 +1,24 @@
 {
- "arquivo": "moana-navegar-sem-bussola-narrado"
+ "arquivo": "moana-navegar-sem-bussola-narrado",
+ "titulo": "Moana",
+ "pergunta": "dá pra cruzar o oceano sem mapa?",
+ "tags": "#moana #disney #navegacao #ciencia #curiosidades #pixelart #shorts",
+ "tema": 411,
+ "onda": 7,
+ "fatos": [
+  {
+   "t": "Em 1976 a canoa Hokulea foi do Havaí ao Taiti, uns 4.000 km, em 34 dias e sem instrumento",
+   "s": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Hokulea"
+    },
+    {
+     "n": "National Geographic",
+     "u": "https://www.nationalgeographic.com/history/article/woman-navigated-3000-mile-pacific-voyage-without-maps-technology"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

@@ -1,3 +1,30 @@
 {
- "arquivo": "efeito-borboleta-o-erro-que-mudou-o-tempo-narrado"
+ "arquivo": "efeito-borboleta-o-erro-que-mudou-o-tempo-narrado",
+ "titulo": "Efeito Borboleta",
+ "pergunta": "uma borboleta causa um tornado?",
+ "tags": "#efeitoborboleta #caos #ciencia #ciencia #curiosidades #pixelart #shorts",
+ "tema": 422,
+ "onda": 7,
+ "fatos": [
+  {
+   "t": "Em 1961 Lorenz digitou 0,506 no lugar de 0,506127, e a previsão mudou toda",
+   "s": [
+    {
+     "n": "MIT Technology Review",
+     "u": "https://www.technologyreview.com/2011/02/22/196987/when-the-butterfly-effect-took-flight/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O limite da previsão do tempo é de umas duas semanas",
+   "s": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Edward_Norton_Lorenz"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

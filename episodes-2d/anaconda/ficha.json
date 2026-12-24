@@ -1,3 +1,50 @@
 {
- "arquivo": "anaconda-a-cobra-que-engole-gente-narrado"
+ "arquivo": "anaconda-a-cobra-que-engole-gente-narrado",
+ "titulo": "Anaconda",
+ "pergunta": "uma sucuri engole gente?",
+ "tags": "#anaconda #cobra #natureza #ciencia #curiosidades #pixelart #shorts",
+ "tema": 417,
+ "onda": 7,
+ "fatos": [
+  {
+   "t": "O recorde da sucuri é de 227 kg e 8,43 m",
+   "s": [
+    {
+     "n": "Museu de História Natural",
+     "u": "https://www.nhm.ac.uk/discover/what-is-the-biggest-snake-in-the-world.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Nenhum caso de sucuri comendo gente foi confirmado",
+   "s": [
+    {
+     "n": "Discover Wildlife",
+     "u": "https://www.discoverwildlife.com/reptiles/green-anaconda"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O aperto para o sangue em segundos, visto com jiboia e rato (2015)",
+   "s": [
+    {
+     "n": "J. of Experimental Biology",
+     "u": "https://cob.silverchair.com/jeb/article-pdf/218/14/2279/1912498/jeb121384.pdf"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A titanoboa tinha uns 13 m e mais de uma tonelada",
+   "s": [
+    {
+     "n": "Florida Museum",
+     "u": "https://www.floridamuseum.ufl.edu/100years/titanoboa/"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

@@ -1,3 +1,24 @@
 {
- "arquivo": "homem-areia-corpo-feito-de-areia-narrado"
+ "arquivo": "homem-areia-corpo-feito-de-areia-narrado",
+ "titulo": "Homem-Areia",
+ "pergunta": "dá pra ter um corpo de areia?",
+ "tags": "#homemaranha #marvel #fisica #ciencia #curiosidades #pixelart #shorts",
+ "tema": 406,
+ "onda": 7,
+ "fatos": [
+  {
+   "t": "Com 1% de água, um castelo de areia chega a 5 m; a água faz pontes entre os grãos",
+   "s": [
+    {
+     "n": "Scientific Reports",
+     "u": "https://www.nature.com/articles/srep00549"
+    },
+    {
+     "n": "Univ. de Amsterdã",
+     "u": "https://www.uva.nl/en/content/news/news/2012/08/how-do-you-make-the-perfect-sandcastle.html"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

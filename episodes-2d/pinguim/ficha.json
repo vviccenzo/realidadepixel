@@ -1,3 +1,24 @@
 {
- "arquivo": "os-pinguins-de-madagascar-dez-mil-cochilos-por-dia-narrado"
+ "arquivo": "os-pinguins-de-madagascar-dez-mil-cochilos-por-dia-narrado",
+ "titulo": "Pinguins de Madagascar",
+ "pergunta": "dá pra dormir de 4 em 4 segundos?",
+ "tags": "#madagascar #pinguim #sono #ciencia #curiosidades #pixelart #shorts",
+ "tema": 419,
+ "onda": 7,
+ "fatos": [
+  {
+   "t": "O pinguim-de-barbicha cochila mais de 10 mil vezes por dia, uns 4 segundos cada, e soma 11 horas (2023)",
+   "s": [
+    {
+     "n": "Scientific American",
+     "u": "https://www.scientificamerican.com/article/penguins-take-more-than-10-000-mini-naps-every-day/"
+    },
+    {
+     "n": "Max Planck",
+     "u": "https://www.mpg.de/21169426/1127-orni-penguins-nesting-in-a-dangerous-environment-obtain-large-quantities-of-sleep-via-seconds-long-microsleeps-154562-x"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

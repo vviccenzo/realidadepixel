@@ -1,3 +1,44 @@
 {
- "arquivo": "turma-da-monica-comer-uma-melancia-inteira-narrado"
+ "arquivo": "turma-da-monica-comer-uma-melancia-inteira-narrado",
+ "titulo": "Turma da Mônica",
+ "pergunta": "cabe uma melancia inteira na barriga?",
+ "tags": "#turmadamonica #magali #corpohumano #ciencia #curiosidades #pixelart #shorts",
+ "tema": 413,
+ "onda": 7,
+ "fatos": [
+  {
+   "t": "Vazio, o estômago tem meio litro; cheio, de 1 a 2; o de competidor chega a uns 4",
+   "s": [
+    {
+     "n": "Live Science",
+     "u": "https://www.livescience.com/health/how-much-can-your-stomach-expand-after-a-big-meal"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Num teste de 2007, uma pessoa comum parou em 7 cachorros-quentes e o competidor comeu 36 em dez minutos",
+   "s": [
+    {
+     "n": "Penn Medicine",
+     "u": "https://pennmedicine.org/news/news-blog/2014/july/eating-competitively-penn-gast"
+    },
+    {
+     "n": "Popular Science",
+     "u": "https://www.popsci.com/science/article/2012-02/fyi-do-competitive-eaters-have-unusual-stomachs/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Melancia é 92% água",
+   "s": [
+    {
+     "n": "Cleveland Clinic",
+     "u": "https://health.clevelandclinic.org/benefits-of-watermelon"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

@@ -1,3 +1,24 @@
 {
- "arquivo": "a-mumia-ouvir-a-voz-de-um-morto-narrado"
+ "arquivo": "a-mumia-ouvir-a-voz-de-um-morto-narrado",
+ "titulo": "A Múmia",
+ "pergunta": "dá pra ouvir a voz de um morto?",
+ "tags": "#amumia #egito #historia #ciencia #curiosidades #pixelart #shorts",
+ "tema": 408,
+ "onda": 7,
+ "fatos": [
+  {
+   "t": "A garganta de Nesyamun, de 3 mil anos, foi medida em tomografia, impressa em 3D e fez um som em 2020",
+   "s": [
+    {
+     "n": "PMC6978302",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6978302"
+    },
+    {
+     "n": "Science News",
+     "u": "https://www.sciencenews.org/article/3d-printed-vocal-tract-ancient-mummy-voice-speak-beyond-grave"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

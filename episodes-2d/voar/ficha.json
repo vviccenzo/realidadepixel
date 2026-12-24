@@ -1,3 +1,35 @@
 {
- "arquivo": "superman-voar-sem-asa-narrado"
+ "arquivo": "superman-voar-sem-asa-narrado",
+ "titulo": "Superman",
+ "pergunta": "dá pra voar sem asa?",
+ "tags": "#superman #dc #fisica #ciencia #curiosidades #pixelart #shorts",
+ "tema": 25,
+ "onda": 7,
+ "fatos": [
+  {
+   "t": "Potência para pairar: um helicóptero movido a pedal precisou de quatro hélices enormes para ficar 64 segundos no ar.",
+   "s": [
+    {
+     "n": "Dezeen",
+     "u": "https://www.dezeen.com/2013/07/15/human-powered-helicopter-wins-sikorsky-prize/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Sem nada: o corpo não empurra ar suficiente.",
+   "s": [],
+   "c": "conta"
+  },
+  {
+   "t": "Em 2018 um avião sem peça móvel voou 60 m empurrado por vento elétrico, com 40.000 volts",
+   "s": [
+    {
+     "n": "MIT",
+     "u": "https://news.mit.edu/2018/first-ionic-wind-plane-no-moving-parts-1121"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

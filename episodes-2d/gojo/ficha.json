@@ -1,3 +1,29 @@
 {
- "arquivo": "jujutsu-kaisen-ninguem-nunca-encosta-narrado"
+ "arquivo": "jujutsu-kaisen-ninguem-nunca-encosta-narrado",
+ "titulo": "Jujutsu Kaisen",
+ "pergunta": "você encosta mesmo nas coisas?",
+ "tags": "#jujutsukaisen #gojo #fisica #ciencia #curiosidades #pixelart #shorts",
+ "tema": 423,
+ "onda": 7,
+ "fatos": [
+  {
+   "t": "As nuvens de elétrons não dividem o mesmo lugar, e o empurrão entre elas é o que você sente ao tocar",
+   "s": [
+    {
+     "n": "Science Focus",
+     "u": "https://www.sciencefocus.com/qanda/touch-illusion-sense"
+    },
+    {
+     "n": "WTAMU",
+     "u": "https://wtamu.edu/~cbaird/sq/2013/04/16/do-atoms-ever-actually-touch-each-other/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Metade, mais um quarto, mais um oitavo e assim sem parar soma exatamente 1",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

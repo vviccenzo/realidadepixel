@@ -1,3 +1,34 @@
 {
- "arquivo": "one-piece-espada-que-corta-aco-narrado"
+ "arquivo": "one-piece-espada-que-corta-aco-narrado",
+ "titulo": "One Piece",
+ "pergunta": "uma espada corta aço?",
+ "tags": "#onepiece #zoro #fisica #ciencia #curiosidades #pixelart #shorts",
+ "tema": 16,
+ "onda": 7,
+ "fatos": [
+  {
+   "t": "Uma katana cortou chapa fina, de 0,4 mm; aço grosso estraga o fio",
+   "s": [
+    {
+     "n": "True Katana",
+     "u": "https://truekatana.com/knowledge-base/541/can-a-japanese-katana-cut-through-steel"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Jato de água com areia corta mais de 30 cm de aço, com um fio fino a quase quatro vezes a velocidade do som",
+   "s": [
+    {
+     "n": "Flow",
+     "u": "https://www.flowwaterjet.com/Learn/How-Waterjet-Works"
+    },
+    {
+     "n": "The Fabricator",
+     "u": "https://www.thefabricator.com/thefabricator/article/waterjetcutting/pressure-matters-in-abrasive-waterjet-cutting"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

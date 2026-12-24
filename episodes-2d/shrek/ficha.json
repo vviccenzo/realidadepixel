@@ -1,3 +1,24 @@
 {
- "arquivo": "shrek-vela-de-cera-de-ouvido-narrado"
+ "arquivo": "shrek-vela-de-cera-de-ouvido-narrado",
+ "titulo": "Shrek",
+ "pergunta": "dá pra fazer vela com cera de ouvido?",
+ "tags": "#shrek #baleia #natureza #ciencia #curiosidades #pixelart #shorts",
+ "tema": 404,
+ "onda": 7,
+ "fatos": [
+  {
+   "t": "Um tampão de cera de baleia-azul tinha 25 cm e guardava a vida dela em camadas",
+   "s": [
+    {
+     "n": "Nature News",
+     "u": "https://www.nature.com/news/whale-earwax-a-time-capsule-for-stress-and-toxins-1.13750"
+    },
+    {
+     "n": "Live Science",
+     "u": "https://www.livescience.com/39727-blue-whale-earwax-chemical-archive.html"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

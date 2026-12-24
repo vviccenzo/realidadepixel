@@ -1,3 +1,30 @@
 {
- "arquivo": "os-flintstones-gente-com-dinossauro-narrado"
+ "arquivo": "os-flintstones-gente-com-dinossauro-narrado",
+ "titulo": "Os Flintstones",
+ "pergunta": "gente e dinossauro viveram juntos?",
+ "tags": "#osflintstones #dinossauro #historia #ciencia #curiosidades #pixelart #shorts",
+ "tema": 403,
+ "onda": 7,
+ "fatos": [
+  {
+   "t": "Quando o último dinossauro grande sumiu faltavam uns 65 milhões de anos pra primeira pessoa",
+   "s": [
+    {
+     "n": "USGS",
+     "u": "https://pubs.usgs.gov/gip/dinosaurs/together.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O tiranossauro viveu mais perto de você do que do estegossauro",
+   "s": [
+    {
+     "n": "USGS",
+     "u": "https://pubs.usgs.gov/gip/dinosaurs/together.html"
+    }
+   ],
+   "c": "conta"
+  }
+ ]
 }

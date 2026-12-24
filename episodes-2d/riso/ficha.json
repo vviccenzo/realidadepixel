@@ -1,3 +1,30 @@
 {
- "arquivo": "coringa-o-riso-que-ninguem-conseguia-parar-narrado"
+ "arquivo": "coringa-o-riso-que-ninguem-conseguia-parar-narrado",
+ "titulo": "Coringa",
+ "pergunta": "dá pra rir sem conseguir parar?",
+ "tags": "#coringa #mente #historia #ciencia #curiosidades #pixelart #shorts",
+ "tema": 409,
+ "onda": 7,
+ "fatos": [
+  {
+   "t": "Em 1962, na Tanganica, três alunas começaram, 95 de 159 tiveram crises, e a escola fechou",
+   "s": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Tanganyika_laughter_epidemic"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Ao ouvir riso, o cérebro já prepara os músculos do rosto",
+   "s": [
+    {
+     "n": "Nature News",
+     "u": "https://www.nature.com/news/2006/061211/full/news061211-7.html"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }
