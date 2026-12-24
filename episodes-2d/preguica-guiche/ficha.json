@@ -1,3 +1,54 @@
 {
- "arquivo": "zootopia-preguica-do-guiche-narrado"
+ "arquivo": "zootopia-preguica-do-guiche-narrado",
+ "titulo": "Zootopia",
+ "pergunta": "a preguiça é lenta por preguiça?",
+ "tags": "#zootopia #disney #natureza #ciencia #curiosidades #pixelart #shorts",
+ "tema": 313,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "É o mamífero de metabolismo mais lento que não hiberna",
+   "s": [
+    {
+     "n": "Scientific American",
+     "u": "https://www.scientificamerican.com/article/it-s-official-three-toed-sloths-are-the-slowest-mammals-on-earth/"
+    },
+    {
+     "n": "The Conversation",
+     "u": "https://theconversation.com/sloths-arent-lazy-their-slowness-is-a-survival-skill-63568"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Uma folha pode levar um mês para ser digerida",
+   "s": [
+    {
+     "n": "Discover Wildlife",
+     "u": "https://www.discoverwildlife.com/mammals/why-are-sloths-so-slow"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Desce da árvore cerca de uma vez por semana",
+   "s": [
+    {
+     "n": "Zoológico Nacional",
+     "u": "https://www.nationalzoo.si.edu/node/11358"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Anda uns 38 m por dia",
+   "s": [
+    {
+     "n": "Mental Floss",
+     "u": "https://www.mentalfloss.com/animals/why-are-sloths-so-slow"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

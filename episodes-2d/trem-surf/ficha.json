@@ -1,3 +1,25 @@
 {
- "arquivo": "subway-surfers-correr-em-cima-do-trem-narrado"
+ "arquivo": "subway-surfers-correr-em-cima-do-trem-narrado",
+ "titulo": "Subway Surfers",
+ "pergunta": "dá pra correr em cima do trem?",
+ "tags": "#subwaysurfers #games #fisica #ciencia #curiosidades #pixelart #shorts",
+ "tema": 364,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "Vento de 64 a 72 km/h já move uma pessoa de 45 kg",
+   "s": [
+    {
+     "n": "HowStuffWorks",
+     "u": "https://science.howstuffworks.com/nature/climate-weather/atmospheric/wind-can-blow-you-away-right-speed.htm"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A 80 km/h, o vento empurra o corpo com cerca de 230 N, uns 23 kg",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

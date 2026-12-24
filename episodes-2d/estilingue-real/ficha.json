@@ -1,3 +1,35 @@
 {
- "arquivo": "angry-birds-estilingue-gigante-narrado"
+ "arquivo": "angry-birds-estilingue-gigante-narrado",
+ "titulo": "Angry Birds",
+ "pergunta": "e se o estilingue existisse?",
+ "tags": "#angrybirds #games #fisica #ciencia #curiosidades #pixelart #shorts",
+ "tema": 318,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "Pelo movimento no jogo, o estilingue teria uns 5 m e o pássaro vermelho uns 70 cm",
+   "s": [
+    {
+     "n": "Engadget, sobre a análise da Wired",
+     "u": "https://www.engadget.com/2010/10/12/more-info-about-the-physics-of-angry-birds-than-you-need-to-know/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O lançamento medido no jogo é de uns 23 m/s, uns 80 km/h",
+   "s": [
+    {
+     "n": "MacStories, sobre a análise da Wired",
+     "u": "https://www.macstories.net/links/gravitational-force-in-angry-birds-space-analyzed/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Uma bola de 70 cm com a densidade de uma ave pesa uns 90 kg; acelerar a 80 km/h em 2,5 m dá uns 10 g",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

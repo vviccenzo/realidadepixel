@@ -1,3 +1,20 @@
 {
- "arquivo": "bob-esponja-esponja-que-se-monta-narrado"
+ "arquivo": "bob-esponja-esponja-que-se-monta-narrado",
+ "titulo": "Bob Esponja",
+ "pergunta": "uma esponja se monta de novo?",
+ "tags": "#bobesponja #natureza #desenho #ciencia #curiosidades #pixelart #shorts",
+ "tema": 71,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "Sim: em 1907, um cientista passou uma esponja por uma peneira de seda, e as células se juntaram de novo numa esponja nova.",
+   "s": [
+    {
+     "n": "Linda Hall Library",
+     "u": "https://www.lindahall.org/about/news/scientist-of-the-day/henry-van-peters-wilson/"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

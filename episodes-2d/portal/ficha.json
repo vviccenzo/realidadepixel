@@ -1,3 +1,25 @@
 {
- "arquivo": "portal-pistola-de-portais-narrado"
+ "arquivo": "portal-pistola-de-portais-narrado",
+ "titulo": "Portal",
+ "pergunta": "e se a pistola de portal existisse?",
+ "tags": "#portal #games #fisica #ciencia #curiosidades #pixelart #shorts",
+ "tema": 68,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "O recorde de teletransporte: 1.400 km, mas só do estado de um fóton.",
+   "s": [
+    {
+     "n": "Ren et al., 2017",
+     "u": "https://arxiv.org/abs/1707.00934"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Caindo de 10 m, a velocidade é de uns 50 km/h",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

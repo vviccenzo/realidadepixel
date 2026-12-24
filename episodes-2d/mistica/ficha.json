@@ -1,3 +1,30 @@
 {
- "arquivo": "x-men-mistica-mudar-de-aparencia-narrado"
+ "arquivo": "x-men-mistica-mudar-de-aparencia-narrado",
+ "titulo": "X-Men: Mística",
+ "pergunta": "dá pra mudar de aparência?",
+ "tags": "#xmen #marvel #natureza #ciencia #curiosidades #pixelart #shorts",
+ "tema": 32,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "A cor muda com bolsinhas de pigmento puxadas por músculos",
+   "s": [
+    {
+     "n": "Smithsonian Ocean",
+     "u": "https://ocean.si.edu/ocean-life/invertebrates/how-octopuses-and-squids-change-color"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "As papilas mudam a textura da pele",
+   "s": [
+    {
+     "n": "Univ. de Cambridge",
+     "u": "https://cam.ac.uk/research/news/scientists-discover-the-secrets-behind-the-cuttlefishs-3d-invisibility-cloak"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

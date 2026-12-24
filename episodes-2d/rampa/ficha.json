@@ -1,3 +1,25 @@
 {
- "arquivo": "gta-6-carro-que-salta-predios-narrado"
+ "arquivo": "gta-6-carro-que-salta-predios-narrado",
+ "titulo": "GTA 6",
+ "pergunta": "dá pra saltar um prédio de carro?",
+ "tags": "#gta6 #games #carros #ciencia #curiosidades #pixelart #shorts",
+ "tema": 365,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "O maior salto de picape em rampa é de 115,64 m, de Bryce Menzies, em 2016",
+   "s": [
+    {
+     "n": "Guinness",
+     "u": "https://www.guinnessworldrecords.com/world-records/longest-pickup-truck-ramp-jump"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Saltar 115 m saindo a 25 graus pede uns 140 km/h; cair de 30 m é bater a quase 90 km/h",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

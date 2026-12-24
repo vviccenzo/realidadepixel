@@ -1,3 +1,29 @@
 {
- "arquivo": "chapolin-pilula-que-encolhe-narrado"
+ "arquivo": "chapolin-pilula-que-encolhe-narrado",
+ "titulo": "Chapolin Colorado",
+ "pergunta": "se você encolhe, o peso some?",
+ "tags": "#chapolin #chaves #fisica #ciencia #curiosidades #pixelart #shorts",
+ "tema": 361,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "Heróis do tamanho de inseto respirariam como no topo do Everest",
+   "s": [
+    {
+     "n": "APS",
+     "u": "https://archive.aps.org/dfd/2018/e19/3"
+    },
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2018/11/181119064014.htm"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Dez vezes menor com 70 kg: mil vezes mais denso que a água, uns 50 vezes o ouro. Virando energia: uns 1.500 megatons, 30 vezes a maior bomba testada",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

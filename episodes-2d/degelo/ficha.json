@@ -1,3 +1,34 @@
 {
- "arquivo": "capitao-america-congelar-e-acordar-narrado"
+ "arquivo": "capitao-america-congelar-e-acordar-narrado",
+ "titulo": "Capitão América",
+ "pergunta": "dá pra congelar e acordar no futuro?",
+ "tags": "#capitaoamerica #marvel #gelo #ciencia #curiosidades #pixelart #shorts",
+ "tema": 53,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "A rã congela até 65% da água do corpo e volta na primavera",
+   "s": [
+    {
+     "n": "PBS NOVA",
+     "u": "https://www.pbs.org/wgbh/nova/article/costanzo-cryobiology/"
+    },
+    {
+     "n": "National Park Service",
+     "u": "https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Um bebê nasceu em 26/07/2025 de um embrião guardado desde 1994",
+   "s": [
+    {
+     "n": "Guinness",
+     "u": "https://www.guinnessworldrecords.com/news/2025/8/the-30-year-old-infant-worlds-oldest-baby-born-from-embryo-frozen-in-1994"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

@@ -1,3 +1,34 @@
 {
- "arquivo": "rei-leao-rugido-do-mufasa-narrado"
+ "arquivo": "rei-leao-rugido-do-mufasa-narrado",
+ "titulo": "O Rei Leão",
+ "pergunta": "de quão longe dá pra ouvir o Mufasa?",
+ "tags": "#oreileao #disney #leao #ciencia #curiosidades #pixelart #shorts",
+ "tema": 315,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "Na savana aberta, o rugido pode ser ouvido a mais de 8 km",
+   "s": [
+    {
+     "n": "Zoológico Nacional, Smithsonian",
+     "u": "https://nationalzoo.si.edu/animals/news/do-lions-actually-purr-and-other-questions-answered"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O rugido chega a 114 decibéis de perto; as pregas vocais são quadradas e com gordura",
+   "s": [
+    {
+     "n": "Smithsonian",
+     "u": "https://www.smithsonianmag.com/science-nature/secrets-of-a-lions-roar-126395997/"
+    },
+    {
+     "n": "EurekAlert",
+     "u": "https://www.eurekalert.org/news-releases/535717"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

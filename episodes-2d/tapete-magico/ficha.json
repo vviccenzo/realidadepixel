@@ -1,3 +1,30 @@
 {
- "arquivo": "aladdin-tapete-que-voa-narrado"
+ "arquivo": "aladdin-tapete-que-voa-narrado",
+ "titulo": "Aladdin",
+ "pergunta": "já fizeram um tapete voador?",
+ "tags": "#aladdin #disney #tecnologia #ciencia #curiosidades #pixelart #shorts",
+ "tema": 309,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "Uma folha de plástico de uns 10 cm se move ondulando sobre um colchão de ar, ainda presa por fios",
+   "s": [
+    {
+     "n": "Phys.org",
+     "u": "https://phys.org/news/2011-10-carpet-princeton-team-plastic-sheet.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A conta do tapete que ondula é de 2007, de um matemático de Harvard",
+   "s": [
+    {
+     "n": "Harvard",
+     "u": "https://seas.harvard.edu/news/2007/12/physicists-make-ripples-their-magic-carpet"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

@@ -1,3 +1,24 @@
 {
- "arquivo": "doutor-estranho-parar-o-tempo-narrado"
+ "arquivo": "doutor-estranho-parar-o-tempo-narrado",
+ "titulo": "Doutor Estranho",
+ "pergunta": "o que você veria com o tempo parado?",
+ "tags": "#doutorestranho #marvel #tempo #ciencia #curiosidades #pixelart #shorts",
+ "tema": 120,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "Sem luz chegando ao olho, tudo escuro; o ar parado prende você",
+   "s": [
+    {
+     "n": "Live Science",
+     "u": "https://www.livescience.com/can-time-stop.html"
+    },
+    {
+     "n": "Discovery",
+     "u": "https://discovery.com/science/What-Would-Happen-If-You-Stopped-Time"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

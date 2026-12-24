@@ -1,3 +1,30 @@
 {
- "arquivo": "homem-formiga-forca-de-formiga-narrado"
+ "arquivo": "homem-formiga-forca-de-formiga-narrado",
+ "titulo": "Homem-Formiga",
+ "pergunta": "e se você tivesse força de formiga?",
+ "tags": "#homemformiga #marvel #natureza #ciencia #curiosidades #pixelart #shorts",
+ "tema": 103,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "O pescoço da formiga: aguenta de 3.400 a 5.000 vezes o peso dela.",
+   "s": [
+    {
+     "n": "Ohio State",
+     "u": "https://news.osu.edu/with-their-amazing-necks-ants-dont-need-high-hopes-to-do-heavy-lifting/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "No Remo: 5.000 × 70 kg = 350 toneladas.",
+   "s": [],
+   "c": "conta"
+  },
+  {
+   "t": "Por que não escala: o músculo cresce com a área, o peso com o volume.",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

@@ -1,3 +1,40 @@
 {
- "arquivo": "tempestade-controlar-raios-e-chuva-narrado"
+ "arquivo": "tempestade-controlar-raios-e-chuva-narrado",
+ "titulo": "X-Men: Tempestade",
+ "pergunta": "dá pra mandar no raio e na chuva?",
+ "tags": "#xmen #marvel #raio #ciencia #curiosidades #pixelart #shorts",
+ "tema": 28,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "A energia de um raio: cerca de 300 milhões de volts e 30 mil ampères.",
+   "s": [
+    {
+     "n": "NWS",
+     "u": "https://www.weather.gov/safety/lightning-power"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Semear nuvens fez nevar em testes, mas precisa da nuvem",
+   "s": [
+    {
+     "n": "Univ. do Colorado",
+     "u": "https://www.colorado.edu/today/2020/02/24/cloud-seeding"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Um foguete com fio de cobre puxa o raio",
+   "s": [
+    {
+     "n": "Univ. da Flórida",
+     "u": "https://research.ufl.edu/publications/explore/v03n2/lightning.html"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

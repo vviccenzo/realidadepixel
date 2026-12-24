@@ -1,3 +1,35 @@
 {
- "arquivo": "pegaso-cavalo-com-asas-narrado"
+ "arquivo": "pegaso-cavalo-com-asas-narrado",
+ "titulo": "Pégaso",
+ "pergunta": "um cavalo voaria com asas?",
+ "tags": "#pegaso #mitologia #natureza #ciencia #curiosidades #pixelart #shorts",
+ "tema": 90,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "O limite das aves: a maior ave voadora da história pesava uns 70 kg.",
+   "s": [
+    {
+     "n": "National Geographic",
+     "u": "https://www.nationalgeographic.com/science/article/argentavis-the-largest-flying-bird-was-a-master-glider"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O maior animal voador tinha 11 a 13 m de asa e 200 a 250 kg",
+   "s": [
+    {
+     "n": "Guinness",
+     "u": "https://www.guinnessworldrecords.com/world-records/70327-largest-flying-creature"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Pela mesma proporção, 500 kg pedem uns 15 m de asa",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

@@ -1,3 +1,35 @@
 {
- "arquivo": "aquaman-mergulho-mais-fundo-narrado"
+ "arquivo": "aquaman-mergulho-mais-fundo-narrado",
+ "titulo": "Aquaman",
+ "pergunta": "até onde dá pra descer sem ar?",
+ "tags": "#aquaman #dc #mergulho #ciencia #curiosidades #pixelart #shorts",
+ "tema": 344,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "O recorde é 253,2 m, em 2012, e o mergulhador passou mal na volta",
+   "s": [
+    {
+     "n": "Guinness",
+     "u": "https://guinnessworldrecords.com/world-records/673884-deepest-no-limit-freedive-male"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O mergulhador teve doença da descompressão grave depois do mergulho",
+   "s": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Herbert_Nitsch"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A 253 m a pressão é de 26 atmosferas: uns 25 kg por cm², e 6 litros de ar viram 0,23 litro",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

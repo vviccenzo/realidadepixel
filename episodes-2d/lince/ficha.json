@@ -1,3 +1,30 @@
 {
- "arquivo": "x-men-lince-negra-atravessar-parede-narrado"
+ "arquivo": "x-men-lince-negra-atravessar-parede-narrado",
+ "titulo": "X-Men: Lince Negra",
+ "pergunta": "dá pra atravessar uma parede?",
+ "tags": "#xmen #marvel #fisica #ciencia #curiosidades #pixelart #shorts",
+ "tema": 35,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "A memória de um pendrive grava com elétrons que atravessam uma barreira por efeito túnel",
+   "s": [
+    {
+     "n": "Yale",
+     "u": "https://volga.eng.yale.edu/teaching-resources/flash-drives/methods-and-materials"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Estudantes calcularam a chance de uma pessoa inteira passar: não é zero, mas é absurdamente pequena",
+   "s": [
+    {
+     "n": "Univ. de Leicester",
+     "u": "https://journals.le.ac.uk/index.php/pst/article/download/903/835/1823"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

@@ -1,3 +1,30 @@
 {
- "arquivo": "quarteto-fantastico-homem-que-estica-narrado"
+ "arquivo": "quarteto-fantastico-homem-que-estica-narrado",
+ "titulo": "Quarteto Fantástico",
+ "pergunta": "até onde a pele estica?",
+ "tags": "#quartetofantastico #marvel #corpohumano #ciencia #curiosidades #pixelart #shorts",
+ "tema": 363,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "O recorde é de 15,8 cm, de Garry Turner, que tem síndrome de Ehlers-Danlos",
+   "s": [
+    {
+     "n": "Guinness",
+     "u": "https://www.guinnessworldrecords.com/world-records/72387-stretchiest-skin.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A pele humana estica cerca de 50%",
+   "s": [
+    {
+     "n": "Univ. de Toronto",
+     "u": "https://www.eurekalert.org/multimedia/643408"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

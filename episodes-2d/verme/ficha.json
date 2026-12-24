@@ -1,3 +1,49 @@
 {
- "arquivo": "duna-verme-gigante-do-deserto-narrado"
+ "arquivo": "duna-verme-gigante-do-deserto-narrado",
+ "titulo": "Duna",
+ "pergunta": "um verme de 400 metros respira?",
+ "tags": "#duna #ficcaocientifica #monstros #ciencia #curiosidades #pixelart #shorts",
+ "tema": 362,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "Vermes não têm pulmão e respiram pela pele, o que limita o tamanho",
+   "s": [
+    {
+     "n": "Univ. de Utah",
+     "u": "https://www.biology.utah.edu/faculty-news/the-science-of-the-sandworms-of-dune/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O lagarto peixe-de-areia tem uns 10 cm e nada na areia ondulando, com as patas coladas",
+   "s": [
+    {
+     "n": "Georgia Tech",
+     "u": "https://hg.gatech.edu/node/46266"
+    },
+    {
+     "n": "Scientific American",
+     "u": "https://www.scientificamerican.com/blog/news-blog/a-lizard-that-swims-through-sand-2009-07-16/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A maior minhoca relatada tinha 6,7 m; há cientistas que duvidam",
+   "s": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Microchaetus_rappi"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "400 m por 40 m de largura: uns 500 mil m³, 500 mil toneladas",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

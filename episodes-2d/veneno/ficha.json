@@ -1,3 +1,44 @@
 {
- "arquivo": "jurassic-park-dinossauro-que-cospe-veneno-narrado"
+ "arquivo": "jurassic-park-dinossauro-que-cospe-veneno-narrado",
+ "titulo": "Jurassic Park",
+ "pergunta": "aquele dinossauro cuspia veneno?",
+ "tags": "#jurassicpark #dinossauros #cobra #ciencia #curiosidades #pixelart #shorts",
+ "tema": 110,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "A naja-cuspideira acerta: em testes, acertou os olhos de 80% a 100% das vezes.",
+   "s": [
+    {
+     "n": "National Geographic",
+     "u": "https://www.nationalgeographic.com/animals/article/news-cobras-venom-eyes-perfect-aim"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O alcance: o jato passa de 2 m e mira um alvo em movimento a até 1,5 m.",
+   "s": [
+    {
+     "n": "National Geographic",
+     "u": "https://www.nationalgeographic.com/science/article/how-spitting-cobras-shoot-for-the-eyes"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O Dilophosaurus tinha uns 6 m, sem gola e sem sinal de veneno",
+   "s": [
+    {
+     "n": "National Geographic",
+     "u": "https://www.nationalgeographic.com/science/article/jurassic-park-got-almost-everything-wrong-about-iconic-dinosaur-dilophosaurus"
+    },
+    {
+     "n": "Univ. do Texas",
+     "u": "https://www.jsg.utexas.edu/news/2020/07/famous-jurassic-park-dinosaur-is-less-lizard-more-bird/"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

@@ -1,3 +1,30 @@
 {
- "arquivo": "assassins-creed-memoria-dos-avos-narrado"
+ "arquivo": "assassins-creed-memoria-dos-avos-narrado",
+ "titulo": "Assassin's Creed",
+ "pergunta": "dá pra herdar a memória do avô?",
+ "tags": "#assassinscreed #games #dna #ciencia #curiosidades #pixelart #shorts",
+ "tema": 66,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "Filhotes e netos de ratinhos treinados reagiram ao mesmo cheiro",
+   "s": [
+    {
+     "n": "Emory",
+     "u": "https://news.emory.edu/stories/2013/12/smell_epigenetics_ressler"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Os autores falam em sensibilidade, não em lembrança",
+   "s": [
+    {
+     "n": "National Geographic",
+     "u": "https://www.nationalgeographic.com/science/article/mice-inherit-specific-memories-because-epigenetics"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

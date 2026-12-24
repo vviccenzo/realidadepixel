@@ -1,3 +1,40 @@
 {
- "arquivo": "indiana-jones-geladeira-e-bomba-narrado"
+ "arquivo": "indiana-jones-geladeira-e-bomba-narrado",
+ "titulo": "Indiana Jones",
+ "pergunta": "a geladeira salva de uma bomba?",
+ "tags": "#indianajones #filmes #fisica #ciencia #curiosidades #pixelart #shorts",
+ "tema": 339,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "Físicos discordam: um grupo de Leicester diz que a radiação mataria; outros dizem que o tombo é que mataria",
+   "s": [
+    {
+     "n": "Fridge to Freedom, Leicester",
+     "u": "https://journals.le.ac.uk/index.php/pst/article/view/886"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Um cientista revisou a cena e deu chance zero",
+   "s": [
+    {
+     "n": "Overthinking It",
+     "u": "https://www.overthinkingit.com/2012/02/22/fridge-nuking-scientific-peer-review/2/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A lei de 1956 nos Estados Unidos obrigou geladeiras a abrir por dentro",
+   "s": [
+    {
+     "n": "CPSC",
+     "u": "https://www.cpsc.gov/s3fs-public/pdfs/blk_pdf_rsa.pdf"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

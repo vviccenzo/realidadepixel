@@ -1,3 +1,30 @@
 {
- "arquivo": "among-us-descobrir-o-mentiroso-narrado"
+ "arquivo": "among-us-descobrir-o-mentiroso-narrado",
+ "titulo": "Among Us",
+ "pergunta": "dá pra descobrir um mentiroso pelo rosto?",
+ "tags": "#amongus #games #mente #ciencia #curiosidades #pixelart #shorts",
+ "tema": 366,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "Em 206 pesquisas, a média de acerto foi pouco menor que 54%, e profissionais não foram melhores",
+   "s": [
+    {
+     "n": "Bond e DePaulo, 2006",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/16859438/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Quem mente quase não dá sinais no comportamento",
+   "s": [
+    {
+     "n": "Hartwig e Bond, 2011",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/21707129/"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

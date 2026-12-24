@@ -1,3 +1,40 @@
 {
- "arquivo": "cinderela-sapatinho-de-vidro-narrado"
+ "arquivo": "cinderela-sapatinho-de-vidro-narrado",
+ "titulo": "Cinderela",
+ "pergunta": "dá pra correr de sapato de vidro?",
+ "tags": "#cinderela #disney #fisica #ciencia #curiosidades #pixelart #shorts",
+ "tema": 307,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "Em pé o vidro aguenta; correndo, só com salto de até 1,15 cm (outra reportagem diz 1,5 cm)",
+   "s": [
+    {
+     "n": "HuffPost",
+     "u": "https://www.huffpost.com/entry/cinderellas-glass-slipper-wouldve-shattered_n_5681d41de4b06fa68880fcd6"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Pra correr sem quebrar, o salto teria no máximo 1,15 cm",
+   "s": [
+    {
+     "n": "National Geographic",
+     "u": "https://www.nationalgeographic.com/science/article/151223-physics-science-fairy-tales-comics"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Outro cálculo diz que vidro temperado aguentaria o salto",
+   "s": [
+    {
+     "n": "Gizmodo",
+     "u": "https://gizmodo.com/could-cinderellas-glass-slippers-physically-exist-witho-1671333073"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

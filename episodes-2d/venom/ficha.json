@@ -1,3 +1,40 @@
 {
- "arquivo": "venom-alguem-mora-em-voce-narrado"
+ "arquivo": "venom-alguem-mora-em-voce-narrado",
+ "titulo": "Venom",
+ "pergunta": "já tem alguém morando em você?",
+ "tags": "#venom #marvel #bacterias #ciencia #curiosidades #pixelart #shorts",
+ "tema": 36,
+ "onda": 5,
+ "fatos": [
+  {
+   "t": "Você já é um condomínio: um adulto tem uns 30 trilhões de células humanas. E tem mais ou menos o mesmo número de bactérias.",
+   "s": [
+    {
+     "n": "Sender, Fuchs e Milo, PLOS Biology 2016",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/4991899"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Uns 30 trilhões de células suas para uns 38 trilhões de bactérias, que pesam uns 200 g",
+   "s": [
+    {
+     "n": "PMC4991899",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4991899"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Ratos infectados pelo toxoplasma continuaram sem medo de gato por quatro meses",
+   "s": [
+    {
+     "n": "UC Berkeley",
+     "u": "https://news.berkeley.edu/2013/09/18/toxoplasma-infection-permanently-shifts-balance-in-cat-and-mouse-game"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }
