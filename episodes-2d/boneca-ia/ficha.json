@@ -1,3 +1,34 @@
 {
- "arquivo": "m3gan-boneca-com-inteligencia-artificial-narrado"
+ "arquivo": "m3gan-boneca-com-inteligencia-artificial-narrado",
+ "titulo": "M3GAN",
+ "pergunta": "uma boneca com IA pode ficar perigosa?",
+ "tags": "#m3gan #ia #filmes #ciencia #curiosidades #pixelart #shorts",
+ "tema": 356,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "Um ursinho com IA explicou como acender fósforo num teste e saiu de venda em 2025",
+   "s": [
+    {
+     "n": "PIRG",
+     "u": "https://pirg.org/washington/foundation/resources/ai-toys/"
+    },
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/2025/11/13/ai_toys_fmatches_knives_kink/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Robôs humanoides andam cerca de duas horas por carga; varia muito de modelo para modelo",
+   "s": [
+    {
+     "n": "Automation.com",
+     "u": "https://www.automation.com/article/humanoid-robots-lithium-ion-batteries"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

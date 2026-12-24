@@ -1,3 +1,40 @@
 {
- "arquivo": "avatar-brilhar-no-escuro-narrado"
+ "arquivo": "avatar-brilhar-no-escuro-narrado",
+ "titulo": "Avatar",
+ "pergunta": "o seu corpo brilha no escuro?",
+ "tags": "#avatar #pandora #corpohumano #ciencia #curiosidades #pixelart #shorts",
+ "tema": 107,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "Você já brilha: o corpo emite luz visível, mil vezes mais fraca do que o olho consegue ver.",
+   "s": [
+    {
+     "n": "Kobayashi et al., PLoS ONE 2009",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2707605/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Tem horário: o brilho é mais fraco às 10 h e mais forte às 16 h.",
+   "s": [
+    {
+     "n": "Live Science",
+     "u": "https://www.livescience.com/7799-strange-humans-glow-visible-light.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A petúnia que brilha usa genes de cogumelo e é vendida desde 2024 por 29 dólares nos Estados Unidos",
+   "s": [
+    {
+     "n": "Scientific American",
+     "u": "https://www.scientificamerican.com/article/this-genetically-engineered-petunia-glows-in-the-dark-and-could-be-yours-for-29/"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

@@ -1,3 +1,30 @@
 {
- "arquivo": "a-era-do-gelo-46-mil-anos-congelado-narrado"
+ "arquivo": "a-era-do-gelo-46-mil-anos-congelado-narrado",
+ "titulo": "A Era do Gelo",
+ "pergunta": "dá pra acordar depois de 46 mil anos?",
+ "tags": "#aeradogelo #gelo #natureza #ciencia #curiosidades #pixelart #shorts",
+ "tema": 314,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "Um verme do solo da Sibéria voltou a se mexer depois de cerca de 46 mil anos congelado",
+   "s": [
+    {
+     "n": "Estudo na PLOS Genetics",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10374039/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Embriões humanos guardados por 30 anos já viraram bebês",
+   "s": [
+    {
+     "n": "Guinness",
+     "u": "https://www.guinnessworldrecords.com/news/2025/8/the-30-year-old-infant-worlds-oldest-baby-born-from-embryo-frozen-in-1994"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

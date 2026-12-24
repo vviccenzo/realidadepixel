@@ -1,3 +1,30 @@
 {
- "arquivo": "wall-e-plantar-num-planeta-morto-narrado"
+ "arquivo": "wall-e-plantar-num-planeta-morto-narrado",
+ "titulo": "WALL-E",
+ "pergunta": "uma planta nasce num mundo morto?",
+ "tags": "#walle #pixar #lua #ciencia #curiosidades #pixelart #shorts",
+ "tema": 312,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "Plantas brotaram em solo trazido da Lua pelas Apollo 11, 12 e 17, mas cresceram estressadas",
+   "s": [
+    {
+     "n": "Natural History Museum",
+     "u": "https://www.nhm.ac.uk/discover/news/2022/may/plants-grown-lunar-soil-for-first-time.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Há cerca de 40 mil objetos rastreados em órbita, uns 11 mil deles satélites ativos",
+   "s": [
+    {
+     "n": "ESA, relatório de 2025",
+     "u": "https://www.esa.int/Space_Safety/Space_Debris/ESA_Space_Environment_Report_2025"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

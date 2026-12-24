@@ -1,3 +1,30 @@
 {
- "arquivo": "piratas-do-caribe-sentir-o-norte-narrado"
+ "arquivo": "piratas-do-caribe-sentir-o-norte-narrado",
+ "titulo": "Piratas do Caribe",
+ "pergunta": "o seu cérebro sente o norte?",
+ "tags": "#piratasdocaribe #natureza #cerebro #ciencia #curiosidades #pixelart #shorts",
+ "tema": 111,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "Talvez sim: girar um campo magnético do tamanho do da Terra mudou as ondas alfa do cérebro de alguns voluntários.",
+   "s": [
+    {
+     "n": "Wang et al., eNeuro 2019",
+     "u": "https://www.eneuro.org/content/6/2/ENEURO.0483-18.2019.abstract"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "No olho do pisco há uma proteína que reage a ímã, em laboratório",
+   "s": [
+    {
+     "n": "Oxford",
+     "u": "https://www.ox.ac.uk/news/science-blog/how-birds-sense-magnetic-field-earth-help-them-navigate"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

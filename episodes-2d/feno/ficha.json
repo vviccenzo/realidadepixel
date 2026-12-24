@@ -1,3 +1,34 @@
 {
- "arquivo": "assassins-creed-salto-de-fe-no-feno-narrado"
+ "arquivo": "assassins-creed-salto-de-fe-no-feno-narrado",
+ "titulo": "Assassin's Creed",
+ "pergunta": "o feno salva o salto de fé?",
+ "tags": "#assassinscreed #games #fisica #ciencia #curiosidades #pixelart #shorts",
+ "tema": 67,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "Queda de 20 m: chega a uns 70 km/h.",
+   "s": [],
+   "c": "conta"
+  },
+  {
+   "t": "Um metro e meio de feno segura uma queda de uns 12 m, com ferimento",
+   "s": [
+    {
+     "n": "Univ. de Leicester",
+     "u": "https://journals.le.ac.uk/ojs1/index.php/pst/article/view/2211"
+    },
+    {
+     "n": "Destructoid",
+     "u": "https://www.destructoid.com/scientists-dont-jump-off-buildings-into-haystacks-like-an-assassin/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "De 100 m, contando o ar, a chegada é a quase 160 km/h; parar em 1,5 m dá uns 67 g",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

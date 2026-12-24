@@ -1,3 +1,35 @@
 {
- "arquivo": "maquina-do-tempo-dar-pra-ver-o-passado-narrado"
+ "arquivo": "maquina-do-tempo-dar-pra-ver-o-passado-narrado",
+ "titulo": "A Máquina do Tempo",
+ "pergunta": "dá pra ver o passado?",
+ "tags": "#maquinadotempo #espaco #tempo #ciencia #curiosidades #pixelart #shorts",
+ "tema": 121,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "Earendel: luz de 12,9 bilhões de anos, de um tipo de estrela que vive bem menos",
+   "s": [
+    {
+     "n": "NASA",
+     "u": "https://science.nasa.gov/missions/webb/webb-reveals-colors-of-earendel-most-distant-star-ever-detected"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A galáxia mais distante confirmada é de 280 milhões de anos depois do começo do Universo",
+   "s": [
+    {
+     "n": "NASA",
+     "u": "https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Sol a 150 milhões de km: 8 minutos de luz; com o Universo em um ano, 280 milhões de anos caem em 8 de janeiro; 3 m de sala são 10 bilionésimos de segundo",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

@@ -1,3 +1,35 @@
 {
- "arquivo": "x-men-raio-que-sai-do-olho-narrado"
+ "arquivo": "x-men-raio-que-sai-do-olho-narrado",
+ "titulo": "X-Men: Ciclope",
+ "pergunta": "o olho aguenta disparar um laser?",
+ "tags": "#xmen #marvel #laser #ciencia #curiosidades #pixelart #shorts",
+ "tema": 38,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "Canhão laser de navio: 60 kW, já derrubou drone",
+   "s": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/High_Energy_Laser_with_Integrated_Optical-dazzler_and_Surveillance"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Caneta laser permitida tem até 5 mW, e apontar para o olho já machuca",
+   "s": [
+    {
+     "n": "FDA",
+     "u": "https://www.fda.gov/radiation-emitting-products/laser-products-and-instruments/important-information-laser-pointer-manufacturers"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "60 mil watts são 12 milhões de canetas; com metade virando calor numa cabeça de uns 5 kg, ela ferve em uns 18 segundos",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

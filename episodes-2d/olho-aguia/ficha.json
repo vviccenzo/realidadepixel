@@ -1,3 +1,40 @@
 {
- "arquivo": "gaviao-arqueiro-visao-de-aguia-narrado"
+ "arquivo": "gaviao-arqueiro-visao-de-aguia-narrado",
+ "titulo": "Gavião Arqueiro",
+ "pergunta": "e se você enxergasse como uma águia?",
+ "tags": "#gaviaoarqueiro #marvel #natureza #ciencia #curiosidades #pixelart #shorts",
+ "tema": 104,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "A águia: uma espécie australiana enxerga uns 140 ciclos por grau; o limite humano fica em uns 60.",
+   "s": [
+    {
+     "n": "Duke",
+     "u": "https://today.duke.edu/2018/05/details-look-sharp-people-may-be-blurry-their-pets"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Medido de verdade: em testes de comportamento, deu entre 132 e 143.",
+   "s": [
+    {
+     "n": "Reymond, Vision Research 1985",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/4090282/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A maioria das aves enxerga pior que você: a média é uns 10.",
+   "s": [
+    {
+     "n": "SICB",
+     "u": "https://sicb.org/?p=12371"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

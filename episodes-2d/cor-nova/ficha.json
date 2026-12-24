@@ -1,3 +1,50 @@
 {
- "arquivo": "ver-uma-cor-que-ninguem-ve-narrado"
+ "arquivo": "ver-uma-cor-que-ninguem-ve-narrado",
+ "titulo": "Supervisão",
+ "pergunta": "dá pra ver uma cor que ninguém viu?",
+ "tags": "#visao #cores #natureza #ciencia #curiosidades #pixelart #shorts",
+ "tema": 106,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "O camarão-louva-a-deus: tem 12 tipos de receptores de cor; nós temos 3.",
+   "s": [
+    {
+     "n": "Thoen et al., Science 2014",
+     "u": "https://www.nature.com/articles/nphoton.2014.70"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A surpresa: ele distingue cores pior que nós; só separa cores com uns 25 nm de diferença.",
+   "s": [
+    {
+     "n": "Universidade de Queensland",
+     "u": "https://www.uq.edu.au/news/node/112949"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Em 2025, um laser na retina mostrou a cinco pessoas uma cor nova, chamada olo",
+   "s": [
+    {
+     "n": "UC Berkeley",
+     "u": "https://news.berkeley.edu/2025/04/22/scientists-trick-the-eye-into-seeing-new-color-olo/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "De 25 mulheres com o quarto sensor, só uma acertou todos os testes",
+   "s": [
+    {
+     "n": "Discover",
+     "u": "https://www.discovermagazine.com/the-humans-with-super-human-vision-12050"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

@@ -1,3 +1,44 @@
 {
- "arquivo": "2001-uma-odisseia-no-espaco-gravidade-que-gira-narrado"
+ "arquivo": "2001-uma-odisseia-no-espaco-gravidade-que-gira-narrado",
+ "titulo": "2001: Uma Odisseia no Espaço",
+ "pergunta": "dá pra ter gravidade girando?",
+ "tags": "#2001 #espaco #gravidade #ciencia #curiosidades #pixelart #shorts",
+ "tema": 117,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "A conta: para 1 g girando a 2 voltas por minuto, o raio teria que ter uns 224 m.",
+   "s": [],
+   "c": "conta"
+  },
+  {
+   "t": "Até duas voltas por minuto costuma ser confortável para o ouvido",
+   "s": [
+    {
+     "n": "NASA",
+     "u": "https://ntrs.nasa.gov/citations/20040112732"
+    },
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/pdf/2408.00152"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A estação espacial tem 109 m",
+   "s": [
+    {
+     "n": "NASA",
+     "u": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Para 5 m de raio, são uns 13 giros por minuto",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

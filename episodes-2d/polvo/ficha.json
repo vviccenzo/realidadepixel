@@ -1,3 +1,64 @@
 {
- "arquivo": "procurando-dory-bracos-que-pensam-sozinhos-narrado"
+ "arquivo": "procurando-dory-bracos-que-pensam-sozinhos-narrado",
+ "titulo": "Procurando Dory",
+ "pergunta": "cada braço do polvo pensa sozinho?",
+ "tags": "#procurandodory #polvo #natureza #ciencia #curiosidades #pixelart #shorts",
+ "tema": 112,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "O polvo: tem uns 500 milhões de neurônios, como um cachorro.",
+   "s": [
+    {
+     "n": "OIST",
+     "u": "https://oist.jp/node/35601"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Dois terços ficam nos braços, não na cabeça.",
+   "s": [
+    {
+     "n": "Frontiers for Young Minds",
+     "u": "https://kids.frontiersin.org/articles/10.3389/frym.2021.752728"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Um braço separado ainda reage e tenta levar comida até uma hora depois",
+   "s": [
+    {
+     "n": "Smithsonian",
+     "u": "https://www.smithsonianmag.com/smart-news/severed-octopus-arms-have-a-mind-of-their-own-2403303/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "As ventosas sentem gosto pelo toque",
+   "s": [
+    {
+     "n": "Cell, 2020",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7605239"
+    },
+    {
+     "n": "Harvard",
+     "u": "https://news.harvard.edu/gazette/story/2020/10/octopus-suction-cups-hold-its-taste-and-touch-sensors/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Tirar a mão do quente é um reflexo da medula, sem esperar o cérebro",
+   "s": [
+    {
+     "n": "Indiana University",
+     "u": "https://iu.pressbooks.pub/humanphys/chapter/reflexes/"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

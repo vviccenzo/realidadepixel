@@ -1,3 +1,40 @@
 {
- "arquivo": "saci-viver-numa-perna-so-narrado"
+ "arquivo": "saci-viver-numa-perna-so-narrado",
+ "titulo": "Saci",
+ "pergunta": "dá pra viver numa perna só?",
+ "tags": "#saci #folclore #fisica #ciencia #curiosidades #pixelart #shorts",
+ "tema": 79,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "A milha pulando num pé só foi feita em 18 min 25 s",
+   "s": [
+    {
+     "n": "Guinness",
+     "u": "https://www.guinnessworldrecords.com/world-records/fastest-mile-hopping"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O canguru guarda energia no tendão e quase não gasta mais ao acelerar",
+   "s": [
+    {
+     "n": "eLife",
+     "u": "https://elifesciences.org/articles/96437"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Redemoinho de poeira nasce de chão quente e pode subir 1 km",
+   "s": [
+    {
+     "n": "NWS",
+     "u": "https://www.weather.gov/fgz/DustDevil"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

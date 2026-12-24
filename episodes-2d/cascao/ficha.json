@@ -1,3 +1,48 @@
 {
- "arquivo": "cascao-nunca-tomar-banho-narrado"
+ "arquivo": "cascao-nunca-tomar-banho-narrado",
+ "titulo": "Cascão",
+ "pergunta": "e se você nunca mais tomar banho?",
+ "tags": "#turmadamonica #cascao #corpohumano #ciencia #curiosidades #pixelart #shorts",
+ "tema": 75,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "Amou Haji passou mais de 50 anos sem banho e morreu aos 94, em 2022, meses depois do primeiro banho",
+   "s": [
+    {
+     "n": "CBS News",
+     "u": "https://www.cbsnews.com/news/iran-dirtiest-man-in-the-world-amou-haji-dead-at-94"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O cheiro vem das bactérias que comem o suor",
+   "s": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/sections/health-shots/2015/03/31/396573607/meet-the-bacteria-that-make-a-stink-i"
+    },
+    {
+     "n": "ASM",
+     "u": "https://asm.org/articles/2021/december/microbial-origins-of-body-odor"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Um médico passou cinco anos só com água, sem sabão no corpo",
+   "s": [
+    {
+     "n": "Science Friday",
+     "u": "https://www.sciencefriday.com/articles/book-showering/"
+    },
+    {
+     "n": "Yale",
+     "u": "https://ysph.yale.edu/news-article/is-showering-overrated"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

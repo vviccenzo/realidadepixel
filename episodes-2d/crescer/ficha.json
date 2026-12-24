@@ -1,3 +1,59 @@
 {
- "arquivo": "super-mario-comer-e-dobrar-de-tamanho-narrado"
+ "arquivo": "super-mario-comer-e-dobrar-de-tamanho-narrado",
+ "titulo": "Super Mario",
+ "pergunta": "dá pra comer e dobrar de tamanho?",
+ "tags": "#supermario #games #corpohumano #ciencia #curiosidades #pixelart #shorts",
+ "tema": 60,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "O excesso faz mal: o humano mais alto da história morreu aos 22 anos.",
+   "s": [
+    {
+     "n": "Guinness",
+     "u": "https://www.guinnessworldrecords.com/world-records/tallest-man-ever"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Robert Wadlow media 2,72 m e morreu aos 22 anos",
+   "s": [
+    {
+     "n": "Guinness",
+     "u": "https://www.guinnessworldrecords.com/news/2025/1/robert-wadlow-the-tallest-man-ever-a-history-of-the-worlds-tallest-people"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Da infância à puberdade, uma criança cresce de 5 a 7 cm por ano, até a ponta do osso fechar",
+   "s": [
+    {
+     "n": "Cleveland Clinic",
+     "u": "https://health.clevelandclinic.org/child-growth-and-development"
+    },
+    {
+     "n": "KidsHealth",
+     "u": "https://kidshealth.org/en/parents/growth-6-12.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O cogumelo cresce enchendo de água as células que já tem",
+   "s": [
+    {
+     "n": "McGill",
+     "u": "https://www.mcgill.ca/bioengineering-hyperbook/article/physics-superorganisms-2024/fungi"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Dobrar a altura multiplica o peso por oito: 70 kg viram 560 kg",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

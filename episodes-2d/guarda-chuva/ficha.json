@@ -1,3 +1,25 @@
 {
- "arquivo": "mary-poppins-voar-de-guarda-chuva-narrado"
+ "arquivo": "mary-poppins-voar-de-guarda-chuva-narrado",
+ "titulo": "Mary Poppins",
+ "pergunta": "de que tamanho seria o guarda-chuva?",
+ "tags": "#marypoppins #disney #fisica #ciencia #curiosidades #pixelart #shorts",
+ "tema": 352,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "A velocidade de descida sai da área do pano e do peso",
+   "s": [
+    {
+     "n": "NASA",
+     "u": "https://www.grc.nasa.gov/WWW/k-12/VirtualAero/BottleRocket/airplane/rktvrecv.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Com 1 m de pano, uns 120 km/h; com 7 m, uns 18 km/h",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

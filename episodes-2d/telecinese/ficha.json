@@ -1,3 +1,34 @@
 {
- "arquivo": "jean-grey-mover-coisas-com-a-mente-narrado"
+ "arquivo": "jean-grey-mover-coisas-com-a-mente-narrado",
+ "titulo": "X-Men: Jean Grey",
+ "pergunta": "dá pra mover coisas com a mente?",
+ "tags": "#xmen #marvel #cerebro #ciencia #curiosidades #pixelart #shorts",
+ "tema": 39,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "Uma mulher sem mover os braços havia quase 15 anos bebeu café com um braço robô, só pensando",
+   "s": [
+    {
+     "n": "Univ. Brown",
+     "u": "https://news.brown.edu/articles/2012/05/braingate2"
+    },
+    {
+     "n": "NIH",
+     "u": "https://www.nichd.nih.gov/newsroom/releases/051612-paralyzed-thought-control"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O campo magnético do cérebro é pelo menos 100 milhões de vezes mais fraco que o da Terra",
+   "s": [
+    {
+     "n": "NIST",
+     "u": "https://www.nist.gov/node/401396"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

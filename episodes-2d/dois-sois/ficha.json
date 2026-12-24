@@ -1,3 +1,44 @@
 {
- "arquivo": "star-wars-planeta-com-dois-sois-narrado"
+ "arquivo": "star-wars-planeta-com-dois-sois-narrado",
+ "titulo": "Star Wars",
+ "pergunta": "existe um planeta com dois sóis?",
+ "tags": "#starwars #espaco #planetas #ciencia #curiosidades #pixelart #shorts",
+ "tema": 57,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "Kepler-16b foi achado em 2011, tem o tamanho de Saturno, é quase todo gás e gira em volta de duas estrelas em 229 dias",
+   "s": [
+    {
+     "n": "NASA JPL",
+     "u": "https://www.jpl.nasa.gov/news/nasas-kepler-discovery-confirms-first-planet-orbiting-two-stars/"
+    },
+    {
+     "n": "NASA",
+     "u": "https://science.nasa.gov/exoplanets/other-stars-other-worlds/kepler-16-b-almost-a-real-life-tatooine"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Lá faz de 73 a 101 graus negativos",
+   "s": [
+    {
+     "n": "Smithsonian",
+     "u": "https://insider.si.edu/?p=14948"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Cerca de metade das estrelas parecidas com o Sol tem par",
+   "s": [
+    {
+     "n": "Eos",
+     "u": "https://eos.org/articles/1-3-million-pairs-of-stars-surround-the-sun"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

@@ -1,3 +1,54 @@
 {
- "arquivo": "ze-colmeia-hibernar-como-urso-narrado"
+ "arquivo": "ze-colmeia-hibernar-como-urso-narrado",
+ "titulo": "Zé Colmeia",
+ "pergunta": "dá pra dormir o inverno inteiro?",
+ "tags": "#zecolmeia #urso #natureza #ciencia #curiosidades #pixelart #shorts",
+ "tema": 108,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "O urso não perde osso: seis meses deitado, e o osso fica igual.",
+   "s": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2003/03/030305080921.htm"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2011/02/18/133849231/hibernating-bears-a-metabolic-marvel"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O metabolismo cai 75%, mas a temperatura quase não muda.",
+   "s": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2011/02/18/133849231/hibernating-bears-a-metabolic-marvel"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Não faz xixi: recicla a ureia em proteína.",
+   "s": [
+    {
+     "n": "NPS",
+     "u": "https://www.nps.gov/katm/blogs/Hibernation-in-Bears.htm"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Astronauta perde de 1 a 1,5% do osso por mês",
+   "s": [
+    {
+     "n": "NASA",
+     "u": "https://www.nasa.gov/missions/station/iss-research/counteracting-bone-and-muscle-loss-in-microgravity/"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

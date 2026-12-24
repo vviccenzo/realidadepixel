@@ -1,3 +1,45 @@
 {
- "arquivo": "hercules-forca-de-semideus-narrado"
+ "arquivo": "hercules-forca-de-semideus-narrado",
+ "titulo": "Hércules",
+ "pergunta": "quanto pesa o céu?",
+ "tags": "#hercules #mitologia #forca #ciencia #curiosidades #pixelart #shorts",
+ "tema": 84,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "O máximo: 510 kg no levantamento terra, em 2025.",
+   "s": [
+    {
+     "n": "Guinness",
+     "u": "https://www.guinnessworldrecords.com/world-records/heaviest-deadlift.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Proporcionalmente, a formiga ganha: o pescoço dela aguenta entre 3.400 e 5.000 vezes o próprio peso.",
+   "s": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2014/02/140210161230.htm"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O recorde anterior era de 500 kg, de 2016",
+   "s": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/List_of_world_records_and_feats_of_strength_by_Haf%C3%BE%C3%B3r_J%C3%BAl%C3%ADus_Bj%C3%B6rnsson"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Pressão de 101 mil pascais dá 10 toneladas por m²; vezes a área da Terra, uns 5 quatrilhões de toneladas",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

@@ -1,3 +1,30 @@
 {
- "arquivo": "curupira-andar-com-os-pes-virados-narrado"
+ "arquivo": "curupira-andar-com-os-pes-virados-narrado",
+ "titulo": "Curupira",
+ "pergunta": "dá pra andar com os pés pra trás?",
+ "tags": "#curupira #folclore #corpohumano #ciencia #curiosidades #pixelart #shorts",
+ "tema": 78,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "Andar de costas no plano gasta cerca do dobro da energia",
+   "s": [
+    {
+     "n": "PMC7557486",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7557486"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Um homem gira os pés quase 180 graus e bateu o recorde de 20 m assim",
+   "s": [
+    {
+     "n": "Oddity Central",
+     "u": "https://www.odditycentral.com/news/bizarre-condition-allows-man-to-turn-his-legs-180-degrees-and-walk-backward.html"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

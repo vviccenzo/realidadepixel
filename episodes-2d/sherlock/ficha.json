@@ -1,3 +1,44 @@
 {
- "arquivo": "sherlock-holmes-memoria-fotografica-narrado"
+ "arquivo": "sherlock-holmes-memoria-fotografica-narrado",
+ "titulo": "Sherlock Holmes",
+ "pergunta": "existe memória fotográfica?",
+ "tags": "#sherlock #memoria #mente #ciencia #curiosidades #pixelart #shorts",
+ "tema": 124,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "Memória fotográfica em adulto nunca foi provada",
+   "s": [
+    {
+     "n": "Scientific American",
+     "u": "https://www.scientificamerican.com/article/i-developed-what-appears-to-be-a-ph/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "De mais de 500 avaliados, 33 lembravam quase cada dia da vida (2012)",
+   "s": [
+    {
+     "n": "UC Irvine",
+     "u": "https://news.uci.edu/2012/07/30/brains-of-people-with-superior-memory-are-different"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Com seis semanas de palácio da memória, meia hora por dia, foram de 26 para 62 palavras de uma lista de 72",
+   "s": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/sections/health-shots/2017/03/08/518815297/maybe-you-too-could-become-a-super-memorizer"
+    },
+    {
+     "n": "SBS",
+     "u": "https://www.sbs.com.au/news/article/anyone-can-become-a-memory-athlete-study/k88ea790f"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

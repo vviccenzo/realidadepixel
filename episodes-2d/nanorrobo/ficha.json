@@ -1,3 +1,24 @@
 {
- "arquivo": "viagem-fantastica-robo-dentro-do-sangue-narrado"
+ "arquivo": "viagem-fantastica-robo-dentro-do-sangue-narrado",
+ "titulo": "Viagem Fantástica",
+ "pergunta": "dá pra pôr um robô no sangue?",
+ "tags": "#viagemfantastica #robo #medicina #ciencia #curiosidades #pixelart #shorts",
+ "tema": 98,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "Cápsula guiada por ímã, testada em porco e ovelha, vai contra a corrente e solta remédio no entupimento",
+   "s": [
+    {
+     "n": "ETH Zurique",
+     "u": "https://www.eurekalert.org/news-releases/1105315"
+    },
+    {
+     "n": "News-Medical",
+     "u": "https://www.news-medical.net/news/20251114/Magnetic-microrobots-guide-drugs-directly-to-blood-clots.aspx"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

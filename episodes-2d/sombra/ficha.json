@@ -1,3 +1,30 @@
 {
- "arquivo": "peter-pan-se-soltar-da-propria-sombra-narrado"
+ "arquivo": "peter-pan-se-soltar-da-propria-sombra-narrado",
+ "titulo": "Peter Pan",
+ "pergunta": "dá pra se soltar da própria sombra?",
+ "tags": "#peterpan #disney #fisica #ciencia #curiosidades #pixelart #shorts",
+ "tema": 359,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "Em 1997 um sapo flutuou num ímã de 16 teslas",
+   "s": [
+    {
+     "n": "Harvard",
+     "u": "https://news.harvard.edu/gazette/story/2024/04/how-did-you-get-that-frog-to-float"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "No eclipse de 2024, a sombra da Lua cruzou a América do Norte a uns 2.400 km/h",
+   "s": [
+    {
+     "n": "Live Science",
+     "u": "https://www.livescience.com/space/the-sun/eclipse-from-space-see-the-moons-shadow-race-across-north-america-at-1500-mph-in-epic-satellite-footage"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

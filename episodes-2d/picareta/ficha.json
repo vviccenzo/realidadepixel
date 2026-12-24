@@ -1,3 +1,44 @@
 {
- "arquivo": "minecraft-picareta-de-diamante-narrado"
+ "arquivo": "minecraft-picareta-de-diamante-narrado",
+ "titulo": "Minecraft",
+ "pergunta": "uma picareta de diamante quebra tudo?",
+ "tags": "#minecraft #games #diamante #ciencia #curiosidades #pixelart #shorts",
+ "tema": 63,
+ "onda": 6,
+ "fatos": [
+  {
+   "t": "Diamante risca tudo, mas quebra com pancada; a ferramenta usa diamante preso em metal",
+   "s": [
+    {
+     "n": "Ingenia",
+     "u": "https://ingenia.org.uk/articles/diamond-technology-beyond-hardness/"
+    },
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Material_properties_of_diamond"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Ele se forma a uns 150 a 200 km de fundura",
+   "s": [
+    {
+     "n": "GIA",
+     "u": "https://www.gia.edu/gia-news-research/features-superdeep-diamonds"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O buraco mais fundo já cavado tem 12,3 km",
+   "s": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }
