@@ -1,0 +1,16 @@
+# Formatos curtos para ensinar sobre jogos (estudo de 24/12/2026)
+
+Quadro à parte da série de ficção científica: 22 a 28 s, uma regra por vídeo, cena na tela inteira, final que vira teste e emenda no começo. Esboços animados: `docs/roteiros/jogos/` (`fala.py` roteiros, `voz.py` narração, `spr.py` sprites, `cenas.js` animação). Os áudios e o `remo.png` são gerados e não ficam no Git.
+
+| Formato | Esboço | Fato e fonte |
+|---|---|---|
+| Truque escondido | Celeste, tempo do coiote | `JumpGraceTime = 0.1f` no [código](https://github.com/NoelFB/Celeste/blob/master/Source/Player/Player.cs) (conferido) |
+| Aula sem palavra | Super Mario Bros. 1-1 | [Game Developer](https://gamedeveloper.com/design/how-miyamoto-built-i-super-mario-bros-i-legendary-world-1-1); [Iwata Asks](https://nintendo.com/en-gb/Iwata-Asks/Iwata-Asks-New-Super-Mario-Bros-Wii/Volume-2/4-Adjusting-the-Map-in-a-Daily-Cycle/4-Adjusting-the-Map-in-a-Daily-Cycle-233027.html) |
+| Por dentro do inimigo | Pac-Man, mira dos fantasmas | [Pac-Man Dossier](https://www.gamedeveloper.com/design/the-pac-man-dossier) |
+| Defeito que virou regra | Space Invaders | [IEEE Spectrum](https://spectrum.ieee.org/space-invaders/particle-3) |
+| Jogue melhor | Quina em jogo de primeira pessoa | [WPI, FDG 2024](https://web.cs.wpi.edu/~claypool/papers/peeker-fdg-24/paper.pdf). Não vale para Free Fire (terceira pessoa) |
+| Quiz | Tetris, 12 peças entre barras | [Hard Drop](https://harddrop.com/wiki/Bag); [preprint](https://www.preprints.org/manuscript/202601.2206) |
+
+- Fora o código do Celeste, as fontes foram lidas só pelos trechos da busca. Reler as páginas antes da versão final.
+- O YouTube pode tirar a monetização de canal com vídeos que parecem feitos de um molde com pouca variação ([regra](https://support.google.com/youtube/answer/1311392)). Vale também para a série atual: variar abertura, estrutura e final.
+- Não há dado confiável sobre duração ideal. Medir retenção, envios e comentários de um lote de 6.
