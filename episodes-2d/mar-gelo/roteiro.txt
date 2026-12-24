@@ -1,0 +1,30 @@
+arquivo: one-piece-mar-gelo-narrado
+titulo: CONGELAR O MAR / ONE PIECE
+grafia: UAN=ONE; PÍCE=PIECE
+mundo: mar, polo, lab
+traje vilao: preto2=azul, preto=branco_; capa('branco_', 1.05, 1.1, 'azul'); gola('branco_', True); botas('breu', 'azul', .8); luvas('breu'); cinto('couro_', 'ouro_m', 1); oculos('breu')
+cena calor: O CALOR
+cena campo: A CONTA
+cena sobra: PRA ONDE VAI?
+cena natureza: SEM MAGIA
+
+# gancho #78dcff
+[@mar; pier; vilao:toca>66,300*1.25] Em Uan Píce, um vilão encosta no mar... [@mar; gelo; pier; vilao:toca>66,300*1.25; !] e o mar inteiro vira gelo! [@mar; pier(110); remo:pensa>60,300*1.2; "COM A MÃO?"; ~squint] Dá pra congelar o oceano com a mão? [@lab; termometro(.2, azul2)*1.3; xis; t"O SEGREDO*"] O problema não é o frio. [+ "É O CALOR!"; !] É o calor! [@mar; pier; remo:toca>62,300*1.2] O Remo, nossa cobaia, põe o dedo na água... [@mar; pier; remo:aponta>56,300*1.2] e o Uót mede a encrenca.
+
+# calor #ff8a4a
+[@lab; termometro(.15, azul2); xis; remo:ombros; t"GELO É FALTA DE CALOR"] Congelar não é botar frio. [@lab; cubo-agua*1.5; calor(118,226); "TIRAR CALOR"] É tirar calor! [@lab; cubo-agua(1)*1.4; "1 KG"; t"ARRANCA, ARRANCA!*"] Pra cada quilo de água virar gelo, [+ calor(160,232,-30,64); calor(76,232,210,64)] você tem que arrancar uma quantidade enorme de calor de dentro dela. [@mar; pier; vilao:forca>62,300*1.2; termometro(.35, azul2)>170,330; t"MAR TEIMOSO"] E o mar é teimoso: [+ "SAL"] por causa do sal, só congela perto dos [+ "-2°C":acc; !] dois graus negativos.
+
+# campo #8ce8a0
+[@estadio; campo-fut; "UM CAMPO"] Vamos pegar um pedacinho de mar: um campo de futebol, [@estadio; campo-fut(gelo, 1); "1 METRO DE GELO"] com um metro de gelo. [+ "7.000 TONELADAS"] São sete mil toneladas de água! [@estadio; campo-fut(gelo, 1); calor(70,250); calor(166,250); t"O CALOR QUE SAI*"] O calor que sai dali é igual ao [@estadio; explosao*1.3; "600 T DE TNT"; !] de quase seiscentas toneladas de explosivo.
+
+# sobra #ff6a4a
+[@polo; gelo(118, 1.); calor(60,262); calor(120,262); calor(180,262); "PRA ONDE?"; t"CALOR NÃO SOME"] E pra onde vai esse calor todo? Ele não some! [@estadio; campo-fut(grama); t"OUTRO CAMPO, 20°C"] Dá pra pegar outro campo [@estadio; campo-fut(agua); "20°C"] cheio de água, morna, [+ calor(80,240); calor(156,240); "FERVEU!"; !] e fazer ferver inteirinho. [@mar-tarde; pier; vilao:treme>62,300*1.25; t"TUDO NA MÃO DELE*"] Só que no desenho, tudo isso passa... [+ fogo(70)>106,302; "AI AI AI!"; !] pela mão do vilão!
+
+# natureza #a8c0ff
+[@polo; gelo(20, .6); pinguins>60,318*1.3; t"O POLO CONSEGUE"] Já a natureza congela mar todo ano, nos polos. [@polo; gelo(20, .8); pinguins>54,318*1.3; ampulheta>164,330*1.2] E faz como? [+ "PACIÊNCIA"] Com paciência. [@polo; gelo(20, .9); calor(90,262); calor(170,262); folhinha(JUN)>118,226; t"POR MESES*"] O calor vai saindo devagarinho pro ar gelado, por meses. [@polo; gelo(20, 1.); pinguins>60,318*1.3; remo:cruza>160,330] Sem pressa, sem golpe.
+
+# placar #ffd34d
+[@mar; pier; vilao:recua>58,300*1.2] Nota do Uót: impossível! [@mar; pier; vilao:treme>58,300*1.2; panela>172,338] Pra congelar o mar na hora... alguém tem que ferver.
+
+# loop #78dcff
+[@mar; gelo; pier; remo:toca>62,300*1.25] E o Remo? Congelou o mar inteiro! [+ fogo(74)>62,300; "NO PONTO!"; !; t"CHURRASCO!*"] E virou churrasco. [@mar; gelo; remo:camera>60,320*1.2; pipoca>168,322*1.2] A não ser que... ele jogue o calor num balde de pipoca! [@mar; pier; remo:pensa>62,300*1.2] E você: congelava o quê primeiro? [@mar; pier; remo:camera>62,300*1.25] Comenta aí.

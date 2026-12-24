@@ -1,0 +1,40 @@
+{
+ "arquivo": "buraco-atravessando-a-terra-narrado",
+ "titulo": "Furar a Terra",
+ "pergunta": "e se você cavasse até o outro lado do mundo?",
+ "tags": "#terra #desenho #geografia #ciencia #curiosidades #pixelart #shorts",
+ "tema": 73,
+ "onda": 1,
+ "fatos": [
+  {
+   "t": "O buraco mais fundo: 12.262 m, na Rússia, cavado de 1970 a 1989.",
+   "s": [
+    {
+     "n": "Wikipedia (arquivo)",
+     "u": "https://webarchive.library.unt.edu/web/20170207165034/https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O calor: lá embaixo fazia uns 180 graus, e os geólogos pararam. A Terra tem uns 12.742 km de diâmetro, então o buraco furou só 0,1% do caminho.",
+   "s": [
+    {
+     "n": "Wikiwand",
+     "u": "https://wikiwand.com/en/articles/Kola_superdeep_borehole"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A queda: se existisse o túnel, você atravessaria a Terra em uns 38 minutos.",
+   "s": [
+    {
+     "n": "Klotz, Am. J. Phys. 2015",
+     "u": "https://arxiv.org/abs/1308.1342"
+    }
+   ],
+   "c": ""
+  }
+ ]
+}

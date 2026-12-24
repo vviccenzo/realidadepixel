@@ -1,0 +1,32 @@
+arquivo: lucy-cerebro-cem-por-cento-narrado
+titulo: 100% DO CÉREBRO / LUCY
+grafia: LÚCI=LUCY
+mundo: papel, hospital, noite
+heroi: lucida
+traje lucida: preto2=branco_, preto=breu; gola('celeste'); cinto('breu', 'ferro_'); luvas('celeste', None, .1); botas('breu', 'celeste', .5); emblema('celeste')
+traje maestro: preto2=breu, preto=breu; lapela('branco_'); gola('vermelho'); saiote('breu', 10); cinto('breu', 'ouro_m')
+cena mito: A LENDA
+cena conta: A CONTA DE LUZ
+cena tudo: TUDO LIGADO
+cena orquestra: A ORQUESTRA
+
+# gancho #c080ff
+[@noite; lucida:maos*1.4; cerebro(1.)] No filme Lúci, ela usa cem por cento do cérebro... [@espaco; lucida:boia>118,250*1.4; raios; !] e ganha superpoderes! [@papel; cerebro(.1)*1.2; "10%?"] Dizem que a gente só usa dez. [@papel; cerebro(1.)*1.25; "E SE FOSSE TUDO?"] E se você usasse tudo? [+ "SURPRESA!"; !; t"VOCÊ JÁ USA!*"] Surpresa: você já usa. [@hospital; cerebro(1., tudo)*1.25; "PÉSSIMA IDEIA!"; !] E ligar tudo ao mesmo tempo é a pior ideia do mundo! [@papel; lucida:flex*1.45] O Remo topou... [@papel; lucida:aponta*1.4] e o Uót está nervoso.
+
+# mito #5cd8ff
+[@papel; cerebro(.1)*1.2; "10%"; xis; t"É LENDA!*"] O tal dos dez por cento é lenda. [@hospital; tv(cerebro); jaleco:aponta; t"O EXAME MOSTRA"] Os exames mostram o cérebro inteiro trabalhando ao longo do dia. [@quarto; cama>118,338; lucida:dorme>108,298*1.05; colcha>118,338; cerebro(1., turnos)>150,206*.55; t"ATÉ DORMINDO!*"] Até dormindo! [@quarto; lampada(1); lucida:pensa; "TUDO EM USO"] Não tem nenhum quarto vazio esperando você acender a luz.
+
+# conta #ffd34d
+[@quarto; lampada(1)*1.2; multa; t"QUEM GASTA MAIS?"] E pensa na conta de luz. [@papel; barras(PESO=2); cerebro(.5)>170,214*.5; "2% DO PESO"] O cérebro é só dois por cento do seu peso... [@papel; barras(PESO=2, ENERGIA=20); "20% DA ENERGIA"; !; t"GASTÃO!*"] e gasta uns vinte por cento da sua energia! [@papel; cerebro(.1)*1.1; "90% ENFEITE?"; xis; t"NÃO FAZ SENTIDO"] Se noventa por cento dele fosse enfeite, o corpo já tinha cortado esse gasto faz tempo.
+
+# tudo #ff6a5a
+[@papel; cerebro(1., tudo)*1.25; "LIGA TUDO!"; !; t"ISSO ACONTECE"] Tá, mas e se ligar tudo de uma vez? Isso acontece! [@hospital; cerebro(1., tudo); jaleco:aponta; "CONVULSÃO"; t"O NOME DISSO*"] Chama convulsão. [@papel; cerebro(1., tudo)*1.1; ecg(3)>118,186*.8; t"TODOS JUNTOS"] É quando muitos neurônios disparam juntos, muito mais rápido que o normal. [@espaco; lucida:voa>118,250*1.4; "SUPERPODER?"; xis] Não vem superpoder. [@cidade; ambulancia>-20>118*1.4; !; t"VEM AMBULÂNCIA*"] Vem ambulância.
+
+# orquestra #ffc860
+[@palco; orquestra(0)>124,300; maestro:festa>118,346*1.; t"CADA UM NA SUA HORA*"] O cérebro é uma orquestra. A música só fica bonita porque cada um toca na sua hora... [@palco; orquestra(0)*1.1; "E O RESTO ESPERA"] e o resto espera. [@palco; orquestra(1)*1.1; "BARULHO!"; !; t"TODO MUNDO JUNTO"] Todo mundo tocando junto não é um gênio. É barulho!
+
+# placar #ffd34d
+Nota do Uót: já existe! [@papel; cerebro(1., turnos)*1.2; ok; "POR TURNOS"] Você já usa cem por cento. Só que por turnos.
+
+# loop #c080ff
+[@quarto; lucida:maos*1.3; cerebro(1., tudo)] E o Remo? Ligou o cérebro inteiro... [@quarto; lucida:cansado*1.4; chave>172,206*1.1; "CADÊ?"; !; t"CADÊ A CHAVE?*"] e gastou tudo tentando lembrar onde deixou a chave! [@noite; lucida:pensa*1.45] E você: que poder ia querer na cabeça? [@noite; lucida:camera*1.45] Comenta aí.

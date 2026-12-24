@@ -1,0 +1,30 @@
+arquivo: capitao-america-escudo-narrado
+titulo: ESCUDO PERFEITO / CAPITÃO AMÉRICA
+mundo: cidade, lab, papel
+heroi: soldado
+traje soldado: preto2=azul, preto=azul; faixa('azul'); correias('vermelho', 'ferro_'); cinto('couro_', 'ferro_', 4); luvas('vermelho', 'vermelho', .5); botas('vermelho', 'breu', .7); ombreiras('azul', 'branco_', 5); emblema('branco_', 'circulo', 0, .9)
+cena lapis: SAI DO LÁPIS
+cena bala: A BALA
+cena queda: A QUEDA
+cena amassa: AMASSAR É BOM
+
+# gancho #5cb8ff
+[@cidade; soldado:segura>76*1.35; escudo>140,250*.85; bala>40,200>200,200*.5] O escudo do Capitão América para bala, [+ "MARTELO"; !] martelo [+ raios(150,240,50,4); "E RAIO!"; !] e até raio! [@papel; escudo*1.35; "EXISTE?"; ~squint] Existe um material assim? [@papel; escudo>70,236*.85; lapis>172,250*.55; "CHEGOU PERTO"; t"SAI DO LÁPIS!*"] Existe um que chegou perto... e ele sai do lápis! [@cidade; soldado:segura>84*1.45; escudo>150,254*.85] O Remo, nossa cobaia, segura firme... [@cidade; soldado:aponta*1.4] e o Uót confere o estrago.
+
+# lapis #70e0c0
+[@papel; grafeno*1.05; "1 ÁTOMO"; t"GRAFENO*"] É o grafeno: uma folha de carbono da grossura de um átomo. [@papel; lapis>118,196*1.; grafeno(3)>118,266*.85; t"DENTRO DO LÁPIS"] O grafite do lápis é feito de um monte delas, empilhadas! [@lab; cientista:tocaf>50*1.2; grafeno(3, 1)>158,252*.75; t"O TESTE"] Cientistas atiraram bolinhas minúsculas em camadas de grafeno... [@papel; barras(AÇO=1, GRAFENO=10); t"NO MESMO PESO*"] e, no mesmo peso, ele engoliu [+ "MAIS DE 10X!"; !] mais de dez vezes a energia que o aço engole.
+
+# bala #ffc040
+[@cidade; escudo>150,250*1.1; bala>20,250>84,250*.8; "DÁ!"; !; t"PARA BALA?"] Então dá pra parar uma bala? Num escudo pesado, dá! [@cidade; soldado:segura>90*1.4; escudo>152,250*.85; "5 KG"; t"O EMPURRÃO"] E o empurrão é menor do que parece: num escudo de cinco quilos, [+ "2 KM/H"; bala>230,206>190,206*.5] a bala de pistola só empurra a uns dois quilômetros por hora. [@cidade; soldado:flex*1.45; "NEM MEXEU!"; t"DE PÉ*"] Nem derruba o Remo!
+
+# queda #ff7058
+[@tarde; soldado:cai>118,216*1.3; escudo>118,300*.7; t"AGORA A QUEDA"] O problema é a queda. No filme, ele pula de um prédio [@cidade; predio>60; soldado:cai>160,190>160,270*1.; escudo>160,316*.6] e cai em cima do escudo. [@papel; escudo*1.25; xis; "NÃO AMASSA!"; !; t"ESSE É O PROBLEMA*"] Só que o escudo não amassa! [@cidade; soldado:desmaia>118,310*1.1; escudo>118,330*.4; "TRAVOU!"; !] Sem amassar, você freia de uma vez só. [@papel; altura(PRÉDIO=50, VOCÊ=2); "50 M"] De cinquenta metros de altura, [@papel; pilha-carros(5); "1.000X"; !; t"O SEU PESO*"] o tranco passa de mil vezes o seu peso.
+
+# amassa #8ce060
+[@cidade; carro-bate*1.5; t"O CARRO AMASSA"] Por isso o carro de verdade amassa na batida, [@oficina; capacete*1.5; "ESPUMA"; t"E O CAPACETE TAMBÉM"] e o capacete tem espuma. [@oficina; carro-bate*1.4; ok; "AMASSAR É BOM!"; !] Amassar é bom! [@oficina; cama>118,338; soldado:cai>118,220>104,300*1.; "AOS POUCOS"; t"FREIA DEVAGAR*"] Gasta a pancada aos poucos. [@cidade; escudo>66,250*.95; ok; soldado:cansado>166*1.35; xis; t"PROTEGE QUEM?"] Um escudo que nunca amassa protege o escudo... não você.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@cidade; soldado:segura>84*1.35; escudo>146,254*.8; ok; "BALA: SIM"] Parar bala, dá. [@cidade; soldado:cai>118,230*1.3; xis; "PRÉDIO: NÃO"] Cair de prédio, não.
+
+# loop #5cb8ff
+[@cidade; soldado:socou>70*1.4; escudo(azul, 9)>120,230>206,200*.5] E o Remo? Jogou o escudo... [@cidade; soldado:olha>80*1.4; escudo(azul, 9)>206,200>120,214*.5; "VOLTOU!"] e ele voltou! [@cidade; soldado:desmaia*1.3; brilho(80,280,36); "TÓIM!"; !; t"NA TESTA!*"] Direto na testa. [@cidade; soldado:pensa*1.45] E você: escudo ou martelo? [@cidade; soldado:camera*1.45] Comenta aí.

@@ -1,0 +1,44 @@
+{
+ "arquivo": "homem-aranha-subir-parede-narrado",
+ "titulo": "Homem-Aranha",
+ "pergunta": "dá pra subir parede com as mãos?",
+ "tags": "#homemaranha #spiderman #marvel #ciencia #curiosidades #pixelart #shorts",
+ "tema": 18,
+ "onda": 1,
+ "fatos": [
+  {
+   "t": "Já subiram: em 2014, um engenheiro escalou uma parede de vidro com placas de mão inspiradas na lagartixa, que seguram uns 90 kg.",
+   "s": [
+    {
+     "n": "Science News",
+     "u": "https://www.sciencenews.org/article/springs-bring-gecko-stickiness-human-scale"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O segredo: cada placa tem 24 ladrilhos, cobertos de dentinhos de 100 micrômetros, com molas para dividir o peso.",
+   "s": [
+    {
+     "n": "Stanford",
+     "u": "https://news.stanford.edu/stories/2016/01/spider-man-plausible-012816"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Uma pessoa precisaria de 40% do corpo grudento, ou de um pé número 145",
+   "s": [
+    {
+     "n": "Univ. de Cambridge",
+     "u": "https://cam.ac.uk/node/165462"
+    },
+    {
+     "n": "Phys.org",
+     "u": "https://phys.org/news/2016-01-spiderman-geckos-size-limit-walls.pdf"
+    }
+   ],
+   "c": ""
+  }
+ ]
+}

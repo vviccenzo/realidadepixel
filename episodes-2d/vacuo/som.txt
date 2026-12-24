@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 scan; =3.79 avalanche !; =5.25 avalanche; =6.95 bounce; =8.73 avalanche; =10.63 avalanche !; =16.24 scan; =16.51 laugh 0.4
+caso | =18.64 seal; =21.34 scan; =24.28 avalanche !; =26.11 bounce; =27.86 scan; =30.28 bounce
+lingua | =32.02 avalanche !; =36.55 bounce; =40.02 bounce; =44.23 avalanche
+frio | =46.94 bounce; =53.03 bounce; =56.70 avalanche !
+regra | =60.13 avalanche !; =63.48 bounce; =66.40 bounce; =68.42 scan; =70.66 stamp
+placar | =75.54 stamp !; =76.73 holo; =78.64 bounce
+loop | =81.40 bounce; =88.06 avalanche !; =94.25 laugh 0.3

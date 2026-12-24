@@ -1,0 +1,32 @@
+arquivo: demon-slayer-respiracao-narrado
+titulo: FORÇA NO FÔLEGO / DEMON SLAYER
+grafia: DÍMON=DEMON; SLÊIER=SLAYER
+mundo: bambu, ginasio, lab
+heroi: cacador
+traje cacador: preto2=verde, preto=breu; saiote('verde', 15, True, 'branco_'); cinto('branco_', 'branco_', 0, 1.6); espada(); botas('branco_', 'breu', .8); gola('branco_')
+traje ciclista: preto2=vermelho, preto=breu; listra('branco_', 2); chapeu('amarelo', 'breu', 9, 5); luvas('breu', None, .1); botas('branco_', 'vermelho', .2)
+cena treino: O TREINO
+cena conta: VALE A PENA?
+cena trava: E NA FORÇA?
+cena limite: O LIMITE
+
+# gancho #70e0f0
+[@bambu; cacador:maos; espada-agua>118,250*1.5] Em Dímon Slêier, os caçadores respiram de um jeito especial... [@bambu; cacador:socou>86*1.5; espada-agua>166,254*1.0; !] e ficam superfortes! [@papel; pulmao*1.15; "SÓ COM ISSO?"; ~squint] Dá pra ganhar força só respirando? [@cidade; pedala; "JÁ TESTARAM!"] A ciência treinou o pulmão de ciclistas pra descobrir. [@bambu; cacador:maos*1.45] O Remo, nossa cobaia, enche o peito... [@bambu; cacador:aponta*1.4] e o Uót marca.
+
+# treino #ff9ab0
+[@lab; remo:maos*1.4; aparelho; t"PUXA O AR!"] O treino foi assim: puxar o ar por um aparelho que dificulta. [@ginasio; pulmao>118,262*1.05; halter(3)>118,186; t"ACADEMIA DO PULMÃO*"] É tipo musculação... só que pro pulmão! [@quarto; ciclista:cruza*1.3; folhinha(6, SEMANAS); t"6 SEMANAS DEPOIS"] Depois de seis semanas, [@cidade; pedala; "40 KM"] os ciclistas fizeram a prova de quarenta quilômetros [+ "+5%"; !] quase cinco por cento mais rápido.
+
+# conta #ffd34d
+[@papel; relogio(1.)*1.3; "1 HORA"; t"FAZ A CONTA"] Parece pouco? Numa prova de uma hora, [+ "3 MIN NA FRENTE!"; !] dá quase três minutos de vantagem! [@estadio; ciclista:festa*1.35; chuveiro; t"O CAMPEÃO E O OUTRO*"] Entre atletas, três minutos é o campeão já de banho tomado... [@tarde; pedala] e o outro ainda pedalando.
+
+# trava #8ce060
+[@ginasio; remo:ergue*1.3; halter(2)>118,196*1.2; t"E PRA LEVANTAR PESO?"] E pra levantar peso? [@ginasio; remo:forca*1.4; "PRENDE O AR"] Tem um truque: prender o ar na hora da força. [@papel; coluna*1.1; "FIRME!"; t"POR DENTRO*"] A barriga endurece por dentro e segura a coluna, [@papel; garrafa(1); ok; garrafa(0); xis; t"GARRAFA CHEIA"] igual a uma garrafa cheia. [@ginasio; remo:ergue*1.35; halter(4)>118,194*1.3; "SOZINHO!"; !; t"PESO MUITO ALTO"] Com peso muito alto, o corpo faz isso sozinho!
+
+# limite #70d0ff
+[@bambu; cacador:cansado*1.45; "PUF..."; t"NÃO CRIA PODER"] Só que respirar não cria poder. [@piscina; mergulhador:boia>118,262*1.4; bolhas; "29 MIN":acc*3; !; t"SEM RESPIRAR!*"] Um mergulhador já ficou vinte e nove minutos sem respirar! [@lab; mergulhador:cruza*1.3; tubo-o2; "+ EQUIPE"; t"TINHA AJUDA"] Mas ele puxou oxigênio puro antes, com equipe do lado. [@piscina; mergulhador:boia>118,262*1.4; bolhas; "É RECORDE"; t"NÃO TENTE*"] É recorde, não é brincadeira: [+ "SOZINHO, NUNCA!"; !] na água, prender o ar sozinho pode matar.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@bambu; pulmao; ok; cacador:maos*1.3] O pulmão treina, sim. [@bambu; cacador:olha*1.3; espada-agua; xis] Mas a espada de água... fica no desenho.
+
+# loop #70e0f0
+[@bambu; cacador:maos*1.45] E o Remo? Respirou tão fundo... [@bambu; balao-remo; "PUF!"; !; t"VIROU BALÃO!*"] que virou um balão! [@bambu; cacador:pensa>50*1.3; gota(azul2)>118*.6; fogo(50)>166,290; raios(206,250,24,2)] E você: qual respiração ia treinar? Água, fogo ou trovão? [@bambu; cacador:camera*1.45] Comenta aí.

@@ -1,0 +1,40 @@
+{
+ "arquivo": "cavaleiros-soco-da-luz-narrado",
+ "titulo": "Cavaleiros do Zodíaco",
+ "pergunta": "e um soco na velocidade da luz?",
+ "tags": "#cavaleirosdozodiaco #saintseiya #anime #ciencia #curiosidades #pixelart #shorts",
+ "tema": 13,
+ "onda": 1,
+ "fatos": [
+  {
+   "t": "O soco real: a mão de um boxeador olímpico chega a uns 9 m/s.",
+   "s": [
+    {
+     "n": "Walilko et al. 2005",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/16183766/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A luz: 300 mil quilômetros por segundo, cerca de 33 milhões de vezes mais rápido que o soco.",
+   "s": [],
+   "c": "conta"
+  },
+  {
+   "t": "Uma bola a 90% da luz vira uma explosão",
+   "s": [
+    {
+     "n": "xkcd What If?",
+     "u": "https://what-if.xkcd.com/1/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Um braço de 2,9 kg a 0,9c: cerca de 81 megatons",
+   "s": [],
+   "c": "conta"
+  }
+ ]
+}

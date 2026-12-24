@@ -1,0 +1,31 @@
+arquivo: my-hero-suor-explosivo-narrado
+titulo: SUOR EXPLOSIVO / MY HERO ACADEMIA
+grafia: MAI=MY; RÍROU=HERO
+mundo: ginasio, cidade, lab
+heroi: explosivo
+traje explosivo: preto2=breu, preto=breu; cabelo('amarelo', 'espeto'); luvas('laranja', 'verde', .9); ombreiras('laranja', 'breu'); cinto('verde', 'ferro_', 2); correias('laranja', 'ferro_'); botas('laranja', 'breu', .7); gola('laranja', True)
+cena quanto: QUANTO SUOR?
+cena corpo: O AZAR
+cena real: O SUOR REAL
+cena formiga: A FORMIGA
+
+# gancho #ffa030
+[@ginasio; explosivo:socou>84*1.5; explosao(44)>178,250] Em Mai Rírou Academia, o Bakugo tem um suor que explode! [@cidade; remo:olha*1.45; chuva(118,226,ouro2); "E O SEU?"; ~squint] E se o seu também explodisse? [@tarde; remo:corre*1.4; explosao(40)>46,280; t"VERÃO PERIGOSO!*"] Um dia de calor [+ explosao(46)>196,290; !] já virava filme de ação. [@ginasio; remo:cansado*1.45; chuva(118,226)] O Remo, nossa cobaia, começou a suar... [@ginasio; remo:aponta*1.4; chuva(108,226)] e o Uót já deu dois passos pra trás.
+
+# quanto #70d0ff
+[@tarde; remo:corre*1.4; chuva(104,220); t"TREINANDO NO CALOR"] No calor, um corpo treinando [@lab; garrafa(1)*1.1; remo:cansado*1.3; "1 LITRO/HORA"] solta mais de um litro de suor por hora. [@lab; gota(ouro2, ok)*1.2; "NITROGLICERINA"; t"IGUAL NITRO*"] No desenho, o suor parece com nitroglicerina: [@lab; gota(ouro2, doido)*1.25; "QUASE EXPLODINDO"] líquido, e doido pra explodir. [@ginasio; explosivo:corre*1.4; chuva(108,220,ouro2); "1 HORA"; t"UM TREINO SÓ*"] Se fosse isso, uma hora de treino [@ginasio; dinamite*1.6; "MAIS DE 2 KG!"; !] teria a força de mais de dois quilos de dinamite!
+
+# corpo #ff7058
+[@lab; remo:ombros*1.45; t"QUEM TÁ PERTO?"] E quem estaria mais perto da explosão? [@lab; remo:surpresa*1.5; "VOCÊ!"; !] Você! [@lab; remo:festa*1.4; chuva(118,226,ouro2); t"SAI DE TODO LADO*"] O suor sai no corpo inteiro: [+ "MÃO"] na mão, [+ "TESTA"] na testa... [+ "SOVACO!"; !] no sovaco. [@cidade; remo:corre*1.35; onibus>60>250,338; t"CORRIDINHA..."] Uma corridinha até o ônibus, [@cidade; explosao(80); "BUM!"; !] e era uma vez.
+
+# real #5ce0a0
+[@lab; gota(azul2, ok)*1.2; t"A VERDADE"] Agora, a verdade: o seu suor é quase todo água, [+ "ÁGUA"; "+ SAL"] com um pouco de sal. [@lab; fogo(60); xis; gota(azul2, ok); t"FAZ O CONTRÁRIO*"] Ele não queima, não explode... [+ "ESFRIA!"; !] e ainda faz o contrário. Ele esfria! [@tarde; sol>50,196; remo:parado*1.45; calor(118,280); "CALOR INDO"; t"SECOU, ESFRIOU"] Quando seca, leva o calor da pele embora. [@lab; extintor; fogo(44)>188,338; t"SEU EXTINTOR*"] Seu suor é um extintor.
+
+# formiga #ffe040
+[@selva; formiga>118,304*1.6; "EXPLODE MESMO!"; t"FORMIGA DE BORNÉU"] Mas um bicho explode de verdade! [@selva; formiga(0, 1)>76,304*1.15; formiga(0, -1, ink)>184,304] Na ilha de Bornéu, existe uma formiga que, na briga, [@selva; formiga(1, 1)>80,304*1.3; formiga(0, -1, ink)>188,304] aperta a barriga com tanta força... [@selva; explosao(56)>86,268; formiga(0, -1, ink)>188,304; !; t"ESTOUROU!*"] que estoura! [@selva; gosma; formiga(0, -1, ink)>180,304; "GOSMA TÓXICA"] Espalha uma gosma amarela, grudenta e tóxica no inimigo. [@selva; formigueiro>118,304; t"PELO FORMIGUEIRO"] Ela morre pra salvar o formigueiro.
+
+# placar #ffd34d
+Nota do Uót: impossível em gente! [@lab; gota(azul2, ok); fogo(56)] O nosso suor apaga o fogo.
+
+# loop #ffa030
+[@ginasio; remo:anda*1.4; chuva(108,220)] E o Remo? Foi pro treino tranquilo... [@ginasio; remo:olha>66*1.35; formiga(1, -1)>174] até a formiga [@ginasio; remo:recua>66*1.35; explosao(50)>176,290; gosma; !; t"ELA NÃO GOSTOU!*"] perder a paciência! [@ginasio; remo:pensa*1.45] E você: onde mais ia suar perigo? [@ginasio; explosivo:camera*1.45] Comenta aí.

@@ -1,0 +1,8 @@
+silencio existe
+gancho | =0.00 avalanche !; =3.88 bounce; =6.42 avalanche !; =9.64 bounce; =12.69 laugh 0.4
+regra | =14.77 bounce; =18.33 step; =21.65 bounce; =24.41 bounce; =26.73 bounce
+troca | =29.16 avalanche !; =32.64 bounce; =34.55 avalanche !; =36.14 bounce; =37.39 step
+cerebro | =40.58 bounce; =45.73 avalanche !; =49.20 bounce; =52.06 bounce
+filme | =54.08 scan; =56.25 bounce; =57.81 bounce; =59.59 bounce; =60.84 avalanche !; =62.62 avalanche !
+placar | =68.70 stamp !; =69.96 bounce
+loop | =73.38 step; =76.40 avalanche !; =81.96 laugh 0.3

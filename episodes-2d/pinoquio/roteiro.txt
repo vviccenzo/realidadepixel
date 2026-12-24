@@ -1,0 +1,30 @@
+arquivo: pinoquio-nariz-mentira-narrado
+titulo: O NARIZ CRESCEU! / PINÓQUIO
+mundo: oficina, papel, cidade
+heroi: boneco
+traje boneco: preto2=vermelho, preto=limao; gola('azul'); chapeu('amarelo', 'vermelho', 10, 9); lapela('branco_'); luvas('branco_', None, .1); cinto('couro_'); botas('marrom', 'couro_', .4)
+cena dobra: A DOBRA
+cena cresce: CRESCE MAIS
+cena quebra: O PESCOÇO
+cena real: E VOCÊ?
+
+# gancho #ffb040
+[@oficina; nariz(110)*1.15; !] Cada mentira, o nariz do Pinóquio cresce! [@papel; nariz(110, 60, 1)*1.15; "QUANTAS?"; ~squint] Quantas ele aguenta... até o pescoço quebrar? [@sala-aula; gente1:aponta>60*1.25; gente2:pensa>168*1.25; "FIZERAM A CONTA"; t"ESTUDANTES*"] Estudantes fizeram essa conta. [+ "É POUCO!"; !] E é menos do que você imagina! [@oficina; boneco:ombros*1.45] O Remo, nossa cobaia, vai mentir... [@oficina; boneco:aponta>80*1.4; regua>160,206*.6] e o Uót mede o nariz.
+
+# dobra #ffd34d
+[@papel; nariz(40)*1.1; "X2"; t"DOBRA SEMPRE*"] Na conta, o nariz dobra de tamanho a cada mentira. [@papel; nariz(16)>118,226; regua>118,310; "2,5 CM"; t"O COMEÇO"] Começa com dois centímetros e meio. [@papel; nariz(28, 16)>118,226; regua>118,310; "1: 5 CM"; t"AS MENTIRAS"] Uma mentira: cinco. [@papel; nariz(52, 28)>118,226; regua>118,310; "2: 10 CM"] Duas: dez. [@papel; nariz(100, 52)>118,226; regua>118,310; "3: 20 CM"] Três: vinte. [@oficina; boneco:ombros*1.45; "ESPERA..."; t"PARECE BOBO"] Parece bobo, né? Espera...
+
+# cresce #ff7a50
+[@quarto; nariz(130, 40)*1.2; "7: 3 METROS"; !; t"SÉTIMA MENTIRA"] Na sétima mentira, o nariz já passa de três metros. [@quarto; boneco:recua>66*1.35; tronco>160,226; "NÃO CABE!"] Não cabe mais no quarto! [@cidade; predio*1.05; "10: 26 METROS"; !; t"DÉCIMA MENTIRA*"] Na décima, vinte e seis metros: é um prédio de oito andares, [@cidade; boneco:forca>50*1.2; tronco>150,250*1.1; "DEITADO!"; t"NA SUA CARA*"] deitado... na sua cara.
+
+# quebra #ff6a6a
+[@papel; nariz(30)>76,240*1.1; halter(1)>176,280*.45; "5 KG"; t"A CABEÇA"] E a cabeça pesa só uns cinco quilos. [@papel; nariz(130, 40, 1)*1.15; "ALAVANCA"; t"POSTE NA PONTA"] Com um poste na ponta, o pescoço vira uma alavanca. [@cidade; boneco:forca>50*1.2; tronco>150,250*1.2; "13: 208 METROS"; !; t"DÉCIMA TERCEIRA*"] Na décima terceira, o nariz chega a duzentos e oito metros... [@papel; nariz(130, 100, 1)*1.2; t"NÃO AGUENTA"] e o pescoço não aguenta mais. [+ "CREC!"; !] Crec!
+
+# real #5ce0a0
+[@quarto; diario*1.4; t"NUM DIÁRIO"] E gente de verdade? Num estudo com diário, [+ "1 OU 2 POR DIA"] as pessoas contavam uma ou duas mentiras por dia. [@papel; folhinha(13, MENTIRAS)*1.3; "2 SEMANAS"; !; t"ACABOU O PINÓQUIO*"] Nesse ritmo, em uma ou duas semanas... acabou o Pinóquio! [@lab; pescoco>76*1.; termometro(.6)>176*1.; "MUDA O CALOR"; t"E O SEU NARIZ?*"] E o seu nariz? Cientistas mediram: ele muda de temperatura quando você mente. [@lab; pescoco*1.2; ok; "NÃO CRESCE"] Mas crescer, não cresce.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@papel; nariz(120, 60, 1)*1.15; "13 MENTIRAS"; xis] Treze mentiras... e tchau, pescoço.
+
+# loop #ffb040
+[@oficina; boneco:cruza*1.45; "EU? NUNCA!"] E o Remo? Jurou que nunca mentiu na vida... [@oficina; boneco:recua>50*1.35; tronco>140,232*1.1; raios(196,232,30,4); "CRÁS!"; !; t"FUROU A PAREDE!*"] e furou a parede! [@oficina; boneco:pensa*1.45] E você: qual foi a sua última mentira? [@oficina; boneco:ombros*1.45] Pode confessar. [@oficina; boneco:camera*1.45] Comenta aí.

@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 whoosh; =2.10 avalanche; =4.50 bounce; =10.69 bounce; =14.14 laugh 0.4
+teste | =16.77 avalanche !; =19.35 zap; =22.19 bounce
+vapor | =25.47 bounce; =28.38 avalanche !; =30.85 scan; =34.88 bounce; =37.35 bounce
+tanque | =40.12 bounce; =44.35 bounce; =47.36 holo; =51.72 avalanche !
+cinema | =54.70 avalanche; =56.91 avalanche !; =60.26 whoosh; =64.56 bounce; =66.43 stamp
+placar | =69.61 stamp !; =71.04 bounce
+loop | =74.46 whoosh; =77.34 avalanche !; =83.11 laugh 0.3

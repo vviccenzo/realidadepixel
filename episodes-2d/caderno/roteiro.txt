@@ -1,0 +1,31 @@
+arquivo: death-note-coracao-narrado
+titulo: O CADERNO FATAL / DEATH NOTE
+grafia: DÉF=DEATH; NÔUT=NOTE
+mundo: quarto, hospital, papel
+heroi: escritor
+traje escritor: preto2=marrom, preto=breu; lapela('marrom'); gola('branco_'); cinto('breu', 'ouro_m'); emblema('vermelho', 'circulo', -3, .7)
+cena susto: O ALARME
+cena pote: O POTE
+cena nome: O NOME
+cena volta: E DEPOIS?
+
+# gancho #ff6a6a
+[@noite; escritor:tocaf*1.4; caderno] Em Déf Nôut, basta um nome no caderno... [@noite; coracao(0)*1.25; !] e o coração da pessoa para. [@papel; caderno*1.3; xis; ~squint] Um papel não faz isso. [@hospital; coracao(0, 2.4)*1.2; "UM SUSTO, SIM!"; !; t"ISSO EXISTE!*"] Mas um susto pode mexer com o coração de verdade! [@quarto; escritor:surpresa*1.5; "BU!"] O Remo, nossa cobaia, vai levar um susto... [@quarto; escritor:treme>66*1.4; ecg>160,246*.68] e o Uót segura o aparelho.
+
+# susto #ffb040
+[@noite; escritor:surpresa*1.5; !; t"BU!"] Você leva um susto. [@papel; adrenalina; coracao(0, 2.4); t"ADRENALINA*"] Na hora, o corpo joga adrenalina no sangue: [@hospital; escritor:treme>66*1.4; ecg(2)>160,246*.68] o coração dispara, [+ gota(azul2)>44,262*.4] a mão sua, [+ "MÚSCULO ACORDA"] o músculo acorda. [@selva; escritor:corre>150,330*1.25; formiga(0, 1, ink)>50,304*1.1; t"FEITO PRA FUGIR"] É um alarme antigo, feito pra você fugir de bicho grande. [@quarto; escritor:olha*1.4; relogio(1.)] E quase sempre... passa em minutos.
+
+# pote #ff7098
+[@hospital; jaleco:olha; coracao(0); "CASO RARO"; t"UMA EMOÇÃO MUITO FORTE"] Só que, em casos raros, uma emoção muito forte deixa uma parte do coração mole. [@papel; coracao(1)*1.35; !; t"A PONTA INCHA*"] Ele incha numa ponta... [@papel; coracao(1); pote; "IGUALZINHO!"] e fica com a forma de um pote! [@fundo-mar; pote*1.4; t"ARMADILHA DE POLVO"] Médicos japoneses deram o nome da armadilha de pegar polvo, que tem esse formato.
+
+# nome #c080f0
+[@hospital; coracao(1)*1.3; "CORAÇÃO PARTIDO"; t"TEM NOME*"] O apelido é síndrome do coração partido. [@noite; escritor:cansado*1.45; t"NOTÍCIA RUIM"] Pode vir de uma notícia terrível... [@estadio; escritor:festa*1.45; "ATÉ DE ALEGRIA!"; !; t"OU BOA DEMAIS!"] e até de uma alegria grande demais! [@cidade; ambulancia>-10>118*1.35; "HOSPITAL, JÁ!"; t"PARECE INFARTO*"] Parece um infarto, e é caso de hospital, na hora.
+
+# volta #58d070
+[@hospital; escritor:dorme>108,296*1.1; cama>118,338; colcha>118,338; escritor:dorme>108,296*.01] E a pessoa morre? Quase nunca. [@hospital; coracao(0); folhinha(4, SEMANAS); ok; t"VOLTA AO NORMAL*"] A maioria se recupera em semanas, e o coração volta ao normal. [@campo; escritor:festa*1.4; t"A VIDA PERDOA"] Ou seja: a vida real perdoa. [@noite; caderno*1.35; xis] O caderno, não.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@hospital; coracao(1); ok] Emoção mexe com o coração. [@papel; caderno*1.3; xis] Papel e caneta, não.
+
+# loop #ff6a6a
+[@quarto; escritor:olha*1.35; caderno] E o Remo? Achou o caderno... [@quarto; lista*1.4; t"LISTA DE COMPRAS*"] e usou pra lista de compras! [@quarto; tomate*1.7; "NÃO!"; !] O tomate não resistiu. [@noite; escritor:pensa*1.45] E você: qual foi o maior susto da sua vida? [@noite; escritor:camera*1.45] Comenta aí.

@@ -1,0 +1,32 @@
+arquivo: one-punch-man-cem-flexoes-narrado
+titulo: TREINO SAITAMA / E SE FOSSE VOCÊ?
+grafia: UAN=ONE; PÂNCH=PUNCH; MEN=MAN
+mundo: quarto, cidade, ginasio
+heroi: heroi
+traje heroi: preto2=amarelo, preto=amarelo; cinto('breu', 'ouro_m', 0, 2); luvas('vermelho', 'vermelho', .5); botas('vermelho', None, .6); gola('branco_')
+traje careca: preto2=amarelo, preto=amarelo; cabelo('pele_', 'careca'); capa('branco_', 1.05, 1.1); cinto('breu', 'ouro_m', 0, 2); luvas('vermelho', 'vermelho', .5); botas('vermelho', None, .6); gola('branco_')
+cena soma: A SOMA
+cena ganho: O COMEÇO
+cena trava: A PEGADINHA
+cena descanso: O DESCANSO
+
+# gancho #ffd840
+[@quarto; heroi:flexao; "100 FLEXÕES"] Cem flexões, [@ginasio; heroi:senta*1.4; "100 ABDOMINAIS"] cem abdominais, [@quarto; heroi:agacha*1.4; "100 AGACHAMENTOS"] cem agachamentos [@cidade; heroi:corre*1.4; "10 KM"] e dez quilômetros de corrida. [+ "TODO DIA!"; !] Todo dia! [@noite; careca:cruza*1.55; t"ONE PUNCH MAN*"] Foi assim que o Saitama, de Uan Pânch Men, virou o mais forte do mundo. [@cidade; heroi:pensa*1.4; "3 ANOS?"] E se você fizesse por três anos? [@quarto; heroi:flex*1.45] O Remo vai tentar... [@quarto; heroi:aponta*1.4] e o Uót conta tudo.
+
+# soma #5cd0ff
+[@ginasio; heroi:flexao>76] Vamos somar. [+ conta(109500, FLEXÕES)>118,190; t"EM 3 ANOS"] Três anos dão mais de cento e nove mil flexões! [@tarde; heroi:corre*1.4; t"E CORRENDO"] E a corrida? [+ conta(10950, KM)>118,170] Quase onze mil quilômetros. [@espaco; terra*1.15; heroi:corre>118,196*.62; "1/4 DA VOLTA"; t"A PÉ, NA TERRA*"] É mais que um quarto da volta ao mundo... [+ !] a pé!
+
+# ganho #58d070
+[@ginasio; heroi:ergue; halter(2)>110,200*.85; t"FUNCIONA!*"] No começo, funciona. [@ginasio; heroi:flex*1.3; folhinha(12, SEMANAS)] Em doze semanas de treino, [+ "+7%"] quem nunca treinou ganha uns sete por cento de músculo, em média. [@ginasio; grafico(satura, SEMANAS DE TREINO); t"DEPOIS, NEM TANTO"] Só que depois a curva vai deitando... [+ "CADA VEZ MENOS"] e cada semana rende menos.
+
+# trava #ff8a4a
+[@quarto; heroi:flexao; "ANO 1"; t"SEMPRE IGUAL"] E tem uma pegadinha: [+ "ANO 2"] o treino nunca fica [+ "ANO 3"] mais difícil! [@ginasio; heroi:ergue*1.3; halter(4)>110,198*.88; t"PRECISA PESAR MAIS*"] O músculo só cresce quando o peso aumenta. [@quarto; heroi:flexao; t"O CORPO ACOSTUMA"] Fazendo sempre as mesmas cem, chega uma hora que o corpo se acostuma... [+ "PAROU DE CRESCER"; !] e para. [@ginasio; heroi:cruza>66*1.2; ok; heroi:flex>160*1.85; xis] Você fica resistente. Não gigante.
+
+# descanso #ff7098
+[@noite; heroi:cansado*1.4; "CADÊ?"; t"TODO DIA, SEM FOLGA"] E cadê o descanso? [@cidade; heroi:agacha*1.4] Todo dia, sem folga, [+ "AI!"; !] o joelho e o ombro reclamam primeiro. [@quarto; cama>118,338; heroi:dorme>104,300*1.05; colcha>118,338; "AQUI CRESCE"; t"DORMIR É TREINO*"] Músculo se conserta quando você para. [@ginasio; heroi:forca*1.4; "MACHUCOU!"; !] Sem parar, vira machucado.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@cidade; heroi:flex; ok; "EM FORMA"] Fica em forma, sim. [@noite; careca:cruza*1.4; xis; "INVENCÍVEL"] Invencível, não. [@quarto; careca:pensa*1.45; "É GENÉTICA"] E careca não vem de treino: é genética.
+
+# loop #ffd840
+[@ginasio; careca:olha>80*1.4; saco-pancada>178] E o Remo? [@ginasio; careca:soco>84*1.4; saco-pancada(1)>178; !] No terceiro ano, deu o soco mais forte da vida dele... num saco de pancada. [@ginasio; careca:desmaia>84*1.3; saco-pancada(2)>178; "POF!"; !; t"ELE REVIDOU!*"] O saco devolveu! [@quarto; heroi:pensa*1.4] E você: aguenta quantas flexões? [@quarto; heroi:camera*1.4] Comenta aí.

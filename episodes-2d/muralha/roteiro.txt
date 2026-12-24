@@ -1,0 +1,31 @@
+arquivo: game-of-thrones-muralha-gelo-narrado
+titulo: A MURALHA DE GELO / GAME OF THRONES
+grafia: GUÊIME=GAME; ÓV=OF; TRÔUNS=THRONES
+mundo: neve, polo, papel
+heroi: patrulha
+traje patrulha: preto2=breu, preto=breu; capa('breu', 1.1, 1.15, 'cinza_'); cachecol('cinza_'); ombreiras('cinza_', 'marrom', 7); cinto('couro_', 'ferro_', 1); luvas('couro_', 'cinza_'); botas('couro_', 'cinza_', .8); espada()
+cena peso: O PESO
+cena escorre: ESCORRE!
+cena frio: QUANTO DURA?
+cena antartida: O RECORDE REAL
+
+# gancho #78dcff
+[@neve; muralha*1.0; patrulha:cima>40,342*.8] A Muralha de Guêime óv Trôuns tem duzentos metros de gelo! [+ "FICA DE PÉ?"; ~squint] Ela ficaria de pé na vida real? [@polo; gelo(118, 1.); cientista:aponta>58,330*1.3; medidor(70)>164,236] Um cientista que estuda geleira fez a conta... [@neve; muralha(1); "IA ESCORRER!"; !; t"O PROBLEMA*"] e a Muralha não ia cair. Ia escorrer! [@neve; patrulha:olha*1.45] O Remo, nossa cobaia, sobe... [@neve; patrulha:treme*1.45] e o Uót congela.
+
+# peso #5cb8ff
+[@papel; altura(PRÉDIO=200, GELO=200); "60 ANDARES"; t"O TAMANHO DELA"] Duzentos metros é um prédio de mais de sessenta andares, todo de gelo. [@papel; conta(180, TONELADAS, 0, 2.)>118,170; muralha*.7; t"EM 1 METRO QUADRADO*"] Cada metro quadrado lá embaixo segura cento e oitenta toneladas. [@cidade; pilha-carros(5)*1.0; "120 CARROS!"; !; t"NUMA MESA!*"] É como empilhar cento e vinte carros... em cima de uma mesa!
+
+# escorre #ffc040
+[@papel; cubo-agua(1)*1.4; "DURO?"; ~squint; t"MAIS OU MENOS..."] E gelo parece duro, mas não é bem assim. [@papel; mel*1.4; "IGUAL A MEL"; t"ESCORRE DEVAGAR*"] Apertado por muito peso, ele escorre devagar, igual a mel grosso. [@polo; gelo(20, .9); pinguins>70,324*1.4; t"GELEIRA ANDA!"] É por isso que as geleiras andam! [@neve; muralha(1); "ENGORDA E ENCOLHE"; !; t"O DESTINO DELA*"] A Muralha ia engordar embaixo... e encolher em cima.
+
+# frio #8cb0ff
+[@papel; termometro(.5, azul2)*1.1; relogio(.6)] Quanto tempo dura? Depende do frio. [@neve; termometro(.1, azul2); folhinha(300, ANOS); "-40°C"; t"METADE EM SÉCULOS"] A quarenta graus negativos, ela perde metade da altura em poucos séculos. [@neve; termometro(.35, azul2); folhinha(3, MESES); "-10°C"; t"OU EM MESES!*"] A dez graus negativos... em meses. [@neve; muralha(1)*.95; "OU EM DIAS!"; !] Ou em dias!
+
+# antartida #70f0d8
+[@polo; gelo(118, 1.); pinguins*1.5; t"NA ANTÁRTIDA"] E o recorde de verdade? Na Antártida, o lugar mais gelado do mundo, [@papel; altura(GELO=100); t"O MAIOR DE VERDADE"] os paredões de gelo não passam de uns cem metros. [@papel; altura(GELO=100, TORRE=200); "METADE!"; !; t"REAL X MURALHA*"] Metade da Muralha! [@polo; gelo(118, 1.); patrulha:ombros>118,334*1.4; "É O LIMITE"] Passou disso, a natureza não deixa.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@neve; muralha*.9; brilho(118,250,60,azul2)] Só com magia... e é por isso que ela tem magia.
+
+# loop #78dcff
+[@neve; muralha*1.0; patrulha:gruda>118,290>118,200*.8] E o Remo? Subiu os duzentos metros... [@neve; muralha(1); patrulha:ombros>118,340*1.; "JÁ CHEGUEI?"; !; t"JÁ NO CHÃO!*"] e quando chegou, já estava no chão! [@noite; patrulha:treme>76*1.4; fogo(60)] E você: ia vigiar a Muralha ou ficar na fogueira? [@noite; patrulha:camera>76*1.4; fogo(60)] Comenta aí.

@@ -1,0 +1,30 @@
+arquivo: guardioes-da-galaxia-espaco-sem-capacete-narrado
+titulo: ESPAÇO SEM TRAJE / GUARDIÕES
+mundo: espaco, oficina, papel
+heroi: viajante
+traje viajante: preto2=vinho, preto=marrom; lapela('vinho'); cinto('couro_', 'ferro_', 4); ombreiras('vinho', 'ferro_', 5); botas('breu', 'ferro_', .8); luvas('breu', None, .2); correias('couro_', 'ferro_')
+cena caso: ACONTECEU
+cena lingua: FERVE?
+cena frio: CONGELA?
+cena regra: A REGRA
+
+# gancho #c080ff
+[@espaco; visor(1)*1.4] Em Guardiões da Galáxia, o Peter tira a máscara no meio do espaço... [@espaco; viajante:boia>118,250*1.45; "SOBREVIVE!"; !] e sobrevive! [@espaco; viajante:boia>118,250*1.45; explosao(50)>60,220; "EXPLODIRIA?"] Você explodiria? [+ "CONGELARIA?"] Congelaria na hora? [@papel; explosao(40)>66,250; xis; cubo-agua(1)>164*.9; xis; "NENHUM DOS DOIS"] Nem um, nem outro. [@oficina; camara*1.05; "JÁ ACONTECEU!"; !; t"DE VERDADE*"] E a gente sabe disso... porque já aconteceu! [@espaco; nave>70*1.05; viajante:tocaf>164*1.3] O Remo, nossa cobaia, tranca a porta... [@papel; relogio(1.)*1.2] e o Uót liga o relógio.
+
+# caso #5cd0ff
+[@oficina; astronauta:olha*1.45; "1966"; t"NUM TESTE DE TRAJE"] Foi em mil novecentos e sessenta e seis. [@oficina; camara(0)*1.1; t"SALA SEM AR*"] Um técnico da NASA testava um traje numa sala sem ar, [@oficina; camara(1)*1.1; "SOLTOU!"; !] e uma mangueira soltou! [@oficina; medidor(0, 100, AR)*1.2; "SEM AR"] O traje esvaziou. [@papel; relogio(1.)*1.1; "14 SEGUNDOS"; t"ACORDADO*"] Ele ficou acordado por uns catorze segundos... [@oficina; astronauta:desmaia*1.3; "APAGOU"] e apagou.
+
+# lingua #ff7098
+[@papel; lingua*1.4; bolhas; "FERVENDO!"; !; t"A SALIVA*"] A última coisa que ele lembrava? A saliva fervendo na língua! [@lab; panela*1.4; "FERVE FRIA!"; t"SEM AR EM VOLTA"] É que, sem ar em volta, a água ferve até fria. [@papel; veia*1.05; ok; "SOB PRESSÃO"; t"E O SANGUE?"] Já o sangue não ferve: ele está preso nas veias, sob pressão. [@espaco; viajante:boia>118,250*1.45; explosao(40)>186,300; xis; "NINGUÉM EXPLODE"] Por isso, ninguém explode.
+
+# frio #70d8ff
+[@espaco; viajante:boia>118,240*1.4; termometro(.6)>200,338*.8; "CONGELAR? NÃO"; t"CADÊ O AR?"] E congelar? Também não! No espaço não tem ar nem água pra roubar o seu calor. [@quarto; termica*1.35; "BEM DEVAGAR"; t"IGUAL GARRAFA TÉRMICA*"] Você esfria bem devagar, igual café na garrafa térmica. [@espaco; viajante:boia>70,250*1.2; tubo-o2>170; xis; "FALTA OXIGÊNIO"; !; t"O PROBLEMA REAL*"] O problema é outro: falta de oxigênio.
+
+# regra #ffd34d
+[@papel; pulmao>118,250*1.1; "NÃO PRENDA!"; !; t"REGRA DE OURO*"] Tem uma regra de ouro: não prenda a respiração! [@papel; pulmao*1.35; xis; "O AR CRESCE"] O ar preso cresce... e machuca o pulmão. [@espaco; viajante:boia>118,250*1.45; bolhas; "SOLTA TUDO"; ok] O certo é soltar tudo. [@papel; relogio(1.)>70,250*.95; "10 S ACORDADO"; ampulheta>170*.9; t"DOIS RELÓGIOS"] Aí você tem uns dez segundos acordado, [+ "90 S PRO RESGATE"] e mais ou menos um minuto e meio pra alguém te salvar.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@espaco; viajante:boia>118,250*1.4; ok; "10 SEGUNDOS"] Uns segundos, dá. [@espaco; viajante:anda*1.4; xis; "PASSEIO"] Passear sem capacete, não.
+
+# loop #c080ff
+[@hospital; astronauta:festa*1.4; ok; "FICOU BEM!"] E o técnico? Religaram o ar e ele ficou bem! [@espaco; viajante:boia>70,260*1.35] E o Remo? Soltou o ar... [@espaco; viajante:voa>60,280>186,200*1.3; fumaca>50,290; "PUM!"; !; t"LADO ERRADO!*"] pelo lado errado, e saiu voando! [@espaco; viajante:pensa>118,330*1.4] E você: o que faria em dez segundos no espaço? [@espaco; viajante:camera>118,330*1.4] Comenta aí.

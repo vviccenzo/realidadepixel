@@ -1,0 +1,44 @@
+{
+ "arquivo": "lucy-cerebro-cem-por-cento-narrado",
+ "titulo": "Lucy",
+ "pergunta": "e se você usasse 100% do cérebro?",
+ "tags": "#lucy #cerebro #filmes #ciencia #curiosidades #pixelart #shorts",
+ "tema": 337,
+ "onda": 1,
+ "fatos": [
+  {
+   "t": "A ideia dos 10% é mito: usamos o cérebro inteiro todo dia",
+   "s": [
+    {
+     "n": "MIT McGovern",
+     "u": "https://mcgovern.mit.edu/2024/01/26/do-we-use-only-10-percent-of-our-brain/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O cérebro é uns 2% do peso e gasta uns 20% da energia",
+   "s": [
+    {
+     "n": "BioNumbers, Harvard",
+     "u": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=108621"
+    },
+    {
+     "n": "Smithsonian",
+     "u": "https://humanorigins.si.edu/education/fun-facts/our-big-hungry-brain"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Convulsão é atividade elétrica exagerada de muitos neurônios ao mesmo tempo",
+   "s": [
+    {
+     "n": "NINDS",
+     "u": "https://www.ninds.nih.gov/health-information/disorders/epilepsy"
+    }
+   ],
+   "c": ""
+  }
+ ]
+}

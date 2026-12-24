@@ -1,0 +1,30 @@
+arquivo: pikachu-poraque-choque-narrado
+titulo: O PIKACHU REAL / POKÉMON
+mundo: rio, fundo-rio, papel
+heroi: treinador
+traje treinador: preto2=vermelho, preto=azul; chapeu('vermelho', 'branco_', 9, 6); lapela('branco_'); mochila_gas('verde', 'couro_'); luvas('verde', None, .1); cinto('couro_', 'ouro_m'); botas('breu', 'branco_', .3)
+cena peixe: O CAMPEÃO
+cena pilha: A BATERIA
+cena mata: E MATA?
+cena rato: E UM RATINHO?
+
+# gancho #ffe040
+[@campo; rato(1)>74*1.4; treinador:festa>170*1.2] O Pikachu solta um choque do trovão... [@campo; rato(1)*1.7; "EXISTE!"; !] e na vida real, isso existe! [@fundo-rio; poraque; t"MORA NA AMAZÔNIA"] Mora na Amazônia, tem dois metros... [@fundo-rio; poraque(0, 1); "860 VOLTS!"; !] e solta oitocentos e sessenta volts! [@fundo-rio; poraque(0, 0)>118,226; rato>118,332; xis; t"NADA FOFO*"] Só que não é um ratinho fofo. [@selva; treinador:olha*1.45] O Remo, nossa cobaia, foi conhecer... [@selva; treinador:treme*1.45; raios(118,220,50,3)] e o Uót já ficou de cabelo em pé.
+
+# peixe #5ce0b0
+[@fundo-rio; poraque>40,250>118,250; "PORAQUÊ"; t"PEIXE DE RIO"] É o poraquê: um peixe comprido, de rio. [@fundo-rio; poraque(0, 1); "860 VOLTS"; !; t"RECORDE ANIMAL*"] Uma espécie dele foi medida com oitocentos e sessenta volts. É o choque mais forte já visto num animal! [@papel; barras(127 V=127, 220 V=220, PEIXE=860); t"E A TOMADA?"] A tomada da sua casa tem cento e vinte e sete... ou duzentos e vinte.
+
+# pilha #ffb040
+[@papel; poraque(1)*1.; "SÓ BATERIA!"; t"POR DENTRO*"] Como ele faz? Quase o corpo todo é uma bateria! [@papel; pilhas(5)*1.; "MILHARES"; t"IGUAL LANTERNA"] São milhares de células, uma atrás da outra, igual pilha na lanterna. [@papel; pilhas(1); "1 = QUASE NADA"] Cada uma dá um choquinho de nada. [@papel; pilhas(5)>118,214; t"TODAS JUNTAS*"] Todas juntas, na mesma hora... [+ poraque(0, 1)>118,286; "PÁ!"; !] pá!
+
+# mata #ff6a5a
+[@papel; tomada*1.2; "VOLT"; t"NÃO É SÓ VOLT"] E mata? Choque não é só volt. [@papel; medidor(80, 100, CORRENTE)*1.2; t"FALTA A CORRENTE*"] Falta contar a corrente, a quantidade de eletricidade que passa. [@papel; barras(VOLT=100, CORRENTE=8); "UM INSTANTE"] A dele é baixa e dura um instante. [@selva; treinador:desmaia*1.2; raios(100,290,30,3); "ZAP!"; !; t"DERRUBA, SIM"] Derruba uma pessoa... [@selva; treinador:senta*1.35; "NENHUM CASO"] mas morte de gente, direto do choque, não tem caso confirmado. [@fundo-rio; treinador:boia>118,250*1.3; bolhas; "APAGAR NA ÁGUA"; !; t"O PERIGO REAL*"] O perigo é apagar dentro da água.
+
+# rato #ffe040
+[@campo; rato*1.6; "DAVA?"; t"PIKACHU DE VERDADE"] Dava pra ter um Pikachu de verdade? [@papel; rato>66*1.2; pilhas(5)>140,216*.7; xis; "NÃO CABE!"; t"BATERIA GRANDE*"] Num ratinho, não cabe bateria pra tudo isso. [@fundo-rio; poraque(0, 1); t"NA ÁGUA, ESPALHA"] E tem outro problema: dentro da água, o choque se espalha. [@campo; rato(1)>60*1.2; treinador:ombros>166*1.3; "NEM CHEGA!"; t"NO AR, NÃO SAI"] No ar, ele nem sai do lugar. [@campo; rato(1)>96*1.2; treinador:recua>156*1.35; raios(130,280,30,3); "SÓ ENCOSTANDO"; !] O Pikachu ia ter que encostar em você!
+
+# placar #ffd34d
+Nota do Uót: já existe! [@fundo-rio; poraque; ok; "É PEIXE!"] Só que é peixe... e não cabe no ombro.
+
+# loop #ffe040
+[@noite; treinador:tocaf>60*1.35; bolinha>166,250*1.4] E o Remo? Tentou pôr o poraquê na bolinha... [@noite; treinador:recua>60*1.35; bolinha>166,250*1.4; raios(166,250,56,5); brilho(166,250,50); "CLAREOU!"; !; t"O BAIRRO TODO!*"] e acendeu o bairro inteiro! [@selva; treinador:pensa*1.45] E você: que bicho elétrico ia querer? [@selva; treinador:camera*1.45] Comenta aí.

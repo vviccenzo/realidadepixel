@@ -1,0 +1,40 @@
+{
+ "arquivo": "kung-fu-panda-toque-narrado",
+ "titulo": "Kung Fu Panda",
+ "pergunta": "existe um toque que derruba?",
+ "tags": "#kungfupanda #kungfu #filmes #ciencia #curiosidades #pixelart #shorts",
+ "tema": 324,
+ "onda": 1,
+ "fatos": [
+  {
+   "t": "Fora de demonstração combinada, o golpe de um toque só não se confirma",
+   "s": [
+    {
+     "n": "Skeptoid",
+     "u": "https://skeptoid.com/episodes/189"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Em algumas pessoas o sensor do pescoço é sensível demais e causa desmaio",
+   "s": [
+    {
+     "n": "Johns Hopkins",
+     "u": "https://www.hopkinsmedicine.org/health/conditions-and-diseases/carotid-hypersensitivity"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O golpe sem encostar falhou nos testes com quem não era aluno",
+   "s": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Touchless_knockout"
+    }
+   ],
+   "c": ""
+  }
+ ]
+}

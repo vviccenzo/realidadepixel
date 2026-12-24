@@ -1,0 +1,32 @@
+arquivo: kung-fu-panda-toque-narrado
+titulo: TOQUE QUE DERRUBA / KUNG FU PANDA
+mundo: dojo, estudio, papel
+heroi: lutador
+traje lutador: preto2=laranja, preto=marrom; faixa('vermelho'); cinto('vermelho', 'vermelho', 0, 2.2); luvas('branco_', None, .35); saiote('laranja', 8); botas('branco_', 'marrom', .6)
+traje mestre: preto2=vinho, preto=breu; saiote('vinho', 15, True, 'ouro_m'); cinto('ouro_m'); gola('ouro_m', True); chapeu('marrom', 'ouro_m', 13, 6, True); capa('vinho', .8)
+traje cetico: preto2=celeste, preto=cinza_; oculos(); gola('branco_'); lapela('celeste'); cinto('couro_')
+cena botao: O SENSOR
+cena maioria: NÃO É BOTÃO
+cena teste: O TESTE NA TV
+cena vexame: O VEXAME
+
+# gancho #ffb040
+[@bambu; panda; lutador:recua*1.3] No Kung Fu Panda, um dedinho faz o inimigo sumir! [@dojo; mestre:tocaf>66*1.35; lutador:desmaia>172*1.; !] E nos filmes de luta, um toque no pescoço já derruba. [@papel; pescoco(1, 1)*1.25; "EXISTE ISSO?"; ~squint] Existe um ponto assim no corpo? [@estudio; mestre:cruza*1.45; "EU GARANTO!"; t"FOI PRA TV!*"] Um mestre jurou que sim... e a televisão foi testar! [@dojo; lutador:maos*1.45] O Remo é a cobaia... [@dojo; lutador:aponta*1.4] e o Uót é o juiz.
+
+# botao #58d0f0
+[@papel; pescoco(1)*1.25; "SENSOR"; t"NO PESCOÇO*"] Existe mesmo um sensor no pescoço. [@papel; pescoco(1); medidor(60, 100)] Ele mede a pressão do sangue o tempo todo, [@papel; pescoco(1); coracao(0)] e avisa o coração. [@hospital; jaleco:aponta; medidor(92, 100, ALTO); t"SENSÍVEL DEMAIS"] Em algumas pessoas, quase sempre mais velhas, ele é sensível demais: [@quarto; cetico:cansado*1.45; "TONTURA!"; !; t"ATÉ O COLARINHO*"] até um colarinho apertado pode causar tontura!
+
+# maioria #ff7058
+[@hospital; jaleco:cruza*1.4; "TEM TRATAMENTO"; t"PROBLEMA DE SAÚDE"] Mas isso é um problema de saúde, com nome e tratamento. [@papel; lampada(0)*1.2; xis; t"BOTÃO DE DESLIGAR?"] Não é botão de desligar! [@dojo; lutador:tocaf>70*1.35; gente1:ombros>166*1.35; "NADA..."] Na maioria das pessoas, um toque ali não derruba ninguém. [@papel; pescoco(1, 1)*1.2; xis; "PERIGO DE VERDADE"; !; t"NUNCA FAÇA ISSO*"] E apertar o pescoço dos outros é perigoso de verdade. Nunca é brincadeira.
+
+# teste #c890ff
+[@estudio; mestre:tocaf*1.45; "SEM ENCOSTAR!"; t"O PODER DO MESTRE"] E o mestre? Ele dizia que derrubava gente até sem encostar! [@dojo; mestre:tocaf>36*1.1; fila-cai>150*.8; "SEMPRE!"; t"COM OS ALUNOS..."] Com os alunos dele, funcionava sempre. [@estudio; tv(tocaf); "2005"; t"AÍ VEIO A TV*"] Aí, em dois mil e cinco, [@estudio; mestre:maos>66*1.3; cetico:cruza>164*1.35; "DUVIDO"] um programa de TV levou um cientista que não acreditava.
+
+# vexame #ff8ad0
+[@estudio; mestre:tocaf>66*1.35; cetico:olha>166*1.35; "FICOU DE PÉ!"; !; t"SILÊNCIO..."] E o homem... ficou de pé! Nada de desmaio. [@estudio; mestre:ombros*1.45; "CULPA DELE!"; t"A DESCULPA*"] A desculpa? A culpa era de quem não acreditava! [@dojo; mestre:tocaf>36*1.1; fila-cai>150*.8; "TUDO COMBINADO"; t"O SEGREDO*"] Ou seja: o golpe só funciona... em quem combinou de cair.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; pescoco(1); ok] O sensor existe. [@dojo; mestre:tocaf*1.4; xis] O golpe mágico, não.
+
+# loop #ffb040
+[@dojo; lutador:tocaf>74*1.35; cetico:cruza>164*1.35] E o Remo? Encostou um dedo no lutador... [@dojo; lutador:desmaia>84*1.15; cetico:ombros>190*1.35; "PLOFT!"; !; t"DE MEDO!*"] e desmaiou de medo! [@bambu; lutador:pensa*1.45] E você: já caiu num golpe assim? [@bambu; lutador:camera*1.45] Comenta aí.

@@ -1,0 +1,50 @@
+{
+ "arquivo": "toque-de-midas-ouro-narrado",
+ "titulo": "O toque de Midas",
+ "pergunta": "dá pra transformar chumbo em ouro?",
+ "tags": "#midas #ouro #mitologia #ciencia #curiosidades #pixelart #shorts",
+ "tema": 95,
+ "onda": 1,
+ "fatos": [
+  {
+   "t": "Já fizeram: no maior acelerador de partículas do mundo, colisões \"de raspão\" arrancaram 3 prótons do chumbo e criaram ouro.",
+   "s": [
+    {
+     "n": "CERN",
+     "u": "https://home.cern/alice-detects-conversion-lead-gold-lhc/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Quanto: 86 bilhões de núcleos de ouro entre 2015 e 2018, cerca de 29 trilionésimos de grama.",
+   "s": [
+    {
+     "n": "Fox9",
+     "u": "https://www.fox9.com/news/lhc-gold-transmutation-lead"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "E durou: uma fração de segundo.",
+   "s": [
+    {
+     "n": "CERN Courier",
+     "u": "https://cerncourier.com/alchemy-by-pure-light/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O toque: encostar não muda o núcleo; seria preciso um acelerador de quilômetros.",
+   "s": [],
+   "c": "conta"
+  },
+  {
+   "t": "Anel de 5 g nesse ritmo: cerca de 50 vezes a idade do universo",
+   "s": [],
+   "c": "conta"
+  }
+ ]
+}

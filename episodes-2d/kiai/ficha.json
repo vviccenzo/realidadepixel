@@ -1,0 +1,45 @@
+{
+ "arquivo": "dragon-ball-grito-narrado",
+ "titulo": "Dragon Ball",
+ "pergunta": "gritar te deixa mais forte?",
+ "tags": "#dragonball #goku #anime #ciencia #curiosidades #pixelart #shorts",
+ "tema": 1,
+ "onda": 1,
+ "fatos": [
+  {
+   "t": "O grito funciona um pouco: num estudo com 50 praticantes de artes marciais, gritar (\"kiai\") aumentou a força de pegada em 8%, em média.",
+   "s": [
+    {
+     "n": "Iowa State, tese",
+     "u": "https://dr.lib.iastate.edu/entities/publication/ceda504f-8c54-48e8-bc22-fe20af9e4a5c/full"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Por quê: gritar aumenta a força máxima da mão e dilata a pupila, sinal de que o cérebro \"acelera\". O teste teve 19 pessoas.",
+   "s": [
+    {
+     "n": "Takarada e Nozaki, Scientific Reports 2021",
+     "u": "https://www.nature.com/articles/s41598-021-97949-2"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O cabelo que brilha: o corpo humano emite luz visível, mas ela é mil vezes mais fraca do que o olho consegue ver.",
+   "s": [
+    {
+     "n": "Kobayashi et al., PLoS ONE 2009",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/19606225/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Virar outro nível: 8% a mais em 70 kg de força não dá nem um saco de arroz extra.",
+   "s": [],
+   "c": "conta"
+  }
+ ]
+}

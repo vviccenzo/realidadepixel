@@ -1,0 +1,50 @@
+{
+ "arquivo": "naruto-agua-narrado",
+ "titulo": "Naruto",
+ "pergunta": "dá pra correr em cima da água?",
+ "tags": "#naruto #anime #ninja #ciencia #curiosidades #pixelart #shorts",
+ "tema": 4,
+ "onda": 1,
+ "fatos": [
+  {
+   "t": "Quem faz de verdade: um lagarto da América Central corre sobre a água a uns 1,5 m por segundo, por cerca de 4,5 m, antes de afundar.",
+   "s": [
+    {
+     "n": "National Geographic",
+     "u": "https://www.nationalgeographic.com/animals/article/news-jesus-lizards-basilisks-walk-water"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O truque: ele bate o pé na água e cria um bolso de ar, depois puxa o pé antes de o bolso fechar.",
+   "s": [
+    {
+     "n": "Glasheen e McMahon, Nature 1996",
+     "u": "https://www.nature.com/articles/380340a0"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O tamanho atrapalha: um lagarto de 2 g gera 225% da força de que precisa; um de 200 g chega a 110%, quase no limite.",
+   "s": [
+    {
+     "n": "Glasheen e McMahon, J. Exp. Biol. 1996",
+     "u": "https://cob.silverchair.com/jeb/article-pdf/199/12/2611/3392474/jexbio_199_12_2611.pdf"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "E no humano? Uma pessoa precisaria correr a uns 27 m/s (quase 100 km/h), com 15 vezes a potência dos melhores atletas. É mais que o dobro do recorde de velocidade em terra.",
+   "s": [
+    {
+     "n": "Down To Earth, 1996",
+     "u": "https://www.downtoearth.org.in/news/waterborne-26005"
+    }
+   ],
+   "c": ""
+  }
+ ]
+}

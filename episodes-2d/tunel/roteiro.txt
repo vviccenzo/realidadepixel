@@ -1,0 +1,30 @@
+arquivo: buraco-atravessando-a-terra-narrado
+titulo: FURAR A TERRA / DE LADO A LADO
+mundo: campo, papel, neve
+heroi: escavador
+traje escavador: preto2=laranja, preto=azul; chapeu('amarelo', 'breu', 11, 6); correias('amarelo', 'ferro_'); cinto('couro_', 'ferro_', 4); luvas('couro_'); botas('marrom', 'breu', .7)
+cena buraco: O BURACO
+cena calor: O CALOR
+cena queda: A QUEDA
+cena saida: A SAÍDA
+
+# gancho #ff9a50
+[@campo; escavador:puxa>70*1.35; pa>120,330*1.1; "CAVA!"] No desenho, é só cavar pra baixo... [@espaco; terra(1, 1)*1.25; !] e você sai do outro lado do mundo! [@espaco; terra(1)*1.25; "DE VERDADE?"; ~squint] E se você furasse a Terra de verdade? [@neve; broca*1.05; t"A RÚSSIA TENTOU*"] A Rússia tentou cavar o buraco mais fundo do planeta. [@neve; broca>70*1.; folhinha(20, ANOS)>166,240*.9] Durou quase vinte anos... [@neve; broca(1)*1.05; calor(118,300); "PAROU!"; !] e parou no calor! [@campo; escavador:olha>84*1.4; pa>150,336] O Remo pegou a pá... [@campo; escavador:aponta*1.4] e o Uót, o capacete.
+
+# buraco #ffd34d
+[@papel; buraco*1.2; "12 KM"; t"O MAIS FUNDO"] O buraco tem doze quilômetros de fundura. [@papel; altura(MONTE=9KM, BURACO=12KM); "CABE E SOBRA!"; !; t"O EVEREST LÁ DENTRO*"] Cabe o monte mais alto do mundo lá dentro... e ainda sobra! [@neve; prato*1.5; "23 CM"; t"A BOCA DELE*"] Mas ele é fininho: a boca é do tamanho de um prato.
+
+# calor #ff6a4a
+[@papel; buraco>70*.85; termometro(.95)>170*1.1; "180°C"; !; t"LÁ EMBAIXO"] Por que pararam? Porque lá embaixo fazia cento e oitenta graus! [@oficina; forno*1.25; "FORNO DE PIZZA"] É um forno de pizza... [@papel; broca(1)*1.05; "PEDRA MOLE"; !; t"A BROCA DESISTIU*"] e a pedra começou a ficar mole. A broca não aguentou. [@espaco; terra(1)*1.3; "SÓ A CASQUINHA"; t"QUANTO FURARAM?"] E sabe quanto eles furaram da Terra? [+ "1/1000"; !] Um milésimo do caminho!
+
+# queda #70d0ff
+[@espaco; terra(1, 1)*1.3; t"FINGE QUE EXISTE"] Tá, mas finge que o túnel existe. [@caverna; escavador:cai>118,240*1.4; "CADA VEZ MAIS!"] Você pula... e cai cada vez mais rápido, até o centro. [@espaco; terra(1, 1)*1.3; "PASSA RETO!"; !; t"NO CENTRO*"] Lá, você passa reto! [@caverna; escavador:boia>118,250*1.4; "FREANDO..."] Vai freando do outro lado, [@papel; relogio(1.)*1.2; "38 MINUTOS"; !; t"DE PONTA A PONTA*"] e chega na saída em trinta e oito minutos. [@cidade; onibus>60>130*1.4; "ATRASADO"] É mais rápido que muito ônibus.
+
+# saida #5ce0b0
+[@campo; escavador:puxa>70*1.35; pa>120,330*1.1; "SUL DO BRASIL"; t"E ONDE SAI?"] E onde você ia sair? Quem cava no sul do Brasil não sai na China. [@mar; escavador:boia>118,260*1.3; "NO MAR!"; !; t"PERTO DO JAPÃO*"] Sai no meio do mar, lá pros lados do Japão! [@papel; buraco*1.1; chuva(100,170); chuva(136,180); "ENCHEU!"] Ou seja: o túnel ia encher de água. [@mar; boia*1.6; ok; t"LEVA UMA BOIA*"] Leva uma boia.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@espaco; terra(1)>66,250*.9; sol>176,250*1.; "QUASE IGUAL"] O miolo da Terra é quase tão quente quanto a casca do Sol.
+
+# loop #ff9a50
+[@campo; escavador:puxa>70*1.35; pa>120,330*1.1] E o Remo? Cavou, cavou... [@banheiro; escavador:surpresa>118,372*1.4; "OCUPADO!"; !; t"NO VIZINHO!*"] e saiu no banheiro do vizinho! [@campo; escavador:pensa*1.45] E você: onde queria sair? [@campo; escavador:camera*1.45] Comenta aí.

@@ -85,3 +85,12 @@ Duração: o Instagram aceita Reels de até 3 minutos, então 100 a 120 s não �
 - Contagem na tela deve bater com o número falado (800 carros = 800 desenhos).
 - `line()` grossa e inclinada vira polígono: para cápsula ou lâmina, usar máscara de distância ao segmento.
 - "dois metros e quarenta" vira "2 M / E 40" na legenda: juntar em `2,4 M` no `words.json`.
+
+## Onda 1 e o diretor (24/12/2026)
+
+- **Falta de detalhe:** o usuário comparou com o DeLorean ("muito mais trabalhado"). Mínimo agora: objeto principal com muitas peças, cenário com camadas, traje com acessórios. Ver `docs/diretor.md`.
+- **Cenário parado atrás de quem corre:** o motor desloca as camadas sozinho. Não montar corrida sem isso.
+- **"milhões de pelinhos" virava "1.000.000 DE PELINHOS"** e "dois mil, trezentos e quatro" virava "2000, 304": corrigido em `_motor/padrao2.py`.
+- **Personagem em pé em cima do rio ou do mar:** usar `pier`, `selva` ou `praia`; `rio`, `lago` e `mar` são só água.
+- **Painel com mais de umas 16 letras** encolhe até ficar ilegível: encurtar o texto.
+- **Trança, corda e gancho** precisam encostar no ponto de onde saem (janela, parede).

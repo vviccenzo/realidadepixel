@@ -1,0 +1,8 @@
+silencio possível
+gancho | =0.00 squeak; =3.32 bounce; =5.87 avalanche !; =9.04 scan; =14.13 laugh 0.4
+fio | =16.00 seal; =19.96 bounce; =22.97 scan; =25.45 avalanche !
+onibus | =30.05 seal; =33.21 avalanche !; =36.65 stamp; =38.46 bounce; =39.74 fail
+couro | =42.81 bounce; =46.22 fail; =49.86 avalanche !; =53.43 avalanche !
+tempo | =58.06 seal; =62.93 squeak; =66.16 avalanche !; =68.14 step
+placar | =72.25 stamp !; =73.60 bounce; =76.35 bounce
+loop | =82.06 avalanche !; =87.15 laugh 0.3

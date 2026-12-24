@@ -1,0 +1,54 @@
+{
+ "arquivo": "my-hero-suor-explosivo-narrado",
+ "titulo": "My Hero Academia",
+ "pergunta": "e se o seu suor explodisse?",
+ "tags": "#myheroacademia #bakugo #anime #ciencia #curiosidades #pixelart #shorts",
+ "tema": 11,
+ "onda": 1,
+ "fatos": [
+  {
+   "t": "Quanto você sua: no calor, suar mais de 1 litro por hora é comum.",
+   "s": [
+    {
+     "n": "NAP, suor no deserto",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK236237/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Existe uma formiga em Bornéu que se rompe para defender a colônia",
+   "s": [
+    {
+     "n": "National Geographic",
+     "u": "https://www.nationalgeographic.com/animals/article/animals-ants-borneo-exploding-defense"
+    },
+    {
+     "n": "PMC5919914",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5919914"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Quanto se sua no exercício",
+   "s": [
+    {
+     "n": "PubMed 31608304",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/31608304/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Nitroglicerina é líquida e explode com choque",
+   "s": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Nitroglycerin"
+    }
+   ],
+   "c": ""
+  }
+ ]
+}

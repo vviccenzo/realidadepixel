@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 step; =3.39 avalanche !; =7.06 bounce; =9.34 bounce; =14.39 laugh 0.4
+botao | =16.41 bounce; =19.06 scan; =21.32 bounce; =23.07 scan; =27.13 avalanche !
+maioria | =30.58 bounce; =34.20 fail; =36.32 bounce; =39.89 avalanche !
+teste | =45.71 bounce; =50.29 bounce; =53.16 scan; =54.74 bounce
+vexame | =58.66 avalanche !; =62.55 bounce; =66.64 bounce
+placar | =72.32 stamp !; =73.51 holo; =75.32 fail
+loop | =80.83 avalanche !; =85.35 laugh 0.3

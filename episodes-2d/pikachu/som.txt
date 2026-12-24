@@ -1,0 +1,8 @@
+silencio existe
+gancho | =0.00 squeak; =2.15 avalanche !; =4.70 zap; =6.66 avalanche !; =9.38 fail; =14.18 zap; =14.45 laugh 0.4
+peixe | =16.96 bounce; =20.03 avalanche !; =26.63 scan
+pilha | =31.44 bounce; =35.60 bounce; =40.18 holo; =42.52 holo; =44.45 avalanche !
+mata | =45.95 bounce; =49.20 scan; =53.10 bounce; =55.38 avalanche !; =56.66 bounce; =60.97 avalanche !
+rato | =63.87 bounce; =66.22 bounce; =69.39 zap; =73.20 bounce; =75.69 avalanche !
+placar | =80.20 stamp !; =81.45 bounce
+loop | =84.71 bounce; =87.79 avalanche !; =92.96 laugh 0.3

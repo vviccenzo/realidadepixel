@@ -1,0 +1,29 @@
+arquivo: toque-de-midas-ouro-narrado
+titulo: TUDO VIRA OURO / O TOQUE DE MIDAS
+mundo: castelo, acelerador, papel
+heroi: rei
+cena receita: A RECEITA
+cena maquina: A MÁQUINA
+cena quanto: QUANTO OURO?
+cena maldicao: A MALDIÇÃO
+
+# gancho #ffd34d
+[@castelo; rei:tocaf>66*1.4; cadeira>170*1.2] O rei Midas encostava nas coisas... [@castelo; rei:tocaf>66*1.4; ouro-mesa>166*.6; brilho(166,300,50); "VIROU OURO!"; !] e tudo virava ouro! [@papel; cubo-ouro*1.4; "DÁ PRA FAZER?"; ~squint] Dá pra fazer isso de verdade? [+ "JÁ FIZERAM!"; !] Dá. Já fizeram! [@castelo; moedas*1.4; xis; t"QUE PREJUÍZO!*"] E é o pior negócio da história. [@castelo; rei:festa*1.45] O Remo, nossa cobaia, quer ficar rico... [@castelo; rei:aponta*1.4] e o Uót faz a conta.
+
+# receita #ff9a50
+[@lab; atomo(24, 0, CHUMBO)>66,250*.85; atomo(20, 0, OURO)>170,250*.85; t"QUASE IRMÃOS"] A receita é velha: chumbo vira ouro. Os dois são quase irmãos! [@papel; atomo(28, 0, CHUMBO)*1.2; "82 PRÓTONS"; t"NO MIOLO DO ÁTOMO"] O chumbo tem oitenta e dois prótons no miolo. [@papel; atomo(24, 0, OURO)*1.2; "79"] O ouro, setenta e nove. [@papel; atomo(28, 3)*1.25; "TIRA 3!"; !; t"82 - 3 = 79*"] É só arrancar três. [@papel; atomo(28)>118,240*1.1; dinamite>206*.5; "BEM TRANCADO"] Só que o miolo do átomo é a coisa mais bem trancada que existe.
+
+# maquina #5cd0ff
+[@acelerador; cientista:cima>66*1.2; "27 KM"; t"A MAIOR DO MUNDO*"] Pra abrir, usaram a maior máquina do mundo: um túnel de vinte e sete quilômetros, na Europa. [@acelerador; atomo(18)>50,200>190,290*.6; "QUASE A LUZ!"; t"CHUMBO VOANDO"] Lá, o chumbo corre quase na velocidade da luz. [@acelerador; atomo(18)>30,226>200,226*.55; atomo(18)>206,296>40,296*.55; t"DE RASPÃO"] Dois passam raspando um no outro... [@acelerador; atomo(24, 3)*1.1; "- 3"; !] e três prótons saem voando. [@acelerador; atomo(20, 0, OURO)*1.15; brilho(118,246,70); "VIROU OURO!"; !; t"DEU CERTO!*"] Virou ouro!
+
+# quanto #ff7098
+[@papel; atomo(20, 0, OURO)*.5; "0,000000000029 G"; t"EM 4 ANOS"] Quanto ouro? Em quatro anos, vinte e nove trilionésimos de um grama. [@papel; olho(mad)*1.1; "JÁ SUMIU"] E ele durava menos que um piscar de olho! [@castelo; anel*1.5; "5 GRAMAS"; t"PRA FAZER UM ANEL"] Pra juntar um anel de cinco gramas, nesse ritmo... [@espaco; ampulheta>118,330*1.3; "50X O UNIVERSO"; !; t"A IDADE DELE!*"] ia demorar cinquenta vezes a idade do universo.
+
+# maldicao #ffb040
+[@castelo; rei:recua*1.45; "AINDA BEM!"; t"PENSA NO MIDAS"] E ainda bem que não dá no toque! [@castelo; ouro-mesa*1.2; t"O ALMOÇO DELE*"] Pensa no Midas: o pão vira ouro, a água vira ouro, o travesseiro vira ouro. [@castelo; rei:cansado>76*1.45; moedas>176*.8; "FOME!"; !; t"RICO E FAMINTO*"] Ele ia passar fome... no palácio mais chique do mundo!
+
+# placar #ffd34d
+Nota do Uót: em parte! [@acelerador; atomo(20, 0, OURO)*1.; ok] Fazer ouro, dá. [@castelo; moedas*1.4; xis] Ficar rico com isso, não.
+
+# loop #ffd34d
+[@castelo; rei:festa>84*1.45; brilho(84,250,60)] E o Remo? Ganhou o toque de ouro... [@castelo; estatua; brilho(118,220,70); "OPS!"; !; t"COÇOU O NARIZ!*"] e coçou o nariz! [@castelo; rei:pensa*1.45] E você: no que encostava primeiro? [@castelo; rei:camera*1.45] Comenta aí.

@@ -1,0 +1,8 @@
+silencio existe
+gancho | =0.00 holo; =2.96 avalanche !; =4.90 holo; =7.36 bounce; =9.30 avalanche !; =11.79 avalanche !; =16.55 laugh 0.4
+mito | =18.57 fail; =20.91 scan; =24.72 holo; =26.34 bounce
+conta | =30.46 holo; =32.60 holo; =35.01 avalanche !; =37.96 fail
+tudo | =43.55 avalanche !; =47.89 bounce; =49.59 holo; =53.91 bounce; =55.73 avalanche !
+orquestra | =57.82 holo; =62.93 bounce; =64.58 avalanche !
+placar | =70.38 stamp !; =71.64 bounce
+loop | =76.16 holo; =78.87 avalanche !; =85.24 laugh 0.3

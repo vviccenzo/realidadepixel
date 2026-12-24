@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 avalanche !; =3.92 bounce; =5.89 bounce; =8.77 bounce; =14.30 laugh 0.4
+tamanho | =16.31 bounce; =18.46 avalanche !; =22.66 stamp; =24.85 avalanche !
+sumiu | =29.57 scan; =32.77 bounce; =35.37 bounce
+fundo | =39.23 bounce; =42.29 bounce; =45.81 avalanche !; =47.79 bounce; =49.68 bounce
+dente | =52.90 avalanche !; =55.81 stamp; =58.37 scan; =60.46 bounce; =62.67 bounce; =66.00 avalanche !
+placar | =70.52 stamp !; =72.25 bounce
+loop | =75.40 stamp; =78.34 avalanche !; =82.65 laugh 0.3

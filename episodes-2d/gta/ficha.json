@@ -1,0 +1,44 @@
+{
+ "arquivo": "gta-carro-explode-narrado",
+ "titulo": "GTA",
+ "pergunta": "o carro explode com três tiros?",
+ "tags": "#gta #gta6 #games #ciencia #curiosidades #pixelart #shorts",
+ "tema": 319,
+ "onda": 1,
+ "fatos": [
+  {
+   "t": "Um programa atirou várias vezes no tanque de um carro e nada explodiu",
+   "s": [
+    {
+     "n": "HowStuffWorks",
+     "u": "https://auto.howstuffworks.com/car-driving-safety/accidents-hazardous-conditions/can-you-blow-up-a-car-by-shooting-the-gas-tank.htm"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Só o vapor queima, e só com 1,4% a 7,6% de gasolina no ar",
+   "s": [
+    {
+     "n": "ScienceABC",
+     "u": "https://www.scienceabc.com/eyeopeners/will-the-gasoil-tank-of-a-car-explode-if-you-fire-a-bullet-at-it.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A bala atravessa a lata e o combustível só vaza",
+   "s": [
+    {
+     "n": "MythBusters, episódio 15",
+     "u": "https://mythresults.com/episode15"
+    },
+    {
+     "n": "MythBusters, episódio 38",
+     "u": "https://mythresults.com/episode38"
+    }
+   ],
+   "c": ""
+  }
+ ]
+}

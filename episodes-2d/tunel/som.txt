@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 bounce; =2.25 avalanche !; =4.66 bounce; =7.22 squeak; =10.54 squeak; =12.06 avalanche !; =13.62 step; =15.11 laugh 0.4
+buraco | =17.49 avalanche; =20.39 avalanche !; =24.22 stamp
+calor | =28.01 avalanche; =32.72 bounce; =33.95 avalanche !; =38.16 bounce; =40.52 avalanche !
+queda | =43.00 holo; =45.65 bounce; =49.60 avalanche !; =51.85 bounce; =53.36 avalanche !; =56.03 bounce
+saida | =58.93 bounce; =63.82 avalanche !; =66.95 avalanche; =69.79 holo
+placar | =72.83 stamp !; =74.26 bounce
+loop | =78.30 step; =80.97 avalanche !; =85.84 laugh 0.3

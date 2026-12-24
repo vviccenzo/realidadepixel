@@ -1,0 +1,29 @@
+arquivo: procurando-nemo-errado-narrado
+titulo: NEMO ESTÁ ERRADO! / PROCURANDO NEMO
+mundo: anemona, fundo-mar, papel
+heroi: mergulhador
+cena regra: A REGRA
+cena troca: A TROCA
+cena cerebro: COMO MUDA?
+cena filme: O FILME CERTO
+
+# gancho #ff9a50
+[@anemona; palhaco*1.8; "ERRADO!"; !] Procurando Nemo está errado. E o erro é enorme! [@anemona; palhaco(1.4, -1, 1)>60,236; palhaco(.8, -1)>160,256] Na vida real, quando a mãe do Nemo some... [@anemona; palhaco(1.5, -1, 1)*1.3; "O PAI VIRA A MÃE"; !; t"É SÉRIO!*"] o pai dele vira a mãe. É sério! [@fundo-mar; mergulhador:nada>118,244*1.4; palhaco>186,206*.6] O Remo, nossa cobaia, entrou no mar pra ver... [@fundo-mar; mergulhador:aponta*1.4] e o Uót não acredita.
+
+# regra #ffd34d
+[@anemona; palhaco>54,226*.9; palhaco>120,250*.9; palhaco>186,226*.9; "TODOS MACHOS"; t"NASCEM ASSIM*"] Todo peixe-palhaço nasce macho. Todos! [@anemona; fila-peixes; t"FILA DE TAMANHO"] Eles moram juntos numa anêmona, em fila de tamanho. [@anemona; palhaco(1.4, -1, 1)*1.2; "FÊMEA: A CHEFE"; t"A MAIOR DO GRUPO*"] A maior do grupo é a fêmea: a chefe. [@anemona; palhaco(1.3, -1, 1)>66,238; palhaco(1., -1)>170,250; coracao>118,196*.3; "O PAR DELA"] O segundo maior é o par dela. [@anemona; fila-peixes; "O RESTO ESPERA"] O resto... espera.
+
+# troca #ff7098
+[@fundo-mar; fila-peixes(1)*1.; "SUMIU!"; !; t"E AGORA?"] Aí a chefe some. O que acontece? [@anemona; fila-peixes(0, 1); "PROMOVIDO!"; t"SOBE DE CARGO*"] O segundo da fila sobe de cargo... [@anemona; palhaco(1.5, -1, 1)*1.2; "VIROU FÊMEA!"; !] e vira fêmea! [@anemona; palhaco(1.3, -1, 1)>66,238; palhaco(.9, -1)>168,250; coracao>120,196*.3; "NOVO PAR"] E o terceiro vira o novo par. [@anemona; fila-peixes(0, 1); t"IGUAL EMPRESA"] A fila inteira anda, igual numa empresa.
+
+# cerebro #c080ff
+[@papel; palhaco(1.6)>70,250; cerebro(1., turnos)>172,238*.75; "NO CÉREBRO"; t"COMEÇA NA CABEÇA*"] E muda por onde? Pela cabeça! Primeiro, o cérebro. [@anemona; palhaco(1.4, 1, 1)>90,240; tubarao(-1, 0)>210,216*.5; "SAI DAQUI!"; !; t"VIRA CHEFE"] Logo ele começa a agir como chefe e a defender a casa. [@papel; palhaco(1.5, -1, 1)>76,246; folhinha(9, MESES)>176,246; t"O CORPO VEM DEPOIS*"] O resto do corpo vem depois: pode levar meses... [+ "OU ANOS!"] ou até anos.
+
+# filme #5cd8ff
+[@fundo-mar; tv(palhaco)*1.2; "TAKE 2"; t"REFAZENDO..."] Então vamos refazer o filme. [@fundo-mar; palhaco(1.4, 1, 1)>118,236>250,180] A mãe some. [@anemona; palhaco(1.5, -1, 1)*1.2; "MARLIN: MÃE"; t"O ROTEIRO NOVO*"] O Marlin vira a mãe. [@anemona; palhaco(1.3, -1, 1)>66,236; palhaco(.6, -1)>166,250; "NEMO NA FILA"] O Nemo entra na fila... [@anemona; palhaco(1.3, -1, 1)>66,236; palhaco(1.1, -1)>168,246; "CRESCEU!"; !] e cresce rapidinho. [@estudio; mergulhador:surpresa*1.45; "AH, TÁ!"; !] Pois é! Agora você entendeu por que mudaram a história!
+
+# placar #ffd34d
+Nota do Uót: já existe! [@anemona; palhaco(1.3, 1, 1)>70,236; palhaco(1.)>168,252; ok] No mar, trocar de sexo é coisa comum.
+
+# loop #ff9a50
+[@anemona; fila-peixes>96,236*.9; mergulhador:boia>150,300*1.] E o Remo? Entrou no fim da fila da anêmona... [@anemona; palhaco(1.4, 1, 1)>70,226; mergulhador:recua>160*1.35; raios(118,240,30,3); "AI!"; !; t"FUROU A FILA!*"] e tomou uma ferroada da chefe! [@fundo-mar; mergulhador:pensa*1.45] E você: que outro desenho mentiu pra você? [@fundo-mar; mergulhador:camera*1.45] Comenta aí.

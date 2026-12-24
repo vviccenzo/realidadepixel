@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 avalanche !; =3.03 bounce; =6.03 bounce; =8.40 avalanche !; =13.55 laugh 0.4
+dobra | =15.61 seal; =19.00 squeak; =21.61 squeak; =23.64 squeak; =25.46 squeak; =27.22 bounce
+cresce | =30.77 avalanche !; =34.46 bounce; =36.57 avalanche !; =40.03 bounce
+quebra | =42.64 seal; =45.41 bounce; =48.92 avalanche !; =52.19 squeak; =54.48 avalanche !
+real | =56.05 scan; =59.00 stamp; =62.24 avalanche !; =66.35 bounce; =71.98 bounce
+placar | =75.85 stamp !; =77.28 fail
+loop | =80.70 bounce; =83.82 avalanche !; =90.12 laugh 0.3

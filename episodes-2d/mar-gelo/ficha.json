@@ -1,0 +1,40 @@
+{
+ "arquivo": "one-piece-mar-gelo-narrado",
+ "titulo": "One Piece",
+ "pergunta": "dá pra congelar o mar com a mão?",
+ "tags": "#onepiece #anime #gelo #ciencia #curiosidades #pixelart #shorts",
+ "tema": 15,
+ "onda": 1,
+ "fatos": [
+  {
+   "t": "Um campo de futebol de mar, 1 metro de gelo: uns 7 mil toneladas de água. Seria preciso tirar cerca de 2,4 trilhões de joules.",
+   "s": [],
+   "c": "conta"
+  },
+  {
+   "t": "A água do mar congela perto de -2 °C",
+   "s": [
+    {
+     "n": "NOAA",
+     "u": "https://oceanservice.noaa.gov/facts/oceanfreeze.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Cada quilo de água precisa perder 334 mil joules para virar gelo",
+   "s": [
+    {
+     "n": "FAO",
+     "u": "https://www.fao.org/4/T0713E/T0713E0c.htm"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Campo de 7.140 m² com 1 m de gelo: 2,4 trilhões de joules, quase 600 t de TNT",
+   "s": [],
+   "c": "conta"
+  }
+ ]
+}

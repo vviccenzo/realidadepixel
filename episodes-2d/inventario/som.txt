@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 bounce; =4.02 bounce; =5.81 stamp; =7.26 avalanche; =9.37 bounce; =12.41 laugh 0.4
+bloco | =15.09 seal; =17.87 avalanche !; =21.87 bounce; =24.79 bounce
+mochila | =27.68 bounce; =29.30 bounce; =33.24 bounce; =36.27 avalanche !; =39.39 scan
+chao | =44.18 bounce; =48.02 stamp; =49.91 avalanche !; =53.10 avalanche !; =56.27 stamp
+leve | =58.16 bounce; =60.31 stamp; =63.81 bounce; =67.39 avalanche !
+placar | =71.80 stamp !; =73.23 fail
+loop | =75.56 stamp; =78.69 avalanche !; =83.31 laugh 0.3

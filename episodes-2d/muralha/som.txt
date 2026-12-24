@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 stamp; =3.56 bounce; =6.01 scan; =8.34 avalanche !; =14.22 laugh 0.4
+peso | =16.05 scan; =20.42 scan; =24.61 avalanche !
+escorre | =28.78 bounce; =31.78 bounce; =36.09 shatter; =38.49 avalanche !
+frio | =42.35 scan; =45.75 scan; =50.27 scan; =53.10 avalanche !
+antartida | =55.09 seal; =59.66 scan; =62.91 avalanche !; =64.73 bounce
+placar | =68.92 stamp !; =70.35 stamp
+loop | =74.10 stamp; =76.97 avalanche !; =79.63 whoosh; =83.16 whoosh

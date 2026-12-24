@@ -1,0 +1,30 @@
+arquivo: megatubarao-ainda-existe-narrado
+titulo: AINDA ESTÁ VIVO? / MEGATUBARÃO
+mundo: fundo-mar, praia, papel
+heroi: pescador
+traje pescador: preto2=amarelo, preto=azul; chapeu('amarelo', 'amarelo', 14, 6); correias('azul', 'ferro_'); cinto('couro_', 'ferro_', 2); botas('verde', 'breu', .9); luvas('verde', None, .2)
+cena tamanho: O TAMANHO
+cena sumiu: SUMIU QUANDO?
+cena fundo: NO FUNDO?
+cena dente: A PISTA
+
+# gancho #5cb8ff
+[@fundo-mar; tubarao>20,240>118,240*1.15; onibus>118,344*.7; !] Em Megatubarão, um tubarão maior que um ônibus ataca a praia! [@fundo-mar; tubarao*1.15; "EXISTIU!"; t"DE VERDADE*"] Ele existiu de verdade. [@fundo-mar; mergulhador:boia>60,210*.9; tubarao(-1)>140,300*.8; "ESCONDIDO?"; ~squint] Mas será que ainda está escondido lá no fundo? [@fundo-mar; dente*1.3; "A PISTA"; t"ELE NÃO ESCONDE*"] Tem uma pista que ele nunca conseguiria esconder. [@praia; pescador:olha*1.45] O Remo, nossa cobaia, foi pescar... [@praia; pescador:aponta*1.4] e o Uót ficou na areia.
+
+# tamanho #ffb040
+[@fundo-mar; tubarao*1.15; "MEGALODONTE"; t"O NOME DELE"] O nome dele é megalodonte. [@papel; barras(BRANCO=6, MEGA=18); "15 A 18 M"; !; t"O TRIPLO DO BRANCO*"] Tinha de quinze a dezoito metros: é o triplo do maior tubarão-branco! [@cidade; onibus*1.5; "12 METROS"] Um ônibus comum tem doze. [@papel; tubarao>118,220*1.05; onibus>62,340*.85; onibus>176,340*.85; "ATÉ 24 M!"; !; t"DOIS ÔNIBUS!*"] E um estudo novo fala em até vinte e quatro metros... dois ônibus!
+
+# sumiu #c890ff
+[@fundo-mar; tubarao(1, 0)>118,240>220,240*1.; conta(3, MILHÕES)>112,166; t"FAZ TEMPO..."] Só que ele sumiu há mais de três milhões de anos. [@campo; vazio; "NINGUÉM"; t"SEM GENTE AINDA*"] Não tinha nem gente no mundo ainda! [@fundo-mar; mergulhador:boia>76,240*1.3; palhaco(.8, -1)>176,240; "OI!"] Quem encontrou o Remo na água hoje... foi só um peixinho.
+
+# fundo #58d0f0
+[@fundo-mar; mergulhador:nada>118,230*1.4; "E LÁ EMBAIXO?"; t"QUASE NINGUÉM VIU"] Mas e o fundo do mar, que quase ninguém viu? [@praia; sol>60,196; termometro(.8)>170*1.; "ÁGUA MORNA"; t"O GOSTO DELE"] Não ia dar. Ele gostava de água morna. [@fundo-mar; termometro(.12, azul2)>60*1.; lampada(0)>164,250; "GELADO E ESCURO"; !] Lá embaixo é gelado, escuro... [@fundo-mar; prato*1.4; "VAZIO"; t"SEM COMIDA*"] e quase não tem comida. [@fundo-mar; tubarao(1, 0)*1.1; "FOME!"] Um bicho desse tamanho ia passar fome!
+
+# dente #ffd34d
+[@papel; dente*1.4; "OS DENTES!"; !; t"A PISTA*"] E a pista? Os dentes! [@fundo-mar; tubarao>118,214*.95; dente>70,316*.35; dente>118,322*.35; dente>166,316*.35; t"TROCA A VIDA TODA"] Tubarão troca de dente a vida inteira. [@fundo-mar; conta(20000, DENTES)>112,166; dente>50,300*.5; dente>100,290*.55; dente>150,300*.5; dente>200,292*.55] Um só deixaria milhares no fundo do mar, [@papel; dente>70,250*1.1; mao>168*1.; "DO TAMANHO DA MÃO"; t"CADA UM!*"] cada um do tamanho da sua mão. [@fundo-mar; mergulhador:boia>76,250*1.3; dente>178,260*.8; "CADÊ O NOVO?"] Se ele estivesse vivo, a gente ia achar dente novo. [@papel; dente*1.4; "FÓSSIL!"; !; t"TODOS ELES*"] E todos os que acham... são fósseis!
+
+# placar #ffd34d
+Nota do Uót: impossível hoje! [@fundo-mar; tubarao*1.1; "JÁ EXISTIU"; ok] Mas já existiu, e foi de verdade.
+
+# loop #5cb8ff
+[@praia; pescador:festa>76*1.4; dente>170,290*1.] E o Remo? Achou um dente gigante na areia... [@fundo-mar; mergulhador:tocaf>50,300*1.; dente>92,270*.4; tubarao(-1)>160,220*.85; "É SEU?"; !; t"FOI DEVOLVER!*"] e foi mostrar pro dono! [@praia; pescador:pensa*1.45] E você: entrava nesse mar? [@praia; pescador:camera*1.45] Comenta aí.

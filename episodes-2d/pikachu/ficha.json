@@ -1,0 +1,34 @@
+{
+ "arquivo": "pikachu-poraque-choque-narrado",
+ "titulo": "Pokémon",
+ "pergunta": "o Pikachu existe de verdade?",
+ "tags": "#pokemon #pikachu #anime #ciencia #curiosidades #pixelart #shorts",
+ "tema": 321,
+ "onda": 1,
+ "fatos": [
+  {
+   "t": "Uma espécie de poraquê foi medida em 860 volts, a maior descarga já vista num animal",
+   "s": [
+    {
+     "n": "Agência FAPESP",
+     "u": "https://agencia.fapesp.br/31386/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Há três espécies de poraquê; a de 860 volts foi descrita em 2019",
+   "s": [
+    {
+     "n": "PBS NOVA",
+     "u": "https://www.pbs.org/wgbh/nova/article/electric-eel-species"
+    },
+    {
+     "n": "Guinness",
+     "u": "https://www.guinnessworldrecords.com/world-records/590369-most-electric-animal"
+    }
+   ],
+   "c": ""
+  }
+ ]
+}

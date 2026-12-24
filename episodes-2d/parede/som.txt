@@ -1,0 +1,8 @@
+silencio parte
+gancho | =3.54 bounce; =5.03 avalanche !; =7.00 step; =11.89 laugh 0.4
+lagartixa | =14.15 bounce; =16.54 avalanche !; =19.76 bounce; =21.78 bounce; =24.55 squeak; =26.22 bounce
+luva | =28.68 seal; =31.80 stamp; =36.74 bounce; =38.68 avalanche !; =41.44 stamp
+pele | =44.54 bounce; =48.50 step; =51.85 bounce; =54.12 avalanche !; =57.66 bounce
+pe | =61.52 bounce; =64.15 avalanche !; =68.20 bounce; =71.01 avalanche !
+placar | =74.05 stamp !; =75.24 bounce; =77.20 bounce
+loop | =82.09 avalanche !; =86.91 laugh 0.3

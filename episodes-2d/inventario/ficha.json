@@ -1,0 +1,35 @@
+{
+ "arquivo": "minecraft-mochila-do-steve-narrado",
+ "titulo": "Minecraft",
+ "pergunta": "quanto pesa a mochila do Steve?",
+ "tags": "#minecraft #games #steve #ciencia #curiosidades #pixelart #shorts",
+ "tema": 317,
+ "onda": 1,
+ "fatos": [
+  {
+   "t": "36 espaços x 64 blocos de ouro de 1 m³ = cerca de 44 milhões de kg",
+   "s": [
+    {
+     "n": "FictionHorizon",
+     "u": "https://fictionhorizon.com/minecraft-heres-how-much-weight-can-steve-carry-pounds-kg/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "36 x 64 = 2.304 blocos de 1 m³; ouro tem 19,3 t por m³: 44.467 toneladas",
+   "s": [],
+   "c": "conta"
+  },
+  {
+   "t": "Todo o ouro já tirado da Terra: cerca de 220 mil toneladas",
+   "s": [
+    {
+     "n": "World Gold Council",
+     "u": "https://www.gold.org/about-gold/gold-supply/gold-mining/how-much-gold"
+    }
+   ],
+   "c": ""
+  }
+ ]
+}

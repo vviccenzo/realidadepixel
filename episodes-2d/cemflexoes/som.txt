@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 stamp; =1.06 stamp; =2.16 stamp; =2.99 stamp; =5.12 avalanche !; =11.02 stamp; =14.99 laugh 0.4
+soma | =16.98 seal; =18.41 scan; =21.81 step; =23.22 scan; =25.48 holo; =27.47 avalanche !
+ganho | =29.04 seal; =31.20 step; =32.75 stamp; =36.53 scan; =38.40 bounce
+trava | =41.03 seal; =42.17 stamp; =43.23 stamp; =44.73 stamp; =51.29 avalanche !; =52.41 fail
+descanso | =56.38 bounce; =59.70 avalanche !; =62.24 bounce; =64.82 avalanche !
+placar | =68.84 stamp !; =70.03 bounce; =72.04 bounce; =74.07 bounce
+loop | =77.46 bounce; =78.74 avalanche !; =83.50 avalanche !; =88.31 laugh 0.3

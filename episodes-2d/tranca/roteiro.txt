@@ -1,0 +1,31 @@
+arquivo: rapunzel-tranca-torre-narrado
+titulo: TRANÇA AGUENTA? / RAPUNZEL
+mundo: torre, papel, castelo
+heroi: remo
+traje principe: preto2=vinho, preto=branco_; capa('azul', 1., .9); gola('ouro_m'); lapela('branco_'); cinto('ouro_m', 'vermelho'); botas('marrom', 'couro_', .9); luvas('branco_')
+traje puxadora: preto2=roxo, preto=breu; cabelo('breu', 'longo'); cinto('ouro_m'); botas('roxo', None, .5); luvas('roxo', None, .1); ombreiras('ouro_m', 'roxo', 4)
+cena fio: UM FIO
+cena onibus: O ÔNIBUS
+cena couro: A RAIZ
+cena tempo: A ESPERA
+
+# gancho #ffd34d
+[@torre; tranca>184,282*.78; principe:gruda>164,336>166,290*.9] O príncipe sobe a torre pela trança da Rapunzel! [@papel; tranca*1.05; "AGUENTA?"; ~squint] O cabelo de alguém aguenta uma pessoa? [@cidade; onibus2*1.4; "UM ÔNIBUS!"; !; t"É SÉRIO!*"] Aguenta um ônibus. É sério! [@papel; raiz*1.1; t"O PROBLEMA..."] O problema está em outro lugar. [@torre; remo:olha>70*1.4; peruca>70,206*.8] O Remo, nossa cobaia, vai ser a torre... [@torre; remo:aponta>70*1.4] e o Uót sente dó.
+
+# fio #ff9a50
+[@papel; cabelo*1.2; "1 FIO"; t"SOZINHO"] Um fio de cabelo, sozinho, segura quase cem gramas. [@papel; fio-choco*1.2; "100 G!"; t"BARRA DE CHOCOLATE*"] É uma barra de chocolate pendurada num fio! [@quarto; puxadora:flex*1.45; conta(100000, FIOS)>118,166; t"NA SUA CABEÇA"] E você tem uns cem mil na cabeça. [@papel; tranca>60*1.; pilha-carros(5)>160*.95; "10 TONELADAS!"; !; t"TODOS JUNTOS*"] Se todos puxassem juntos, dava pra pendurar dez toneladas.
+
+# onibus #ff7098
+[@cidade; puxadora:maos*1.45; "2014"; t"JÁ TESTARAM"] E já testaram com gente. Em dois mil e catorze, [@cidade; puxadora:recua>186>200*1.; onibus2>60>76*1.; "RECORDE!"; !; t"PELO CABELO!*"] uma mulher puxou um ônibus de dois andares pelo cabelo! [+ "12 T"] Doze toneladas. [@cidade; onibus2*1.4; "TEM RODAS"] Só que ele tem rodas: [@cidade; puxadora:recua>70*1.2; ok; puxadora:ergue>166*1.2; xis; t"PUXAR E LEVANTAR"] puxar é bem mais fácil do que levantar.
+
+# couro #ff6a5a
+[@papel; raiz*1.2; "NA RAIZ!"; t"ONDE ESTÁ O PROBLEMA?"] Então onde está o problema? Na raiz! [@papel; tranca>66*.95; ok; raiz>164,250*.75; xis] O cabelo é forte... mas a pele que segura ele, não. [@papel; raiz(1)*1.2; "AI!"; !; t"A PELE CEDE ANTES*"] Antes de o fio arrebentar, quem cede é o couro cabeludo. [@torre; puxadora:forca>70*1.4; principe:cai>170,300*1.; "E O PESCOÇO?"; !] E o pescoço dela, com um príncipe pendurado? Ai!
+
+# tempo #70d0ff
+[@quarto; puxadora:cruza>70*1.35; regua>150,250*.7; "15 CM POR ANO"; t"E TEM MAIS UMA"] E tem mais uma conta. Cabelo cresce uns quinze centímetros por ano. [@torre; tranca>184,282*.78; "21 METROS"; t"A ALTURA DA TORRE"] Pra trança descer uma torre de vinte e um metros, ela ia esperar... [@castelo; ampulheta*1.3; "140 ANOS!"; !; t"HAJA PACIÊNCIA*"] cento e quarenta anos! [@torre; principe:cansado>70*1.4; folhinha(140, ANOS)>160,250*.8; t"ATRASADO..."] O príncipe ia chegar meio atrasado.
+
+# placar #ffd34d
+Nota do Uót: possível! [@papel; gancho*1.5; "ENROLA AQUI"] Com um truque: enrolar a trança num gancho. [@castelo; gancho>118,206; tranca>126,286*.66; ok; "A PAREDE SEGURA"] Aí quem segura é a parede.
+
+# loop #ffd34d
+[@torre; remo:socou>66*1.35; peruca>120,220>170,240*.9] E o Remo? Jogou a peruca pela janela... [@torre; peruca>150,200>150,316*1.; remo:surpresa>66*1.35; "OPA!"; !; t"NÃO AMARROU!*"] e esqueceu de amarrar! [@torre; remo:pensa>76*1.4] E você: subia pela trança ou pela escada? [@torre; remo:camera>76*1.4] Comenta aí.

@@ -1,0 +1,8 @@
+silencio parte
+gancho | =1.90 avalanche !; =3.68 bounce; =5.85 avalanche !; =8.43 bounce; =13.65 laugh 0.4
+receita | =15.71 holo; =20.77 holo; =23.46 holo; =25.63 avalanche !; =27.59 bounce
+maquina | =32.04 seal; =37.56 bounce; =40.94 holo; =42.76 avalanche !; =44.93 avalanche !
+quanto | =46.87 holo; =51.65 bounce; =54.46 holo; =57.41 avalanche !
+maldicao | =61.06 bounce; =63.40 bounce; =68.37 avalanche !
+placar | =73.79 stamp !; =74.98 holo; =76.92 bounce
+loop | =82.21 avalanche !; =86.74 laugh 0.3

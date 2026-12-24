@@ -1,0 +1,30 @@
+arquivo: gta-carro-explode-narrado
+titulo: O CARRO EXPLODE? / GTA
+mundo: cidade, posto, papel
+heroi: motorista
+traje motorista: preto2=limao, preto=azul; lapela('branco_'); cinto('couro_', 'ouro_m'); oculos(); botas('branco_', 'vermelho', .2); emblema('ouro_m', 'circulo', 1, .6)
+cena teste: O TESTE
+cena vapor: O SEGREDO
+cena tanque: DENTRO DO TANQUE
+cena cinema: E NO FILME?
+
+# gancho #ff9a40
+[@noite; carro(verm, 3)>150*1.2; motorista:socou>50*1.3; bala>96,250*.5] No GTA, você dá três tiros... [@noite; explosao*1.4; "BUM!"; !] e o carro vira uma bola de fogo! [@cidade; motorista:pensa*1.45; "E DE VERDADE?"; ~squint] E na vida real? [@estudio; tanque(3); t"JÁ TESTARAM!*"] Um programa de TV atirou num tanque de gasolina de verdade, várias vezes. [@papel; motorista:ombros*1.45; "?"*3] Sabe o que aconteceu? [@posto; motorista:olha*1.45] O Remo assiste de longe... [@posto; motorista:aponta*1.4] e o Uót, mais longe ainda.
+
+# teste #58d070
+[@papel; tanque(3)*1.1; "NADA!"; !; t"SÓ VAZOU*"] Nada! Só vazou. [@papel; tanque(3)*1.1; bala>40,206>200,206*.7; t"PASSO A PASSO"] A bala fura a lata, a gasolina escorre pelo chão... [@posto; poca*1.2; motorista:ombros*1.3; "CADÊ?"] e fim. Cadê a explosão?
+
+# vapor #ffb84a
+[@papel; gota(ouro2, ok); fogo(56); xis; t"LÍQUIDA NÃO QUEIMA"] O segredo é que a gasolina líquida não queima. [@papel; poca*1.2; fogo(50)>118,296; "É O VAPOR!"; !; t"QUEM QUEIMA*"] Quem queima é o vapor que sai dela! [@papel; faixa(1, 8, 16, QUEIMA); t"NA MEDIDA CERTA*"] E tem que estar na medida: entre um e oito por cento de gasolina no ar. [+ "MENOS: AR DEMAIS"] Menos que isso, é ar demais. [+ "MAIS: FALTA AR"] Mais que isso... falta ar!
+
+# tanque #58c8ff
+[@papel; tanque(0, vapor)*1.15; "VAPOR DEMAIS"; t"EM CORTE"] E dentro do tanque? Tem vapor demais, quase sem ar. [@papel; vela*1.3; "APAGA!"; t"VELA NO POTE*"] É uma vela dentro de um pote fechado: apaga. [@posto; tanque(1)*.9; ok; t"O LUGAR PERIGOSO"] Por isso, o lugar mais perigoso da gasolina... quase nunca é o tanque. [@posto; poca>118,342*1.3; carro>118,330*1.3; fogo(34)>176,340; "É A POÇA!"; !; t"EMBAIXO DO CARRO*"] É a poça, embaixo do carro!
+
+# cinema #ff6a5a
+[@noite; carro>118*1.2; explosao(50)>118,280; "POR QUÊ?"; t"NO CINEMA"] Então por que no filme explode? [@estudio; dinamite*1.5; "HORA MARCADA"; !; t"É UMA BOMBA!*"] Porque alguém botou uma bomba ali, com hora marcada! [@cidade; carro>118*1.4; fogo(48)>140,308; t"CRESCE EM MINUTOS"] Carro de verdade até pega fogo, mas é um incêndio que cresce em minutos. [@cidade; motorista:corre*1.35; "SAI DE PERTO!"; t"VIU FOGO?*"] Se vir um assim, sai de perto... [@cidade; bombeiros>-20>118*1.3; "LIGA 193"] e liga pro bombeiro.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@posto; carro(verm, 1)*1.5; "SÓ UM FURO"] Com bala comum, o carro só ganha um furo.
+
+# loop #ff9a40
+[@posto; motorista:cruza>60*1.35; carro>160] E o Remo? Ficou esperando a explosão... [@posto; motorista:cansado>60*1.35; multa>160,250*1.3; "MULTADO!"; !; t"LUGAR PROIBIDO!*"] e levou uma multa por estacionar errado! [@cidade; motorista:pensa*1.45] E você: qual a maior mentira dos games? [@cidade; motorista:camera*1.45] Comenta aí.

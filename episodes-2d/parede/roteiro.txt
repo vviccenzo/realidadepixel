@@ -1,0 +1,31 @@
+arquivo: homem-aranha-subir-parede-narrado
+titulo: SUBIR PAREDE / HOMEM-ARANHA
+mundo: vidro, papel, lab
+heroi: escalador
+traje escalador: preto2=vermelho, preto=azul; faixa('vermelho'); gola('vermelho', True); correias('azul', 'ferro_'); cinto('azul', 'ferro_', 2); luvas('vermelho', 'azul', .5); botas('vermelho', 'azul', .8)
+traje engenheiro: preto2=laranja, preto=cinza_; chapeu('branco_', 'laranja', 10, 6); correias('breu', 'ferro_'); cinto('breu', 'ferro_', 4); luvas('verde', 'verde', .4); botas('marrom', None, .6)
+cena lagartixa: O TRUQUE
+cena luva: A LUVA
+cena pele: SÓ COM A PELE?
+cena pe: SÓ COM O PÉ?
+
+# gancho #ff6a6a
+[@vidro; escalador:gruda>118,330>118,230*1.35] O Homem-Aranha sobe parede de vidro só com as mãos! [@vidro; escalador:gruda>118,250*1.35; "DÁ PRA COPIAR?"; ~squint] Dá pra copiar? [@vidro; engenheiro:gruda>118,320>118,250*1.3; "JÁ SUBIRAM!"; !] Um engenheiro já subiu um prédio assim... [@papel; lagartixa*1.1; t"TRUQUE DE LAGARTIXA!*"] com um truque de lagartixa! [@vidro; escalador:gruda>118,260*1.35] O Remo, nossa cobaia, cola na parede... [@cidade; escalador:aponta*1.4] e o Uót olha lá de baixo.
+
+# lagartixa #8ce060
+[@vidro; lagartixa*1.1; "SEM COLA!"; t"O PÉ DELA*"] A lagartixa não tem cola no pé. [@papel; pelinhos*1.05; "MILHÕES!"; !; t"DE PELINHOS*"] Tem milhões de pelinhos, tão finos que chegam pertinho do vidro... [@papel; atomo(16)>66,250*.8; atomo(16)>172,250*.8; "ÁTOMO COM ÁTOMO"] quase átomo com átomo! [@papel; pelinhos*1.05; "SE PUXAM"; t"UM PUXÃOZINHO"] Aí os dois lados se puxam um pouquinho. [@papel; cabelo*1.; "1 = NADA"] Um pelinho é nada. [@vidro; lagartixa*1.1; ok; "MILHÕES SEGURAM"] Milhões seguram o bicho.
+
+# luva #5cd0ff
+[@lab; engenheiro:cruza*1.45; "2014"; t"FEITO PRA GENTE"] Em dois mil e catorze, fizeram isso pra gente. [@papel; luva*1.25; "24 LADRILHOS"; t"UMA EM CADA MÃO*"] Uma placa em cada mão, com vinte e quatro ladrilhos cheios de dentinhos microscópicos. [+ "+ MOLAS"] Molas dividem o peso. [@vidro; engenheiro:gruda>118,320>118,230*1.35; "SUBIU!"; !; t"PAREDE DE VIDRO*"] E um engenheiro subiu uma parede de vidro! [@papel; luva>66*.9; gente1:flex>170*1.2; "90 KG CADA"] Cada placa aguenta uns noventa quilos.
+
+# pele #ffb040
+[@vidro; escalador:gruda>118,250>118,300*1.35; "ESCORREGA!"; t"SEM LUVA?"] E sem luva, só com a pele? Aí complica. [@papel; formiga>50,320*.6; gente1:olha>160*1.3; t"MAIOR = MAIS COLA*"] Quanto maior o bicho, mais área grudenta ele precisa. [@papel; formiga*1.4; "QUASE NADA"; ok] Uma formiga usa quase nada. [@papel; escalador:olha*1.45; "40% DO CORPO!"; !; t"PRECISAVA DISSO*"] Você ia precisar cobrir quarenta por cento do corpo! [@papel; escalador:ombros*1.45; gosma; "TUDO GRUDENTO"] Barriga, peito, coxa... tudo grudento.
+
+# pe #ff7098
+[@papel; sapatao(1)*1.1; t"SÓ NO PÉ?"] Ou então, resolver tudo no pé. [@palco; sapatao(1)*1.35; "NÚMERO 145!"; !; t"MAIOR QUE O DO PALHAÇO*"] Mas aí o sapato seria maior que o de um palhaço... muito maior! [@quarto; escalador:forca>66*1.35; cadeira>150*1.2; "GRUDOU!"; t"EM TUDO!*"] E você ia grudar em tudo: no chão, na cadeira, [@quarto; escalador:recua>66*1.35; cachorro>170*1.1; "AU!"; !] no cachorro.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@vidro; engenheiro:gruda>118,260*1.3; ok; "COM A LUVA"] Com a luva, dá. [@vidro; escalador:cai>118,250*1.3; xis; "SEM A LUVA"] Com a mão pelada, não.
+
+# loop #ff6a6a
+[@vidro; escalador:gruda>118,240*1.35] E o Remo? Grudou tão bem... [@noite; predio(156, 120)*1.1; escalador:gruda>118,250*.9; "SOCORRO!"; !; t"ESTÁ LÁ ATÉ HOJE!*"] que está lá até hoje! [@cidade; escalador:pensa*1.45] E você: que parede ia subir primeiro? [@cidade; escalador:camera*1.45] Comenta aí.
