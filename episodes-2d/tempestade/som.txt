@@ -1,8 +1,8 @@
 silencio parte
-gancho | =0.00 crash; =3.35 avalanche !; =7.27 plane; =13.74 laugh 0.4
-chuva | =16.36 bounce; =22.12 bounce; =25.91 bounce
-raio | =32.16 bounce; =38.31 avalanche !
-perigo | =43.72 avalanche !; =49.30 stamp
-limite | =53.89 bounce; =59.52 bounce
-placar | =66.20 stamp !; =67.39 bounce; =69.57 bounce
-loop | =75.51 avalanche !; =81.42 laugh 0.3
+gancho | =0.00 crash; =3.35 avalanche !; =7.27 plane; =13.80 laugh 0.4
+chuva | =16.17 bounce; =21.92 bounce; =25.72 bounce
+raio | =31.97 bounce; =38.12 avalanche !
+perigo | =43.53 avalanche !; =49.10 stamp
+limite | =53.70 bounce; =59.32 bounce
+placar | =66.01 stamp !; =67.20 bounce; =69.37 bounce
+loop | =75.32 avalanche !; =81.22 laugh 0.3
