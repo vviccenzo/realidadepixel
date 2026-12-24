@@ -102,6 +102,9 @@ def chunks(words, tw, maxw, duration, max_itens=4):
         t = w['w'].upper()
         t = ' '.join(DISPLAY.get(p.strip(PONT), p.strip(PONT)) + p[len(p.strip(PONT)):] if p.strip(PONT) in DISPLAY else p
                      for p in t.split())
+        if '-' in t[1:-1] and ' ' not in t and tw(t, 2) > maxw:   # "PINGUIM-DE-BARBICHA" não cabe numa linha: quebra no último hífen
+            k = t.rindex('-', 1, -1) + 1; m = w['t0'] + (w['t1'] - w['t0']) * k / len(t)
+            ws += [dict(txt=t[:k], t0=w['t0'], t1=m), dict(txt=t[k:], t0=m, t1=w['t1'])]; continue
         ws.append(dict(txt=t, t0=w['t0'], t1=w['t1']))
     out, cur = [], []
     for w in ws:
