@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Esboços aprender jogos</title>
+<meta name="claude:search" content="Estudo e esboços animados em pixel art para vídeos curtos (Reels, Shorts, TikTok) que ensinam sobre jogos. A pessoa escolhe um de seis esboços narrados, assiste num celular desenhado, salta entre as cenas e lê roteiro, fonte e formato. Também compara o formato atual com o novo e lista próximos temas. Página amarela com visual de fliperama; storyboard, animatic.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Pixelify+Sans:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17122b);--ink:light-dark(#17122b,#f4f0ff);--mut:light-dark(#5a5472,#b9b2d4);--lin:light-dark(#d9d5e6,#3a3258);--pan:light-dark(#f3f1f9,#221b3d);--am:#ffd23f;--esc:#17122b;--vm:light-dark(#c92a20,#ff8a7e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Pixelify Sans","Atkinson Hyperlegible",sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+.n{font-family:"Atkinson Hyperlegible",sans-serif;font-weight:700}h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(28px,3.6vw,38px)}h3{font-size:22px}p{margin:0;max-width:68ch}
+a{color:inherit;text-underline-offset:3px}
+.band{padding-block:clamp(28px,4vw,60px);padding-inline:max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.top{background:var(--am);color:var(--esc)}
+button{font:inherit;color:inherit;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--esc);outline-offset:2px;box-shadow:0 0 0 3px #fff}
+.abas{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.abas button{background:transparent;border:2px solid var(--esc);border-radius:6px;padding:6px 14px;font-weight:700}
+.abas [aria-pressed=true]{background:var(--esc);color:var(--am)}
+.palco{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:clamp(22px,4vw,56px);margin-top:24px;align-items:start}
+.fone{background:var(--esc);padding:12px;border-radius:26px}
+.fone canvas{display:block;width:100%;aspect-ratio:9/16;border-radius:16px;image-rendering:pixelated;background:#000}
+.ctl{display:flex;gap:10px;align-items:center;margin-top:12px;color:#fff}
+.ctl button{background:var(--am);color:var(--esc);border:0;border-radius:8px;padding:6px 14px;font-weight:700}
+.ctl span{margin-left:auto;font-variant-numeric:tabular-nums}
+.tr{height:8px;background:#443a6a;border-radius:4px;margin-top:10px;overflow:hidden}.tr i{display:block;height:100%;width:0;background:var(--am)}
+.fala{list-style:none;padding:0;margin:18px 0 0}
+.fala button{display:grid;grid-template-columns:3.6em 1fr;gap:4px 10px;width:100%;text-align:start;background:none;border:0;border-top:2px solid rgba(23,18,43,.2);padding:9px 8px}
+.fala b{font-variant-numeric:tabular-nums}.fala [aria-current=true]{background:var(--esc);color:#fff}
+.nota{margin-top:14px;padding-top:14px;border-top:2px solid var(--esc)}.nota+.nota{border:0;padding-top:0;margin-top:8px}
+.lead{font-size:19px;margin-top:12px}
+.fita{margin-top:30px}.fita header{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;margin-bottom:10px}.fita header span{color:var(--mut)}
+.qs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.qs button{padding:0;border:0;background:none;display:block;border-radius:6px}.qs canvas{width:100%;display:block;border-radius:6px;image-rendering:auto}
+@media(max-width:560px){.qs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.esc{background:var(--esc);color:#fff}.esc a{color:#ffd23f}
+.ach{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px clamp(24px,5vw,64px);margin-top:26px}
+.ach div{border-top:3px solid var(--am);padding-top:14px}.ach p{margin-top:8px}.ach strong{color:#ffd23f}
+.bar{margin-top:22px}.bar p{margin-bottom:8px}.bl{display:flex;height:52px;border-radius:6px;overflow:hidden;gap:2px}
+.bl span{display:grid;place-items:center;font-size:14px;line-height:1.1;font-weight:700;text-align:center;background:var(--lin);color:var(--ink);padding:2px}
+.novo .bl span{background:var(--am);color:var(--esc)}.novo .bl span.f{background:#ff8a7e}
+table{border-collapse:collapse;width:100%;margin-top:22px}th,td{text-align:start;vertical-align:top;padding:11px 14px 11px 0;border-top:1px solid var(--lin)}th{border:0;color:var(--mut);font-size:15px}
+.temas{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px;margin-top:24px}.temas ul{padding-left:20px;margin:10px 0 0}.temas li{margin-bottom:7px}
+.sm{color:var(--mut);font-size:15px;margin-top:14px}
+@media(max-width:760px){.palco{grid-template-columns:1fr}.fone{max-width:330px;width:100%;margin:auto}.ach{grid-template-columns:1fr}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:block;padding-block:10px;border-top:1px solid var(--lin)}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-weight:700}.stack td[data-l]::before{content:attr(data-l) ": ";color:var(--mut)}.bl span{font-size:13px}}
+</style></head><body>
+<div class="band top"><div class="in">
+<h1>Aprender jogos em <span class="n">25</span> segundos</h1>
+<p class="lead">Seis esboços narrados, um para cada formato possível. Recomendo começar pelo “truque escondido”: mostra algo que quem joga já sentiu e nunca soube explicar.</p>
+<div class="abas" id="abas" role="group" aria-label="Escolher esboço"></div>
+<div class="palco">
+ <div class="fone"><canvas id="tela" width="270" height="480" role="img" aria-label="Esboço animado"></canvas><div class="tr"><i id="prog"></i></div><div class="ctl"><button id="som">Ouvir</button><button id="pausa">Pausar</button><span id="rel">0 s</span></div></div>
+ <div><h2 id="nome"></h2><p id="fmt" style="margin-top:6px;font-weight:700"></p><ol class="fala" id="fala"></ol><p class="nota" id="pq"></p><p class="nota" id="fonte"></p></div>
+</div></div></div>
+
+<div class="band"><div class="in"><h2>Os seis, cena a cena</h2><p style="margin-top:10px">Toque num quadro para abrir o esboço naquele ponto.</p><div id="fitas"></div></div></div>
+
+<div class="band esc"><div class="in"><h2>O que o estudo mostrou e o que muda</h2>
+<div class="ach">
+<div><h3>Repetir o molde é um risco para a renda</h3><p>O YouTube tira a monetização de canal com vídeos que parecem <a href="https://support.google.com/youtube/answer/1311392">feitos de um mesmo modelo, com pouca variação</a>. <strong>Por isso são seis formatos, e não um novo molde único.</strong></p></div>
+<div><h3>O celular manda no Brasil</h3><p>Na Pesquisa Game Brasil 2026, <a href="https://www.adrenaline.com.br/games/pesquisa-game-brasil-2026-pgb/">44,1% preferem jogar no celular</a>. Free Fire lidera nele, League of Legends no PC e GTA nos consoles. <strong>Os clássicos chamam todo mundo; esses três puxam o público de agora.</strong></p></div>
+<div><h3>Compartilhar pesa no alcance</h3><p>No Instagram, os sinais citados pelo chefe da rede são tempo assistido, curtidas e <a href="https://www.clyper.io/guides/instagram-reels-algorithm">envios para outras pessoas</a>. <strong>Cada vídeo termina em algo que dá vontade de mandar para o amigo que joga.</strong></p></div>
+<div><h3>Perguntar antes ensina mais</h3><p>Tentar responder fixa melhor do que só rever: <a href="https://pubmed.ncbi.nlm.nih.gov/25150680/">efeito moderado (0,50) em 61 estudos</a>. <strong>O quiz existe por isso, e ainda gera comentário.</strong></p></div>
+<div><h3>Apontar na tela ajuda</h3><p>Setas, cores e rótulos no ponto certo <a href="https://rex.libraries.wsu.edu/esploro/outputs/journalArticle/A-meta-analysis-of-signaling-principle-in/99900601052901842">melhoram o aprendizado</a>, com efeito de pequeno a moderado (0,38). <strong>Uma regra por vídeo, marcada na imagem na hora em que é falada.</strong></p></div>
+<div><h3>Ninguém provou a duração ideal</h3><p>Os guias se contradizem: vão de 20 segundos a 2 minutos, quase sempre sem dados. Um levantamento com <a href="https://www.overseeros.com/blog/youtube-shorts-hooks-study">1.178 Shorts</a> achou 11 palavras de abertura, na mediana, nos que passaram de 1 milhão. <strong>Os 22 a 28 segundos daqui são aposta: só a retenção do seu canal confirma.</strong></p></div>
+</div></div></div>
+
+<div class="band"><div class="in"><h2>O formato encolhe para um terço</h2>
+<div class="bar"><p>Hoje: cerca de 85 segundos, com faixa de título, capítulos, placar e veredito (proporções aproximadas)</p><div class="bl" style="width:100%"><span style="width:13%">Gancho</span><span style="width:17%">Pergunta</span><span style="width:38%">Como funcionaria</span><span style="width:16%">Contas</span><span style="width:16%">Veredito</span></div></div>
+<div class="bar novo"><p>Novo: cerca de 25 segundos, uma ideia só</p><div class="bl" style="width:max(30%,250px)"><span style="width:19%">Prova</span><span style="width:53%">A regra, vista na tela</span><span class="f" style="width:28%">Teste você</span></div></div>
+<table class="stack"><thead><tr><th>Parte</th><th>Hoje</th><th>No formato novo</th></tr></thead><tbody>
+<tr><td>Tela</td><td data-l="Hoje">Faixa fixa em cima, cena no meio</td><td data-l="Novo">Cena na tela inteira; o texto grande muda a cada fala</td></tr>
+<tr><td>Abertura</td><td data-l="Hoje">Apresenta a obra e pergunta</td><td data-l="Novo">O fato estranho já acontecendo no primeiro segundo</td></tr>
+<tr><td>Final</td><td data-l="Hoje">Carimbo do veredito</td><td data-l="Novo">Um teste para fazer no jogo, que emenda no começo</td></tr>
+<tr><td>O que fica</td><td data-l="Hoje">—</td><td data-l="Novo">Voz, pixel art, personagem, legenda palavra por palavra e fontes</td></tr></tbody></table>
+<p class="sm">O molde de 85 segundos continua na série de ficção científica. Este seria um quadro à parte no mesmo canal.</p></div></div>
+
+<div class="band" style="background:var(--pan)"><div class="in"><h2>Próximos temas</h2><p style="margin-top:10px">Ideias separadas pelo formato que combina com cada uma. Os fatos ainda precisam ser conferidos antes do roteiro.</p>
+<div class="temas" id="temas"></div></div></div>
+
+<div class="band"><div class="in"><h2>Como eu começaria</h2>
+<p style="margin-top:12px">Um lote de teste com 6 vídeos, um de cada formato, usando estes roteiros. Depois de uma semana no ar, comparar quantos ficaram até o fim, quantos enviaram e quantos comentaram. Os dois melhores formatos viram série.</p>
+<p style="margin-top:12px">Desenhar o jogo do nosso jeito, sem gravação de partida, evita depender de regra de cada empresa. A Nintendo, por exemplo, aceita imagens dos jogos dela <a href="https://www.nintendo.co.jp/networkservice_guideline/pt-br/index.html">só com contribuição criativa ou comentário</a>. Isso não elimina todo risco de direito autoral.</p>
+<p class="sm">Limites deste estudo: li as fontes pelos trechos que a busca devolveu, porque os sites não abrem neste ambiente; o código do Celeste eu conferi direto. Os dados sobre redes sociais vêm quase todos de blogs, não de pesquisa controlada. Antes da versão final, cada fato dos roteiros deve ser relido na página original. No esboço do Space Invaders, a cena do criador é ilustração.</p></div></div>
+<script src="dados.js"></script><script>const IMG=new Image();IMG.src='remo.png'</script><script src="cenas.js"></script>
+<script>{
+const S=[
+['coiote','Celeste','O pulo atrasado que vale','Truque escondido: o que o jogo faz sem te contar','Todo mundo já jurou que apertou a tempo. O vídeo explica essa sensação e dá um nome para contar aos amigos.',[['código do jogo, com 0,1 segundo de tolerância','https://github.com/NoelFB/Celeste/blob/master/Source/Player/Player.cs'],['explicação de quem criou o jogo','https://threadreaderapp.com/thread/1238338574220546049.html']]],
+['aula','Super Mario Bros.','A fase que ensina calada','Aula sem palavra: como uma fase ensina','Transforma uma fase que quase todos conhecem numa descoberta. Serve para qualquer jogo com boa primeira fase.',[['criadores do jogo comentam a fase','https://gamedeveloper.com/design/how-miyamoto-built-i-super-mario-bros-i-legendary-world-1-1'],['o cogumelo que volta do cano','https://nintendo.com/en-gb/Iwata-Asks/Iwata-Asks-New-Super-Mario-Bros-Wii/Volume-2/4-Adjusting-the-Map-in-a-Daily-Cycle/4-Adjusting-the-Map-in-a-Daily-Cycle-233027.html']]],
+['fantasmas','Pac-Man','Quatro fantasmas, quatro cérebros','Por dentro do inimigo: a regra que ele segue','Dá vantagem de verdade: quem vê, joga melhor na hora. O traço colorido mostra a mira de cada um.',[['análise completa do Pac-Man','https://www.gamedeveloper.com/design/the-pac-man-dossier']]],
+['invasores','Space Invaders','O limite que virou dificuldade','Defeito que virou regra: a história de uma mecânica','História com virada e final que emenda no começo. A aceleração aparece na tela, sem precisar acreditar na narração.',[['entrevista com o criador, Tomohiro Nishikado','https://spectrum.ieee.org/space-invaders/particle-3']]],
+['quina','Valorant e Counter-Strike','Por que você morre na quina','Jogue melhor: uma dica que não vence','É geometria, então não muda com atualização. Free Fire precisa de outro vídeo: lá a câmera fica atrás do personagem e enxerga por cima da quina.',[['estudo sobre vantagem na quina','https://web.cs.wpi.edu/~claypool/papers/peeker-fdg-24/paper.pdf']]],
+['barra','Tetris','Quanto a barra pode demorar','Quiz: responda antes da resposta','Pede o palpite antes de contar, o que puxa comentário e ajuda a lembrar.',[['regra do sorteio nos Tetris modernos','https://harddrop.com/wiki/Bag'],['simulação com 100 mil peças','https://www.preprints.org/manuscript/202601.2206']]]];
+const FALAS={"coiote": ["Você pulou atrasado. E o Celeste deixou.", "Olha de novo, devagar: o pé já tinha saído do chão quando o botão foi apertado.", "Num jogo rígido, você cairia. Aqui, o pulo ainda vale.", "Por um décimo de segundo depois da beirada, o jogo finge que você ainda está pisando nela.", "O nome disso é tempo do coiote, por causa do desenho em que ele corre no ar antes de cair.", "Então, quando você jurar que pulou na hora certa..."], "aula": ["Este jogo te ensinou tudo sem escrever uma palavra.", "No Super Mario Bros., o espaço vazio fica todo à direita. Você anda pra lá.", "Vem um inimigo lento. Encostou, perdeu. Na segunda vez, você pula.", "Um bloco pisca. Você bate, e sai um cogumelo.", "Ele foge, bate no cano e volta pra você. Você pega e cresce.", "Andar, pular, bater, crescer. Quatro lições e nenhum tutorial."], "fantasmas": ["Os quatro fantasmas do Pac-Man não te perseguem do mesmo jeito.", "O vermelho mira exatamente onde você está.", "O rosa mira quatro casas na sua frente, pra fechar o caminho.", "O azul usa a posição do vermelho pra calcular a dele. Por isso parece imprevisível.", "E o laranja te persegue de longe, mas a menos de oito casas ele desiste e volta pro canto.", "Não era azar. Era um cerco."], "invasores": ["O Space Invaders fica mais rápido por causa de um limite da máquina.", "Em 1978, o chip precisava mover 55 invasores. Era muito trabalho, e todos andavam devagar.", "Cada um que você derruba é um a menos pra mover. Sobra tempo, e o resto acelera.", "O último dispara pela tela.", "O criador percebeu e deixou assim. A dificuldade saiu de graça.", "Quanto melhor você joga, mais difícil fica."], "quina": ["Você morre na quina porque está perto demais dela.", "Olha de cima: você colado na parede, o inimigo mais atrás.", "Os dois saem juntos. O seu ombro aparece pra ele antes de ele aparecer pra você.", "Agora inverte: você longe, ele perto. Quem aparece primeiro é ele.", "Vale pra jogo em primeira pessoa, como Valorant e Counter-Strike. É geometria, não mira.", "Na próxima quina, dá três passos pra trás."], "barra": ["A barra do Tetris não vem. Quantas peças ela pode demorar: 7, 12 ou 100?", "Comenta antes da resposta. Três, dois, um.", "Doze. Nos Tetris modernos, as sete peças entram num saco e saem embaralhadas. Só depois vem outro saco.", "No pior caso, a barra sai primeiro num saco e por último no outro. Doze peças no meio.", "Passou de doze? Você contou errado.", "Então conta as suas a partir de agora."]};
+const TEMAS=[['Truque escondido',['A última gota de vida vale mais do que parece','O jogo que fica mais fácil quando você apanha','O elevador que esconde o carregamento','O inimigo que erra o primeiro tiro de propósito']],['Aula sem palavra',['Portal: como ensinar uma física impossível','Minecraft: a primeira noite é o professor','Como a luz diz para onde ir']],['Por dentro do inimigo',['Como o alienígena de Alien: Isolation te procura','Como os guardas de jogo furtivo “ouvem”','O carro da polícia no GTA: de onde ele sai?']],['Defeito que virou regra',['Como o combo nasceu no Street Fighter','A neblina de Silent Hill','As nuvens e os arbustos do Mario']],['Jogue melhor',['Free Fire: usar a câmera para ver sem aparecer','Por que mirar na altura da cabeça poupa tempo','League of Legends: quando a onda de tropas empurra sozinha','60 ou 120 quadros: o que você sente']],['Quiz',['Qual a chance real de um item de 1% em 100 tentativas?','Pedra, papel e tesoura: qual Pokémon ganha?','Quantos dias tem uma semana no jogo?']]];
+const $=i=>document.getElementById(i),tela=$('tela'),cx2=tela.getContext('2d'),au=new Audio();au.preload='none';
+let k='coiote',t=0,rod=!matchMedia('(prefers-reduced-motion:reduce)').matches,som=false,ult=0,bt=-1;
+const el=(n,x,p={})=>Object.assign(document.createElement(n),x!=null?{textContent:x}:{},p);
+const seg=x=>x.toFixed(0)+' s';
+for(const s of S){const b=el('button',s[1]);b.onclick=()=>abre(s[0],0);b.dataset.k=s[0];$('abas').append(b)}
+function rot(){$('som').textContent=som?'Tirar som':'Ouvir';$('pausa').textContent=rod?'Pausar':'Tocar'}
+function toca(){if(som&&rod){au.currentTime=t;au.play().catch(()=>{som=false;rot()})}else au.pause();rot()}
+function abre(n,tt){const s=S.find(x=>x[0]==n);k=n;t=tt;bt=-1;au.pause();au.src='a/'+k+'.mp3';
+ for(const b of $('abas').children)b.setAttribute('aria-pressed',b.dataset.k==k);
+ $('nome').textContent=s[2];$('fmt').textContent=s[3];$('pq').textContent=s[4];$('fonte').replaceChildren('Fonte: ',...s[5].flatMap(([n,u],i)=>[i?' e ':'',el('a',n,{href:u})]),'.');
+ $('fala').replaceChildren(...FALAS[k].map((f,i)=>{const l=el('li'),b=el('button');b.append(el('b',seg(TEMPO[k].b[i])),el('span',f));b.onclick=()=>{t=TEMPO[k].b[i]+.01;toca();pinta()};l.append(b);return l}));toca();pinta()}
+function pinta(){const i=desenha(cx2,k,t),d=TEMPO[k].d;$('prog').style.width=t/d*100+'%';$('rel').textContent=Math.floor(t)+' de '+Math.round(d)+' s';if(i!=bt){bt=i;[...$('fala').children].forEach((l,j)=>l.firstChild.setAttribute('aria-current',j==i))}}
+$('som').onclick=()=>{som=!som;if(som){rod=true;t=0}toca()};$('pausa').onclick=()=>{rod=!rod;toca()};
+function passo(a){const dt=Math.min(.1,(a-ult)/1000);ult=a;if(rod&&!document.hidden){if(som&&!au.paused)t=au.currentTime;else if(!som)t+=dt;if(t>=TEMPO[k].d-.03||au.ended){t=0;if(som)toca()}pinta()}requestAnimationFrame(passo)}
+function fitas(){for(const s of S){const f=el('section',null,{className:'fita'}),h=el('header'),q=el('div',null,{className:'qs'}),T=TEMPO[s[0]];h.append(el('h3',s[1]),el('span',s[3]+'. '+Math.round(T.d)+' segundos'));T.b.forEach((b,i)=>{const L=(T.b[i+1]??T.d)-b,v=el('canvas',null,{width:270,height:480}),p=b+L*(s[0]=='coiote'&&i==0?.42:.72),bo=el('button');bo.setAttribute('aria-label',s[1]+', cena '+(i+1)+': '+FALAS[s[0]][i]);desenha(v.getContext('2d'),s[0],p);bo.append(v);bo.onclick=()=>{abre(s[0],b+.01);$('abas').scrollIntoView({behavior:'smooth'})};q.append(bo)});f.append(h,q);$('fitas').append(f)}}
+$('temas').append(...TEMAS.map(([n,l])=>{const d=el('div'),u=el('ul');u.append(...l.map(x=>el('li',x)));d.append(el('h3',n),u);return d}));
+const vai=()=>{fitas();abre('coiote',0);rot();requestAnimationFrame(passo)};IMG.complete&&IMG.naturalWidth?vai():(IMG.onload=vai,IMG.onerror=vai);
+}</script></body></html>
