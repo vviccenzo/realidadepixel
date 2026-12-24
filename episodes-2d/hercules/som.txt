@@ -1,7 +1,7 @@
 silencio parte
 gancho | =0.00 rumble; =3.60 avalanche !; =15.39 laugh 0.4
 recorde | =18.16 avalanche !; =23.24 bounce; =25.64 scan
-ceu | =30.44 bounce; =35.35 avalanche !; =39.74 fail
+ceu | =30.44 bounce; =35.35 avalanche !; =39.74 scan
 voce | =44.03 bounce; =50.04 bounce
 freio | =54.61 bounce; =59.82 bounce
 placar | =64.67 stamp !; =65.86 bounce; =68.05 bounce

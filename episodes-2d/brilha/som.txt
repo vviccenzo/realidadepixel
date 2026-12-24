@@ -1,7 +1,7 @@
 silencio parte
 gancho | =0.00 reveal; =4.02 avalanche !; =7.93 reveal; =14.78 laugh 0.4
 voce | =18.59 bounce; =24.15 bounce
-hora | =29.93 scan; =34.99 avalanche !
+hora | =29.93 seal; =34.99 avalanche !
 bichos | =40.89 bounce; =46.90 bolha
 planta | =51.94 avalanche !; =58.79 holo
 placar | =66.59 stamp !; =67.78 bounce; =69.90 bounce

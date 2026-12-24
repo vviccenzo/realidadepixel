@@ -2,7 +2,7 @@ silencio parte
 gancho | =0.00 pop; =4.12 avalanche !; =7.75 pop; =10.51 step; =13.81 laugh 0.4
 rastro | =17.92 bounce; =24.92 avalanche !
 alavanca | =30.08 bounce; =38.53 bounce
-gasta | =44.73 avalanche !; =51.56 fail
+gasta | =44.73 avalanche !; =51.56 scan
 homem | =55.69 avalanche !; =61.94 holo
 placar | =70.28 stamp !; =71.47 bounce; =73.62 bounce
 loop | =76.16 step; =80.42 avalanche !; =86.19 laugh 0.3

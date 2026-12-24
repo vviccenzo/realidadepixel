@@ -1,5 +1,5 @@
 silencio impossível
-gancho | =0.00 magic; =3.19 avalanche !; =6.69 bubble; =12.93 chime; =13.23 laugh 0.4
+gancho | =0.00 magic; =3.19 avalanche !; =6.69 bubble; =13.01 chime; =13.31 laugh 0.4
 cor | =15.52 magic; =20.75 avalanche !
 forma | =29.62 bounce; =35.07 bounce
 gente | =40.84 bounce; =45.84 bounce

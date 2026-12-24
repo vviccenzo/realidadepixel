@@ -2,7 +2,7 @@ silencio impossível
 gancho | =0.00 pop; =4.91 avalanche !; =10.49 snore; =16.90 laugh 0.4
 motor | =20.25 avalanche !; =24.95 bounce
 xixi | =33.24 bounce; =39.46 avalanche !
-osso | =46.03 bounce; =53.78 fail
-voce | =59.62 boop; =65.37 bounce
-placar | =72.72 stamp !; =74.59 bounce; =76.71 boop
-loop | =83.05 avalanche !; =88.89 laugh 0.3
+osso | =46.03 bounce; =53.78 pop
+voce | =59.19 boop; =64.94 bounce
+placar | =72.29 stamp !; =74.16 bounce; =76.28 boop
+loop | =82.62 avalanche !; =88.46 laugh 0.3
