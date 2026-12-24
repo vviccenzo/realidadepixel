@@ -2,7 +2,7 @@ arquivo: maquina-do-tempo-dar-pra-ver-o-passado-narrado
 titulo: DÁ PRA VER O PASSADO / MÁQUINA DO TEMPO
 mundo: noite, papel, espaco
 heroi: viajante
-traje viajante: preto2=vinho, preto=cinza_; lapela('ouro_m'); oculos('ouro_m'); cinto('couro_', 'ouro_m'); luvas('couro_', None, .4); botas('couro_', 'ouro_m', .7); chapeu('couro_', 'ouro_m', 12, 13); emblema('ouro_m', 'círculo', -2, 4)
+traje viajante: preto2=vinho, preto=cinza_; lapela('ouro_m'); oculos('ouro_m'); cinto('couro_', 'ouro_m'); luvas('couro_', None, .4); botas('couro_', 'ouro_m', .7); chapeu('couro_', 'ouro_m', 12, 13); emblema('ouro_m', 'circulo', 3, 1.2)
 cena sol: 8 MINUTOS
 cena estrela: JÁ MORREU
 cena longe: O COMEÇO

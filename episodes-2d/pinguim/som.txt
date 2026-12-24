@@ -1,0 +1,7 @@
+gancho | =0.00 whoosh; =3.29 avalanche !; =6.85 pop; =13.16 laugh 0.4
+soma | =16.41 bounce; =23.11 avalanche !; =25.83 holo
+porque | =31.30 bounce; =37.87 avalanche !
+metade | =44.80 avalanche !; =51.24 bounce
+voce | =55.35 bounce; =62.60 bounce
+placar | =71.34 bounce; =73.59 holo
+loop | =79.49 bounce; =83.90 laugh 0.3

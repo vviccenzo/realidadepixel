@@ -1,0 +1,30 @@
+arquivo: os-incriveis-correr-em-cima-da-agua-narrado
+titulo: CORRER NA ÁGUA / OS INCRÍVEIS
+mundo: rio, papel, mar-tarde
+heroi: veloz
+traje veloz: preto2=vermelho, preto=breu; mascara('breu'); cinto('breu', 'ouro_m', 4); luvas('breu', 'ouro_m', .4); botas('breu', 'ouro_m', .6); emblema('ouro_m', 'circulo', 3, 1.2)
+cena lagarto: O LAGARTO
+cena passo: O TRUQUE
+cena conta: E VOCÊ?
+cena limite: O LIMITE
+
+# gancho #ff5a5a
+[@mar-tarde; veloz:corre*1.3; $splash] Em Os Incríveis, ele corre tão rápido que não afunda na água. [@rio; lagarto-agua; "ESSE CORRE!"; !; t"UM BICHO FAZ ISSO*"] E tem um lagarto que faz isso todo dia! [@papel; lagarto-agua; ~squint; t"ENTÃO QUANTO VOCÊ PRECISA?"] Dá até pra calcular a velocidade que você precisaria. [@rio; veloz:corre*1.3] O Remo, nossa cobaia, pegou distância e foi... [@rio; veloz:boia>118,325*1.3; ~squint] e o Uót anotou: um passo e meio.
+
+# lagarto #58d090
+[@rio; lagarto-agua; "O BASILISCO"; !; t"QUEM É ELE?*"] O nome dele é basilisco. Quando leva susto, ele levanta e corre por cima do rio. [@papel; lagarto-agua; "6 KM/H"; t"E NEM É TÃO RÁPIDO*"] E nem é tão rápido: uns seis quilômetros por hora, o passo de alguém com pressa. O truque tá no pé.
+
+# passo #5cd0ff
+[@papel; passo-agua; "OS 3 PASSOS"; t"EM CÂMERA LENTA*"] Primeiro, um tapa na água. Depois ele empurra pra baixo, e abre um buraco de ar em volta do pé. [@papel; passo-agua; "SAI ANTES"; !; t"E O SEGREDO?*"] E o segredo: ele tira o pé antes do buraco fechar!
+
+# conta #ffb040
+[@papel; medidor; "105 KM/H"; !; t"E NO HUMANO?*"] E no humano? Seu pé é pequeno pro seu peso. Você teria que correr a uns cento e cinco quilômetros por hora! [@papel; barras(BOLT=44, PRECISA=105); t"O MAIS RÁPIDO...*"] O homem mais rápido do mundo chegou a quarenta e quatro.
+
+# limite #c0a0ff
+[@papel; lagarto-agua; "PESO ATRAPALHA"; t"E O LAGARTO GRANDE?*"] E nem todo lagarto consegue bem. O filhote flutua com sobra, mas o adulto, de duzentos gramas, já quase não se segura. [@rio; lagarto-agua; "200 GRAMAS"; xis; t"IMAGINA 70 QUILOS*"] Imagina você, com setenta quilos.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@rio; lagarto-agua; ok; "O LAGARTO, SIM"] O bicho corre na água, sim. [@rio; veloz:boia>118,325*1.3; xis; "VOCÊ, NÃO"] Você, só a cento e cinco por hora.
+
+# loop #ff5a5a
+[@praia; veloz:corre*1.3] E o Remo? Achou um lugar onde dá certo... [@praia; veloz:festa*1.4; "NO TORNOZELO"; ~squint; t"A BEIRINHA*"] a beirinha da praia. [@noite; veloz:pensa*1.45] E você: correr na água ou na parede? [@noite; veloz:camera*1.45] Comenta aí.

@@ -2,7 +2,7 @@ arquivo: viagem-fantastica-robo-dentro-do-sangue-narrado
 titulo: ROBÔ NO SANGUE / VIAGEM FANTÁSTICA
 mundo: lab, papel, hospital
 heroi: piloto
-traje piloto: preto2=branco_, preto=branco_; listra('vermelho'); cinto('ferro_', 'vermelho', 4); luvas('cinza_', None, .4); botas('cinza_', None, .5); oculos('celeste'); ombreiras('ferro_', 'vermelho'); emblema('vermelho', 'raio', -2, 4)
+traje piloto: preto2=branco_, preto=branco_; listra('vermelho'); cinto('ferro_', 'vermelho', 4); luvas('cinza_', None, .4); botas('cinza_', None, .5); oculos('celeste'); ombreiras('ferro_', 'vermelho'); emblema('vermelho', 'circulo', 3, 1.2)
 cena capsula: A BOLINHA
 cena ima: O VOLANTE
 cena mel: NADAR NO MEL

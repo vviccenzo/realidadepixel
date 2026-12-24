@@ -3,7 +3,7 @@ titulo: MOVER COM A MENTE / JEAN GREY
 grafia: DJIN=JEAN; GREI=GREY
 mundo: sala, papel, lab
 heroi: mental
-traje mental: preto2=verde, preto=breu; faixa('ouro_m'); cinto('ouro_m', 'verde', 4); luvas('amarelo', None, .5); botas('amarelo', None, .7); emblema('ouro_m', 'círculo', -2, 5); cabelo('laranja', 'longo')
+traje mental: preto2=verde, preto=breu; faixa('ouro_m'); cinto('ouro_m', 'verde', 4); luvas('amarelo', None, .5); botas('amarelo', None, .7); emblema('ouro_m', 'circulo', 3, 1.2); cabelo('laranja', 'longo')
 cena campo: O CAMPO
 cena mulher: O CAFÉ
 cena como: COMO FUNCIONA

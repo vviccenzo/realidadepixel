@@ -1,0 +1,31 @@
+arquivo: one-piece-espada-que-corta-aco-narrado
+titulo: ESPADA CORTA AÇO? / ONE PIECE
+grafia: UAM=ONE; PICE=PIECE
+mundo: dojo, papel, oficina
+heroi: espadachim
+traje espadachim: preto2=branco_, preto=verde; faixa('verde'); cinto('vermelho', 'ouro_m', 5); espada('ferro_'); luvas('couro_', 'ouro_m', .4); botas('breu', 'ouro_m', .6); gola('branco_', True)
+cena bate: O CHOQUE
+cena fina: A CHAPA FINA
+cena agua: A ÁGUA
+cena areia: O TRUQUE
+
+# gancho #70e080
+[@dojo; espadona; $clank] Em Uam Pice, tem espadachim que corta aço como se fosse manteiga. [@papel; jato-corta; "EXISTE!"; !; t"UMA LÂMINA QUE CORTA*"] E existe uma lâmina que corta aço grosso todo dia. [@papel; gota; ~squint; t"ELA É FEITA DE ÁGUA"] Só que ela é feita de água. [@dojo; espadachim:soco*1.4] O Remo, nossa cobaia, foi treinar com um poste... [@dojo; espadachim:treme*1.4; ~squint] e o Uót avisou que o poste nem percebeu.
+
+# bate #ff5a5a
+[@oficina; corta-viga; "AÇO CONTRA AÇO"; !; t"O QUE ACONTECE?*"] Primeiro, a espada de verdade. Ela também é de aço. Quando bate numa viga, quem perde é o fio. [@oficina; corta-viga; "O FIO LASCA"; xis; t"A PONTA É FINA DEMAIS*"] A viga é grossa, e o fio da espada é fininho. Então é ele que lasca.
+
+# fina #ffb040
+[@dojo; chapa-fina; "0,4 MILÍMETRO"; ok; t"MAS A FINA, CORTA*"] Mas chapa bem fininha dá! Num teste, uma espada japonesa cortou uma de quatro décimos de milímetro. [@dojo; lata-tinta>74*.8; espadachim:festa>182*1.1; "COMO UMA LATA"; t"É BEM FININHO*"] É parecido com cortar uma lata. Bonito, mas longe de um navio.
+
+# agua #5cd0ff
+[@oficina; jato-corta; "6.200 BAR"; !; t"AGORA, A ÁGUA*"] Agora, a água. A máquina espreme ela com uma pressão duas mil e quinhentas vezes maior que a de um pneu! [@papel; cabelo; "FINO ASSIM"; t"POR UM FURO*"] E ela sai por um furinho da largura de um fio de cabelo. [@oficina; jato-corta; "4X O SOM"; !; t"E ELA SAI VOANDO*"] O jato chega a quase quatro vezes a velocidade do som!
+
+# areia #c0a0ff
+[@papel; graos-ponte; "TEM AREIA!"; t"E O SEGREDO?*"] E o segredo? Vai uma areia bem dura junto. Quem raspa o aço é ela, grão por grão. [@oficina; jato-corta; "30 CM DE AÇO"; ok; t"ATÉ ONDE CORTA?*"] Assim dá pra cortar mais de trinta centímetros de aço. É uma régua inteira de grossura!
+
+# placar #ffd34d
+Nota do Uót: em parte! [@oficina; corta-viga; xis; "ESPADA, NÃO"] Com espada, a viga ganha. [@oficina; jato-corta; ok; "ÁGUA, SIM"] Com água e areia, o aço perde.
+
+# loop #70e080
+[@dojo; espadachim:cruza*1.4] E o Remo? Trocou a espada por uma mangueira... [@dojo; gota>74*.8; espadachim:cansado>182*1.1; "SÓ MOLHOU"; ~squint; t"FALTOU PRESSÃO*"] e só molhou o poste. [@noite; espadachim:pensa*1.45] E você: qual espada de anime você queria ter? [@noite; espadachim:camera*1.45] Comenta aí.

@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 rumble; =3.28 avalanche !; =6.55 rumble; =11.79 rumble; =12.06 laugh 0.4
+tamanho | =14.89 avalanche !; =22.52 scan
+aperto | =26.14 bounce; =31.62 avalanche !
+gente | =37.36 bounce; =45.52 bounce
+avo | =51.13 avalanche !; =57.30 avalanche !
+placar | =64.45 stamp !; =65.64 bounce; =67.81 bounce
+loop | =70.55 step; =73.62 bounce; =77.97 laugh 0.3

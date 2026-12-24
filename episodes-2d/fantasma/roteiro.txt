@@ -1,0 +1,30 @@
+arquivo: os-caca-fantasmas-o-som-que-assombra-narrado
+titulo: O SOM DO MEDO / OS CAÇA-FANTASMAS
+mundo: sala-escura, papel, lab
+heroi: cacador
+traje cacador: preto2=cinza_, preto=breu; correias('breu', 'ferro_', True, True); cinto('breu', 'ferro_', 5); luvas('breu', None, .5); botas('breu', None, .8); mochila_gas('ferro_'); emblema('vermelho', 'circulo', 3, 1.2); oculos('verde')
+cena som: O SOM MUDO
+cena olho: O VULTO
+cena gas: A CASA
+cena real: COMO CAÇAR
+
+# gancho #c0a0ff
+[@sala-escura; fantasminha; $reveal] Os Caça-Fantasmas prendem assombração com uma mochila. [@lab; ventilador-som; "UM VENTILADOR!"; !; t"UM CIENTISTA CAÇOU UM*"] E um cientista caçou um de verdade, e descobriu que era um ventilador! [@papel; fornalha; ~squint; t"E TEM UM QUE É PERIGOSO"] E tem um tipo que mata, mas não é do outro mundo. [@sala-escura; cacador:toca*1.35] O Remo, nossa cobaia, foi caçar no porão... [@sala-escura; cacador:treme*1.4; ~squint] e o Uót ouviu a geladeira.
+
+# som #5ae6dc
+[@lab; ve-no-canto; "UM VULTO CINZA"; t"NOS ANOS 80*"] Num laboratório da Inglaterra, as pessoas sentiam arrepio, e um engenheiro viu um vulto cinza do lado dele. [@lab; ventilador-som; "19 HERTZ"; !; t"AÍ ELE MEDIU*"] Aí ele achou um ventilador fazendo um som tão grave que ninguém ouvia. Desligou, e o clima ruim sumiu!
+
+# olho #ffb040
+[@papel; ve-no-canto; "O OLHO TREME?"; t"POR QUE UM VULTO?*"] E o vulto? A ideia dele é que esse som balança o olho, e o cérebro desenha uma mancha no canto. [@papel; ve-no-canto; "FALTA PROVA"; xis; t"MAS CALMA*"] Mas calma: nem ele disse que provou. Outros testes deram resultado misturado.
+
+# gas #ff5a5a
+[@papel; fornalha; "PASSOS E VOZES"; t"E ESSA CASA?*"] Já em mil novecentos e vinte e um, um médico contou de uma família que ouvia passos, e se sentia segurada na cama. [@papel; fornalha; "ERA GÁS!"; !; t"A CULPA ERA DO PORÃO*"] A fornalha tava vazando monóxido de carbono. Esse gás não tem cheiro, dá alucinação, e mata!
+
+# real #58d090
+[@papel; detector; "MEDE O GÁS"; ok; t"COMO CAÇAR HOJE?*"] Então, se a casa toda ficar com dor de cabeça e vendo coisa, sai, abre tudo e chama os bombeiros. [@sala-escura; cacador:aponta*1.4; "ESSE EXISTE"; ok; t"É O CAÇADOR DE VERDADE*"] O caça-fantasma de verdade é um detector de gás.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; fornalha; ok; "A SENSAÇÃO, SIM"] A sensação pode ter causa real. [@sala-escura; fantasminha; xis; "O FANTASMA, NÃO"] O fantasma, ninguém mediu.
+
+# loop #c0a0ff
+[@sala-escura; cacador:festa*1.4] E o Remo? Prendeu um fantasma inteiro na mochila... [@quarto; cacador:ombros*1.4; "ERA O LENÇOL"; ~squint; t"DO VARAL*"] era o lençol do varal. [@noite; cacador:pensa*1.45] E você: qual a coisa mais estranha que já viu de noite? [@noite; cacador:camera*1.45] Comenta aí.

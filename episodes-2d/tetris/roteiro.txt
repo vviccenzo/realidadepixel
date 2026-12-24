@@ -1,0 +1,31 @@
+arquivo: tetris-o-jogo-que-entra-no-sonho-narrado
+titulo: O JOGO NO SEU SONHO / TETRIS
+grafia: TÉTRIS=TETRIS
+mundo: sala, papel, quarto
+heroi: jogador
+traje jogador: preto2=roxo, preto=celeste; emblema('ouro_m', 'circulo', 3, 1.2); gola('laranja', True); cinto('ouro_m', 'roxo', 4); luvas('laranja', None, .4); botas('laranja', 'ouro_m', .5); bolso('laranja')
+cena trava: O JOGO TRAVOU
+cena sonho: NO SONHO
+cena amnesia: SEM LEMBRAR
+cena remedio: E AJUDA?
+
+# gancho #c0a0ff
+[@sala; tela-blocos; $beep] No Tétris, os blocos não param de cair. [@quarto; sono-blocos; "ATÉ DORMINDO!"; !; t"E ELES CONTINUAM*"] E tem gente que continua vendo eles cair, de olho fechado. [@papel; cerebro; ~squint; t"ATÉ QUEM ESQUECEU O JOGO"] Até quem nem lembra que jogou. [@sala; jogador:senta*1.4] O Remo, nossa cobaia, jogou cinco horas seguidas... [@quarto; jogador:surpresa*1.4; ~squint] e o Uót viu ele encaixando os travesseiros.
+
+# trava #ff5a5a
+[@sala; tela-blocos; "SEM FINAL"; t"DÁ PRA ZERAR?*"] Primeiro: dá pra zerar? O jogo antigo não tem final. Por trinta e quatro anos, ninguém chegou no limite dele. [@sala; tela-blocos(1); "FASE 157"; !; t"UM GAROTO CONSEGUIU*"] Até que, em dois mil e vinte e três, um garoto de treze anos chegou na fase cento e cinquenta e sete, e o jogo travou! [@papel; ampulheta; "38 MINUTOS"; ok; t"NUMA PARTIDA SÓ*"] Foram trinta e oito minutos, sem errar.
+
+# sonho #5ae6dc
+[@quarto; sono-blocos; "17 DE 27"; !; t"E O SONHO?*"] E o sonho? Cientistas botaram vinte e sete pessoas pra jogar por dias. Dezessete viram os blocos caindo na hora de dormir! [@papel; cerebro; "ELE REPASSA"; t"POR QUÊ?*"] Parece que o cérebro repassa o que você treinou no dia.
+
+# amnesia #ffb040
+[@papel; mapa-cerebro; "SEM MEMÓRIA"; t"O MAIS ESTRANHO*"] E o mais estranho: cinco dessas pessoas tinham amnésia. No dia seguinte, não lembravam do jogo. [@quarto; sono-blocos; "3 DELAS VIRAM"; !; t"MESMO SEM LEMBRAR*"] Mesmo assim, três viram as peças caindo. Elas nem sabiam o que era aquilo!
+
+# remedio #58d090
+[@papel; carro-bate; "20 MINUTOS"; t"E AJUDA EM ALGO?*"] E isso ajuda? Num hospital, gente que tinha acabado de sofrer acidente de carro jogou uns vinte minutos. [@quarto; tela-blocos; "MENOS LEMBRANÇA"; ok; t"NA SEMANA SEGUINTE*"] Na semana seguinte, a lembrança ruim voltou menos vezes. O estudo ainda é pequeno, mas é promissor.
+
+# placar #ffd34d
+Nota do Uót: verdade! [@quarto; sono-blocos; ok; "ENTRA NO SONHO"] O jogo entra mesmo no sonho. [@sala; tela-blocos(1); ok; "E DÁ PRA TRAVAR"] E dá pra vencer a máquina.
+
+# loop #c0a0ff
+[@quarto; jogador:dorme*1.4] E o Remo? Dormiu, sonhou com uma peça comprida... [@quarto; jogador:pula*1.4; "ENCAIXOU"; !; t"NO MELHOR SONHO*"] e acordou comemorando. [@noite; jogador:pensa*1.45] E você: qual jogo já apareceu no seu sonho? [@noite; jogador:camera*1.45] Comenta aí.

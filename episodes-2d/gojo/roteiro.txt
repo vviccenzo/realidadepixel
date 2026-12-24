@@ -1,0 +1,31 @@
+arquivo: jujutsu-kaisen-ninguem-nunca-encosta-narrado
+titulo: NINGUÉM ENCOSTA / JUJUTSU KAISEN
+grafia: JUJÚTSU=JUJUTSU; CÁISSEN=KAISEN; GÔJO=GOJO
+mundo: noite, papel, dojo
+heroi: feiticeiro
+traje feiticeiro: preto2=breu, preto=breu; gola('azul', True); mascara('breu'); cabelo('branco_', 'espeto'); cinto('azul', 'ferro_', 3); luvas('breu', 'azul', .3); botas('breu', 'azul', .6); emblema('ouro_m', 'circulo', 3, 1.2)
+cena metade: A METADE
+cena soma: A SOMA
+cena toque: E O TOQUE?
+cena cadeira: VOCÊ FLUTUA?
+
+# gancho #5cd0ff
+[@noite; parede-infinito; $reveal] Em Jujútsu Cáissen, ninguém consegue encostar no Gôjo. [@papel; atomos-mao; "NEM EM VOCÊ!"; !; t"E ISSO É ESTRANHO*"] E, de um jeito estranho, ninguém nunca encostou em você também! [@papel; metade-metade; ~squint; t"UM GREGO JÁ SABIA"] Um grego pensou nesse poder há mais de dois mil anos. [@dojo; feiticeiro:cruza*1.4] O Remo, nossa cobaia, ativou o infinito... [@dojo; feiticeiro:cai>118,250*1.2; ~squint] e o Uót acertou ele com uma almofada.
+
+# metade #c0a0ff
+[@papel; parede-infinito; "METADE DA METADE"; t"COMO É O PODER?*"] Pra encostar, a mão tem que andar metade do caminho. Depois, metade do que falta. E metade de novo. [@papel; parede-infinito; "SEMPRE FALTA"; !; t"ENTÃO NUNCA CHEGA?*"] Se sempre sobra metade, ela nunca chega! Essa charada é do Zenão, um grego antigo.
+
+# soma #58d090
+[@papel; metade-metade; "SOMA 1"; ok; t"ONDE ESTÁ O TRUQUE?*"] Cadê o truque? Metade, mais um quarto, mais um oitavo... infinitos pedaços, que somam exatamente um. [@dojo; feiticeiro:soco*1.4; "MAIS RÁPIDO"; ok; t"E A MÃO CHEGA*"] E cada pedaço leva menos tempo que o outro. Por isso, na vida real, o soco chega.
+
+# toque #ffb040
+[@papel; atomos-mao; "SE APERTAM"; !; t"MAS OLHA DE PERTO*"] Mas olha de perto. O seu dedo e a mesa são feitos de átomos, com uma nuvem de elétrons em volta. [@papel; atomos-mao; "UM LUGAR CADA"; t"ELAS SE EMPURRAM*"] Quando as nuvens se apertam, a natureza não deixa as duas ocuparem o mesmo lugar. Elas se empurram. Esse empurrão é o que você sente!
+
+# cadeira #ff7098
+[@sala; cadeira; "SENTADO OU NÃO?"; t"ENTÃO EU FLUTUO?*"] Então você tá flutuando na cadeira? Depende do que é encostar. [@papel; atomos-mao; "ISSO É ENCOSTAR"; ok; t"PRA FÍSICA...*"] Se for virar um só, nunca. Se for as nuvens se empurrarem, aí encostou sim. É só isso que o toque é.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; atomos-mao; ok; "O EMPURRÃO, SIM"] O empurrão invisível, você tem. [@noite; parede-infinito; xis; "PARAR SOCO, NÃO"] Mas o soco, ele não para.
+
+# loop #5cd0ff
+[@dojo; feiticeiro:boia*1.4] E o Remo? Disse que nunca encostou na louça suja... [@cozinha; feiticeiro:ombros*1.4; "É FÍSICA"; ~squint; t"A DESCULPA PERFEITA*"] porque a física não deixa. [@noite; feiticeiro:pensa*1.45] E você: qual poder de anime escolheria? [@noite; feiticeiro:camera*1.45] Comenta aí.

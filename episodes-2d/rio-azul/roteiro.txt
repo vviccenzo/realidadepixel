@@ -1,0 +1,30 @@
+arquivo: rio-a-arara-azul-que-nao-tem-azul-narrado
+titulo: AZUL SEM TINTA / RIO
+mundo: selva, papel, tarde
+heroi: guardiao
+traje guardiao: preto2=celeste, preto=azul; faixa('amarelo'); capa('azul', .7, .9); cinto('amarelo', 'ouro_m', 4); luvas('azul', 'amarelo', .4); botas('couro_', None, .5); emblema('amarelo', 'circulo', 3, 1.2)
+cena tinta: CADÊ A TINTA?
+cena prova: A PROVA
+cena sumiu: ELA SUMIU
+cena volta: A VOLTA
+
+# gancho #5cd0ff
+[@selva; arara-azul; $pop] No filme Rio, o Blu é o último macho de uma arara azul. [@papel; pena-contraluz; "NÃO TEM AZUL!"; !; t"E ELA NEM É AZUL*"] E o segredo é que a pena dela não tem nenhuma tinta azul! [@papel; pena-contraluz; ~squint; t"E A HISTÓRIA É REAL"] E a parte triste do filme aconteceu de verdade. [@selva; guardiao:voa*1.3] O Remo, nossa cobaia, foi ensinar ela a voar... [@selva; guardiao:deita>118,300*1.3; ~squint] e o Uót viu ela rindo lá de cima.
+
+# tinta #c0a0ff
+[@papel; pena-azul; "NENHUMA AVE FAZ"; !; t"DE ONDE VEM A COR?*"] Nenhuma ave do mundo faz tinta azul. Então de onde vem a cor? [@papel; pena-azul; "BOLHAS DE AR"; ok; t"DA ESTRUTURA*"] A pena tem bolhinhas de ar minúsculas por dentro. Elas devolvem só a luz azul, e o resto é engolido por uma camada escura.
+
+# prova #ffb040
+[@papel; pena-contraluz; "FICA MARROM"; !; t"DÁ PRA TESTAR*"] E dá pra testar: bota uma pena azul contra a luz. Ela fica marrom! [@tarde; arara-azul; "É TRUQUE DE LUZ"; ok; t"É SÓ LUZ*"] Então o azul da arara é um truque de luz, como o da bolha de sabão.
+
+# sumiu #ff5a5a
+[@campo; arara-azul; "ARARINHA-AZUL"; t"E A HISTÓRIA?*"] E a história? A espécie é a ararinha-azul, que só existia no sertão da Bahia. [@deserto; arara-azul; "SUMIU EM 2000"; xis; t"CAPTURADA ATÉ ACABAR*"] Perderam as árvores, foram caçadas pra vender, e por volta do ano dois mil sumiu a última solta.
+
+# volta #58d090
+[@selva; arara-azul; "20 SOLTAS"; !; t"MAS ELA VOLTOU!*"] Mas em dois mil e vinte e dois, criadas em cativeiro, vinte voltaram pro céu da Bahia! [@selva; ninho-arara; "NASCEU FILHOTE"; ok; t"E TEM FILHOTE*"] E já nasceu filhote na natureza. O desafio agora é elas seguirem vivas e livres.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; pena-contraluz; xis; "TINTA AZUL, NÃO"] Azul de tinta, ela não tem. [@selva; arara-azul; ok; "A VOLTA, SIM"] Mas a volta foi de verdade.
+
+# loop #5cd0ff
+[@selva; guardiao:olha*1.4] E o Remo? Botou uma pena azul contra a luz... [@selva; guardiao:surpresa*1.4; "FICOU MARROM"; ~squint; t"E CULPARAM ELE*"] e acharam que ele estragou. [@noite; guardiao:pensa*1.45] E você: qual bicho não pode sumir nunca? [@noite; guardiao:camera*1.45] Comenta aí.

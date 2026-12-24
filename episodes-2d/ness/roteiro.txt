@@ -1,0 +1,31 @@
+arquivo: monstro-do-lago-ness-procuraram-o-dna-dele-narrado
+titulo: O DNA DO MONSTRO / LAGO NESS
+grafia: NÉS=NESS
+mundo: lago, papel, fundo-lago
+heroi: detetive
+traje detetive: preto2=marrom, preto=cinza_; capa('couro_', .8, .9); chapeu('couro_', 'breu', 12, 7, None); cinto('couro_', 'ouro_m', 4); luvas('breu', None, .3); botas('verde', None, .8); lapela('couro_')
+cena foto: A FOTO
+cena agua: DNA NA ÁGUA
+cena achou: O QUE TINHA
+cena conta: E SE FOSSE?
+
+# gancho #58d090
+[@lago; monstro-lago; $splash] Dizem que um monstro mora no lago Nés, na Escócia. [@lab; copo-dna; "BUSCA NA ÁGUA!"; !; t"DÁ PRA ACHAR SEM VER*"] E dá pra procurar ele sem precisar ver, só com um copo da água! [@papel; copo-dna; ~squint; t"E FIZERAM ISSO"] Fizeram, e a água entregou quem mora lá. [@lago; detetive:olha*1.4] O Remo, nossa cobaia, passou a noite de tocaia... [@lago; detetive:dorme*1.4; ~squint] e o Uót anotou onze horas de ronco.
+
+# foto #ffb040
+[@papel; monstro-lago; "1934"; t"E A FOTO FAMOSA?*"] E aquela foto famosa, do pescoço saindo da água? É de mil novecentos e trinta e quatro. [@papel; sub-brinquedo; "DE BRINQUEDO"; xis; t"ERA UM BRINQUEDO*"] Décadas depois, contaram que era um submarino de brinquedo, com uma cabeça de massinha em cima!
+
+# agua #5cd0ff
+[@fundo-lago; peixe-guelra; "TODO BICHO SOLTA"; t"COMO PROCURAR?*"] Todo bicho solta pedacinhos na água: pele, escama, cocô. E neles tem dê ene á. [@lago; copo-dna; "250 AMOSTRAS"; !; t"ENTÃO COLHERAM*"] Em dois mil e dezoito, cientistas colheram duzentas e cinquenta amostras, do raso ao fundo.
+
+# achou #ff5a5a
+[@lab; copo-dna; "NADA DE RÉPTIL"; xis; t"E O MONSTRO?*"] E o monstro? Nenhum réptil. Nem sinal de dinossauro do mar. [@fundo-lago; enguia; "ENGUIA EM TUDO"; !; t"MAS TINHA ISSO*"] Mas tinha uma surpresa: enguia, em quase todo lugar que olharam! [@papel; enguia; "GRANDE? NÃO SEI"; t"SERIA UMA GIGANTE?*"] Seria uma enguia gigante? O teste mostra quem é, mas não mostra o tamanho.
+
+# conta #c0a0ff
+[@papel; geloderrete; "ERA GELEIRA"; t"E SE FOSSE DINO?*"] E tem outro problema. Na última era do gelo, o lago tava debaixo de uma geleira. Os répteis do mar sumiram há sessenta e seis milhões. [@papel; peixe-guelra; "CADÊ A FAMÍLIA?"; xis; t"E UM SÓ NÃO DURA*"] E um bicho sozinho não dura. Precisa de família, e família alguém vê.
+
+# placar #ffd34d
+Nota do Uót: não achei! [@lab; copo-dna; xis; "MONSTRO, NÃO"] Na água, nem sinal do monstro. [@fundo-lago; enguia; ok; "ENGUIA, SIM"] Enguia, tem de sobra.
+
+# loop #58d090
+[@lago; detetive:acena*1.4] E o Remo? Tirou a foto perfeita do monstro... [@lago; detetive:cansado*1.4; "ERA O DEDO"; ~squint; t"NA FRENTE DA LENTE*"] era o dedo na lente. [@noite; detetive:pensa*1.45] E você: acredita no monstro do lago? [@noite; detetive:camera*1.45] Comenta aí.

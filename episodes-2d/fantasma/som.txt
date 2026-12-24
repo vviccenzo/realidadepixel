@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 reveal; =3.45 avalanche !; =7.78 rumble; =14.06 laugh 0.4
+som | =16.29 bounce; =22.53 avalanche !
+olho | =29.76 bounce; =35.92 bounce
+gas | =41.97 bounce; =48.50 avalanche !
+real | =55.54 boing; =61.52 bounce
+placar | =66.54 stamp !; =67.73 bounce; =70.25 bounce
+loop | =76.42 bounce; =82.01 laugh 0.3

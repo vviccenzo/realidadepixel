@@ -1,0 +1,7 @@
+gancho | =0.00 pop; =3.75 avalanche !; =9.52 boing; =16.13 laugh 0.4
+mar | =18.73 boing; =23.48 bounce; =28.72 avalanche !
+conta | =33.48 avalanche !; =38.02 bounce
+ruim | =43.12 bounce; =49.85 bounce
+salva | =53.02 bounce; =56.36 bounce
+placar | =62.80 bounce; =65.09 bounce
+loop | =71.66 bounce; =76.66 laugh 0.3

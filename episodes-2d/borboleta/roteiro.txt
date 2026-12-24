@@ -1,0 +1,30 @@
+arquivo: efeito-borboleta-o-erro-que-mudou-o-tempo-narrado
+titulo: O ERRO DE 3 CASAS / EFEITO BORBOLETA
+mundo: tempestade, papel, sala-aula
+heroi: meteoro
+traje meteoro: preto2=branco_, preto=azul; lapela('ouro_m'); gola('branco_', True); cachecol('laranja'); cinto('couro_', 'ouro_m', 4); luvas('couro_', None, .3); botas('amarelo', None, .8); oculos('celeste')
+cena cafe: O CAFÉ
+cena curva: AS DUAS LINHAS
+cena asa: A BORBOLETA
+cena limite: O LIMITE
+
+# gancho #c0a0ff
+[@tempestade; borboleta-caos; $whoosh] No filme Efeito Borboleta, mudar uma coisinha muda a vida toda. [@papel; impressora-64; "FORAM 3 NÚMEROS!"; !; t"ISSO NASCEU DE UM ERRO*"] E essa ideia nasceu porque um cientista não digitou três números! [@papel; duas-curvas; ~squint; t"E ELE ESTRAGOU A PREVISÃO"] E é por isso que a previsão do tempo erra. [@tempestade; meteoro:aponta*1.4] O Remo, nossa cobaia, previu sol pro churrasco... [@tempestade; meteoro:treme*1.4; ~squint] e o Uót mediu a poça.
+
+# cafe #ffb040
+[@sala-aula; impressora-64; "1961"; t"O QUE ELE FEZ?*"] Em mil novecentos e sessenta e um, o Lorenz simulava o tempo num computador, e quis repetir uma conta. [@papel; impressora-64; "0,506"; !; t"SÓ PRA ECONOMIZAR*"] O certo era zero vírgula quinhentos e seis, cento e vinte e sete. Ele digitou só os três primeiros, e foi tomar um café.
+
+# curva #5cd0ff
+[@papel; duas-curvas; "COMEÇOU IGUAL"; t"QUANDO VOLTOU...*"] Quando voltou, as duas linhas começavam iguais. Aí foram se separando. [@papel; duas-curvas; "OUTRO TEMPO"; !; t"NADA A VER*"] No fim, uma dava sol, e a outra podia dar temporal! A diferença era de um fio de cabelo numa piscina.
+
+# asa #ff7098
+[@papel; borboleta-caos; "O DESENHO"; !; t"E A BORBOLETA?*"] E olha o desenho que essas contas formam: parece uma borboleta! [@tempestade; tornado; "ELA NÃO CAUSA"; xis; t"ENTÃO ELA FAZ TORNADO?*"] Mas a borboleta não fabrica o tornado sozinha. A ideia é que uma mudança minúscula cresce, e ninguém consegue adivinhar pra que lado.
+
+# limite #58d090
+[@papel; folhinha; "2 SEMANAS"; !; t"ATÉ ONDE DÁ PRA PREVER?*"] Por isso a previsão tem limite: umas duas semanas. [@papel; satelite; "NEM COM TUDO"; xis; t"NEM COM SATÉLITE*"] Depois disso, nem com o melhor computador do mundo. Sempre sobra uma borboleta que você não mediu.
+
+# placar #ffd34d
+Nota do Uót: verdade! [@papel; duas-curvas; ok; "O PEQUENO CRESCE"] Coisa pequena muda tudo mesmo. [@papel; borboleta-caos; xis; "ESCOLHER, NÃO"] Só não dá pra escolher o que muda.
+
+# loop #c0a0ff
+[@sala; meteoro:cruza*1.4] E o Remo? Saiu cinco minutos mais cedo de casa... [@cidade; onibus>74*.9; meteoro:surpresa>190*1.05; "PERDEU IGUAL"; ~squint; t"O ÔNIBUS*"] e perdeu o ônibus do mesmo jeito. [@noite; meteoro:pensa*1.45] E você: qual coisinha mudou a sua vida? [@noite; meteoro:camera*1.45] Comenta aí.

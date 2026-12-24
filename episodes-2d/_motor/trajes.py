@@ -75,7 +75,7 @@ def lapela(m):
 def cachecol(m): return lambda J, P: [(m, lambda p, c=J['neck'] + J['Rhd'] @ V(0, 1, .6): sd_ell(p, c, V(8.8, 4.6, 8.2), J['Rhd'])), _cp(m, J['neck'] + J['Rch'] @ V(-4, 0, -6), J['neck'] + J['Rch'] @ V(-9, -8 + 6 * P.get('cape', .15), -18), 2.6, 3.2)]
 def emblema(m, forma='circulo', y=3, s=1.):
     def f(J, P):
-        c, R = J['chest'], J['Rch']; return [_el(m, c, (0, y, 8), (4.4 * s, 4.4 * s, 1.1), R)] if forma == 'circulo' else [_cx(m, c, (0, y, 7.6), (4.4 * s, 1.4, 1.1), .6, R), _cx(m, c, (0, y - 1, 7.6), (1.4, 4.6 * s, 1.1), .6, R)]
+        c, R = J['chest'], J['Rch']; return [_el(m, c, (0, y, 8), (4.4 * s, 4.4 * s, 1.1), R)] if forma in ('circulo', 'círculo') else [_cx(m, c, (0, y, 7.6), (4.4 * s, 1.4, 1.1), .6, R), _cx(m, c, (0, y - 1, 7.6), (1.4, 4.6 * s, 1.1), .6, R)]
     return f
 def listra(m, y=0, h=1.4): return lambda J, P: [_cx(m, J['chest'], (0, y, 0), (13., h, 7.6), 1.2, J['Rch'])]
 def placa_peito(m, borda='ouro_m'): return lambda J, P: [_el(m, J['chest'], (s * 5.4, 4.4, 5.), (6.4, 6., 4.6), J['Rch']) for s in (-1, 1)] + [_cx(m, J['chest'], (0, -5.5, 5), (7.5, 4, 3.2), 1.6, J['Rch']), _cx(borda, J['chest'], (0, -1.6, 7.9), (10., .8, .9), .4, J['Rch']), _el(borda, J['chest'], (0, 6, 9.2), (1.8, 1.8, 1.2), J['Rch'])]

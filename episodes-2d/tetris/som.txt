@@ -1,0 +1,7 @@
+gancho | =0.00 beep; =2.93 avalanche !; =6.60 holo; =12.39 laugh 0.4
+trava | =15.25 beep; =22.78 avalanche !; =29.49 holo
+sonho | =32.64 avalanche !; =41.23 bounce
+amnesia | =44.92 bounce; =51.39 avalanche !
+remedio | =57.25 seal; =63.89 bounce
+placar | =73.52 bounce; =75.70 beep
+loop | =81.66 avalanche !; =87.03 laugh 0.3

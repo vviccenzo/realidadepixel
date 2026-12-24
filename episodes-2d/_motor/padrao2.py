@@ -61,6 +61,7 @@ def numerar(words):
             last = toks[-1]; txt = _fmt(total); pont = ''
             w_last = words[last]['w']
             while w_last and w_last[-1] in PONT: pont = w_last[-1] + pont; w_last = w_last[:-1]
+            if pont and 1400 <= total < 1900 and i and _core(words[i - 1]['w']) == 'em': txt = str(total)   # "em 1493," é ano, sem ponto
             t1 = words[last]['t1']
             # unidade logo depois
             if not pont and last + 1 < n and _core(words[last + 1]['w']) in UNIDADES:

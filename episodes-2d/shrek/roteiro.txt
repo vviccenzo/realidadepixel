@@ -1,0 +1,31 @@
+arquivo: shrek-vela-de-cera-de-ouvido-narrado
+titulo: VELA DE OUVIDO / SHREK
+grafia: CHRÉK=SHREK
+mundo: selva, papel, fundo-mar
+heroi: ogro
+traje ogro: preto2=branco_, preto=marrom; correias('couro_', 'ouro_m', True, True); cinto('couro_', 'ouro_m', 5); luvas('couro_', None, .3); botas('couro_', None, .7); bolso('couro_')
+cena queima: ELA QUEIMA?
+cena baleia: A CERA GIGANTE
+cena diario: O DIÁRIO
+cena conta: A CONTA
+
+# gancho #70e080
+[@selva; ogro-cera; $pop] O Chrék tira uma vela pronta de dentro do ouvido. [@papel; tampao-cera; "25 CM!"; !; t"UMA VELA DE VERDADE*"] E existe um bicho com uma vela de vinte e cinco centímetros no ouvido! [@fundo-mar; baleia-cera; ~squint; t"E ELA CONTA SEGREDOS"] E a cera dele guarda a vida inteira anotada. [@selva; ogro:pensa*1.4] O Remo, nossa cobaia, foi fabricar a dele... [@selva; ogro:ombros*1.4; ~squint] e o Uót calculou só uns dois séculos de espera.
+
+# queima #ffb040
+[@papel; orelha; "GORDURA E PELE"; t"A SUA CERA QUEIMA?*"] A sua cera é uma mistura de gordura, pele velha e pelinhos. A gordura até pega fogo. [@papel; vela; "SÓ FAZ FUMAÇA"; xis; t"MAS VELA RUIM*"] Mas a pele não derrete como cera de vela. Ela queima mal, espirra e fede. Não testa em casa!
+
+# baleia #5cd0ff
+[@fundo-mar; baleia-cera; "BALEIA-AZUL"; !; t"QUEM TEM A VELA?*"] Quem tem a vela é a baleia-azul. O ouvido dela é fechado, então a cera nunca sai. [@papel; tampao-cera; "VIDA TODA"; t"SÓ ACUMULA*"] Ela vai acumulando, a vida inteira, até virar um tampão comprido.
+
+# diario #c0a0ff
+[@papel; tampao-cera; "FAIXA = 6 MESES"; !; t"E OLHA AS FAIXAS*"] E olha as faixas! Uma clara, uma escura, uma a cada seis meses. É igual aos anéis de uma árvore. [@lab; tampao-cera; "ESTRESSE GRAVADO"; ok; t"DÁ PRA LER*"] Cientistas leram uma dessas, e acharam o estresse da baleia e até a poluição que ela pegou no mar!
+
+# conta #ff5a5a
+[@papel; orelha; "UMA COLHERINHA"; t"E A SUA VELA?*"] E a sua? O ouvido humano se limpa sozinho, a cera vai saindo aos pouquinhos. [@papel; orelha; "SAI SOZINHA"; t"NUNCA JUNTA*"] Então ela nunca junta o bastante. E cotonete só empurra ela pra dentro!
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; tampao-cera; ok; "NA BALEIA, SIM"] O tamanho de uma vela, a baleia tem. [@selva; ogro-cera; xis; "ACENDER, NÃO"] Mas jantar à luz de ouvido, melhor não.
+
+# loop #70e080
+[@selva; ogro:cruza*1.4] E o Remo? Desistiu, e comprou uma vela normal... [@selva; vela>74; ogro:festa>182*1.1; "BAUNILHA"; ~squint; t"MUITO MELHOR*"] com cheiro de baunilha. [@noite; ogro:pensa*1.45] E você: ainda usa cotonete no ouvido? [@noite; ogro:camera*1.45] Comenta aí.

@@ -1,0 +1,7 @@
+gancho | =0.00 pop; =3.25 avalanche !; =6.97 fail; =13.84 laugh 0.4
+quem | =16.53 bounce; =21.45 avalanche !
+prova | =27.87 reveal; =33.98 bounce
+trem | =38.63 beep; =43.09 avalanche !; =46.08 bounce
+como | =50.77 bounce; =58.05 bounce
+placar | =65.96 bounce; =68.51 bounce
+loop | =71.41 step; =75.11 stamp; =79.45 laugh 0.3

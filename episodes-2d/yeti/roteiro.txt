@@ -1,0 +1,31 @@
+arquivo: abominavel-o-pe-do-yeti-no-laboratorio-narrado
+titulo: O YETI NO LABORATÓRIO / ABOMINÁVEL
+grafia: IÉTI=YETI
+mundo: neve, papel, lab
+heroi: montanhista
+traje montanhista: preto2=vermelho, preto=azul; ombreiras('azul', 'branco_'); cinto('laranja', 'ferro_', 4); luvas('laranja', None, .5); botas('couro_', 'laranja', .7); cachecol('amarelo'); oculos('laranja')
+cena provas: AS PROVAS
+cena teste: O TESTE
+cena pegada: A PEGADA
+cena ganho: O QUE GANHAMOS
+
+# gancho #5cd0ff
+[@neve; pe-grande; $rumble] No filme Abominável, o Iéti é real e mora na neve. [@lab; pistas-lab; "TESTARAM O PELO!"; !; t"E LEVARAM ELE PRO LAB*"] E já levaram pelo, osso e até dente dele pro laboratório! [@papel; pistas-lab; ~squint; t"SABE O QUE DEU?"] O resultado tinha dono. [@neve; montanhista:toca*1.35] O Remo, nossa cobaia, seguiu uma pegada enorme... [@neve; montanhista:surpresa*1.4; ~squint] e o Uót viu ele andando em círculo.
+
+# provas #ffb040
+[@caverna; pe-grande; "RELÍQUIAS"; t"DE ONDE VIERAM?*"] No Himalaia, muita gente guardava pedaços do Iéti: pelo, pele, osso, dente e até cocô. [@lab; pistas-lab; "9 PEDAÇOS"; !; t"EM 2017...*"] Em dois mil e dezessete, uma cientista juntou nove dessas peças, e leu o dê ene á de cada uma.
+
+# teste #ff5a5a
+[@lab; pistas-lab; "8 ERAM URSO"; xis; t"E O RESULTADO?*"] E o resultado? Oito eram de urso! Urso-pardo e urso-negro da montanha. [@lab; cachorro; "1 ERA CACHORRO"; xis; t"E A NONA?*"] E a nona, o dente, era de um cachorro.
+
+# pegada #c0a0ff
+[@neve; pegada-dupla; "E A PEGADA?"; t"MAS E A PEGADA?*"] Mas e a pegada gigante? O urso às vezes pisa com a pata de trás em cima da marca da frente. As duas viram uma só, comprida. [@neve; pegada-dupla; "O SOL AUMENTA"; !; t"E DERRETE...*"] Aí o sol derrete as bordas, e a marca cresce. Pronto: pé de monstro!
+
+# ganho #58d090
+[@neve; urso-dorme; "UM URSO RARO"; ok; t"FOI PERDA DE TEMPO?*"] Foi perda de tempo? Não! O dê ene á mostrou que o urso-pardo do Himalaia é de uma linhagem muito antiga e muito rara. [@papel; urso-dorme; "PRECISA DE AJUDA"; !; t"E ELE TÁ SUMINDO*"] Procurando um monstro, acharam um bicho que precisa de ajuda.
+
+# placar #ffd34d
+Nota do Uót: não achei! [@lab; pistas-lab; xis; "ERA URSO"] Até agora, todo Iéti testado era outro bicho. [@neve; urso-dorme; ok; "E ELE É REAL"] Mas o urso merece um filme.
+
+# loop #5cd0ff
+[@neve; montanhista:treme*1.4] E o Remo? Achou um tufo de pelo branco... [@neve; montanhista:ombros*1.4; "DO CASACO"; ~squint; t"ERA DELE*"] do próprio casaco. [@noite; montanhista:pensa*1.45] E você: qual monstro você queria que existisse? [@noite; montanhista:camera*1.45] Comenta aí.

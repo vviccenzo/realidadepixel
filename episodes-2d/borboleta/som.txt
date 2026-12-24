@@ -1,0 +1,7 @@
+gancho | =0.00 whoosh; =3.93 avalanche !; =7.93 scan; =13.88 laugh 0.4
+cafe | =16.02 seal; =21.80 avalanche !
+curva | =29.98 bounce; =35.49 avalanche !
+asa | =42.83 avalanche !; =47.01 bounce
+limite | =55.38 avalanche !; =58.78 bounce
+placar | =68.03 bounce; =70.38 bounce
+loop | =76.70 bounce; =82.24 laugh 0.3

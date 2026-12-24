@@ -1,0 +1,31 @@
+arquivo: os-simpsons-radiacao-brilha-verde-narrado
+titulo: O BRILHO VERDE / OS SIMPSONS
+grafia: SÍMPSONS=SIMPSONS
+mundo: oficina, papel, fundo-lago
+heroi: operario
+traje operario: preto2=branco_, preto=azul; correias('laranja', 'ferro_', True, True); cinto('couro_', 'ferro_', 4); luvas('amarelo', None, .5); botas('breu', None, .7); emblema('amarelo', 'circulo', 3, 1.2); oculos('celeste')
+cena verde: DE ONDE VEIO
+cena azul: A COR CERTA
+cena peixe: O PEIXE
+cena culpa: FOI A USINA?
+
+# gancho #70e080
+[@oficina; barra-verde; $zap] Nos Símpsons, a usina tem uma barra que brilha verde. [@papel; barra-verde; xis; "NÃO É VERDE"; !; t"A COR TÁ ERRADA*"] Só que isso não brilha verde. [@fundo-lago; peixe-olhos; ~squint; t"MAS O PEIXE DE 3 OLHOS..."] Já o peixe de três olhos, pescaram um de verdade! [@oficina; operario:toca*1.35] O Remo, nossa cobaia, foi procurar o brilho no trabalho... [@oficina; lampada>74; operario:treme>182*1.1; ~squint] e o Uót avisou que era a luz do elevador.
+
+# verde #70e080
+[@papel; relogio-radio; "TINTA DE RELÓGIO"; !; t"DE ONDE VEIO O VERDE?*"] E de onde veio essa ideia? Dos relógios de cem anos atrás! [@papel; relogio-radio; "BRILHAVA"; t"A TINTA TINHA RÁDIO*"] Os números tinham uma tinta com rádio, que é radioativo. Mas quem brilhava verde era o outro pó da tinta, misturado com ele.
+
+# azul #5cd0ff
+[@oficina; reator-azul; "É AZUL!"; !; t"E A COR DE VERDADE?*"] E a cor de verdade? Dentro da piscina do reator, o brilho é azul! [@papel; reator-azul; "PASSAM A LUZ"; t"MAS SÓ NA ÁGUA*"] As partículas saem tão rápido que, ali na água, passam até a luz. [@ceu-alto; jato; $boom; t"É COMO UM AVIÃO...*"] É tipo o estrondo do avião que passa o som, só que com luz.
+
+# peixe #ffb040
+[@fundo-lago; peixe-olhos; "3 OLHOS"; !; t"E O PEIXE?*"] E o peixe? Em dois mil e onze, pescadores da Argentina pegaram uma traíra com três olhos. [@papel; peixe-olhos; "LAGO DA USINA"; t"ADIVINHA ONDE*"] E adivinha onde? Num lago que recebia a água quente de uma usina nuclear!
+
+# culpa #ff5a5a
+[@lab; dna; "PODE SER ACASO"; t"QUEM FOI?*"] Então foi a usina? Ninguém provou. Peixe pode nascer com defeito em qualquer lago. [@papel; fila-peixes; "SÓ UM PEIXE"; xis; t"UM CASO NÃO PROVA*"] E um peixe só não prova nada.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@oficina; reator-azul; ok; "BRILHA, AZUL"] Brilhar, brilha. Só que azul. [@fundo-lago; peixe-olhos; ok; "ELE EXISTIU"] E o peixe existiu mesmo.
+
+# loop #70e080
+[@oficina; operario:cruza*1.4] E o Remo? Pintou o relógio dele de verde... [@noite; operario:festa*1.4; "TÁ NA MODA"; ~squint; t"DE CEM ANOS ATRÁS*"] e se achou moderno. [@noite; operario:pensa*1.45] E você: qual previsão dos Símpsons mais te assustou? [@noite; operario:camera*1.45] Comenta aí.

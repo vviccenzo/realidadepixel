@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 clank; =3.90 avalanche !; =7.15 bounce; =12.49 laugh 0.4
+bate | =15.45 avalanche !; =22.88 bounce
+fina | =28.40 holo; =34.89 bounce
+agua | =40.34 avalanche !; =46.95 bounce; =50.28 avalanche !
+areia | =54.30 bounce; =60.78 holo
+placar | =68.36 stamp !; =69.55 bounce; =71.76 bounce
+loop | =77.75 bounce; =82.81 laugh 0.3

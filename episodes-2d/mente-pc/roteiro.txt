@@ -3,7 +3,7 @@ titulo: A MENTE NO COMPUTADOR / BLACK MIRROR
 grafia: BLÉC=BLACK; MÍROR=MIRROR
 mundo: sala-escura, papel, lab
 heroi: usuario
-traje usuario: preto2=cinza_, preto=breu; gola('celeste', True); listra('celeste'); oculos('celeste'); luvas('breu', 'celeste', .4); botas('breu', 'celeste', .5); emblema('celeste', 'círculo', -2, 4)
+traje usuario: preto2=cinza_, preto=breu; gola('celeste', True); listra('celeste'); oculos('celeste'); luvas('breu', 'celeste', .4); botas('breu', 'celeste', .5); emblema('celeste', 'circulo', 3, 1.2)
 cena mosca: A MOSCA
 cena conta: A CONTA
 cena mapa: SÓ O MAPA

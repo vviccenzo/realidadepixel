@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 zap; =3.48 avalanche !; =5.73 pop; =12.60 holo; =12.89 laugh 0.4
+verde | =15.76 avalanche !; =20.62 bounce
+azul | =28.92 avalanche !; =34.09 bounce; =38.60 boom
+peixe | =43.00 avalanche !; =49.08 bounce
+culpa | =54.63 bounce; =60.92 bounce
+placar | =64.81 stamp !; =66.00 bounce; =69.25 bounce
+loop | =74.82 bounce; =80.14 laugh 0.3

@@ -1,0 +1,7 @@
+gancho | =0.00 pop; =3.24 avalanche !; =7.19 pop; =12.14 bounce; =12.42 laugh 0.4
+caso | =14.70 pop; =21.32 avalanche !; =26.41 bounce
+pega | =31.32 avalanche !; =37.03 bounce
+corpo | =40.72 bounce; =45.20 avalanche !
+causa | =52.40 bounce; =55.65 boop
+placar | =65.56 bounce; =67.90 bounce
+loop | =73.64 avalanche !; =80.31 laugh 0.3

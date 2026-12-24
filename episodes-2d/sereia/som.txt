@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 splash; =3.50 avalanche !; =6.78 bubble; =12.13 laugh 0.4
+colombo | =14.97 seal; =21.71 avalanche !
+por | =27.80 bounce; =34.90 bounce
+povo | =38.95 avalanche !; =45.51 avalanche !
+corpo | =52.02 avalanche !; =56.51 bounce
+placar | =64.48 stamp !; =65.66 bounce; =68.25 bounce
+loop | =74.37 bounce; =78.79 laugh 0.3

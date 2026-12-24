@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 pop; =3.01 avalanche !; =7.06 sonar; =12.80 laugh 0.4
+queima | =16.05 bounce; =21.73 bounce
+baleia | =29.43 avalanche !; =35.30 bounce
+diario | =39.83 avalanche !; =47.57 bounce
+conta | =53.70 bounce; =59.15 bounce
+placar | =66.25 stamp !; =67.44 bounce; =70.15 bounce
+loop | =77.09 bounce; =82.08 laugh 0.3

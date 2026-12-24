@@ -1,0 +1,7 @@
+gancho | =0.00 splash; =3.31 avalanche !; =7.33 bubble; =13.69 laugh 0.4
+foto | =16.38 seal; =22.40 bounce
+agua | =28.54 bolha; =35.11 avalanche !
+achou | =40.96 bounce; =46.36 avalanche !; =50.61 bounce
+conta | =56.48 bounce; =65.47 bolha
+placar | =73.50 bounce; =76.01 bounce
+loop | =81.65 bounce; =86.37 laugh 0.3

@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 rumble; =4.19 avalanche !; =9.09 robo; =14.64 rumble; =14.91 laugh 0.4
+quem | =17.34 bounce; =22.40 avalanche !
+como | =27.68 bounce; =34.11 avalanche !
+som | =39.57 bounce; =44.13 bounce
+fala | =50.53 bounce; =55.96 bounce
+placar | =61.79 stamp !; =62.98 bounce; =65.36 bounce
+loop | =68.15 step; =71.81 bounce; =77.32 laugh 0.3

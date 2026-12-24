@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 whoosh; =3.46 avalanche !; =7.14 reveal; =14.29 thud; =14.56 laugh 0.4
+peixe | =17.10 avalanche !; =24.15 avalanche !
+como | =29.72 bounce; =34.68 bounce
+preco | =40.72 avalanche !; =47.31 bounce
+voce | =52.78 boop; =57.68 bounce
+placar | =64.48 stamp !; =65.66 bounce; =68.00 bounce
+loop | =74.05 bounce; =79.39 laugh 0.3

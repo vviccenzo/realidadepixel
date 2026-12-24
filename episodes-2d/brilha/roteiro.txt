@@ -2,7 +2,7 @@ arquivo: avatar-brilhar-no-escuro-narrado
 titulo: BRILHAR NO ESCURO / AVATAR
 mundo: selva-noite, papel, lab
 heroi: azulado
-traje azulado: preto2=azul, preto=celeste; faixa('couro_'); correias('couro_', 'limao', False, True); saiote('couro_', 9, True); cabelo('breu', 'longo'); luvas('couro_', 'limao', .3); emblema('limao', 'círculo', -2, 4)
+traje azulado: preto2=azul, preto=celeste; faixa('couro_'); correias('couro_', 'limao', False, True); saiote('couro_', 9, True); cabelo('breu', 'longo'); luvas('couro_', 'limao', .3); emblema('limao', 'circulo', 3, 1.2)
 cena voce: VOCÊ BRILHA
 cena hora: O HORÁRIO
 cena bichos: OS CAMPEÕES

@@ -1,0 +1,30 @@
+arquivo: homem-areia-corpo-feito-de-areia-narrado
+titulo: CORPO DE AREIA / HOMEM-AREIA
+mundo: praia, papel, deserto
+heroi: arenoso
+traje arenoso: preto2=verde, preto=marrom; listra('breu'); cinto('couro_', 'ferro_', 4); luvas('laranja', None, .3); botas('couro_', None, .6); cachecol('amarelo')
+cena seca: AREIA SECA
+cena agua: A COLA
+cena torre: O RECORDE
+cena soco: E O SOCO?
+
+# gancho #ffb040
+[@deserto; homem-areia; $rumble] O Homem-Areia fica de pé e ainda dá soco. [@praia; castelo-areia; "PRECISA DE COLA!"; !; t"MAS AREIA CAI*"] Só que areia sozinha não fica de pé. Falta uma cola. [@papel; gota; ~squint; t"UM GOLINHO DE ÁGUA"] E a cola é tão pouca que cabe num gole. [@praia; arenoso:ajoelha*1.4] O Remo, nossa cobaia, fez um gêmeo de areia... [@praia; arenoso:surpresa*1.4; ~squint] e o Uót viu a onda levar o gêmeo.
+
+# seca #ff5a5a
+[@deserto; pote-areia; "ESCORRE"; xis; t"SECA, ELA CORRE*"] Areia seca se comporta quase como água: ela escorre. [@papel; pote-areia; "SÓ UM MONTINHO"; t"O MÁXIMO QUE DÁ*"] Por isso ela só faz montinho. Braço, perna e cabeça, nem pensar.
+
+# agua #5cd0ff
+[@papel; graos-ponte; "PONTES DE ÁGUA"; !; t"AÍ VEM A ÁGUA*"] Com um pouquinho de água, nascem pontes entre os grãos. Elas puxam um grão pro outro! [@praia; graos-ponte; "SÓ 1%"; !; t"QUANTO?*"] E o ideal é bem pouco: só um por cento. Num balde de areia de dez litros, é meio copo. [@praia; arenoso:segura*1.35; "ÁGUA DEMAIS"; xis; t"SE PASSAR...*"] Com água demais, as pontes somem, e vira lama.
+
+# torre #58d090
+[@praia; castelo-areia; "ATÉ 5 METROS"; !; t"ATÉ ONDE SOBE?*"] Com a mistura certa e bem socada, um castelo de base larga pode chegar a uns cinco metros! [@papel; altura(VOCÊ=1.7, CASTELO=5); t"MAIS QUE UMA CASA*"] É mais alto que uma casa. Então ficar de pé, um homem de areia molhada até fica.
+
+# soco #c0a0ff
+[@praia; homem-areia; "E SE MEXER?"; t"MAS ELE ANDA...*"] Mas ele se mexe. E aí complica: quando a areia dobra, as pontes de água quebram. [@deserto; homem-areia; "DESMONTA"; xis; t"NO PRIMEIRO SOCO*"] No primeiro soco, o braço vai junto.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@praia; castelo-areia; ok; "ESTÁTUA, SIM"] Ficar parado, ele fica. [@deserto; homem-areia; xis; "BRIGAR, NÃO"] Brigar, só uma vez.
+
+# loop #ffb040
+[@praia; arenoso:senta*1.4] E o Remo? Voltou da praia com o herói inteiro... [@banheiro; arenoso:cansado*1.4; "NO SHORT"; ~squint; t"AREIA NUNCA SAI*"] dentro do short. [@noite; arenoso:pensa*1.45] E você: areia molhada ou areia seca? [@noite; arenoso:camera*1.45] Comenta aí.

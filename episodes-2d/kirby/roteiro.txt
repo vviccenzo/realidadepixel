@@ -1,0 +1,31 @@
+arquivo: kirby-engolir-algo-maior-que-voce-narrado
+titulo: ENGOLIR ALGO MAIOR / KIRBY
+grafia: QUÍRBI=KIRBY
+mundo: campo, papel, fundo-mar
+heroi: guloso
+traje guloso: preto2=vermelho, preto=roxo; faixa('ouro_m'); cinto('ouro_m', 'vermelho', 5); luvas('vermelho', None, .4); botas('vermelho', None, .7); emblema('ouro_m', 'circulo', 3, 1.2); capa('roxo', .6, .8)
+cena peixe: O CAMPEÃO
+cena como: COMO CABE?
+cena preco: O PREÇO
+cena voce: E VOCÊ?
+
+# gancho #ff7098
+[@campo; bolota-rosa; $whoosh] O Quírbi engole inimigos do tamanho dele, inteiros. [@fundo-mar; engolidor; "ESSE É PIOR!"; !; t"UM PEIXE FAZ MAIS*"] E tem um peixe que engole outro com o dobro do tamanho dele! [@papel; engolidor; ~squint; t"E ÀS VEZES DÁ ERRADO"] Só que, às vezes, o jantar ganha. [@campo; guloso:toca*1.35] O Remo, nossa cobaia, abriu a boca pra um sanduíche de sete andares... [@campo; hamburguer>74*.9; guloso:treme>182*1.1; ~squint] e o Uót ouviu a mandíbula estalar.
+
+# peixe #5cd0ff
+[@fundo-mar; engolidor; "ENGOLIDOR-NEGRO"; !; t"QUEM É O CAMPEÃO?*"] O nome dele já entrega: engolidor-negro. Tem uns vinte e cinco centímetros, e mora lá no escuro do oceano. [@papel; engolidor; "10X O PESO DELE"; !; t"E ENGOLE QUANTO?*"] E engole um peixe dez vezes mais pesado! É como você engolir um boi.
+
+# como #58d090
+[@papel; engolidor; "BARRIGA DE BALÃO"; t"ONDE CABE TUDO ISSO?*"] Onde cabe? A barriga dele estica como um balão, até ficar transparente. [@papel; engolidor; "DENTE É GANCHO"; ok; t"E COMO ELE PUXA?*"] E o dente funciona como gancho: a boca vai andando por cima da comida, sem deixar ela voltar.
+
+# preco #ff5a5a
+[@fundo-mar; engolidor; "19 CM ENGOLIU 86"; !; t"MAS TEM UM PREÇO*"] Mas tem preço. Em dois mil e sete, acharam um de dezenove centímetros com um peixe de oitenta e seis dentro! [@mar; engolidor; "VIROU BOIA"; xis; t"APODRECEU ANTES*"] A comida apodreceu antes de digerir, o gás encheu a barriga, e ele subiu boiando.
+
+# voce #ffb040
+[@papel; garganta; "SÓ 2 CENTÍMETROS"; xis; t"E NO HUMANO?*"] E no humano? O tubo que leva a comida tem uns dois centímetros de largura. [@papel; dente; "MASTIGA!"; ok; t"POR ISSO...*"] Por isso você mastiga. Engolir inteiro, no nosso caso, é engasgo.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@fundo-mar; engolidor; ok; "O PEIXE, SIM"] O peixe engole maior que ele. [@campo; bolota-rosa; xis; "E SEM PODER"] Mas não ganha poder nenhum.
+
+# loop #ff7098
+[@campo; guloso:cruza*1.4] E o Remo? Terminou o sanduíche em fatias bem finas... [@campo; guloso:deita>118,300*1.3; "TRÊS DIAS"; ~squint; t"DEMOROU SÓ...*"] três dias depois. [@noite; guloso:pensa*1.45] E você: qual poder ganharia comendo o seu almoço? [@noite; guloso:camera*1.45] Comenta aí.

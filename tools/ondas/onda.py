@@ -7,7 +7,7 @@ n, temas, S = int(sys.argv[1]), json.load(open(sys.argv[2], encoding='utf-8')), 
 COM = ' #ciencia #curiosidades #pixelart #shorts'; os.makedirs(os.path.join(S, 'v'), exist_ok=True); V = []; C = {}; falta = []
 for i, (d, tid, tit, per, tags, ext) in enumerate(importlib.import_module(f'onda{n}').ONDA, 1):
     p = os.path.join(R, 'episodes-2d', d); f = json.load(open(os.path.join(p, 'ficha.json'), encoding='utf-8')); arq = f['arquivo']; m = os.path.join(p, 'leve.mp4')
-    fatos = [dict(t=x['t'], s=x['s'], c='conta' if x['k'] == 'conta' else '') for x in T[tid]['f'] if x['s'] or x['k'] == 'conta'] + [dict(t=t, s=[dict(n=a, u=b) for a, b in s], c=c) for t, s, c in ext]
+    fatos = [dict(t=x['t'], s=x['s'], c='conta' if x['k'] == 'conta' else '') for x in T.get(tid, {'f': []})['f'] if x['s'] or x['k'] == 'conta'] + [dict(t=t, s=[dict(n=a, u=b) for a, b in s], c=c) for t, s, c in ext]
     fala = [re.sub(r'\bUót\b', 'Watt', ' '.join(b.split('\n')[1:]).strip()) for b in re.split(r'\n(?=# )', '\n' + open(os.path.join(p, 'voz', 'roteiro.txt'), encoding='utf-8').read().strip()) if b.strip()]
     for a, b in json.load(open(os.path.join(p, 'grafia.json'), encoding='utf-8')).items() if os.path.exists(os.path.join(p, 'grafia.json')) else []: fala = [re.sub(rf'\b{a}\b', b.capitalize(), x, flags=re.I) for x in fala]
     f.update(titulo=tit, pergunta=per, tags=tags + COM, tema=tid, onda=n, fatos=fatos); json.dump(f, open(os.path.join(p, 'ficha.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

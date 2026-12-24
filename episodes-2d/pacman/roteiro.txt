@@ -1,0 +1,31 @@
+arquivo: pac-man-quem-resolve-o-labirinto-sem-cerebro-narrado
+titulo: O GÊNIO DO LABIRINTO / PAC-MAN
+grafia: PÉC-MÉN=PAC-MAN; PÉC=PAC; MÉN=MAN
+mundo: papel, lab, selva
+heroi: comilao
+traje comilao: preto2=amarelo, preto=laranja; faixa('vermelho'); cinto('vermelho', 'ouro_m', 4); luvas('laranja', None, .4); botas('vermelho', None, .6); emblema('vermelho', 'circulo', 3, 1.2)
+cena quem: QUEM É?
+cena prova: A PROVA
+cena trem: O TREM
+cena como: O TRUQUE
+
+# gancho #ffd34d
+[@papel; come-tudo; $pop] O Péc-Mén come tudo e nunca se perde no labirinto. [@lab; fungo-labirinto; "ISSO EXISTE!"; !; t"UM COMILÃO DE VERDADE*"] E existe um comilão amarelo de verdade que resolve labirinto. [@papel; cerebro; xis; ~squint; t"ELE NÃO TEM CÉREBRO"] E ele não tem cérebro. Nem um neurônio! [@papel; comilao:olha*1.4] O Remo, nossa cobaia, desafiou ele pra uma corrida... [@papel; comilao:ombros*1.4; ~squint] e o Uót achou o Remo no banheiro errado.
+
+# quem #ffb040
+[@selva; gosma; "GOSMA AMARELA"; t"QUEM É ELE?*"] Ele é um bolor gelatinoso. Uma gosma amarela que mora em tronco podre. [@selva; gosma; "UMA CÉLULA SÓ"; !; t"GIGANTE*"] É uma célula só, mas dá pra ver sem microscópio. E ela se arrasta atrás de comida!
+
+# prova #5ae6dc
+[@lab; fungo-labirinto; "2 PONTAS"; t"O TESTE*"] No ano dois mil, cientistas encheram um labirinto com essa gosma, e botaram comida nas duas saídas. [@lab; fungo-labirinto; "O MAIS CURTO"; ok; t"ELA ENCOLHEU*"] Ela foi saindo dos becos, e ficou só no caminho mais curto!
+
+# trem #ff7098
+[@lab; rede-trem; "AVEIA NO MAPA"; t"AÍ FICOU MELHOR*"] Dez anos depois, espalharam aveia no lugar das cidades em volta de Tóquio. [@lab; rede-trem; "EM UM DIA"; !; t"A GOSMA LIGOU TUDO*"] Em cerca de um dia, a gosma ligou tudo. [@papel; metro; "QUASE IGUAL"; ok; t"À REDE DE TRENS*"] E o desenho ficou parecido com a rede de trens que os engenheiros fizeram!
+
+# como #58d090
+[@papel; veia; "O TUBO ENGROSSA"; t"SEM PENSAR, COMO?*"] Mas como, sem pensar? A gosma é cheia de tubinhos. Onde passa mais comida, o tubo engrossa. [@lab; fungo-labirinto; "O RESTO SOME"; t"É SÓ ISSO*"] Onde passa pouco, o tubo some. No fim, sobra o melhor caminho.
+
+# placar #ffd34d
+Nota do Uót: existe! [@lab; fungo-labirinto; ok; "ACHA A SAÍDA"] O comilão que acha a saída é real. [@papel; cerebro; xis; "SEM CÉREBRO"] E faz isso sem pensar em nada.
+
+# loop #ffd34d
+[@selva; comilao:corre*1.3] E o Remo? Pediu revanche, e perdeu pra uma gosma... [@papel; comilao:cansado*1.4; "2 A 0"; ~squint; t"PRA QUEM NÃO PENSA*"] de novo. [@noite; comilao:pensa*1.45] E você: se perde até com mapa no celular? [@noite; comilao:camera*1.45] Comenta aí.

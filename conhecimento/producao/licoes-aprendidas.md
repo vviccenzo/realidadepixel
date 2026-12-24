@@ -114,3 +114,12 @@ Duração: o Instagram aceita Reels de até 3 minutos, então 100 a 120 s não �
 - O nome do objeto engana (relogio marca hora aleatória, planeta-azul não é a Terra, medula é um osso cortado). Olhar a folha antes de mandar para o render e conferir se a hora, o planeta e o rótulo batem com a fala.
 - `altura(NOME=1.50)` é em metros; `g.t` escreve centralizado no x.
 - `capa` recebe comprimento e largura como fator (perto de 1), não em pixels: capa(vermelho, 34, 30) cobre a tela.
+
+## Peças de traje e objetos: unidades (onda 7)
+
+- `emblema(m, 'circulo', 3, 1.2)`: tamanho é fator perto de 1. Com 4 a 7, vira uma cruz gigante que cobre o Remo.
+- `saiote` usa comprimento em pixels (8 a 14); `capa` usa fator perto de 1.
+- Placa com até 16 letras; acima disso o texto encolhe e fica ilegível. Título (sem a obra) com até umas 18 letras.
+- `xis` e `ok` tampam o rótulo da direita em gráficos: não usar em `barras`, `osso-tempo`, `baco-bajau`.
+- Objeto genérico (veia, peixe, régua) no lugar do certo confunde: se a fala é específica, desenhar a peça.
+- Mudança em arquivo do motor com fila rodando: testar numa cópia e trocar de uma vez, porque o próximo vídeo já carrega o arquivo novo.

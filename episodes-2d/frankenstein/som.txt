@@ -2,7 +2,7 @@ silencio impossível
 gancho | =0.00 zap; =4.06 avalanche !; =9.17 holo; =14.85 zap; =15.12 laugh 0.4
 sapo | =17.44 avalanche !; =26.20 bounce
 choque | =33.63 bounce; =42.30 bounce
-porco | =48.81 bounce; =54.22 avalanche !; =57.30 bounce
+porco | =48.81 pop; =54.22 avalanche !; =57.30 bounce
 raio | =63.15 avalanche !; =70.82 bounce
 placar | =76.31 stamp !; =77.74 fail; =79.62 bounce
 loop | =82.96 zap; =86.34 avalanche !; =93.81 laugh 0.3

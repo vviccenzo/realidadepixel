@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 crash; =3.65 avalanche !; =7.20 scan; =12.78 laugh 0.4
+som | =15.37 bounce; =19.75 avalanche !; =23.39 bounce
+voce | =27.65 bounce; =33.59 avalanche !
+causa | =40.39 bounce; =49.24 bounce
+raiz | =54.06 avalanche !; =61.59 bounce
+placar | =68.00 stamp !; =69.19 bounce; =71.86 bounce
+loop | =77.42 bounce; =82.54 laugh 0.3

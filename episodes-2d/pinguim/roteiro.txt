@@ -1,0 +1,30 @@
+arquivo: os-pinguins-de-madagascar-dez-mil-cochilos-por-dia-narrado
+titulo: 10 MIL COCHILOS / PINGUINS DE MADAGASCAR
+mundo: polo, papel, neve
+heroi: agente
+traje agente: preto2=breu, preto=branco_; lapela('branco_'); gola('laranja'); cinto('laranja', 'ouro_m', 4); luvas('laranja', None, .3); botas('laranja', None, .5); oculos('breu'); capa('breu', .7, .7)
+cena soma: A SOMA
+cena porque: POR QUÊ?
+cena metade: MEIO CÉREBRO
+cena voce: E VOCÊ?
+
+# gancho #5cd0ff
+[@polo; agente:ninja*1.35; $whoosh] Os Pinguins de Madagascar nunca dormem em serviço. [@neve; pinguim-cochila; "10 MIL VEZES!"; !; t"O DE VERDADE DORME...*"] O pinguim de verdade dorme dez mil vezes por dia! [@papel; pinguim-cochila; ~squint; t"4 SEGUNDOS CADA"] Só que cada soneca dura quatro segundos. [@polo; agente:parado*1.4] O Remo, nossa cobaia, testou o método no trabalho... [@polo; agente:dorme*1.4; ~squint] e o Uót contou uma soneca, de seis horas.
+
+# soma #ffb040
+[@neve; colonia; "DE BARBICHA"; t"QUEM FAZ ISSO?*"] Esse é o pinguim-de-barbicha, da Antártida. Cientistas botaram sensores na cabeça de catorze deles. [@papel; pinguim-cochila; "600 POR HORA"; !; t"FAZ A CONTA*"] São uns seiscentos cochilos por hora! [@papel; ampulheta; "11 HORAS POR DIA"; ok; t"E SOMANDO TUDO?*"] E somando tudo, dá onze horas de sono por dia. Mais que você!
+
+# porque #ff5a5a
+[@neve; colonia; "O NINHO"; t"POR QUE TÃO CURTO?*"] E por que tão curto? Ele tá cuidando do ovo. O parceiro fica dias no mar pescando. [@neve; colonia; "LADRÃO DE OVO"; !; t"E TEM UM LADRÃO*"] E por cima, uma ave ladra fica esperando um descuido. Quatro segundos é quase uma piscada comprida.
+
+# metade #c0a0ff
+[@papel; cerebro; "UM LADO SÓ"; !; t"E TEM MAIS UMA*"] E tem mais: às vezes só metade do cérebro dorme. A outra fica de vigia, com um olho aberto. [@neve; pinguim-cochila; "E OS FILHOTES?"; ok; t"FUNCIONA MESMO?*"] E funciona: esses pais criaram os filhotes numa boa.
+
+# voce #58d090
+[@quarto; agente:dorme*1.4; "VOCÊ, NÃO"; xis; t"E NO HUMANO?*"] E no humano? O seu sono precisa de tempo pra ficar fundo. Picado assim, você acorda um bagaço. [@cidade; carro; "NEM DIRIGINDO"; xis; t"E CUIDADO*"] E se você cochilar quatro segundos dirigindo a cem por hora, anda mais de cem metros de olho fechado!
+
+# placar #ffd34d
+Nota do Uót: verdade! [@neve; pinguim-cochila; ok; "DORMEM DE VIGIA"] Eles dormem mesmo em serviço. [@papel; pinguim-cochila; ok; "11 HORAS"] E ainda descansam mais que você.
+
+# loop #5cd0ff
+[@polo; agente:cruza*1.4] E o Remo? Explicou o método pro chefe... [@polo; agente:cansado*1.4; "NÃO COLOU"; ~squint; t"O CHEFE NÃO É PINGUIM*"] e não colou. [@noite; agente:pensa*1.45] E você: quantas horas dormiu hoje? [@noite; agente:camera*1.45] Comenta aí.

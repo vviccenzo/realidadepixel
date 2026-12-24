@@ -1,0 +1,7 @@
+gancho | =0.00 splash; =3.21 avalanche !; =8.06 reveal; =13.75 laugh 0.4
+estrela | =16.48 bounce; =19.89 avalanche !
+onda | =25.18 bounce; =32.48 avalanche !
+prova | =37.15 seal; =43.77 avalanche !; =46.86 holo
+ave | =50.10 bounce; =55.72 bounce
+placar | =63.97 bounce; =66.60 bounce
+loop | =72.44 bounce; =77.56 laugh 0.3

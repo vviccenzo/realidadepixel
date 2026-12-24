@@ -1,0 +1,31 @@
+arquivo: a-mumia-ouvir-a-voz-de-um-morto-narrado
+titulo: A VOZ DO MORTO / A MÚMIA
+grafia: NESSIAMÚN=NESYAMUN
+mundo: deserto, papel, lab
+heroi: explorador
+traje explorador: preto2=branco_, preto=marrom; correias('couro_', 'ouro_m', True, True); cinto('couro_', 'ouro_m', 5); chapeu('couro_', 'breu', 14, 9, None); luvas('couro_', None, .3); botas('couro_', None, .7); bolso('couro_')
+cena quem: QUEM ERA
+cena como: A MÁQUINA
+cena som: O SOM
+cena fala: FALAR DE NOVO?
+
+# gancho #ffb040
+[@deserto; mumia; $rumble] No filme A Múmia, um sacerdote acorda depois de três mil anos. [@lab; garganta-3d; "ELE FALOU!"; !; t"E UM DE VERDADE...*"] E um sacerdote de verdade, com três mil anos, voltou a fazer um som! [@papel; garganta-3d; ~squint; t"ERA SÓ UMA SÍLABA"] Só que foi uma sílaba só. [@deserto; explorador:toca*1.35] O Remo, nossa cobaia, entrou na pirâmide pedindo silêncio... [@sala-escura; mumia>74*.9; explorador:treme>182*1.1; ~squint] e o Uót ouviu alguém responder.
+
+# quem #c0a0ff
+[@papel; mumia; "NESYAMUN"; t"O DONO DA VOZ*"] O nome dele era Nessiamún. Ele cantava e rezava num templo do Egito. [@deserto; mumia; "VOZ ETERNA"; !; t"O ÚLTIMO PEDIDO*"] E no caixão tava escrito o desejo dele: que a voz continuasse depois da morte!
+
+# como #5cd0ff
+[@lab; ressonancia; "RAIO-X EM FATIAS"; t"COMO FIZERAM?*"] Pra isso, passaram a múmia num aparelho que tira raio-x em fatias. A garganta dele ainda tava lá! [@lab; garganta-3d; "IMPRESSA EM 3D"; !; t"AÍ FIZERAM UMA CÓPIA*"] Aí imprimiram uma cópia de plástico, e ligaram num som que imita as cordas da voz.
+
+# som #ffd34d
+[@papel; garganta-3d; "ÉÉÉ..."; ok; t"E SAIU O QUÊ?*"] E saiu o quê? Um som parecido com é. Durou menos de um segundo. [@papel; apito; "O CANO MANDA"; t"POR QUE ESSE SOM?*"] É que cada garganta é um cano com um formato. O formato muda o som, como numa flauta.
+
+# fala #ff5a5a
+[@papel; lingua; "SEM LÍNGUA"; xis; t"E UMA FRASE INTEIRA?*"] E uma frase? A língua dele murchou com o tempo, e ela é quem molda as palavras. [@papel; garganta-3d; "SÓ SIMULANDO"; t"DÁ PRA SIMULAR*"] Daria pra simular no computador, mas seria mais chute do que voz.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@lab; garganta-3d; ok; "UM SOM, SIM"] Um som dele, a gente ouviu. [@deserto; mumia; xis; "ACORDAR, NÃO"] Acordar pra se vingar, não.
+
+# loop #ffb040
+[@deserto; explorador:corre*1.3] E o Remo? Saiu correndo enrolado em papel higiênico... [@banheiro; mumia>74*.9; explorador:cansado>182*1.1; "ERA O DONO"; ~squint; t"O PAPEL TINHA DONO*"] que ele pegou emprestado. [@noite; explorador:pensa*1.45] E você: o que diria pra alguém daqui a três mil anos? [@noite; explorador:camera*1.45] Comenta aí.

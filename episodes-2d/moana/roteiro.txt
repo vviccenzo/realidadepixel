@@ -1,0 +1,31 @@
+arquivo: moana-navegar-sem-bussola-narrado
+titulo: O MAR SEM MAPA / MOANA
+grafia: ROCULÊA=HOKULEA; GEPEÉSSE=GPS
+mundo: mar-tarde, papel, noite
+heroi: navegador
+traje navegador: preto2=laranja, preto=marrom; saiote('ouro_m', 9, True); faixa('vermelho'); cinto('vermelho', 'branco_', 4); luvas('couro_', None, .3); emblema('celeste', 'circulo', 3, 1.2)
+cena estrela: AS ESTRELAS
+cena onda: AS ONDAS
+cena prova: A PROVA
+cena ave: O ÚLTIMO SINAL
+
+# gancho #ff8a4a
+[@mar-tarde; canoa-vela; $splash] A Moana cruza o oceano sem mapa e sem bússola. [@papel; canoa-vela; "4.000 KM!"; !; t"FIZERAM DE VERDADE*"] E já fizeram isso de verdade: quatro mil quilômetros, só olhando pro céu! [@noite; bussola-estrelas; ~squint; t"E PRA BARRIGA DA CANOA"] E sentindo a barriga da canoa. [@mar-tarde; navegador:aponta*1.4] O Remo, nossa cobaia, foi achar o norte sozinho... [@mar-tarde; navegador:ombros*1.4; ~squint] e o Uót avisou que ele apontou pro sul.
+
+# estrela #ffd34d
+[@noite; bussola-estrelas; "MESMO LUGAR"; t"COMO SABEM O RUMO?*"] Cada estrela nasce sempre no mesmo ponto do horizonte. [@papel; bussola-estrelas; "DECORADO"; !; t"ENTÃO...*"] Então o navegador decora qual nasce onde, e o céu inteiro vira uma bússola!
+
+# onda #5cd0ff
+[@papel; ondas-cruzam; "A ONDA VOLTA"; t"E DE DIA?*"] E de dia, sem estrela? Ele sente as ondas. Quando elas batem numa ilha, voltam diferentes. [@mar-tarde; navegador:deita>118,300*1.3; "SENTE O BALANÇO"; !; t"ATÉ DE OLHO FECHADO*"] Um mestre percebe isso no balanço, até deitado de olho fechado.
+
+# prova #58d090
+[@papel; canoa-vela; "HOKULEA, 1976"; t"MAS FUNCIONA?*"] Mas funciona? Em mil novecentos e setenta e seis, construíram uma canoa como as antigas, a Roculêa. [@mar-tarde; canoa-vela; "SEM INSTRUMENTO"; !; t"DO HAVAÍ AO TAITI*"] Ela saiu do Havaí sem nenhum instrumento a bordo. [@praia; navegador:festa*1.4; "34 DIAS"; ok; t"E CHEGOU!*"] E chegou no Taiti em trinta e quatro dias!
+
+# ave #c0a0ff
+[@ceu-alto; passaro-norte; "VOLTAM À NOITE"; t"COMO ACHAR A ILHA?*"] E pra achar uma ilha pequena? Tem ave que pesca no mar e volta pra terra no fim do dia. [@mar-tarde; canoa-vela; "SEGUE A AVE"; ok; t"É SÓ SEGUIR*"] É só seguir ela. O alvo cresce, e o que era um pontinho vira um círculo enorme.
+
+# placar #ffd34d
+Nota do Uót: verdade! [@papel; canoa-vela; ok; "SEM MAPA, SIM"] Cruzar o oceano sem mapa, dá. [@papel; bussola-estrelas; ok; "NA CABEÇA"] O mapa vai na cabeça.
+
+# loop #ff8a4a
+[@mar-tarde; navegador:olha*1.4] E o Remo? Tentou se guiar pelas estrelas no shopping... [@cidade; navegador:cansado*1.4; "ERA A LÂMPADA"; ~squint; t"NÃO ERA ESTRELA*"] mas eram as lâmpadas do teto. [@noite; navegador:pensa*1.45] E você: se perde sem o gepeésse? [@noite; navegador:camera*1.45] Comenta aí.

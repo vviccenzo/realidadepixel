@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 pop; =3.73 avalanche !; =7.25 reveal; =13.55 laugh 0.4
+tinta | =16.24 avalanche !; =20.91 bounce
+prova | =28.95 avalanche !; =34.20 bounce
+sumiu | =38.80 bounce; =44.04 fail
+volta | =50.46 avalanche !; =55.49 bounce
+placar | =62.67 stamp !; =63.86 bounce; =66.17 bounce
+loop | =71.97 bounce; =77.06 laugh 0.3

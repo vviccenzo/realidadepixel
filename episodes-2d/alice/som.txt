@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 boing; =4.70 avalanche !; =8.13 holo; =13.34 pop; =13.62 laugh 0.4
+real | =16.50 avalanche !; =23.63 boing
+cerebro | =30.36 bounce; =33.57 bounce; =37.37 bounce
+quem | =40.67 bounce; =46.16 bounce
+autor | =53.24 avalanche !; =60.52 bounce
+placar | =67.93 stamp !; =69.12 boing; =71.77 boing
+loop | =78.00 bounce; =83.23 laugh 0.3

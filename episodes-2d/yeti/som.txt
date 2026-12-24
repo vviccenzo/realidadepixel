@@ -1,0 +1,7 @@
+gancho | =0.00 rumble; =3.60 avalanche !; =7.39 pop; =12.61 laugh 0.4
+provas | =15.23 bounce; =21.36 avalanche !
+teste | =27.56 fail; =33.53 bounce
+pegada | =36.95 bounce; =45.73 avalanche !
+ganho | =51.75 bounce; =59.78 avalanche !
+placar | =66.30 bounce; =69.70 bounce
+loop | =75.22 bounce; =80.31 laugh 0.3

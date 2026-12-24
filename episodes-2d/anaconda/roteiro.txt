@@ -1,0 +1,30 @@
+arquivo: anaconda-a-cobra-que-engole-gente-narrado
+titulo: A COBRA QUE ENGOLE / ANACONDA
+mundo: selva, papel, rio
+heroi: guia
+traje guia: preto2=verde, preto=marrom; correias('couro_', 'ouro_m', True, True); cinto('couro_', 'ouro_m', 5); chapeu('couro_', 'verde', 13, 8, None); luvas('couro_', None, .3); botas('couro_', None, .8); bolso('couro_')
+cena tamanho: O RECORDE
+cena aperto: O ABRAÇO
+cena gente: E GENTE?
+cena avo: A MAIOR
+
+# gancho #70e080
+[@selva; sucuri; $rumble] No filme Anaconda, a cobra engole a equipe inteira. [@papel; cobras-regua; "TEVE UMA PIOR!"; !; t"JÁ EXISTIU UMA MAIOR*"] E já existiu uma cobra muito maior que as de hoje! [@papel; titanoboa; ~squint; t"UMA TONELADA"] Ela pesava mais que uma tonelada. [@selva; guia:toca*1.35] O Remo, nossa cobaia, foi medir uma com a fita... [@selva; sucuri>84*.8; guia:treme>190*1.05; ~squint] e o Uót avisou que a fita tava piscando.
+
+# tamanho #ffb040
+[@rio; sucuri; "227 QUILOS"; !; t"E A DE HOJE?*"] A anaconda daqui é a nossa sucuri. A maior já registrada pesava duzentos e vinte e sete quilos, e tinha mais de oito metros. [@papel; altura(VOCÊ=1.7, SUCURI=8.4); t"EM PÉ, SERIA...*"] Em pé, passava do segundo andar de um prédio!
+
+# aperto #ff5a5a
+[@papel; cobra-aperta; "NÃO É O AR"; xis; t"COMO ELA MATA?*"] E como ela mata? Todo mundo acha que é por falta de ar. Não é! [@papel; cobra-aperta; "PARA O SANGUE"; !; t"É MAIS RÁPIDO*"] Num teste com uma prima dela, a jiboia, o aperto parou o sangue do rato em segundos.
+
+# gente #5cd0ff
+[@selva; guia:cruza*1.4; "O OMBRO TRAVA"; t"ELA ENGOLE GENTE?*"] E ela engole gente? Não tem nenhum caso confirmado de sucuri comendo uma pessoa. O nosso ombro é largo, e atrapalha. [@rio; sucuri; "PREFERE CAPIVARA"; ok; t"O CARDÁPIO REAL*"] Ela prefere capivara, jacaré e ave. E foge quando ouve barulho.
+
+# avo #c0a0ff
+[@papel; cobras-regua; "TITANOBOA"; !; t"E A MAIOR DE TODAS?*"] E a maior de todas? A titanoboa, da Colômbia, de uns sessenta milhões de anos atrás. [@papel; titanoboa; "13 METROS"; !; t"NÃO PASSAVA NA PORTA*"] Treze metros, e mais de mil quilos! O corpo dela batia na sua cintura.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; titanoboa; ok; "O TAMANHO, SIM"] Cobra gigante já existiu. [@selva; sucuri; xis; "GENTE, NÃO"] Mas gente não tá no cardápio.
+
+# loop #70e080
+[@selva; guia:corre*1.3] E o Remo? Fugiu de uma cobra verde enorme... [@campo; guia:cansado*1.4; "ERA A MANGUEIRA"; ~squint; t"DO JARDIM*"] era a mangueira do jardim. [@noite; guia:pensa*1.45] E você: cobra ou aranha? [@noite; guia:camera*1.45] Comenta aí.

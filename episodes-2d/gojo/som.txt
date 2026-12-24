@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 reveal; =3.57 avalanche !; =7.67 pop; =13.92 laugh 0.4
+metade | =16.65 bounce; =24.38 avalanche !
+soma | =31.08 holo; =38.29 bounce
+toque | =44.95 avalanche !; =51.25 bounce
+cadeira | =60.49 bounce; =65.11 bounce
+placar | =74.75 stamp !; =75.94 bounce; =78.53 bounce
+loop | =84.76 bounce; =89.81 laugh 0.3

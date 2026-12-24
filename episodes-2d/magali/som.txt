@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 pop; =4.15 avalanche !; =7.76 bubble; =13.12 laugh 0.4
+espaco | =15.95 bounce; =20.77 avalanche !; =25.04 scan
+treino | =31.08 avalanche !; =41.78 bounce
+agua | =47.68 avalanche !; =51.69 bounce
+risco | =59.12 bounce
+placar | =67.19 stamp !; =68.38 bounce; =70.67 bounce
+loop | =77.39 bounce; =82.31 laugh 0.3

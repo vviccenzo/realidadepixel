@@ -1,0 +1,30 @@
+arquivo: coringa-o-riso-que-ninguem-conseguia-parar-narrado
+titulo: O RISO SEM FREIO / CORINGA
+mundo: palco, papel, sala-aula
+heroi: palhaco2
+traje palhaco2: preto2=roxo, preto=roxo; lapela('laranja'); gola('verde', True); luvas('branco_', None, .3); botas('breu', 'ouro_m', .5); cabelo('verde', 'topete'); cinto('ouro_m', 'verde', 3)
+cena caso: O CASO
+cena pega: ELE PEGA
+cena corpo: NO CORPO
+cena causa: A CAUSA
+
+# gancho #70e080
+[@palco; palhaco2:camera*1.4; $pop] O Coringa ri na hora errada, e não consegue parar. [@papel; turma-ri(5); "ESCOLA INTEIRA!"; !; t"ISSO JÁ ACONTECEU*"] E já teve um riso que ninguém parava, e fechou uma escola inteira! [@papel; riso-espalha; ~squint; t"E NINGUÉM ACHAVA GRAÇA"] E ninguém tava achando graça. [@palco; palhaco2:flex*1.4] O Remo, nossa cobaia, foi contar uma piada... [@palco; plateia>118*.8; palhaco2:ombros>190*1.1; ~squint] e o Uót ouviu só um grilo.
+
+# caso #ffb040
+[@sala-aula; turma-ri(3); "1962, ÁFRICA"; t"COMEÇOU COM TRÊS*"] Foi em mil novecentos e sessenta e dois, onde hoje é a Tanzânia. Três alunas começaram a rir na escola. [@sala-aula; turma-ri(5); "95 DE 159"; !; t"E NÃO PAROU*"] E espalhou. Noventa e cinco das cento e cinquenta e nove alunas tiveram a crise! [@papel; folhinha; "ESCOLA FECHADA"; xis; t"POR SEMANAS*"] A escola fechou. Quando abriu de novo, o riso voltou.
+
+# pega #5ae6dc
+[@papel; riso-espalha; "O RISO PEGA"; !; t"COMO ASSIM, ESPALHOU?*"] É que o riso pega mesmo. O seu cérebro escuta alguém rindo, e já prepara o seu rosto. [@sala; tv(festa)>74*.9; palhaco2:festa>182*1.1; "RISADA DE FUNDO"; t"A TV SABE DISSO*"] Por isso programa de comédia bota risada no fundo.
+
+# corpo #ff5a5a
+[@papel; pulmao; "SOBRA POUCO AR"; t"E NO CORPO?*"] E no corpo? Rindo, você solta o ar e quase não puxa. [@papel; coracao; "BATE MAIS RÁPIDO"; !; t"CANSA DE VERDADE*"] A barriga dói, o olho chora, o coração acelera. Imagina isso indo e voltando por dias!
+
+# causa #c0a0ff
+[@lab; microbio; "NENHUM VÍRUS"; xis; t"ERA DOENÇA?*"] Procuraram vírus e veneno, e não acharam nada. [@papel; cabeca-quente; "ERA NERVOSO"; t"ENTÃO O QUE ERA?*"] A explicação mais aceita é estresse forte, num grupo que vivia muito apertado. O corpo achou um jeito de gritar.
+
+# placar #ffd34d
+Nota do Uót: verdade! [@papel; turma-ri(5); ok; "RISO SEM FREIO"] Rir sem conseguir parar existe. [@palco; palhaco2:cruza*1.4; xis; "GRAÇA, NÃO"] E não tem nada de engraçado.
+
+# loop #70e080
+[@palco; palhaco2:acena*1.4] E o Remo? Contou a mesma piada pro Uót... [@palco; palhaco2:festa*1.4; "ELE RIU!"; !; t"MEIO SEGUNDO*"] e ele riu. Meio segundo, mas riu! [@noite; palhaco2:pensa*1.45] E você: já riu na pior hora possível? [@noite; palhaco2:camera*1.45] Comenta aí.

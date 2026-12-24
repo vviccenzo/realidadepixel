@@ -1,0 +1,30 @@
+arquivo: a-pequena-sereia-as-sereias-existem-narrado
+titulo: SEREIA EXISTE? / A PEQUENA SEREIA
+mundo: fundo-mar, papel, mar-tarde
+heroi: marujo
+traje marujo: preto2=branco_, preto=azul; gola('azul', True); lapela('vermelho'); cinto('couro_', 'ouro_m', 4); luvas('branco_', None, .3); botas('breu', None, .6); chapeu('branco_', 'azul', 11, 7, None)
+cena colombo: O ENGANO
+cena por: POR QUE VIAM?
+cena povo: O POVO DO MAR
+cena corpo: O SEGREDO
+
+# gancho #5ae6dc
+[@mar-tarde; sereia-lenda; $splash] A Pequena Sereia queria trocar a cauda por duas pernas. [@papel; navio-pirata; "COLOMBO VIU 3!"; !; t"JÁ REGISTRARAM ELAS*"] E o Colombo anotou no diário que viu três delas! [@papel; peixe-boi; ~squint; t"MAS NÃO ERA SEREIA"] Só que o que ele viu tinha bigode. [@fundo-mar; marujo:boia*1.3] O Remo, nossa cobaia, mergulhou pra procurar... [@fundo-mar; marujo:surpresa*1.4; ~squint] e o Uót avisou que era o reflexo dele.
+
+# colombo #ffb040
+[@mar; navio-pirata; "JANEIRO DE 1493"; t"O QUE ELE VIU?*"] Foi em mil quatrocentos e noventa e três, no Caribe. Ele escreveu que elas não eram tão bonitas como pintavam. [@fundo-mar; peixe-boi; "ERA PEIXE-BOI"; !; t"CLARO QUE NÃO*"] Claro! Era quase certo um peixe-boi: quinhentos quilos, e cara de cachorro.
+
+# por #c0a0ff
+[@papel; peixe-boi; "CABEÇA PRA FORA"; t"COMO CONFUNDIR?*"] Como alguém confunde? Ele põe a cabeça pra fora da água, vira o pescoço, e tem dedinhos dentro da nadadeira. [@mar-tarde; marujo:olha*1.4; "MESES NO MAR"; ~squint; t"E DE LONGE...*"] Agora junta sol na cara, e meses sem ver ninguém.
+
+# povo #5cd0ff
+[@fundo-mar; mergulha-povo; "O POVO BAJAU"; !; t"MAS TEM GENTE DO MAR*"] Mas existe gente do mar! O povo Bajau, na Ásia, mergulha pra pescar há mais de mil anos. [@fundo-mar; mergulha-povo; "5 HORAS POR DIA"; !; t"SEM TANQUE*"] Alguns passam até cinco horas por dia debaixo da água, somando os mergulhos, sem tanque nenhum!
+
+# corpo #58d090
+[@papel; baco-bajau; "50% MAIOR"; !; t"E O CORPO MUDOU*"] E o corpo deles mudou! O baço é cinquenta por cento maior. [@papel; baco-bajau; "TANQUE EXTRA"; t"PRA QUE SERVE?*"] No mergulho, ele se espreme e solta sangue cheio de oxigênio. É um tanque de reserva por dentro.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@mar-tarde; sereia-lenda; xis; "CAUDA, NÃO"] De cauda, ninguém achou nenhuma. [@fundo-mar; mergulha-povo; ok; "DO MAR, SIM"] Mas gente feita pro mar, existe.
+
+# loop #5ae6dc
+[@fundo-mar; marujo:acena*1.4] E o Remo? Fez amizade com o peixe-boi... [@fundo-mar; peixe-boi>84*.8; marujo:festa>186*1.1; "MESMO BIGODE"; ~squint; t"SÃO PARECIDOS*"] eles têm o mesmo bigode. [@noite; marujo:pensa*1.45] E você: pernas ou cauda? [@noite; marujo:camera*1.45] Comenta aí.

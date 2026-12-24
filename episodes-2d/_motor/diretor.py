@@ -55,7 +55,7 @@ def _partes(s, sep=';'):
 
 if __name__ != '__main__' and os.path.exists('words.json'):
     from roda import *
-    import catalogo as CT, catalogo2, catalogo3, catalogo4, catalogo5, catalogo6
+    import catalogo as CT, catalogo2, catalogo3, catalogo4, catalogo5, catalogo6, catalogo7
     CORES = ['#ffd840', '#5cd0ff', '#58d070', '#ff8a4a', '#ff7098', '#a8c0ff', '#ffd34d', '#ffd840']
     VERED = [('impossivel', 'IMPOSSÍVEL', .05), ('em parte', 'EM PARTE', .5), ('ja existe', 'JÁ EXISTE', .95), ('possivel', 'POSSÍVEL', .85), ('da sim', 'DÁ SIM', .85)]
     PASSOS = [84, 132, 176, 204, 60, 40]

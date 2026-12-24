@@ -1,0 +1,31 @@
+arquivo: toy-story-seu-brinquedo-vai-viver-mais-que-voce-narrado
+titulo: ELE VIVE MAIS QUE VOCÊ / TOY STORY
+grafia: TÓI=TOY; ESTÓRI=STORY
+mundo: quarto, papel, fundo-mar
+heroi: brinquedo
+traje brinquedo: preto2=celeste, preto=laranja; placa_peito('branco_'); ombreiras('laranja', 'branco_'); cinto('laranja', 'ouro_m', 5); luvas('laranja', 'branco_', .4); botas('laranja', 'branco_', .6)
+cena mar: NO MAR
+cena conta: A CONTA
+cena ruim: O PROBLEMA
+cena salva: A SAÍDA
+
+# gancho #ff8a4a
+[@quarto; brinquedo-astro; $pop] Em Tói Estóri, o maior medo do brinquedo é ser esquecido. [@fundo-mar; peca-mar; "1.300 ANOS!"; !; t"MAS QUEM VAI EMBORA...*"] Só que quem vai embora primeiro é você. Uma pecinha pode durar mil e trezentos anos! [@papel; pecinha; ~squint; t"COMO SABEM DISSO?"] E descobriram isso catando peça na praia. [@quarto; brinquedo:parado*1.4] O Remo, nossa cobaia, ficou parado fingindo ser boneco... [@quarto; brinquedo:cai>118,250*1.2; ~squint] e o Uót contou onze segundos.
+
+# mar #5cd0ff
+[@praia; pecinha; "50 PEÇAS"; t"PEÇAS PERDIDAS NO MAR*"] Na Inglaterra, cientistas juntaram cinquenta pecinhas de montar que o mar devolveu. [@lab; pecinha; "GASTOU QUANTO?"; t"PERTO DE UMA NOVA*"] Aí pesaram e compararam com peças iguais, guardadas em casa desde os anos setenta. [@papel; pecinha; "QUASE INTEIRA"; !; t"O MAR SÓ LIXOU*"] Em uns quarenta anos de onda e areia, muitas só tinham perdido um pouco!
+
+# conta #ffb040
+[@fundo-mar; peca-mar; "100 A 1.300 ANOS"; !; t"ENTÃO QUANTO DURA?*"] Pela conta, uma peça dessas dura no mar de cem a mil e trezentos anos. [@castelo; brinquedo:surpresa*1.4; "IDADE MÉDIA"; t"É TIPO...*"] Se alguém tivesse perdido uma na Idade Média, ela ainda podia furar o seu pé hoje.
+
+# ruim #ff5a5a
+[@fundo-mar; peca-mar; "VIRA PÓ"; xis; t"E ISSO É BOM?*"] E isso é bom? No mar, não. Ela vai soltando pedacinhos de plástico cada vez menores. [@fundo-mar; peixe-guelra; "O PEIXE COME"; xis; t"E QUEM ENGOLE?*"] E aí o peixe engole achando que é comida.
+
+# salva #58d090
+[@quarto; brinquedo-astro; "PASSA ADIANTE"; ok; t"O FINAL FELIZ*"] O final feliz é o do filme: passar pra frente. [@quarto; brinquedo-astro>74*.8; brinquedo:acena>182*1.1; "OUTRA CRIANÇA"; ok; t"ELE AGUENTA*"] Um brinquedo bom aguenta você, seus filhos e seus netos.
+
+# placar #ffd34d
+Nota do Uót: ele ganha! [@fundo-mar; peca-mar; ok; "DURA SÉCULOS"] Ele dura muito mais que você. [@quarto; brinquedo-astro; xis; "ANDAR, NÃO"] Mas andar de noite, ninguém provou.
+
+# loop #ff8a4a
+[@quarto; brinquedo:deita>118,300*1.3] E o Remo? Achou o boneco antigo debaixo da cama... [@quarto; brinquedo-astro>74*.8; brinquedo:surpresa>182*1.1; "PISCOU?"; ~squint; t"IMPRESSÃO SUA*"] e jura que ele piscou. [@noite; brinquedo:pensa*1.45] E você: qual brinquedo guarda até hoje? [@noite; brinquedo:camera*1.45] Comenta aí.

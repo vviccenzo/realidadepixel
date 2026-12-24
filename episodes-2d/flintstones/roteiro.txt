@@ -1,0 +1,31 @@
+arquivo: os-flintstones-gente-com-dinossauro-narrado
+titulo: GENTE E DINOSSAURO / OS FLINTSTONES
+grafia: FLÍNTSTONS=FLINTSTONES
+mundo: canyon, papel, selva
+heroi: caverna
+traje caverna: preto2=laranja, preto=marrom; faixa('marrom'); saiote('laranja', 9, True); gola('celeste'); luvas('couro_', None, .3); botas('couro_', None, .3)
+cena linha: A LINHA
+cena erro: O SUSTO
+cena vivo: AINDA TEM UM
+cena carro: O CARRO
+
+# gancho #ffb040
+[@canyon; carro-pedra; $rumble] Nos Flíntstons, a família tem um dinossauro de estimação. [@papel; linha-dino; "66 MILHÕES"; !; t"QUASE DEU CERTO?*"] Erraram por sessenta e seis milhões de anos. [@papel; tiranossauro; ~squint; t"MAS TEM UM NA SUA RUA"] Mas tem um dinossauro na sua rua agora! [@canyon; caverna:corre*1.3] O Remo, nossa cobaia, foi passear com o carro de pedra... [@canyon; caverna:cansado*1.4; ~squint] e o Uót viu a sola do pé acabar primeiro.
+
+# linha #ff5a5a
+[@papel; folhinha(66 MI); "66 MILHÕES"; t"QUANTO É ISSO?*"] Os dinossauros gigantes sumiram há sessenta e seis milhões de anos. [@papel; barras(GENTE=1, VAZIO=220); t"E A GENTE?*"] A nossa espécie tem uns trezentos mil. O vazio no meio é duzentas vezes maior que a nossa história. [@papel; relogio-hora(23.9); "6 MINUTOS"; !; t"NUM DIA SÓ*"] Se tudo desde o meteoro fosse um dia, a gente chegou faltando seis minutos pro fim!
+
+# erro #c0a0ff
+[@papel; linha-dino; "OLHA ISSO"; !; t"E TEM COISA PIOR*"] E tem coisa mais maluca. O estegossauro, aquele das placas, veio uns oitenta milhões de anos antes do tiranossauro. [@papel; linha-dino; "VOCÊ TÁ PERTO"; t"DO TIRANOSSAURO*"] Ou seja: o tiranossauro tá mais perto de você do que do estegossauro!
+
+# vivo #58d090
+[@campo; galinha; "É DINOSSAURO!"; !; t"MAS UM GRUPO FICOU*"] Mas um grupo de dinossauros escapou. A gente chama eles de aves. [@campo; galinha>74*.8; caverna:surpresa>182*1.1; "DE ESTIMAÇÃO"; ok; t"ENTÃO DÁ!*"] Então quem cria galinha tem mesmo um dinossauro no quintal.
+
+# carro #5cd0ff
+[@canyon; carro-pedra; "RODA DE PEDRA"; t"E O CARRO?*"] E o carro no pé? Só duas rodas de pedra desse tamanho já pesariam mais que um carro. [@canyon; caverna:forca*1.35; "NEM MEXE"; xis; t"COITADO DO PÉ*"] Empurrar no pé, nem descendo a ladeira.
+
+# placar #ffd34d
+Nota do Uót: não deu! [@papel; linha-dino; xis; "FALTOU TEMPO"] Com os gigantes, a gente nunca se viu. [@campo; galinha; ok; "COM GALINHA, SIM"] Com a galinha, todo dia.
+
+# loop #ffb040
+[@campo; caverna:acena*1.4] E o Remo? Chamou a galinha pra passear na coleira... [@campo; galinha>74*.8; caverna:corre>182*1.1; "ELA QUE LEVOU"; ~squint; t"QUEM MANDA É ELA*"] e foi ela que levou ele. [@noite; caverna:pensa*1.45] E você: qual dinossauro você criaria? [@noite; caverna:camera*1.45] Comenta aí.

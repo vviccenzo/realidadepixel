@@ -1,0 +1,30 @@
+arquivo: alice-no-pais-das-maravilhas-crescer-e-encolher-narrado
+titulo: CRESCER E ENCOLHER / ALICE
+mundo: quarto, papel, sala
+heroi: curioso
+traje curioso: preto2=celeste, preto=branco_; saiote('celeste', 10, True); faixa('branco_'); gola('branco_', True); luvas('branco_', None, .2); botas('breu', 'ouro_m', .5); emblema('ouro_m', 'circulo', 3, 1.2)
+cena real: É DE VERDADE
+cena cerebro: O MAPA
+cena quem: COM QUEM?
+cena autor: E O AUTOR?
+
+# gancho #5cd0ff
+[@sala; sala-gigante; $boing] A Alice bebe um frasco e encolhe. Come um bolo e vira gigante. [@papel; mao-cresce; "ACONTECE!"; !; t"TEM GENTE QUE SENTE ISSO*"] E tem gente que sente exatamente isso, acordada! [@papel; cerebro; ~squint; t"E NINGUÉM BEBEU NADA"] Sem beber nada estranho. [@sala; curioso:toca*1.35] O Remo, nossa cobaia, tomou o frasco com etiqueta... [@sala; xicara>74; curioso:cansado>182*1.1; ~squint] e o Uót leu: detergente de maçã.
+
+# real #c0a0ff
+[@quarto; mao-cresce; "MÃO GIGANTE"; !; t"COMO É?*"] A pessoa olha pra própria mão, e ela parece enorme. Aí olha pra parede, e ela fica longe, lá no fundo. [@papel; mao-cresce; "TEM NOME"; t"SÍNDROME DE ALICE*"] Um médico descreveu isso em mil novecentos e cinquenta e cinco, e botou o nome do livro: síndrome de Alice!
+
+# cerebro #ffb040
+[@papel; olho; "O OLHO TÁ BOM"; ok; t"É O OLHO?*"] E o olho tá normal. A mão também. [@papel; mapa-cerebro; "O MAPA ERRA"; xis; t"O PROBLEMA É AQUI*"] Quem erra é a parte do cérebro que calcula tamanho e distância. [@papel; celular-jogo; "COMO UM ZOOM"; t"É TIPO...*"] É como se alguém mexesse no zoom sem avisar.
+
+# quem #58d090
+[@quarto; termometro; "INFECÇÃO"; t"DE ONDE VEM?*"] Em criança, costuma vir junto de uma infecção. Em adulto, de enxaqueca. [@papel; ampulheta; "PASSA SOZINHO"; ok; t"E DURA QUANTO?*"] Quase sempre dura minutos, e vai embora sozinho. Mas se acontecer, vale contar pro médico.
+
+# autor #ff7098
+[@papel; diario; "TINHA ENXAQUECA"; !; t"E O AUTOR DO LIVRO?*"] E o autor do livro? Ele tinha enxaqueca, e anotou no diário. Só que quase tudo bem depois do livro. [@papel; livro-x; "NINGUÉM SABE"; t"SERÁ QUE ELE VIU ISSO?*"] Será que foi isso que inspirou a história? É uma suspeita bonita, mas ninguém provou.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; mao-cresce; ok; "SENTIR, SIM"] Sentir que cresceu, acontece. [@sala; sala-gigante; xis; "CRESCER, NÃO"] Bater a cabeça no teto, não.
+
+# loop #5cd0ff
+[@sala; curioso:olha*1.4] E o Remo? Achou que tinha crescido três números... [@sala; sapatao>74; curioso:ombros>182*1.1; "NÃO ERA DELE"; ~squint; t"O SAPATO*"] mas o sapato era do vizinho. [@noite; curioso:pensa*1.45] E você: queria ser gigante ou pequenininho? [@noite; curioso:camera*1.45] Comenta aí.
