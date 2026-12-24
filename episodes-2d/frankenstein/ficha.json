@@ -1,3 +1,50 @@
 {
- "arquivo": "frankenstein-raio-ressuscita-narrado"
+ "arquivo": "frankenstein-raio-ressuscita-narrado",
+ "titulo": "Frankenstein",
+ "pergunta": "um raio traz alguém de volta?",
+ "tags": "#frankenstein #terror #ciencia #ciencia #curiosidades #pixelart #shorts",
+ "tema": 93,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "O raio: 300 milhões de volts queimam, não ressuscitam.",
+   "s": [
+    {
+     "n": "NWS",
+     "u": "https://www.weather.gov/safety/lightning-power"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Os experimentos com pernas de rã de Galvani estão entre as influências do livro",
+   "s": [
+    {
+     "n": "Smithsonian",
+     "u": "https://www.smithsonianmag.com/smart-news/how-twitching-frog-legs-helped-inspire-frankenstein-180957457/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O desfibrilador organiza um ritmo bagunçado; não religa a linha reta",
+   "s": [
+    {
+     "n": "The Conversation",
+     "u": "https://theconversation.com/mondays-medical-myth-flatlining-patients-can-be-shocked-back-to-life-13662"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Em 2019, Yale restaurou parte das funções celulares de cérebros de porco 4 horas após a morte, sem sinal de consciência",
+   "s": [
+    {
+     "n": "Yale",
+     "u": "https://news.yale.edu/2019/04/17/scientists-restore-some-functions-pigs-brain-hours-after-death"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

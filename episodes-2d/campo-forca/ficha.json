@@ -1,3 +1,35 @@
 {
- "arquivo": "quarteto-fantastico-campo-de-forca-narrado"
+ "arquivo": "quarteto-fantastico-campo-de-forca-narrado",
+ "titulo": "Quarteto Fantástico",
+ "pergunta": "existe campo de força?",
+ "tags": "#quartetofantastico #marvel #ciencia #ciencia #curiosidades #pixelart #shorts",
+ "tema": 33,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "Energia: parar um projétil exige absorver a energia dele em algum lugar.",
+   "s": [],
+   "c": "conta"
+  },
+  {
+   "t": "O campo da Terra desvia o vento solar, de mais de 1,6 milhão de km/h",
+   "s": [
+    {
+     "n": "NASA",
+     "u": "https://science.nasa.gov/science-research/heliophysics/earths-magnetosphere/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A janela de plasma, de 1995, separa ar e vácuo",
+   "s": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Plasma_window"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

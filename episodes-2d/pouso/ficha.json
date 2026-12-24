@@ -1,3 +1,25 @@
 {
- "arquivo": "deadpool-pouso-de-super-heroi-narrado"
+ "arquivo": "deadpool-pouso-de-super-heroi-narrado",
+ "titulo": "Deadpool",
+ "pergunta": "o pouso de herói acaba com o joelho?",
+ "tags": "#deadpool #marvel #fisica #ciencia #curiosidades #pixelart #shorts",
+ "tema": 320,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "De poucos metros para cima, o pouso de super-herói já deve causar lesão séria",
+   "s": [
+    {
+     "n": "Superhero Landings, Leicester",
+     "u": "https://journals.le.ac.uk/index.php/pst/article/view/5174"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Cair de 3 m e parar em 10 cm dá uns 31 pesos do corpo; parando em 50 cm, uns 7",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

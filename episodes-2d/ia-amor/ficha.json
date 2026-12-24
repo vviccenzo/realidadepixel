@@ -1,3 +1,34 @@
 {
- "arquivo": "ela-her-paixao-por-ia-narrado"
+ "arquivo": "ela-her-paixao-por-ia-narrado",
+ "titulo": "Ela (Her)",
+ "pergunta": "dá pra se apaixonar por uma IA?",
+ "tags": "#her #inteligenciaartificial #filmes #ciencia #curiosidades #pixelart #shorts",
+ "tema": 357,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "No teste da OpenAI com o MIT (981 pessoas, 4 semanas), uso diário maior apareceu junto com mais solidão; o estudo não prova a causa",
+   "s": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/html/2503.17473v2"
+    },
+    {
+     "n": "MIT Media Lab",
+     "u": "https://www.media.mit.edu/posts/openai-mit-research-collaboration-affective-use-and-emotional-wellbeing-in-chatgpt/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A história da secretária com o programa ELIZA vem do relato do próprio criador",
+   "s": [
+    {
+     "n": "IEEE Spectrum",
+     "u": "https://spectrum.ieee.org/why-people-demanded-privacy-to-confide-in-the-worlds-first-chatbot"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

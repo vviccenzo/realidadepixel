@@ -1,3 +1,40 @@
 {
- "arquivo": "planeta-dos-macacos-macaco-que-fala-narrado"
+ "arquivo": "planeta-dos-macacos-macaco-que-fala-narrado",
+ "titulo": "Planeta dos Macacos",
+ "pergunta": "um macaco consegue falar?",
+ "tags": "#planetadosmacacos #kanzi #natureza #ciencia #curiosidades #pixelart #shorts",
+ "tema": 49,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "Um bonobo aprendeu símbolos: aprendeu mais de 300 símbolos de teclado, combinava os símbolos e entendia inglês falado. Morreu em 2025, aos 44 anos.",
+   "s": [
+    {
+     "n": "Scientific American",
+     "u": "https://www.scientificamerican.com/article/kanzi-the-bonobo-who-learned-language-and-made-stone-tools-dies-at-age-44/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A garganta do macaco permitiria fala compreensível; falta o controle do cérebro",
+   "s": [
+    {
+     "n": "PMC5148209",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5148209"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Os humanos perderam as membranas vocais que outros primatas têm",
+   "s": [
+    {
+     "n": "EurekAlert",
+     "u": "https://www.eurekalert.org/news-releases/961279"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

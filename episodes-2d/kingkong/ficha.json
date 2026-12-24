@@ -1,3 +1,40 @@
 {
- "arquivo": "king-kong-gorila-gigante-narrado"
+ "arquivo": "king-kong-gorila-gigante-narrado",
+ "titulo": "King Kong",
+ "pergunta": "já existiu um macaco gigante?",
+ "tags": "#kingkong #monstros #filmes #ciencia #curiosidades #pixelart #shorts",
+ "tema": 46,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "Existiu: o maior primata da história tinha uns 3 m e até 300 kg.",
+   "s": [
+    {
+     "n": "National Geographic",
+     "u": "https://www.nationalgeographic.com/science/article/this-10-foot-ape-was-largest-primate-ever-what-happened-to-it"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Sumiu: entre 295 mil e 215 mil anos atrás, quando a floresta dele mudou e a comida acabou.",
+   "s": [
+    {
+     "n": "Zhang, Westaway et al., Nature 2024",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10794149"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Um de 20 metros: não aguentaria o próprio peso.",
+   "s": [],
+   "c": "conta"
+  },
+  {
+   "t": "Crescer 12 vezes deixa o osso 144 vezes mais grosso e o peso 1.728 vezes maior",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

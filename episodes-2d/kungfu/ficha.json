@@ -1,3 +1,25 @@
 {
- "arquivo": "matrix-baixar-kung-fu-narrado"
+ "arquivo": "matrix-baixar-kung-fu-narrado",
+ "titulo": "Matrix",
+ "pergunta": "dá pra baixar uma habilidade no cérebro?",
+ "tags": "#matrix #cerebro #filmes #ciencia #curiosidades #pixelart #shorts",
+ "tema": 43,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "O mapa do cérebro da mosca, de 2024, tem 139.255 neurônios e mais de 50 milhões de ligações",
+   "s": [
+    {
+     "n": "NIH",
+     "u": "https://www.nih.gov/news-events/nih-research-matters/complete-wiring-map-adult-fruit-fly-brain"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "86 bilhões divididos por 139 mil: cerca de 600 mil moscas",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

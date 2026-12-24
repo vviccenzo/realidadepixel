@@ -1,3 +1,40 @@
 {
- "arquivo": "sonic-correr-num-looping-narrado"
+ "arquivo": "sonic-correr-num-looping-narrado",
+ "titulo": "Sonic",
+ "pergunta": "dá pra correr num looping?",
+ "tags": "#sonic #games #fisica #ciencia #curiosidades #pixelart #shorts",
+ "tema": 61,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "A velocidade mínima: no topo, você precisa de v = raiz de (g × raio). Num looping de 5 m de raio, uns 7 m/s, ou 25 km/h.",
+   "s": [],
+   "c": "conta"
+  },
+  {
+   "t": "Parece fácil, mas: na entrada do looping a velocidade precisa ser maior, uns 56 km/h.",
+   "s": [],
+   "c": "conta"
+  },
+  {
+   "t": "O humano mais rápido: 44,72 km/h, e só por poucos segundos.",
+   "s": [
+    {
+     "n": "Physics Today",
+     "u": "https://physicstoday.aip.org/news/the-physics-of-usain-bolts-world-record-sprint"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Em 2014, o dublê Damien Walters deu a volta a pé num looping de uns 3 m, a uns 14 km/h",
+   "s": [
+    {
+     "n": "TIME",
+     "u": "https://time.com/9319/watch-this-stuntman-run-a-loop-the-loop"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

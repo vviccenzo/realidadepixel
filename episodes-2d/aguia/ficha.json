@@ -1,3 +1,35 @@
 {
- "arquivo": "senhor-dos-aneis-aguia-gigante-narrado"
+ "arquivo": "senhor-dos-aneis-aguia-gigante-narrado",
+ "titulo": "O Senhor dos Anéis",
+ "pergunta": "uma águia gigante carregaria você?",
+ "tags": "#senhordosaneis #aguia #fantasia #ciencia #curiosidades #pixelart #shorts",
+ "tema": 54,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "A maior ave voadora: uma ave extinta da Argentina, com uns 70 kg e até 7 m de asa (estimativa mais recente: 5 a 6 m).",
+   "s": [
+    {
+     "n": "National Geographic",
+     "u": "https://www.nationalgeographic.com/science/article/argentavis-the-largest-flying-bird-was-a-master-glider"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Hoje: a ave voadora mais pesada tem uns 18 kg.",
+   "s": [
+    {
+     "n": "NBC News",
+     "u": "https://www.nbcnews.com/news/amp/wbna19569768"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Carregar o Remo: uma ave de 70 kg teria que levantar mais que o próprio peso, mas ela mal conseguia bater as asas e vivia planando.",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

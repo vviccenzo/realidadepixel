@@ -1,3 +1,30 @@
 {
- "arquivo": "elevador-espacial-narrado"
+ "arquivo": "elevador-espacial-narrado",
+ "titulo": "Elevador espacial",
+ "pergunta": "dá pra subir até o espaço de elevador?",
+ "tags": "#elevadorespacial #espaco #tecnologia #ciencia #curiosidades #pixelart #shorts",
+ "tema": 97,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "A viagem: a 200 km/h, levaria mais de uma semana.",
+   "s": [],
+   "c": "conta"
+  },
+  {
+   "t": "A Obayashi projetou um cabo de 96 mil km; o material ainda não existe",
+   "s": [
+    {
+     "n": "Obayashi",
+     "u": "https://www.obayashi.co.jp/en/thinking/detail/space_elevator.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A 200 km/h, 36 mil km levam 7 dias e meio",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

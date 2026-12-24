@@ -1,3 +1,30 @@
 {
- "arquivo": "john-wick-terno-a-prova-de-bala-narrado"
+ "arquivo": "john-wick-terno-a-prova-de-bala-narrado",
+ "titulo": "John Wick",
+ "pergunta": "um terno pode parar uma bala?",
+ "tags": "#johnwick #acao #filmes #ciencia #curiosidades #pixelart #shorts",
+ "tema": 355,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "A alfaiataria Garrison Bespoke lançou o terno em 2013, a partir de 20 mil dólares, com camadas de nanotubos; a proteção é alegação do fabricante",
+   "s": [
+    {
+     "n": "Smithsonian",
+     "u": "https://www.smithsonianmag.com/innovation/this-bulletproof-suit-lets-you-escape-the-line-of-fire-in-style-180947713/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "No teste de colete, o limite de afundamento é de 44 mm",
+   "s": [
+    {
+     "n": "National Academies",
+     "u": "https://www.nationalacademies.org/read/13390/chapter/4"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

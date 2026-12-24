@@ -1,3 +1,34 @@
 {
- "arquivo": "luke-cage-pele-a-prova-de-bala-narrado"
+ "arquivo": "luke-cage-pele-a-prova-de-bala-narrado",
+ "titulo": "Luke Cage",
+ "pergunta": "dá pra ter pele à prova de bala?",
+ "tags": "#lukecage #marvel #herois #ciencia #curiosidades #pixelart #shorts",
+ "tema": 40,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "A bala: uma pistola comum dispara a uns 375 m/s.",
+   "s": [
+    {
+     "n": "Wikipedia, velocidade de boca",
+     "u": "https://wikipedia.com/wiki/Muzzle_speed"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A pele com seda de aranha segurou uma bala .22 em velocidade reduzida e foi atravessada na normal",
+   "s": [
+    {
+     "n": "Physics Today",
+     "u": "https://physicstoday.aip.org/news/via-synthetic-shield-artist-explores-human-desire-for-invulnerability"
+    },
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jalila_Essa%C3%AFdi"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

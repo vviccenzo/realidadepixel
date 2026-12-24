@@ -1,3 +1,30 @@
 {
- "arquivo": "superman-visao-de-raio-x-narrado"
+ "arquivo": "superman-visao-de-raio-x-narrado",
+ "titulo": "Superman",
+ "pergunta": "dá pra ver através da parede?",
+ "tags": "#superman #dc #raiox #ciencia #curiosidades #pixelart #shorts",
+ "tema": 24,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "Uma radiografia do tórax dá 0,1 mSv, uns 10 dias de radiação natural",
+   "s": [
+    {
+     "n": "RadiologyInfo",
+     "u": "https://www.radiologyinfo.org/en/info/xray"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "No MIT, ondas de rádio mostram pessoas atrás da parede como bonecos de palito, e acertam quem é em 83% das vezes",
+   "s": [
+    {
+     "n": "MIT CSAIL",
+     "u": "https://www.csail.mit.edu/news/artificial-intelligence-senses-people-through-walls"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

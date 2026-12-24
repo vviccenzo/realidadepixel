@@ -1,8 +1,8 @@
 silencio impossível
-gancho | =0.00 pop; =3.44 avalanche !; =6.74 pop; =14.19 stamp; =14.48 laugh 0.4
-guarda | =16.77 seal; =22.36 avalanche !; =26.50 bounce
-some | =30.87 pop; =37.15 avalanche !
-ar | =44.51 bounce; =52.08 bounce
-frio | =57.73 bounce; =63.18 bounce
-placar | =68.80 stamp !; =70.23 bounce; =71.64 boom
-loop | =73.84 step; =77.06 avalanche !; =82.25 laugh 0.3
+gancho | =0.00 pop; =3.44 avalanche !; =6.74 pop; =14.25 coin; =14.53 laugh 0.4
+guarda | =17.13 seal; =22.72 avalanche !; =26.86 bounce
+some | =31.23 pop; =37.51 avalanche !
+ar | =44.92 bounce; =52.48 bounce
+frio | =58.14 bounce; =63.59 bounce
+placar | =69.21 stamp !; =70.63 bounce; =72.05 boom
+loop | =74.24 step; =77.47 avalanche !; =82.66 laugh 0.3

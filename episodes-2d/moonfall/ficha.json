@@ -1,3 +1,39 @@
 {
- "arquivo": "moonfall-a-lua-caindo-narrado"
+ "arquivo": "moonfall-a-lua-caindo-narrado",
+ "titulo": "Moonfall",
+ "pergunta": "o que acontece antes de a Lua encostar?",
+ "tags": "#moonfall #lua #espaco #ciencia #curiosidades #pixelart #shorts",
+ "tema": 354,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "A Lua se despedaçaria perto do limite de Roche, a uns 18 mil km",
+   "s": [
+    {
+     "n": "Slate",
+     "u": "https://slate.com/technology/2022/02/fact-checking-moonfall-movie-science-astronomy.html"
+    },
+    {
+     "n": "ScienceABC",
+     "u": "https://www.scienceabc.com/nature/universe/can-earths-gravity-break-the-moon-apart"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Ela se afasta 3,8 cm por ano, medidos com laser",
+   "s": [
+    {
+     "n": "NASA",
+     "u": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Na metade da distância, a força da maré é 8 vezes maior",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

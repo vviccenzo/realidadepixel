@@ -1,3 +1,30 @@
 {
- "arquivo": "fantastica-fabrica-rio-de-chocolate-narrado"
+ "arquivo": "fantastica-fabrica-rio-de-chocolate-narrado",
+ "titulo": "A Fantástica Fábrica de Chocolate",
+ "pergunta": "dá pra nadar num rio de chocolate?",
+ "tags": "#fantasticafabrica #chocolate #filmes #ciencia #curiosidades #pixelart #shorts",
+ "tema": 353,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "O rio de 1971 tinha 150 mil galões de água com pó de sorvete de chocolate, e cheirava mal",
+   "s": [
+    {
+     "n": "Snopes",
+     "u": "https://www.snopes.com/news/2024/02/10/river-willy-wonka-chocolate-factory/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Chocolate derretido é de 500 a 2.000 vezes mais viscoso que a água",
+   "s": [
+    {
+     "n": "Physics Today",
+     "u": "https://physicstoday.aip.org/quick-study/what-makes-for-smooth-creamy-chocolate"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

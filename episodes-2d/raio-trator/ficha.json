@@ -1,3 +1,35 @@
 {
- "arquivo": "star-trek-raio-que-puxa-narrado"
+ "arquivo": "star-trek-raio-que-puxa-narrado",
+ "titulo": "Star Trek",
+ "pergunta": "dá pra puxar coisas com um raio?",
+ "tags": "#startrek #laser #fisica #ciencia #curiosidades #pixelart #shorts",
+ "tema": 100,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "Uma vaca: a força da luz é minúscula; puxar uma vaca exigiria potência absurda.",
+   "s": [],
+   "c": "conta"
+  },
+  {
+   "t": "Em Bristol, 192 alto-falantes seguraram uma bolinha de isopor de 2 cm",
+   "s": [
+    {
+     "n": "Univ. de Bristol",
+     "u": "https://bristol.ac.uk/news/2018/january/tractor-beam.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "As pinças de luz ganharam o Nobel de Física de 2018",
+   "s": [
+    {
+     "n": "Prêmio Nobel",
+     "u": "https://www.nobelprize.org/prizes/physics/2018/press-release/"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

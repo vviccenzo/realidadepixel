@@ -1,3 +1,44 @@
 {
- "arquivo": "missao-impossivel-folego-narrado"
+ "arquivo": "missao-impossivel-folego-narrado",
+ "titulo": "Missão Impossível",
+ "pergunta": "dá pra ficar 6 minutos sem respirar?",
+ "tags": "#missaoimpossivel #tomcruise #filmes #ciencia #curiosidades #pixelart #shorts",
+ "tema": 343,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "Tom Cruise treinou apneias de cerca de 6 minutos para a cena",
+   "s": [
+    {
+     "n": "SlashFilm",
+     "u": "https://www.slashfilm.com/538104/tom-cruise-underwater-mission-impossible/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O recorde com oxigênio puro antes é de 29 min 3 s (14/06/2025); sem oxigênio, o mesmo mergulhador fez 10 min 8 s",
+   "s": [
+    {
+     "n": "Univ. de Wollongong",
+     "u": "https://www.uow.edu.au/media/2025/the-science-behind-a-freedivers-29-minute-breath-hold-world-record.php"
+    },
+    {
+     "n": "Guinness",
+     "u": "https://www.guinnessworldrecords.com/news/2025/9/freediver-holds-breath-underwater-for-almost-half-an-hour-to-smash-iconic-record"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Forçar a respiração antes de mergulhar causa desmaio sem aviso, até no raso",
+   "s": [
+    {
+     "n": "Cruz Vermelha",
+     "u": "https://redcross.org/take-a-class/resources/articles/shallow-water-hypoxic-blackout"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

@@ -1,3 +1,30 @@
 {
- "arquivo": "groot-viver-de-sol-narrado"
+ "arquivo": "groot-viver-de-sol-narrado",
+ "titulo": "Groot",
+ "pergunta": "dá pra viver de luz do Sol?",
+ "tags": "#groot #marvel #natureza #ciencia #curiosidades #pixelart #shorts",
+ "tema": 37,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "Um bicho que faz: uma lesma-do-mar rouba as peças verdes das algas que come e consegue ficar meses sem comer.",
+   "s": [
+    {
+     "n": "Scientific American",
+     "u": "https://www.scientificamerican.com/article/solar-powered-slug-steals-chloroplasts-and-stores-them-for-emergency-food/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A conta da pele: um adulto tem uns 2 m² de pele. Mesmo verde, o sol daria uma fração pequena da energia diária.",
+   "s": [],
+   "c": "conta"
+  },
+  {
+   "t": "1 m² de pele no sol (metade dos 2 m²), 18 MJ por dia e 1% de aproveitamento dão uns 43 kcal; viver disso pediria uns 50 m² de folha",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

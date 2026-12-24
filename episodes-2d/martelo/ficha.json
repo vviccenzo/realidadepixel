@@ -1,3 +1,44 @@
 {
- "arquivo": "thor-martelo-que-so-voce-levanta-narrado"
+ "arquivo": "thor-martelo-que-so-voce-levanta-narrado",
+ "titulo": "Thor",
+ "pergunta": "dá pra fazer um martelo que só você levanta?",
+ "tags": "#thor #marvel #mjolnir #ciencia #curiosidades #pixelart #shorts",
+ "tema": 19,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "O máximo humano: o recorde de levantamento terra é de 510 kg (2025).",
+   "s": [
+    {
+     "n": "Guinness",
+     "u": "https://www.guinnessworldrecords.com/world-records/heaviest-deadlift.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Em 2015, o engenheiro Allen Pan fez um martelo com ímã elétrico que só solta com a digital dele",
+   "s": [
+    {
+     "n": "Popular Science",
+     "u": "https://www.popsci.com/only-you-can-lift-this-superheroic-hammer/"
+    },
+    {
+     "n": "CBC",
+     "u": "https://www.cbc.ca/news/trending/real-mjolnir-viral-video-1.3271689"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Uma colherzinha de estrela de nêutrons pesaria cerca de 1 bilhão de toneladas",
+   "s": [
+    {
+     "n": "Astronomy",
+     "u": "https://astronomy.com/magazine/ask-astro/2018/08/neutron-star-brought-to-earth"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

@@ -16,14 +16,18 @@
   },
   "4": {
    "lista": "tools/ondas/onda4.py",
-   "estado": "em render"
+   "estado": "pronta"
   },
   "5": {
    "lista": "tools/ondas/onda5.py",
-   "estado": "roteiro e voz prontos, na fila"
+   "estado": "em render"
   },
   "6": {
    "lista": "tools/ondas/onda6.py",
+   "estado": "roteiro e voz prontos, na fila"
+  },
+  "7": {
+   "lista": "tools/ondas/onda7.py",
    "estado": "roteiro e voz prontos, na fila"
   }
  }

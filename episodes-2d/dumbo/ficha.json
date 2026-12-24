@@ -1,3 +1,24 @@
 {
- "arquivo": "dumbo-elefante-que-voa-narrado"
+ "arquivo": "dumbo-elefante-que-voa-narrado",
+ "titulo": "Dumbo",
+ "pergunta": "de que tamanho seria a orelha?",
+ "tags": "#dumbo #elefante #animacao #ciencia #curiosidades #pixelart #shorts",
+ "tema": 358,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "Com 100 kg, precisaria de mais de 40 m² de orelha; ou de pesar 1,2 kg",
+   "s": [
+    {
+     "n": "Univ. de Viena",
+     "u": "https://ig-chemie.oeh.univie.ac.at/?p=1449"
+    },
+    {
+     "n": "Science News Explores",
+     "u": "https://www.snexplores.org/article/could-elephant-ever-fly"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

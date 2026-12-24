@@ -1,3 +1,40 @@
 {
- "arquivo": "monstros-sa-energia-de-grito-narrado"
+ "arquivo": "monstros-sa-energia-de-grito-narrado",
+ "titulo": "Monstros S.A.",
+ "pergunta": "dá pra acender a cidade com gritos?",
+ "tags": "#monstrossa #pixar #energia #ciencia #curiosidades #pixelart #shorts",
+ "tema": 51,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "O grito recorde: 129 decibéis.",
+   "s": [
+    {
+     "n": "Guinness",
+     "u": "https://www.guinnessworldrecords.com/news/2018/4/schoolkids-try-to-beat-record-for-the-worlds-loudest-shout-522222"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Uma lâmpada de LED de 10 W: precisaria de milhares de gritos ao mesmo tempo.",
+   "s": [],
+   "c": "conta"
+  },
+  {
+   "t": "Falar solta de 0,01 a 1 milésimo de watt; um grito fortíssimo chega a cerca de 1 watt",
+   "s": [
+    {
+     "n": "NCVS",
+     "u": "https://ncvs.org/can-you-scream-like-a-piha-bird-at-a-ballgame/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Aquecer 250 ml em 60 graus gasta 63 mil joules: 17 horas a 1 watt",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

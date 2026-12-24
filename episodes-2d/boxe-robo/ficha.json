@@ -1,3 +1,30 @@
 {
- "arquivo": "gigantes-de-aco-boxe-de-robos-narrado"
+ "arquivo": "gigantes-de-aco-boxe-de-robos-narrado",
+ "titulo": "Gigantes de Aço",
+ "pergunta": "o boxe de robôs já começou?",
+ "tags": "#gigantesdeaco #robos #boxe #ciencia #curiosidades #pixelart #shorts",
+ "tema": 347,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "Em 25 de maio de 2025, quatro robôs humanoides lutaram na China, guiados por pessoas",
+   "s": [
+    {
+     "n": "Popular Science",
+     "u": "https://www.popsci.com/technology/humanoid-robots-boxing-match/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Robôs de 1,32 m e 35 kg, guiados por pessoas, em três rounds de 2 minutos",
+   "s": [
+    {
+     "n": "Yicai Global",
+     "u": "https://www.yicaiglobal.com/news/chinas-unitree-hosts-worlds-first-humanoid-robot-boxing-match"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

@@ -1,3 +1,20 @@
 {
- "arquivo": "medusa-virar-pedra-narrado"
+ "arquivo": "medusa-virar-pedra-narrado",
+ "titulo": "Medusa",
+ "pergunta": "dá pra virar pedra de verdade?",
+ "tags": "#medusa #mitologia #ciencia #ciencia #curiosidades #pixelart #shorts",
+ "tema": 83,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "A FOP transforma músculo em osso e atinge cerca de 1 em 2 milhões de pessoas",
+   "s": [
+    {
+     "n": "PMC6499994",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6499994"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

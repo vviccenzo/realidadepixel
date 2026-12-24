@@ -109,7 +109,7 @@ def chunks(words, tw, maxw, duration, max_itens=4):
         cheio = len(trial) > max_itens or len(linhas([x['txt'] for x in trial], tw, maxw)) > 2
         if cur and cheio:
             carry = []
-            while len(cur) > 1 and _solta(cur[-1]['txt']): carry.insert(0, cur.pop())
+            while len(cur) > 1 and _solta(cur[-1]['txt']) and len(linhas([x['txt'] for x in [cur[-1]] + carry + [w]], tw, maxw)) <= 2: carry.insert(0, cur.pop())
             out.append(cur); cur = carry
         cur.append(w)
         if w['txt'].endswith(('.', '?', ':', '!')) or (w['txt'].endswith('...') and len(cur) >= 2):

@@ -1,3 +1,50 @@
 {
- "arquivo": "gravidade-lixo-espacial-narrado"
+ "arquivo": "gravidade-lixo-espacial-narrado",
+ "titulo": "Gravidade",
+ "pergunta": "a chuva de sucata é real?",
+ "tags": "#gravidade #espaco #filmes #ciencia #curiosidades #pixelart #shorts",
+ "tema": 346,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "A reação em cadeia é real, mas leva décadas, não minutos",
+   "s": [
+    {
+     "n": "Inverse",
+     "u": "https://www.inverse.com/science/gravity-movie-kessler-syndome"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Há mais de 1,2 milhão de pedaços acima de 1 cm e mais de 50 mil acima de 10 cm",
+   "s": [
+    {
+     "n": "ESA",
+     "u": "https://www.esa.int/Space_Safety/Space_Debris/ESA_Space_Environment_Report_2025"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Lascas de tinta de 0,3 mm danificaram janelas do ônibus espacial",
+   "s": [
+    {
+     "n": "ESA",
+     "u": "https://www.esa.int/esaCP/SEMHDJXJD1E_FeatureWeek_0.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O Hubble e a estação ficam em alturas e inclinações diferentes",
+   "s": [
+    {
+     "n": "Bad Astronomy",
+     "u": "https://www.syfy.com/syfy-wire/bad-astronomy-movie-review-gravity"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

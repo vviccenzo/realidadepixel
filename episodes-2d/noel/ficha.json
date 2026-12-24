@@ -1,3 +1,30 @@
 {
- "arquivo": "papai-noel-velocidade-do-treno-narrado"
+ "arquivo": "papai-noel-velocidade-do-treno-narrado",
+ "titulo": "Papai Noel",
+ "pergunta": "a que velocidade voa o trenó?",
+ "tags": "#papainoel #natal #einstein #ciencia #curiosidades #pixelart #shorts",
+ "tema": 349,
+ "onda": 4,
+ "fatos": [
+  {
+   "t": "Para visitar as crianças em 31 horas, cerca de 10 milhões de km/h",
+   "s": [
+    {
+     "n": "Univ. de Exeter, no ScienceDaily",
+     "u": "https://sciencedaily.com/releases/2016/12/161214115137.htm"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A conta é uma brincadeira séria de uma física de Exeter: 700 milhões de entregas em 31 horas",
+   "s": [
+    {
+     "n": "Univ. de Exeter",
+     "u": "https://news-archive.exeter.ac.uk/2016/december/title_558233_en.html"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }
