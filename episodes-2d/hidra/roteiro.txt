@@ -1,0 +1,30 @@
+arquivo: hidra-hercules-cabeca-que-cresce-narrado
+titulo: CORTA UMA, NASCEM DUAS / HÉRCULES
+mundo: caverna, lab, papel
+heroi: heroizao
+traje heroizao: preto2=marrom, preto=marrom; ombreiras('couro_', 'ouro_m', 7); capa('laranja', .8, .9); saiote('couro_', 13); cinto('ouro_m', 'vermelho', 0, 2); luvas('couro_', 'ouro_m'); botas('couro_', 'ouro_m', .8); espada()
+cena verme: O VERME
+cena duas: DUAS CABEÇAS
+cena lembra: A MEMÓRIA
+cena hidra: A HIDRA REAL
+
+# gancho #58d090
+[@caverna; monstro-hidra; heroizao:ninja>50*1.] Hércules corta uma cabeça da Hidra... e nascem duas! [@lab; verme; "EXISTE!"; !; t"UM BICHO ASSIM*"] Existe um bicho que perde a cabeça e faz outra. [@papel; verme(2); ~squint; t"E ÀS VEZES, DUAS"] E cientistas já fizeram nascer duas! [@caverna; heroizao:flex*1.45] O Remo, nossa cobaia, afiou a espada... [@caverna; heroizao:surpresa*1.45; ~squint] e o Uót pediu pra ninguém cortar nada.
+
+# verme #ff9ac0
+[@papel; verme; "PLANÁRIA"; t"ELE É PEQUENINO"] É a planária, um verme chatinho, do tamanho de uma unha, com olhinhos de desenho animado. [@papel; verme-cortado; "CORTOU?"; t"CADA PARTE VIRA UM*"] Corta no meio, e cada metade vira um verme inteiro. [@papel; conta(279, PEDAÇOS); "1 EM 279!"; !; t"O RECORDE*"] O recorde: um pedacinho duzentas e setenta e nove vezes menor que o bicho refez tudo. Olho, cérebro e barriga!
+
+# duas #c0a0ff
+[@papel; verme(1); "ONDE É A FRENTE?"; t"O CORPO PERGUNTA"] Mas como o pedaço sabe qual lado é a cabeça? As células conversam entre si. [@lab; cientista:toca>46*1.2; verme(1)>160*.72; "48 HORAS MUDAS"; t"CORTARAM A CONVERSA*"] Cientistas bloquearam essa conversa por quarenta e oito horas. [@papel; verme(2); "DUAS CABEÇAS!"; !; t"UMA EM CADA PONTA"] Resultado: um verme com cabeça dos dois lados. A Hidra em miniatura!
+
+# lembra #ffb040
+[@lab; verme; prato>170; "TREINOU 10 DIAS"; t"A PARTE MAIS ESTRANHA"] E tem mais. Treinaram os vermes por dez dias pra achar comida num lugar iluminado. Depois, cortaram a cabeça. [@papel; verme; "AINDA SABIA!"; !; t"LEMBROU SEM CÉREBRO*"] A cabeça nova cresceu... e eles reaprenderam muito mais rápido! Parte da memória estava fora dela. Ninguém sabe bem como.
+
+# hidra #5cd0ff
+[@fundo-lago; hidra; "ESSA É A HIDRA"; t"O NOME É O MESMO*"] E existe um bichinho de água doce chamado hidra, por causa do monstro. [@papel; hidra; "NÃO ENVELHECE"; ok; t"8 ANOS DE ESTUDO"] Ela também refaz o corpo. E, em anos de estudo, não mostrou sinal de envelhecer!
+
+# placar #ffd34d
+Nota do Uót: já existe! [@papel; verme(2); ok] Pra vermes. [@caverna; heroizao:maos*1.4; xis] Você só tem uma. Cuida bem dela.
+
+# loop #58d090
+[@campo; heroizao:ninja*1.35] E o Remo? Foi cortar o mato do quintal... [@campo; matagal; "NASCEU O DOBRO"; !; t"ERA A HIDRA*"] e nasceu o dobro na semana seguinte! [@noite; heroizao:pensa*1.45] E você: o que faria com duas cabeças? [@noite; heroizao:camera*1.45] Comenta aí.

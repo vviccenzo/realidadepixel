@@ -1,0 +1,31 @@
+arquivo: scooby-doo-faro-de-cachorro-narrado
+titulo: O FARO DELE / SCOOBY-DOO
+grafia: ISCÚBI=SCOOBY; DU=DOO
+mundo: noite, campo, papel
+heroi: detetive
+traje detetive: preto2=limao, preto=marrom; cabelo('marrom', 'longo'); cachecol('laranja'); botas('breu', None, .3); cinto('couro_', 'ferro_'); luvas('pele_', None, .1)
+cena nariz: O NARIZ
+cena camada: COMO ELE VÊ
+cena sopra: O TRUQUE
+cena nosso: E O SEU?
+
+# gancho #ffb040
+[@castelo; cachorro>66*1.3; detetive:treme>170*1.2] O Iscúbi Du fareja um biscoito do outro lado do castelo. [@papel; piscina-colher; "2 PISCINAS"; !; t"UMA COLHER DE AÇÚCAR*"] Cachorro de verdade é capaz de coisa pior: achar uma colher de açúcar em duas piscinas olímpicas! [@noite; detetive:olha*1.45; ~squint; t"E SE FOSSE VOCÊ?"] E se você tivesse esse nariz por um dia? [@sala; detetive:pensa*1.45] O Remo, nossa cobaia, aceitou o teste... [@sala; detetive:surpresa*1.45; sapatao>180*.5] e o Uót escondeu a meia suja.
+
+# nariz #5cd0ff
+[@papel; nariz; "6 MILHÕES"; t"O SEU NARIZ"] Você tem uns seis milhões de sensores de cheiro. Parece muito? [@campo; cachorro*1.6; "300 MILHÕES!"; !; t"O NARIZ DELE*"] O cachorro tem até trezentos milhões! [@papel; barras(VOCÊ=6, CÃO=300); t"50 VEZES MAIS"] E a parte do cérebro dele que cuida do cheiro é umas quarenta vezes maior que a nossa, na proporção.
+
+# camada #58d090
+[@cozinha; panela; "VOCÊ: SOPA"; t"VOCÊ SENTE O PRATO"] Você entra na cozinha e sente cheiro de sopa. [@cozinha; ingredientes; "ELE: CADA UM"; !; t"ELE SENTE A RECEITA*"] Ele sente a cenoura, a batata, o sal, a panela... e quem mexeu. [@cidade; cachorro; poste>172; "JORNAL DA RUA"; ok; t"O POSTE É UM JORNAL*"] Por isso ele para em todo poste. Ali está escrito quem passou, quando, e como estava.
+
+# sopra #c0a0ff
+[@papel; focinho; "ENTRA PELA FRENTE"; t"OLHA O NARIZ DELE"] E o nariz tem um truque. O ar entra pela frente... [@papel; focinho(1); "SAI PELO LADO"; !; t"O CHEIRO NÃO SOPRA*"] e sai por uns cortinhos do lado! Assim, ele não sopra o cheiro embora. Ele fareja sem parar.
+
+# nosso #ff8a8a
+[@papel; nariz; "NADA MAL"; ok; t"MAS O SEU É BOM"] Mas não fica triste. Um cientista revisou mais de um século de estudos e concluiu: o nosso nariz é bem melhor do que dizem. [@papel; tomate>66; queijo>170*.7; "CADA UM NO SEU"; t"DEPENDE DO CHEIRO*"] Para alguns cheiros, a gente até ganha de outros bichos.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@papel; nariz; xis] Não cabe nesse nariz. [@noite; cachorro; ok] E agradeça: pensa no ônibus lotado.
+
+# loop #ffb040
+[@cidade; detetive:anda>40>150*1.35] E o Remo? Farejou um mistério a tarde toda... [@cidade; detetive:surpresa*1.35; "ERA ELE MESMO"; !; t"O CULPADO*"] e o cheiro era do próprio tênis! [@noite; detetive:pensa*1.45] E você: que cheiro queria sentir de longe? [@noite; detetive:camera*1.45] Comenta aí.

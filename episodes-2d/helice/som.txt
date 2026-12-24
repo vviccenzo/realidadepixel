@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =3.43 bounce; =7.35 avalanche !; =15.16 laugh 0.4
+gira | =17.68 bounce; =21.34 avalanche !; =24.75 bounce
+pescoco | =29.96 scan; =35.14 avalanche !; =38.89 fail
+real | =44.59 seal; =47.99 avalanche !; =52.17 stamp
+drone | =60.51 bounce
+placar | =73.09 stamp !; =74.52 fail
+loop | =80.16 avalanche !; =85.74 laugh 0.3

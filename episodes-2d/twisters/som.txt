@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 step; =3.99 avalanche !; =8.49 whoosh; =13.88 whoosh; =14.14 laugh 0.4
+fralda | =17.27 bounce; =23.46 avalanche !; =27.58 bounce
+bomba | =33.60 bounce; =38.05 avalanche !; =43.67 avalanche
+ponta | =48.14 bounce; =54.34 bounce; =57.45 avalanche !
+serve | =60.94 holo; =68.06 bounce
+placar | =73.86 stamp !; =75.29 fail
+loop | =80.53 bounce; =83.95 avalanche !; =88.59 laugh 0.3

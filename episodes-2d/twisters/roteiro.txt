@@ -1,0 +1,31 @@
+arquivo: twisters-matar-um-tornado-narrado
+titulo: MATAR UM TORNADO / TWISTERS
+grafia: TUÍSTERS=TWISTERS
+mundo: campo, papel, noite
+heroi: domadora
+traje domadora: preto2=branco_, preto=azul; chapeu('couro_', 'breu', 13, 7); lapela('branco_'); cinto('couro_', 'ouro_m'); botas('couro_', 'ouro_m', .7); luvas('couro_', None, .2); cachecol('vermelho')
+cena fralda: O PÓ DO FILME
+cena bomba: E UMA BOMBA?
+cena ponta: A PONTA
+cena serve: O QUE SALVA
+
+# gancho #8cb8ff
+[@tempestade; tornado; domadora:corre>60*1.1] Em Tuísters, eles jogam um pó no tornado... e ele some! [@papel; fralda; "IGUAL FRALDA"; !; t"O PÓ É DE FRALDA*"] O pó do filme é primo daquele que tem dentro da fralda. Sério! [@tempestade; tornado; bomba>60,320; ~squint; t"E COM BOMBA?"] E uma bomba, será que funciona? [@campo; domadora:aponta*1.45] O Remo, nossa cobaia, trouxe um ventilador... [@campo; domadora:surpresa*1.45; helice>180,240] e o Uót perguntou: pra soprar de volta?
+
+# fralda #ffb0d0
+[@papel; fralda(1); "BEBE ÁGUA"; t"A IDEIA"] A ideia é até esperta. Esse pó bebe muita água, e tornado precisa de ar úmido pra viver. [@tempestade; supercelula; "10 KM DE ALTURA"; !; t"SÓ QUE...*"] Só que a nuvem que faz o tornado tem mais de dez quilômetros de altura. [@papel; fila-caminhao; "NÃO CABE"; xis; t"QUANTO PÓ?"] Pra secar aquilo, não é uma caminhonete com pó. É uma fila de caminhão sem fim.
+
+# bomba #ff8a5a
+[@tempestade; bomba>66,300; tornado>170*.8; "E SE EXPLODIR?"; t"TODO ANO PERGUNTAM"] E explodir? Os cientistas recebem essa pergunta todo ano. [@papel; conta(600, BOMBAS); "DE 8 A 600"; !; t"A FORÇA DA NUVEM*"] A tempestade inteira tem a energia de oito a mais de seiscentas bombas atômicas como a de Hiroshima! [@tempestade; explosao; xis; "PIOR AINDA"; t"DOIS PROBLEMAS"] Uma bomba ia só dar trabalho a mais: o tornado e a explosão.
+
+# ponta #c0a0ff
+[@tempestade; supercelula(1); "SÓ A PONTINHA"; t"O TORNADO NÃO É O CHEFE*"] E tem o detalhe principal: o tornado é só a pontinha. Quem manda é a tempestade em cima. [@papel; ralo; "IGUAL AO RALO"; t"TESTA NA PIA"] É igual ao redemoinho da pia: você desmancha com o dedo... [@papel; ralo(1); "VOLTOU!"; !; t"ENQUANTO TIVER ÁGUA*"] e ele volta, enquanto a água estiver descendo.
+
+# serve #58d090
+[@lab; radar-tela; "13 MINUTOS"; ok; t"O QUE FUNCIONA*"] O que salva gente é outra coisa: aviso. O radar vê a nuvem girando, e o alerta sai uns minutos antes. [@sala; mesa-abrigo; "CÔMODO DE DENTRO"; t"O LUGAR CERTO"] Dá tempo de ir pro lugar certo: o cômodo mais baixo e sem janela.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@tempestade; tornado; xis] Ninguém mata a nuvem. Dá pra sair da frente, e já é ótimo.
+
+# loop #8cb8ff
+[@banheiro; domadora:soco*1.35; ralo>186*.6; "TOMA!"] E o Remo? Treinou lutando com o redemoinho do ralo... [@banheiro; domadora:recua*1.35; "PERDEU"; !; t"1 X 0 PRO RALO*"] e perdeu o chinelo! [@noite; domadora:pensa*1.45] E você: já viu um tornado de perto? [@noite; domadora:camera*1.45] Comenta aí.

@@ -1,0 +1,8 @@
+silencio existe
+gancho | =3.58 avalanche !; =7.25 bounce; =12.55 laugh 0.4
+clique | =16.38 boop; =21.27 boop; =28.30 holo
+bicho | =36.00 bolha; =40.75 bounce
+cerebro | =46.27 avalanche !; =52.47 bounce
+voce | =58.06 seal; =65.12 scan
+placar | =69.88 stamp !; =71.13 boop; =72.98 fail
+loop | =76.67 step; =79.74 avalanche !; =85.28 laugh 0.3

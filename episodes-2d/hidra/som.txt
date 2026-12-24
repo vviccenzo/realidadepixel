@@ -1,0 +1,8 @@
+silencio existe
+gancho | =0.00 tremor; =3.62 avalanche !; =6.67 splat; =12.42 laugh 0.4
+verme | =15.21 bounce; =20.52 bounce; =23.87 avalanche !
+duas | =31.54 bounce; =37.11 splat; =40.93 avalanche !
+lembra | =46.84 seal; =54.95 avalanche !
+hidra | =63.90 bolha; =68.11 bolha
+placar | =75.88 stamp !; =77.13 holo; =78.57 fail
+loop | =85.45 avalanche !; =91.20 laugh 0.3

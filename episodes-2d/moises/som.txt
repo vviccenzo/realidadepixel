@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 wave; =3.36 avalanche !; =14.79 splash; =15.06 laugh 0.4
+vento | =18.13 bounce; =24.13 avalanche !; =29.32 holo
+lugar | =36.22 scan; =42.70 bounce; =48.45 bounce
+visto | =52.41 seal; =58.81 avalanche !
+anda | =67.59 bounce; =72.72 bounce
+placar | =82.72 stamp !; =83.90 holo; =85.99 bounce
+loop | =88.36 bounce; =91.31 avalanche !; =96.73 laugh 0.3

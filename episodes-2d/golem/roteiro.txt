@@ -1,0 +1,30 @@
+arquivo: golem-boneco-que-ganha-vida-narrado
+titulo: O BONECO VIVO / GOLEM
+mundo: caverna, lab, papel
+heroi: oleiro
+traje oleiro: preto2=marrom, preto=cinza_; saiote('couro_', 14, False); luvas('marrom', None, .4); cinto('couro_', 'ferro_', 2); cabelo('cinza_', 'longo'); gola('marrom'); botas('couro_', None, .5); oculos()
+cena feito: ELES FIZERAM
+cena copia: ELES SE COPIAM
+cena limite: SÓ UMA VEZ
+cena vivo: ESTÁ VIVO?
+
+# gancho #d08a50
+[@caverna; golem; t"BONECO DE BARRO"] Na lenda, alguém molda um boneco de barro... e ele ganha vida! [@lab; xenobot; "FIZERAM ISSO!"; !; t"EM 2020*"] Em dois mil e vinte, cientistas montaram uma coisa viva, peça por peça. [@papel; xenobot; sapo>66*.6; ~squint; t"FEITO DE... SAPO?"] Só que, em vez de barro, usaram pedacinhos de sapo! [@caverna; oleiro:toca*1.45] O Remo, nossa cobaia, já amassou o barro... [@caverna; oleiro:surpresa*1.45; ~squint] e o Uót está sem coragem de olhar.
+
+# feito #58d090
+[@papel; muitos-cubos(verde, 18); "UM COMPUTADOR"; t"QUEM DESENHOU?"] Um computador testou milhares de formatos e escolheu os que andariam. [@lab; cientista:toca>60*1.2; xenobot>165*.8; "CÉLULA DE SAPO"; t"DEPOIS, NA PINÇA*"] Aí os cientistas juntaram células de embrião de sapo, igual a montar bloquinhos. [@papel; xenobot; "MENOR QUE 1 MM"; !; t"E ELE ANDOU!*"] Ficou menor que um milímetro. E saiu andando sozinho! Sem cérebro, sem pilha.
+
+# copia #ffb040
+[@papel; xenobot(1); "PARECE UM GAME"; t"O FORMATO CERTO"] No ano seguinte, eles ganharam um formato de letra C, que nem um boneco de videogame comendo pontinhos. [@papel; bolinhas-junta; "JUNTA AS SOLTAS"; t"ELE EMPURRA CÉLULAS"] Andando em círculos, eles empurravam células soltas e faziam montinhos. [@papel; xenobot(1)>62*.7; xenobot(1)>172*.7; "FILHOTES!"; !; t"E O MONTINHO ANDOU*"] Em uns dias, o montinho... virou outro igual!
+
+# limite #ff8a8a
+[@papel; xenobot(1)>66*.5; "SEM NETOS"; xis; t"VAI DOMINAR O MUNDO?"] Calma: os filhos quase sempre são pequenos demais pra ter netos. A família acaba rapidinho. [@lab; pratinho; "SÓ NO POTINHO"; ok; t"E SE FUGIR?"] E eles só vivem no pratinho do laboratório. Em alguns dias, a comida guardada acaba e eles se desmancham.
+
+# vivo #c0a0ff
+[@papel; golem>62*.7; xenobot>172*.7; "BICHO OU ROBÔ?"; t"A PERGUNTA DIFÍCIL*"] Então é um bicho ou um robô? Nem os cientistas têm certeza. [@lab; coracao(0); "LEVAR REMÉDIO"; t"PRA QUE SERVE?"] A ideia é, um dia, eles levarem remédio dentro do corpo ou juntarem plástico no mar.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@lab; xenobot; ok] De célula, dá. [@caverna; golem; xis] De barro, só se for vaso.
+
+# loop #d08a50
+[@sala; golem>150*.7; oleiro:festa>60*1.2] E o Remo? Terminou o golem de barro... [@sala; oleiro:surpresa*1.35; "CHOVEU!"; chuva; !; t"VIROU LAMA*"] e choveu bem na hora! [@noite; oleiro:pensa*1.45] E você: que tarefa dava pro seu golem? [@noite; oleiro:camera*1.45] Comenta aí.

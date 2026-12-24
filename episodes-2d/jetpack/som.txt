@@ -1,0 +1,8 @@
+silencio existe
+gancho | =0.00 whoosh; =3.98 avalanche !; =8.30 whoosh; =13.92 laugh 0.4
+existe | =16.09 seal; =22.57 avalanche !; =28.17 stamp
+costas | =32.43 bounce; =39.75 holo; =43.75 bounce
+tempo | =49.65 avalanche !; =55.90 bounce
+uso | =62.67 avalanche !; =70.17 stamp
+placar | =75.06 stamp !; =76.32 holo; =77.74 fail
+loop | =83.11 avalanche !; =89.82 laugh 0.3

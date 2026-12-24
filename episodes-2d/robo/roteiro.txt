@@ -1,0 +1,30 @@
+arquivo: evangelion-robo-gigante-narrado
+titulo: O ROBÔ GIGANTE / EVANGELION
+mundo: cidade, oficina, papel
+heroi: mecha
+traje mecha: preto2=roxo, preto=breu; ombreiras('limao', 'roxo', 6); gola('limao', True); luvas('roxo', 'limao'); botas('roxo', 'limao', .9); cinto('breu', 'laranja', 2); listra('limao', 0)
+cena torre: O DE 18 METROS
+cena peso: POR QUE NÃO?
+cena menor: O QUE ANDA
+cena conta: O PREÇO
+
+# gancho #c080f0
+[@cidade; robo-gigante>150; mecha:aponta>50*1.] Em Evangelion, um piloto entra num robô do tamanho de um prédio. [@cidade; robo-gigante; "JÁ EXISTE!"; !; t"DE VERDADE!*"] E o Japão construiu um! [@oficina; robo-gigante(1); ~squint; t"MAS TEM UM TRUQUE"] Só que ele tem um segredo nas costas. [@oficina; mecha:olha*1.45] O Remo, nossa cobaia, já subiu na cabine... [@oficina; mecha:surpresa*1.45; mochila>184] e o Uót colocou o cinto de segurança.
+
+# torre #5cd0ff
+[@cidade; altura(GENTE=1.7, ROBÔ=18); "18 METROS"; t"UM PRÉDIO DE 6 ANDARES"] O robô tem dezoito metros: um prédio de seis andares. [@papel; robo-gigante; "25 TONELADAS"; !; t"24 ARTICULAÇÕES*"] Pesa vinte e cinco toneladas, e mexe braço, perna e até os dedos. [@oficina; robo-gigante(1); "PRESO NA TORRE"; xis; t"O SEGREDO*"] Mas olha atrás dele: tem uma torre segurando. Sem ela, ele não fica livre. O passeio são uns passinhos, com apoio.
+
+# peso #ffb040
+[@papel; muitos-cubos(ouro, 1); muitos-cubos(ouro, 8)>170,300; "2 VEZES MAIOR"; t"O PROBLEMA"] Quando uma coisa dobra de tamanho, ela não pesa o dobro. [@papel; muitos-cubos(ouro, 8); "8 VEZES O PESO"; !; t"OITO CUBOS*"] Pesa oito vezes mais! [@papel; esqueleto; "SÓ 4 VEZES MAIS"; xis; t"E A PERNA?"] E a perna só fica quatro vezes mais forte. Quanto maior, pior. [@papel; barras(ROBÔ=25, MACIÇO=76); "OCO POR DENTRO"; t"MACIÇO? 76 TONELADAS"] Se ele fosse maciço igual a você, seriam setenta e seis toneladas!
+
+# menor #58d090
+[@oficina; robo-piloto; "4 METROS E MEIO"; !; t"ESSE DÁ PRA PILOTAR*"] Agora, um menor já anda com gente dentro! São quatro metros e meio, e o piloto senta no peito. [@papel; robo-piloto(1); "VIRA CARRO"; ok; t"ELE SE TRANSFORMA"] Ele até se transforma: abaixa e vira um carro. [@papel; medidor(10, 60, KM/H); "10 KM/H"; t"MAIS LENTO QUE BICICLETA"] A velocidade? Dez por hora. Uma bicicleta ganha.
+
+# conta #ff8a8a
+[@oficina; dinheiro; "3 MILHÕES"; !; t"DE DÓLARES*"] E o preço: três milhões de dólares cada um. [@oficina; robo-piloto>150,330*.7; mecha:cansado>60*1.2; "NÃO LUTA"; t"UM TOMBO = CONSERTO"] E ninguém deixa ele lutar. Com três toneladas e meia, um tombo já estraga o brinquedo.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@oficina; robo-piloto; ok; "PILOTAR, DÁ"] Pilotar, dá. [@cidade; robo-gigante; xis] Salvar o mundo, ainda não.
+
+# loop #c080f0
+[@cidade; mecha:anda>40>150*1.35] E o Remo? Foi comprar pão com o robô... [@cidade; mecha:surpresa*1.35; multa>184; "SEM VAGA!"; !; t"OCUPOU 3 VAGAS*"] e levou multa por ocupar três vagas! [@noite; mecha:pensa*1.45] E você: ia pilotar robô ou nave? [@noite; mecha:camera*1.45] Comenta aí.

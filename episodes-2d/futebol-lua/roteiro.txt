@@ -1,0 +1,30 @@
+arquivo: space-jam-futebol-na-lua-narrado
+titulo: FUTEBOL NA LUA / SPACE JAM
+mundo: lua, papel, estadio
+heroi: jogador
+traje jogador: preto2=branco_, preto=laranja; listra('laranja', 2); faixa('laranja'); luvas('branco_', None, .2); botas('laranja', 'branco_', .6); cinto('branco_'); emblema('laranja', 'circulo', 1, .8)
+cena pulo: O PULO
+cena chute: O CHUTE
+cena curva: SEM CURVA
+cena corre: PRA CORRER
+
+# gancho #c0c8ff
+[@lua; jogador:pula>66*1.2; bola-fut>170,220] No Space Jam, o jogo tem pulo de outro mundo. E se a partida fosse na Lua? [@papel; barras(TERRA=79, LUA=476); "4 CAMPOS E MEIO!"; !; t"UM CHUTE SÓ*"] Um chute forte ia voar quase quinhentos metros! [@lua; medalha*.8; ~squint; t"JÁ JOGARAM LÁ"] E alguém já praticou esporte lá em cima. [@lua; jogador:aponta*1.4] O Remo, nossa cobaia, amarrou a chuteira... [@lua; jogador:surpresa*1.4; apito>180,220*.6] e o Uót apitou. Ninguém ouviu.
+
+# pulo #5cd0ff
+[@papel; terra>62*.7; lua-cheia>172*.6; "1/6 DO PESO"; t"A LUA PUXA MENOS*"] A Lua puxa seis vezes menos que a Terra. Oitenta quilos viram treze. [@lua; altura(TERRA=0.5, LUA=3); "3 METROS"; !; t"PULO DE JOGADOR*"] Um pulo de meio metro viraria três metros! Dava pra cabecear por cima da trave. [@lua; jogador:cai>118,240*1.2; "DEVAGAR..."; t"E PRA DESCER?"] E o goleiro ficaria uns quatro segundos no ar... pensando na vida.
+
+# chute #ffb040
+[@lua; bola-fut>40,300>200,190*.8; "100 KM/H"; t"A CONTA"] Um chute de cem por hora, na Lua, vai parar a quase quinhentos metros. O gandula precisa de um carro. [@lua; taco-golfe; "1971"; !; t"JÁ JOGARAM GOLFE LÁ*"] Em mil novecentos e setenta e um, um astronauta jogou golfe lá! Ele disse que a bola voou milhas e milhas. [@papel; regua; "37 METROS"; xis; t"MEDIRAM DEPOIS..."] Cinquenta anos depois, mediram nas fotos: trinta e sete metros. O traje atrapalhou bastante.
+
+# curva #ff8a5a
+[@papel; bola-curva; "PRECISA DE AR"; t"E A FALTA NO ÂNGULO?"] E aquela cobrança com efeito? Esquece. A bola faz curva empurrando o ar. [@papel; bola-curva(1); "VAI RETO"; !; t"SEM AR, SEM CURVA*"] Na Lua não tem ar. Pode girar à vontade: ela vai reto. [@lua; apito; xis; "SILÊNCIO"; t"NEM O APITO"] E sem ar não tem som. O juiz ia ter que balançar uma bandeira.
+
+# corre #58d090
+[@lua; astronauta:pula>70*1.2; "COELHINHO"; t"E CORRER?"] Correr também muda: você pisa e demora a voltar pro chão. O jeito é ir pulando igual coelho. [@lua; astronauta:cai>150,280*1.1; !; "FREAR? NÃO DÁ"; t"ESCORREGA TUDO*"] E pra frear, o pé quase não agarra. Todo carrinho sai pela lateral!
+
+# placar #ffd34d
+Nota do Uót: em parte! [@lua; bola-fut; ok] Com traje e um campo gigante, dá. [@lua; bola-curva; xis] Gol olímpico, nunca.
+
+# loop #c0c8ff
+[@lua; jogador:soco>70*1.2; bola-fut>170,200*.7] E o Remo? Chutou pro gol com toda a força... [@noite; brilho(118, 200, 30, ouro2); "PEDE DESCULPA"; !; t"VIROU SATÉLITE*"] e agora tem gente fazendo pedido pra bola, achando que é estrela! [@noite; jogador:pensa*1.45] E você: que esporte ia praticar na Lua? [@noite; jogador:camera*1.45] Comenta aí.

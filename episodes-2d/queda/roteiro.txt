@@ -10,7 +10,7 @@ cena rede: DE PROPÓSITO
 cena dica: O QUE SALVA
 
 # gancho #5cb8ff
-[@ceu-alto; aviao>118,200>150,190] No Fórtináit, você pula do céu... [@campo; soldado:festa*1.4; "NEM MACHUCA"] e já sai correndo. [@ceu-alto; soldado:cai>118,262*1.15; "SEM PARAQUEDAS?"; !; t"JÁ SOBREVIVERAM!*"] E se for sem paraquedas? Tem gente que caiu de dez mil metros... e sobreviveu! [@campo; soldado:olha*1.45] O Remo, nossa cobaia, amarrou o capacete... [@campo; soldado:cima*1.45] e o Uót preferiu ir de escada.
+[@ceu-alto; aviao>104,200>130,206] No Fórtináit, você pula do céu... [@campo; soldado:festa*1.4; "NEM MACHUCA"] e já sai correndo. [@ceu-alto; soldado:cai>118,262*1.15; "SEM PARAQUEDAS?"; !; t"JÁ SOBREVIVERAM!*"] E se for sem paraquedas? Tem gente que caiu de dez mil metros... e sobreviveu! [@campo; soldado:olha*1.45] O Remo, nossa cobaia, amarrou o capacete... [@campo; soldado:cima*1.45] e o Uót preferiu ir de escada.
 
 # teto #8cc8ff
 [@ceu-alto; soldado:voa>118,262*1.4; "ACELERA SEMPRE?"; t"UMA SURPRESA"] Caindo, você acelera pra sempre? Não! [@ceu-alto; soldado:voa>118,262*1.4; "O AR SEGURA"; t"O AR EMPURRA DE VOLTA*"] Quanto mais rápido, mais o ar empurra de volta... [@papel; medidor(200, 300, KM/H)*1.1; "PARA EM 200"; !; t"E EMPATA*"] até empatar, perto de duzentos por hora. [@papel; altura(PRÉDIO=500, AVIÃO=10000); t"DÁ NA MESMA"] Por isso, cair de um quilômetro ou de dez dá quase na mesma pancada.

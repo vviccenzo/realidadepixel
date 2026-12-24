@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 tremor; =4.32 avalanche !; =10.55 bounce; =16.14 tick; =16.43 laugh 0.4
+cranio | =19.24 avalanche !; =24.22 bounce; =29.41 bounce
+anao | =34.85 avalanche !; =40.93 scan
+olho | =51.21 bounce; =56.16 bounce
+prova | =66.37 bounce; =70.01 bounce
+placar | =78.44 stamp !; =79.63 crack; =81.36 fail
+loop | =87.11 avalanche !; =92.13 laugh 0.3

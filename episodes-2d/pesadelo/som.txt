@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 tremor; =5.52 avalanche !; =10.09 holo; =13.49 pop; =17.15 laugh 0.4
+dia1 | =19.29 seal; =23.22 avalanche !; =26.76 bounce
+recorde | =32.91 seal; =37.55 bounce; =43.27 avalanche !
+micro | =47.97 bounce; =52.74 avalanche !
+golfinho | =61.54 avalanche !; =67.03 bounce
+placar | =73.36 stamp !; =74.79 fail
+loop | =80.36 step; =82.75 avalanche !; =88.17 laugh 0.3

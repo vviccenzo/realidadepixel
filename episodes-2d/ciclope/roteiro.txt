@@ -1,0 +1,30 @@
+arquivo: odisseia-ciclope-era-elefante-narrado
+titulo: O CICLOPE EXISTIU? / A ODISSEIA
+mundo: caverna, praia, papel
+heroi: marujo
+traje marujo: preto2=azul, preto=branco_; capa('vermelho', 1., 1.); saiote('branco_', 13); ombreiras('ouro_m', 'azul', 5); cinto('couro_', 'ouro_m'); luvas('couro_', 'ouro_m', .5); botas('couro_', 'ouro_m', .8); chapeu('ouro_m', 'vermelho', 7, 9); espada()
+cena cranio: O CRÂNIO
+cena anao: O TAMANHO
+cena olho: E OS OLHOS?
+cena prova: TEM PROVA?
+
+# gancho #ffb060
+[@caverna; ciclope>150; marujo:recua>50*1.] Na Odisseia, um gigante de um olho só prende todo mundo numa caverna. [@papel; cranio-elefante; "OLHA ISSO!"; !; t"ACHARAM NUMA CAVERNA*"] Agora olha esse crânio, que existe mesmo em cavernas do Mediterrâneo. Um buracão bem no meio! [@papel; cranio-elefante; ~squint; "UM OLHO?"; t"DE QUEM É?"] Parece um olho. Mas não é. [@caverna; marujo:olha*1.45] O Remo, nossa cobaia, entrou na caverna... [@caverna; marujo:surpresa*1.45; tocha_>184] e o Uót achou melhor segurar a tocha.
+
+# cranio #5cd0ff
+[@papel; cranio-elefante(1); "A TROMBA!"; !; t"É DE ELEFANTE*"] Esse buraco no meio é onde encaixa a tromba. É um crânio de elefante! [@praia; marujo:pensa*1.4; "NUNCA VIU UM"; t"E SE VOCÊ NÃO SOUBESSE?"] Agora pensa num marinheiro de três mil anos atrás, que nunca viu um elefante na vida. [@papel; cranio-elefante>66*.7; ciclope>172*.6; "QUE BICHO É ESSE?"; t"A IMAGINAÇÃO COMPLETA*"] Cabeção, dentões e um buraco na testa. O que você ia desenhar?
+
+# anao #58d090
+[@campo; elefantinho>160*.9; marujo:olha>46*1.2; "1 METRO"; !; t"ELEFANTE DE BOLSO*"] E o mais estranho: eles eram anões! Um elefante adulto da Sicília tinha um metro de altura. [@papel; barras(ANTIGO=11500, ANÃO=250); "2% DO PESO"; t"ENCOLHEU NA ILHA"] Pesava uns duzentos e cinquenta quilos. O antepassado dele tinha mais de onze toneladas! Na ilha, com pouca comida, a família foi encolhendo.
+
+# olho #c0a0ff
+[@papel; cranio-elefante(2); "NO CANTINHO"; t"CADÊ OS OLHOS?"] E os olhos de verdade? Ficam dos lados, meio escondidos no osso. [@papel; olho; "SÓ UM NÃO DÁ"; t"E UM OLHO SÓ, FUNCIONA?*"] Aliás, um olho só enxerga, mas erra distância. Tapa um olho e tenta encostar a ponta de dois lápis. O ciclope ia errar muita pedrada.
+
+# prova #ff8a8a
+[@lab; folhinha(1914); "A IDEIA"; t"QUEM PENSOU NISSO?"] Essa ideia é de um cientista, em mil novecentos e catorze. [@papel; livro-x; "FALTA PROVA"; ~squint; t"É UM PALPITE*"] É um palpite muito bom, mas ninguém tem prova de que a lenda nasceu assim. Nenhum texto antigo diz isso.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; cranio-elefante; ok] O crânio existe. [@caverna; ciclope; xis] O gigante bravo, não.
+
+# loop #ffb060
+[@campo; marujo:festa*1.35] E o Remo? Achou um crânio enorme no quintal... [@campo; marujo:surpresa*1.35; panela>180; "ERA A PANELA"; !; t"SEM O CABO*"] e era a panela velha da avó! [@noite; marujo:pensa*1.45] E você: que monstro acha que existiu? [@noite; marujo:camera*1.45] Comenta aí.

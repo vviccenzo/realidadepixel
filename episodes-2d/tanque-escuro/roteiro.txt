@@ -1,0 +1,31 @@
+arquivo: stranger-things-tanque-sensorial-narrado
+titulo: O TANQUE ESCURO / STRANGER THINGS
+grafia: ISTRÊINDJER=STRANGER; FINGS=THINGS
+mundo: lab, sala-escura, papel
+heroi: garota
+traje garota: preto2=rosa_, preto=azul; saiote('rosa_', 13); cabelo('marrom', 'careca'); gola('branco_', True); cinto('azul'); botas('branco_', 'verde', .5); cachecol('azul')
+cena tanque: O TANQUE
+cena mente: A MENTE
+cena bom: O LADO BOM
+cena poder: E O PODER?
+
+# gancho #ff5a8a
+[@sala-escura; garota:boia>118,250*1.2; t"NO ESCURO TOTAL"] Em Istrêindjer Fings, ela boia num tanque escuro... e a mente viaja. [@lab; tanque-boia; "EXISTE!"; !; t"DÁ PRA ENTRAR*"] Esse tanque existe. Tem até em clínica, com hora marcada. [@papel; cerebro(.7); ~squint; t"E ACONTECE COISA"] E quem fica lá dentro às vezes vê coisas mesmo. [@lab; garota:olha*1.45] O Remo, nossa cobaia, já entrou... [@lab; garota:surpresa*1.45; boia-pato>184,280] e o Uót não achou a boia de patinho no escuro.
+
+# tanque #5cd0ff
+[@papel; tanque-boia; "MUITO SAL"; t"POR QUE BOIA?"] A água tem tanto sal que você boia sem esforço, igual no Mar Morto. [@papel; termometro(.7); "35,5 GRAUS"; !; t"A TEMPERATURA DA PELE*"] E está na mesma temperatura da pele. Depois de um tempo, você não sente onde acaba o corpo e começa a água. [@sala-escura; orelha; xis; "SEM LUZ, SEM SOM"; t"TUDO DESLIGADO"] Sem luz e sem som. É um botão de mudo pra vida.
+
+# mente #c0a0ff
+[@papel; cerebro(.2)>118; "CADÊ TUDO?"; t"O CÉREBRO ESTRANHA"] Só que o cérebro odeia tela vazia. [@papel; tv-chuvisco; "ELE INVENTA"; !; t"ELE PREENCHE*"] Sem sinal de fora, ele começa a inventar: luzinhas, música, vozes. [@papel; relogio(.8); "15 MINUTOS"; t"NÃO DEMORA MUITO"] Num teste sem luz e sem som, algumas pessoas viram coisas em quinze minutos. Mas a maioria só relaxa.
+
+# bom #58d090
+[@lab; garota:deita; "MENOS ANSIEDADE"; ok; t"O LADO BOM*"] E relaxa mesmo! Em estudos com gente muito ansiosa, uma sessão baixou bastante a ansiedade. [@papel; coracao(0); "AINDA TESTANDO"; t"CALMA LÁ"] Ainda faltam testes maiores, mas é promissor. O monstro do tanque, por enquanto, é o relaxamento.
+
+# poder #ff8a5a
+[@papel; colher; "NEM MEXE"; xis; t"E O PODER MENTAL?*"] E poder mental? Zero. Ninguém saiu de lá dobrando colher. [@sala-escura; brilho(118, 230, 60, rosa); "VEM DE DENTRO"; t"NÃO É OUTRO MUNDO"] O que você vê ali não vem de outra dimensão. É o seu próprio cérebro, sem ter com quem conversar.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@lab; tanque-boia; ok] O tanque, sim. [@papel; colher; xis] Os poderes, não. O sal no olho é bem real.
+
+# loop #ff5a8a
+[@sala-escura; garota:boia>118,250*1.2; "OUVE UMA VOZ"] E o Remo? Ouviu uma voz misteriosa no escuro... [@lab; garota:surpresa*1.45; "ACABOU A HORA"; !; t"ERA A MOÇA DA CLÍNICA*"] e era a recepcionista: acabou o tempo! [@noite; garota:pensa*1.45] E você: ficava uma hora lá dentro? [@noite; garota:camera*1.45] Comenta aí.

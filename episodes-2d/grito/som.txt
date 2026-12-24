@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 shatter; =2.99 avalanche !; =6.38 holo; =11.78 holo; =12.06 laugh 0.4
+nota | =14.37 bounce; =17.82 bounce; =23.86 avalanche !; =25.64 avalanche !
+alto | =31.11 scan; =36.56 stamp; =41.36 avalanche !
+parede | =47.75 bounce; =51.03 shatter
+sala | =59.77 bounce; =64.56 bounce
+placar | =68.22 stamp !; =69.41 holo; =71.04 fail
+loop | =76.95 avalanche !; =83.56 laugh 0.3

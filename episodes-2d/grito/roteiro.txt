@@ -1,0 +1,30 @@
+arquivo: canario-negro-grito-quebra-vidro-narrado
+titulo: O GRITO E O VIDRO / CANÁRIO NEGRO
+mundo: palco, sala, papel
+heroi: cantora
+traje cantora: preto2=breu, preto=cinza_; cabelo('amarelo', 'longo'); lapela('breu'); luvas('breu', None, .1); cinto('ouro_m'); botas('breu', 'ouro_m', .9); gola('azul', True)
+cena nota: A NOTA CERTA
+cena alto: QUÃO ALTO?
+cena parede: E A PAREDE?
+cena sala: E A SUA SALA?
+
+# gancho #ffd34d
+[@palco; cantora:ergue>70*1.3; taca-canta(1)>170] A Canário Negro grita... e o vidro explode! [@papel; taca-canta(1); "JÁ FIZERAM!"; !; t"SÓ COM A VOZ*"] E isso já aconteceu de verdade, sem microfone. [@sala; janela-sol; ~squint; t"MAS TEM REGRA"] Só que não funciona com qualquer vidro. [@palco; cantora:olha*1.45] O Remo, nossa cobaia, está aquecendo a voz... [@palco; cantora:surpresa*1.45; orelha>184,250*.6] e o Uót já tampou o ouvido.
+
+# nota #5cd0ff
+[@papel; taca-canta; "TIM!"; t"DÁ UM PETELECO"] Dá um peteleco numa taça fina: ela canta uma nota. [@papel; balanco; "EMPURRÃO CERTO"; t"IGUAL A UM BALANÇO*"] Se você cantar a mesma nota, cada onda dá um empurrãozinho na hora certa, igual a empurrar um balanço. [@papel; taca-canta(.6); "ELA DANÇA"; !; t"TREME MAIS E MAIS"] A taça treme cada vez mais... [@papel; taca-canta(1); "CRASH!"; !] até não aguentar! Nota errada? Não acontece nada.
+
+# alto #ff8a5a
+[@papel; barras(CONVERSA=60, TAÇA=105, RECORDE=129); "105 DECIBÉIS"; t"QUANTO PRECISA*"] Precisa de uns cento e cinco decibéis, colado na taça. É uma motosserra! [@palco; cantora:ergue*1.4; "12 TAÇAS"; t"UM CANTOR DE ROCK"] Num programa de TV, um cantor de rock tentou doze taças até uma estourar. [@sala-aula; medidor(129, 140, dB); "129!"; !; t"O GRITO RECORDE*"] E o grito mais alto do mundo foi de cento e vinte e nove. De uma auxiliar de sala de aula!
+
+# parede #c080f0
+[@papel; muralha; "NEM TREME"; xis; t"PAREDE É OUTRA COISA"] Então dá pra derrubar parede? Não. [@papel; taca-canta>62*.9; muralha>166*.65; t"FINO CANTA. GROSSO, NÃO*"] A taça é fina e balança solta. A parede é grossa, pesada e presa. O som bate... e vira só um tiquinho de calor.
+
+# sala #58d090
+[@sala; janela-sol; "JANELA AGUENTA"; ok; t"E A JANELA?"] E a janela da sua casa? Aguenta, porque está presa na moldura. [@sala; cachorro; ~squint; "ACORDOU TODOS"; t"JÁ O VIZINHO..."] Quem não aguenta é o vizinho.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; taca-canta(1); ok] Taça, dá. [@papel; muralha; xis] Parede, nem com um estádio inteiro gritando.
+
+# loop #ffd34d
+[@quarto; cantora:festa*1.35] E o Remo? Cantou no chuveiro... [@banheiro; cantora:surpresa*1.35; "ERA O BOX!"; !; t"O BOX CAIU*"] e o box caiu! Mas era só parafuso solto. [@noite; cantora:pensa*1.45] E você: que barulho te arrepia? [@noite; cantora:camera*1.45] Comenta aí.

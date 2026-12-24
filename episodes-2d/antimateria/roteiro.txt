@@ -1,0 +1,30 @@
+arquivo: anjos-e-demonios-antimateria-narrado
+titulo: UM GRAMA DISSO / ANJOS E DEMÔNIOS
+mundo: acelerador, papel, castelo
+heroi: guardiao
+traje guardiao: preto2=cinza_, preto=breu; lapela('branco_'); gola('branco_'); oculos('breu', 'ferro_'); cinto('couro_', 'ferro_'); botas('breu', None, .3); luvas('branco_', None, .1); saiote('cinza_', 10, False)
+cena que: O QUE É ISSO
+cena guarda: COMO GUARDAR
+cena preco: O PREÇO
+cena casa: NA SUA COZINHA
+
+# gancho #ff8ac0
+[@castelo; garrafa-anti; guardiao:segura>60*1.2] Em Anjos e Demônios, roubam um potinho de antimatéria pra explodir uma cidade. [@acelerador; garrafa-anti; "FABRICAM!"; !; t"ISSO EXISTE*"] Antimatéria existe. E é fabricada na Suíça, no mesmo laboratório do filme! [@cozinha; banana; ~squint; t"E TEM NA SUA CASA"] E tem uma fruta na sua cozinha que solta antimatéria agora mesmo. [@acelerador; guardiao:olha*1.45] O Remo, nossa cobaia, quis segurar o potinho... [@acelerador; guardiao:surpresa*1.45; ~squint] e o Uót já estava em outra cidade.
+
+# que #5cd0ff
+[@papel; atomo>62*.8; atomo-anti>172*.8; "O GÊMEO DO MAL"; t"IGUAL, AO CONTRÁRIO*"] É a matéria no espelho: tudo igual, mas com a carga trocada. [@papel; encontro; "PUF!"; !; t"SE ENCOSTAR...*"] Quando as duas encostam, somem. E viram pura energia. [@papel; barras(HIROSHIMA=15, 1 GRAMA=43); "3 BOMBAS"; !; t"UM GRAMA SÓ*"] Um grama daria quase três bombas de Hiroshima. Um grama é um clipe de papel!
+
+# guarda #c0a0ff
+[@papel; garrafa; xis; "FURA O POTE"; t"GUARDA ONDE?"] E onde guardar uma coisa que explode se encostar em tudo? Pote nenhum serve. [@acelerador; garrafa-anti(1); "NO MEIO DO NADA"; ok; t"FLUTUANDO*"] A saída é não encostar: ela fica flutuando no vazio, presa por ímãs. Essa parte do filme está certa.
+
+# preco #ffb040
+[@acelerador; ampulheta; "1 BILHÃO DE ANOS"; !; t"PRA FAZER UM GRAMA*"] Agora, relaxa. No ritmo de hoje, fazer um grama levaria um bilhão de anos. [@papel; lampada; "1 LÂMPADA"; t"TUDO O QUE JÁ FIZERAM"] Tudo o que já fabricaram mal acendia uma lâmpada por uns minutos. [@papel; dinheiro; "62 TRILHÕES"; !; t"DE DÓLARES O GRAMA*"] E o preço, numa conta famosa da NASA: uns sessenta e dois trilhões de dólares por grama! É a coisa mais cara do mundo.
+
+# casa #58d090
+[@cozinha; banana; "VEM DO POTÁSSIO"; t"A FRUTA ERA ESSA"] E a fruta? A banana! Um tiquinho do potássio dela solta antimatéria, partícula por partícula. [@hospital; ressonancia; "PET"; ok; t"E SALVA GENTE*"] E o hospital usa isso todo dia: um exame chamado PET acha doença com antimatéria.
+
+# placar #ffd34d
+Nota do Uót: já existe! [@acelerador; garrafa-anti; ok] Mas a bomba do filme, só daqui a milhões de anos. [@papel; ampulheta; xis] O vilão não tem essa paciência.
+
+# loop #ff8ac0
+[@cozinha; guardiao:recua*1.35; banana>180] E o Remo? Agora tem medo da fruteira... [@cozinha; guardiao:surpresa*1.35; "LUVA E CAPACETE"; !; t"PRA COMER BANANA*"] e só come banana de capacete! [@noite; guardiao:pensa*1.45] E você: qual coisa mais cara já segurou na mão? [@noite; guardiao:camera*1.45] Comenta aí.

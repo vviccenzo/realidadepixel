@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 splat; =5.49 avalanche !; =16.01 splat; =17.47 laugh 0.4
+sol | =18.85 avalanche !; =22.42 bolha; =28.51 bounce
+duro | =33.05 bounce; =37.07 bounce; =39.60 avalanche !
+apaga | =44.99 holo; =51.67 avalanche !; =55.42 bolha
+certo | =61.38 bounce
+placar | =72.06 stamp !; =73.49 fail
+loop | =81.51 avalanche !; =87.66 laugh 0.3

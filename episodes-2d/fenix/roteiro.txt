@@ -1,0 +1,30 @@
+arquivo: fenix-animal-que-renasce-narrado
+titulo: O BICHO QUE RENASCE / A FÊNIX
+mundo: castelo, fundo-mar, papel
+heroi: chama
+traje chama: preto2=vermelho, preto=laranja; capa('laranja', 1.1, 1.2, 'amarelo'); cabelo('laranja', 'espeto'); ombreiras('ouro_m', 'vermelho', 6); luvas('amarelo', None, .3); botas('ouro_m', 'vermelho', .7); cinto('ouro_m', 'vermelho', 1)
+cena bicho: O BICHO
+cena como: O TRUQUE
+cena morre: MAS MORRE
+cena fogo: E O FOGO?
+
+# gancho #ff8a3a
+[@castelo; ave-fogo] A Fênix fica velha, pega fogo... e nasce de novo das cinzas! [@fundo-mar; agua-viva; "EXISTE UM!"; !; t"MORA NO MAR*"] Existe um bicho que faz quase isso. E é menor que a sua unha! [@papel; agua-viva>66*.6; ~squint; t"SEM FOGO NENHUM"] Ele não pega fogo. Ele volta a ser bebê. [@castelo; chama:olha*1.45] O Remo, nossa cobaia, quer rejuvenescer... [@castelo; chama:surpresa*1.45; extintor>184] e o Uót já trouxe o extintor.
+
+# bicho #5cd0ff
+[@fundo-mar; agua-viva; "ÁGUA-VIVA"; t"A IMORTAL*"] É uma água-viva pequenininha. O apelido dela é imortal! [@papel; agua-viva>62*.7; polipo>172; "VELHA VIRA BEBÊ"; t"ELA VOLTA*"] Quando fica velha, machucada ou com fome, ela encolhe, gruda no fundo... e vira um bebê de novo. [@papel; relogio(1.); "24 A 36 HORAS"; !; t"EM UM DIA E MEIO"] Isso em um dia e meio, mais ou menos!
+
+# como #c0a0ff
+[@papel; borboleta; "AO CONTRÁRIO"; t"IMAGINA SÓ"] É como se uma borboleta ficasse cansada... e virasse lagarta outra vez! [@papel; pecas-lego; "TROCA DE FUNÇÃO"; t"A CÉLULA MUDA*"] Como? As células trocam de profissão. Uma que era músculo pode virar outra coisa. É desmontar o castelo e fazer um carro com as mesmas peças.
+
+# morre #ff8a8a
+[@fundo-mar; tubarao; agua-viva>66,230*.5; "NHAC!"; !; t"IMORTAL, MAS..."] Então ela nunca morre? Morre sim! Quase todas viram almoço de alguém. [@papel; agua-viva; "DOENÇA TAMBÉM"; xis; t"NÃO É ETERNA*"] Ou ficam doentes. Ela só não precisa morrer de velha.
+
+# fogo #ffb040
+[@selva; fogo>160*.8; pinha>70*.8; "ESPERA O FOGO"; t"E QUEM USA FOGO?"] E quem renasce do fogo de verdade? Um pinheiro! [@papel; pinha(1); "ABRE!"; !; t"A COLA DERRETE*"] A pinha dele é lacrada com uma cola. O incêndio derrete a cola, e a semente cai na terra limpinha. [@campo; arvore-brota; ok; "FLORESTA NOVA"; t"DAS CINZAS*"] A floresta nasce das cinzas. Igualzinho à lenda!
+
+# placar #ffd34d
+Nota do Uót: já existe! [@fundo-mar; agua-viva; ok] Pra uma água-viva. [@castelo; chama:maos*1.4; xis] Você só rejuvenesce no filtro da foto.
+
+# loop #ff8a3a
+[@quarto; chama:festa*1.35; "PARABÉNS!"] E o Remo? Fez aniversário, apagou as velinhas... [@quarto; chama:dorme; "VOLTOU A BEBÊ"; !; t"SÓ NA SONECA*"] e voltou a ser bebê: dormiu às oito da noite! [@noite; chama:pensa*1.45] E você: voltava pra qual idade? [@noite; chama:camera*1.45] Comenta aí.

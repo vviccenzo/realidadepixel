@@ -106,6 +106,9 @@ def chapeu(m, fita=None, aba=11, alto=7, bico=False): return lambda J, P: ([(m, 
 def oculos(m='breu', lente='ferro_'): return lambda J, P: [(m, lambda p: np.maximum(sd_ell(p, J['head'] + J['Rhd'] @ V(0, 1.6, 0), V(7.5, 8, 8.1), J['Rhd']), np.abs((p - J['head'] - J['Rhd'] @ V(0, 1.6, 0)) @ J['Rhd'][:, 1]) - .9))] + [_el(lente, J['head'], (s * 3, 1.5, 7.2), (2.5, 2.1, 1.1), J['Rhd']) for s in (-1, 1)]
 def mascara(m): return lambda J, P: [_el(m, J['head'], (0, -3.6, 1.8), (6.6, 5., 6.9), J['Rhd'])]
 def bolso(m): return lambda J, P: [_cx(m, J['chest'], (s * 6, 3, 7.6), (3., 2.8, .8), .5, J['Rch']) for s in (-1, 1)] + [_cx('ferro_', J['chest'], (s * 6, 4.6, 8.4), (.6, .6, .4), .2, J['Rch']) for s in (-1, 1)]
+def helice_cabeca():
+    """hélice de brinquedo presa no alto da cabeça"""
+    return lambda J, P: [_cx('ouro_m', J['head'], (0, 13.5, 0), (.8, 4.2, .8), .3, J['Rhd']), _cx('amarelo', J['head'], (0, 17.6, 0), (15, .7, 2.4), .5, J['Rhd']), _el('vermelho', J['head'], (0, 18, 0), (2.2, 1.8, 2.2), J['Rhd']), _el('amarelo', J['head'], (0, 9.4, 0), (4.6, 2., 4.6), J['Rhd'])]
 _BASE = (cinto('couro_', 'ferro_'), botas('breu', 'couro_', .42))
 def traje(nome, troca, *pecas):
     """Remo vestido: troca = materiais da roupa; pecas = acessórios. A peça cabelo(...) tira o cabelo original"""

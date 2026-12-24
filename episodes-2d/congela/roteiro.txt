@@ -1,0 +1,30 @@
+arquivo: dia-depois-de-amanha-congelar-em-dias-narrado
+titulo: O MUNDO CONGELA / DEPOIS DE AMANHÃ
+mundo: polo, papel, mar
+heroi: polar
+traje polar: preto2=vermelho, preto=breu; chapeu('vermelho', 'branco_', 7, 8); cachecol('branco_'); luvas('breu', 'vermelho'); botas('couro_', 'branco_', .8); mochila_gas('azul', 'couro_'); cinto('breu', 'ferro_')
+cena rio: O RIO NO MAR
+cena frio: O AR GELADO
+cena tempo: EM QUE TEMPO?
+cena hoje: E AGORA?
+
+# gancho #a0d8ff
+[@cidade-gelo; polar:treme*1.4] No filme O Dia Depois de Amanhã, o mundo congela em dias. [@papel; corrente-mar; "ISSO EXISTE!"; !; t"O MOTIVO É REAL*"] E o motivo existe de verdade: um rio gigante, escondido no mar. [@papel; corrente-mar(1); ~squint; t"E ELE PODE PARAR"] Ele já parou no passado. Vai parar de novo? [@cidade-gelo; polar:olha*1.45] O Remo, nossa cobaia, vestiu três casacos... [@cidade-gelo; polar:surpresa*1.45; fogueirinha>184] e o Uót acendeu uma fogueirinha.
+
+# rio #5cb8ff
+[@papel; corrente-mar; "ÁGUA QUENTE SOBE"; t"UMA ESTEIRA*"] Uma corrente leva água quente dos trópicos até a Europa. Lá, ela esfria, afunda e volta por baixo. Igual a uma esteira. [@papel; lareira-mapa; "AQUECEDOR"; ok; t"O AQUECEDOR DA EUROPA"] Ela funciona como um aquecedor pra Europa. [@mar; geloderrete; "ÁGUA DOCE"; !; t"O QUE ATRAPALHA*"] Se muito gelo derrete, a água doce boia e atrapalha a esteira. Essa parte o filme acertou.
+
+# frio #c0a0ff
+[@polo; tornado>118*.9; "CONGELA NA HORA"; t"A PARTE ERRADA"] Agora, a parte errada. No filme, um ar lá do alto desce tão gelado que congela gente em segundos. [@papel; bomba-pneu; "ESQUENTA!"; !; t"AR ESPREMIDO ESQUENTA*"] Só que ar que desce é espremido, e ar espremido esquenta! Enche um pneu de bicicleta e põe a mão na bomba. Pois é.
+
+# tempo #ffb040
+[@papel; folhinha(10, ANOS); "DÉCADAS"; !; t"NÃO É UMA SEMANA*"] E a velocidade? Se a corrente parasse, o esfriamento levaria décadas, não dias. [@polo; furadeira-gelo; "+7 GRAUS"; t"O GELO GUARDOU TUDO"] Mas o clima já deu pulos: há onze mil e seiscentos anos, a Groenlândia esquentou uns sete graus em poucas décadas. Pro planeta, isso é um piscar.
+
+# hoje #58d090
+[@lab; conta(34, MODELOS); "NESTE SÉCULO?"; t"O QUE DIZEM HOJE"] E agora? Um estudo com trinta e quatro modelos de computador achou improvável ela parar de vez neste século. [@papel; corrente-mar; "MAS ENFRAQUECE"; t"NÃO É PRA RELAXAR*"] Só que ela pode enfraquecer, e isso já bagunça a chuva e o frio de muita gente.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@cidade-gelo; xis; "EM DIAS, NÃO"] Em uma semana, não. O filme apertou o botão de acelerar.
+
+# loop #a0d8ff
+[@quarto; polar:treme*1.35] E o Remo? Achou que a era do gelo tinha chegado... [@quarto; polar:surpresa*1.35; "16 GRAUS"; !; t"ERA O AR-CONDICIONADO*"] e era só o ar-condicionado no dezesseis! [@noite; polar:pensa*1.45] E você: prefere calor demais ou frio demais? [@noite; polar:camera*1.45] Comenta aí.

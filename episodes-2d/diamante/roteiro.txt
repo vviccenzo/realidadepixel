@@ -1,0 +1,30 @@
+arquivo: netuno-planeta-chuva-de-diamante-narrado
+titulo: CHUVA DE DIAMANTE / NETUNO
+mundo: espaco, fundo-netuno, papel
+heroi: garimpo
+traje garimpo: preto2=celeste, preto=breu; chapeu('ouro_m', 'breu', 10, 7); correias('breu', 'ouro_m'); mochila_gas('celeste', 'ferro_'); luvas('couro_', 'ouro_m'); cinto('couro_', 'ouro_m', 4); botas('breu', 'ouro_m', .8)
+cena onde: ONDE FICA
+cena como: A RECEITA
+cena prova: A PROVA
+cena pega: DÁ PRA PEGAR?
+
+# gancho #8ce0ff
+[@fundo-netuno; chuva-diamante; "DIAMANTE!"; !; t"CAI DO CÉU*"] Tem planeta onde deve chover diamante! [@lab; diamante; t"FIZERAM AQUI"] E cientistas já fizeram essa chuva aqui na Terra, com um pedaço de plástico. [@espaco; planeta-azul; ~squint; t"QUEM VAI BUSCAR?"] Então por que ninguém foi buscar? [@espaco; garimpo:boia>118,230*1.2] O Remo, nossa cobaia, já pegou o balde... [@espaco; garimpo:boia>118,230*1.2; balde-azul>184,240*.6] e o Uót fez a conta da viagem.
+
+# onde #5cb8ff
+[@espaco; planeta-azul; "NETUNO"; t"OS GIGANTES GELADOS*"] Acontece em Netuno e em Urano, os planetas mais longe do Sol. [@espaco; planeta-azul>66*.6; sonda>170,220*.7; "SÓ 1 VISITA"; !; t"FAZ MAIS DE 30 ANOS"] Só uma nave passou por lá até hoje. Foi de passagem, e não voltou.
+
+# como #ffb040
+[@papel; molecula; "TEM CARBONO"; t"O INGREDIENTE"] Lá dentro tem metano: uma pecinha de carbono com quatro de hidrogênio. É o gás do fogão, quase. [@fundo-netuno; prensa; "8 MIL KM ABAIXO"; !; t"ESPREMENDO...*"] Uns oito mil quilômetros pra baixo, o peso de tudo em cima esmaga e quebra a pecinha. [@papel; diamante; "SOBRA CARBONO"; ok; t"CARBONO ESPREMIDO*"] O carbono se junta, vira diamante... e cai, igual granizo.
+
+# prova #c0a0ff
+[@lab; laser-alvo; "UM LASER"; t"COMO SABEM?"] Em dois mil e dezessete, cientistas deram duas pancadas de laser num plástico. [@papel; diamante>118,240*.6; "QUASE TUDO VIROU"; !; t"FUNCIONOU!*"] Por um piscar de instante, quase todo o carbono virou diamante. [@papel; olho; ~squint; "INVISÍVEL"; t"TINHA QUE SER GRANDE?"] Só que minúsculo, invisível a olho nu. Nos planetas, com muito mais tempo, podem crescer muito.
+
+# pega #ff8a8a
+[@fundo-netuno; garimpo:recua*1.35; "2.000 KM/H"; !; t"O VENTO DE LÁ*"] Dá pra ir buscar? Primeiro, o vento chega a dois mil quilômetros por hora. [@fundo-netuno; naveta; xis; "SEM CHÃO"; t"NÃO TEM ONDE POUSAR"] Segundo, não tem chão pra pousar. E, onde o diamante cai, a pressão amassa qualquer nave igual latinha.
+
+# placar #ffd34d
+Nota do Uót: já existe! [@fundo-netuno; chuva-diamante; ok] Quase certeza. [@papel; anel>118; xis; "CARO DEMAIS"] Mas o frete não compensa.
+
+# loop #8ce0ff
+[@campo; garimpo:cima*1.35; chuva] E o Remo? Saiu na chuva com o balde aberto... [@campo; garimpo:surpresa*1.35; "ERA GRANIZO"; !; t"DOEU*"] e era só granizo! [@noite; garimpo:pensa*1.45] E você: o que fazia com um balde de diamante? [@noite; garimpo:camera*1.45] Comenta aí.

@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 bounce; =3.53 avalanche !; =14.75 bounce; =15.06 laugh 0.4
+nariz | =17.49 seal; =22.14 avalanche !; =25.07 scan
+camada | =31.08 bounce; =34.15 avalanche !; =38.98 boop
+sopra | =45.40 bounce; =48.67 avalanche !
+nosso | =55.95 bounce; =63.58 bounce
+placar | =68.51 stamp !; =69.94 fail; =71.92 bounce
+loop | =75.30 step; =78.48 avalanche !; =84.05 laugh 0.3

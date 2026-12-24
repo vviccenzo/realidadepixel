@@ -1,0 +1,8 @@
+silencio existe
+gancho | =0.00 avalanche !; =2.80 holo; =7.36 holo; =12.34 splash; =12.65 laugh 0.4
+onde | =15.23 bounce; =19.37 avalanche !
+como | =24.99 bounce; =31.64 avalanche !; =36.54 bounce
+prova | =41.35 bounce; =46.04 avalanche !; =50.01 bounce
+pega | =57.39 avalanche !; =62.40 bounce
+placar | =71.34 stamp !; =72.60 holo; =74.24 bounce
+loop | =80.06 avalanche !; =85.04 laugh 0.3

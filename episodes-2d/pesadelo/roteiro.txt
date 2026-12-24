@@ -1,0 +1,30 @@
+arquivo: hora-do-pesadelo-ficar-sem-dormir-narrado
+titulo: NÃO DURMA! / A HORA DO PESADELO
+mundo: quarto, noite, papel
+heroi: insone
+traje insone: preto2=branco_, preto=celeste; listra('celeste', 0); botas('branco_', 'vermelho', .2); cinto('celeste'); cabelo('marrom', 'espeto'); emblema('celeste', 'circulo', 2, .8)
+cena recorde: O RECORDE
+cena dia1: DIA 1
+cena micro: O APAGÃO
+cena golfinho: O TRAPACEIRO
+
+# gancho #ff5a5a
+[@quarto; insone:treme*1.45; sombra-garra>176] Em A Hora do Pesadelo, quem dorme, morre. Então ninguém pode dormir! [@papel; conta(264, HORAS); "11 DIAS!"; !; t"UM ESTUDANTE TENTOU*"] Quanto tempo dá pra aguentar? Um estudante ficou onze dias. [@papel; cerebro(.3); ~squint; t"MAS O CÉREBRO TRAPACEIA"] Só que o cérebro dele não ficou acordado o tempo todo. [@quarto; insone:ergue*1.45; xicara>184] O Remo, nossa cobaia, já fez café... [@quarto; insone:cansado*1.45] e bocejou antes de o Uót ligar o relógio.
+
+# dia1 #ffb040
+[@noite; insone:cansado*1.4; "24 HORAS"; t"A PRIMEIRA NOITE"] Depois de um dia inteiro acordado, o seu reflexo piora muito. [@cidade; carro-bate; "IGUAL BÊBADO"; !; t"NO VOLANTE, NUNCA*"] É como se você tivesse bebido além do limite pra dirigir! [@quarto; insone:olha*1.45; sombra-garra(1)>176; "VÊ COISA"; t"DEPOIS, PIORA"] Mais uns dias, e começam a irritação, o esquecimento... e as coisas que não estão lá.
+
+# recorde #5cd0ff
+[@sala; folhinha(1964); "264 HORAS"; t"O RECORDE FAMOSO*"] O estudante fez isso em mil novecentos e sessenta e quatro, com médico do lado. [@papel; livro-x; "PROIBIDO"; xis; t"O LIVRO PAROU"] Hoje, o livro dos recordes não aceita mais ninguém tentando. É perigoso demais. [@quarto; insone:deita; "INSÔNIA"; !; t"O PREÇO VEIO DEPOIS*"] E ele contou que, décadas depois, veio uma insônia terrível.
+
+# micro #c0a0ff
+[@papel; cerebro(.2); "DESLIGA SOZINHO"; t"O MICROSSONO"] E o truque do cérebro? Quando você não dorme, ele dorme por você. [@quarto; insone:cansado*1.45; "3 SEGUNDOS"; !; t"DE OLHO ABERTO*"] São apagões de poucos segundos, às vezes de olho aberto. Você nem percebe. O monstro do filme só precisava esperar.
+
+# golfinho #58d0c0
+[@fundo-mar; golfinho; "METADE DORME"; !; t"QUEM CONSEGUE?*"] Quem venceria o filme é o golfinho! Ele dorme com metade do cérebro de cada vez. [@papel; cerebro(.5); "UM LADO POR VEZ"; ok; t"REVEZAMENTO"] Um lado descansa umas horas, o outro vigia. Depois troca.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@quarto; insone:dorme; xis] Uma hora, o cérebro apaga. Dorme, que no sonho você resolve.
+
+# loop #ff5a5a
+[@quarto; insone:corre*1.35] E o Remo? Aguentou firme... [@quarto; insone:dorme; "5 MINUTOS"; !; t"RECORDE DELE*"] por cinco minutos! [@noite; insone:pensa*1.45] E você: qual foi a sua noite mais longa acordado? [@noite; insone:camera*1.45] Comenta aí.

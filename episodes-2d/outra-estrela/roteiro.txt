@@ -1,0 +1,29 @@
+arquivo: interestelar-viagem-ate-outra-estrela-narrado
+titulo: ATÉ OUTRA ESTRELA / INTERESTELAR
+mundo: espaco, papel, noite
+heroi: astronauta
+cena longe: A DISTÂNCIA
+cena sonda: A MAIS LONGE
+cena rapida: A MAIS RÁPIDA
+cena dobra: O ATALHO
+
+# gancho #8cb8ff
+[@espaco; naveta>40,240>180,230] Em Interestelar, a nave chega em outra galáxia em dois anos. [@papel; conta(73000, ANOS); "73 MIL ANOS!"; !; t"NA VIDA REAL...*"] Na vida real, só até a estrela vizinha... seriam setenta e três mil anos. [@espaco; buraco-verme; ~squint; t"TEM ATALHO?"] Existe um atalho? Mais ou menos. [@espaco; astronauta:boia>118,230*1.2] O Remo, nossa cobaia, já fez a mala... [@espaco; astronauta:boia>118,230*1.2; relogio(1.)>180,200*.6] e o Uót levou lanche pra setenta mil anos.
+
+# longe #5cd0ff
+[@espaco; estrela-luz; "4,24 ANOS-LUZ"; t"A VIZINHA*"] A estrela mais perto, fora o Sol, fica a quatro anos-luz e pouco. Parece pertinho? [@papel; escala-luz; "SOL = 1 GRÃO"; t"NUMA ESCALA MENOR"] Imagina o Sol do tamanho de um grão de areia. [@papel; escala-luz(1); "29 KM!"; !; t"A VIZINHA É OUTRO GRÃO*"] A estrela vizinha seria outro grão... a vinte e nove quilômetros! E, no meio, quase nada.
+
+# sonda #ffb040
+[@espaco; sonda; "DESDE 1977"; t"A MAIS DISTANTE*"] A nave que foi mais longe saiu em mil novecentos e setenta e sete. [@papel; terra>60*.6; sonda>170,240*.7; "1 DIA-LUZ"; !; t"QUASE 50 ANOS VOANDO"] Voando há quase cinquenta anos, ela está a um dia-luz daqui. [@papel; folhinha(1, DIA)>66; folhinha(4, ANOS)>168; "1 DIA DE 4 ANOS"; t"FALTA MUITO*"] Um dia... de uma viagem de quatro anos. E isso na velocidade da luz!
+
+# rapida #ff8a5a
+[@espaco; sol>70,230; sonda(1)>170,220*.7; "690 MIL KM/H"; !; t"E A MAIS RÁPIDA?*"] A mais rápida passou dos seiscentos e noventa mil por hora, caindo perto do Sol. [@papel; terra>66*.7; "4 MINUTOS"; t"A VOLTA AO MUNDO"] Dava a volta na Terra em menos de quatro minutos! [@papel; conta(6600, ANOS); "6.600 ANOS"; xis; t"E AINDA ASSIM...*"] E, mesmo assim, até a estrela vizinha: uns seis mil e seiscentos anos.
+
+# dobra #c0a0ff
+[@papel; papel-dobra; "DOBRA O ESPAÇO"; t"O ATALHO DO FILME*"] O filme usa um atalho: dobrar o espaço, como dobrar uma folha e furar com o lápis. Em vez de andar a folha toda, você passa pelo furo. [@espaco; buraco-verme; "NINGUÉM ACHOU"; xis; t"FALTA UMA COISA"] A matemática até permite. Mas precisava de uma energia negativa que ninguém sabe fabricar.
+
+# placar #ffd34d
+Nota do Uót: impossível, por enquanto! [@espaco; naveta; xis] Só dá pra ir se você topar que quem chega é seu bisneto... do bisneto do bisneto.
+
+# loop #8cb8ff
+[@espaco; astronauta:dorme>118,250*1.2; "ZZZ..."] E o Remo? Dormiu setenta e três mil anos na nave... [@espaco; astronauta:surpresa>118,300*1.2; "ESQUECEU A CHAVE"; !; t"TEM QUE VOLTAR*"] e esqueceu a chave de casa! [@noite; astronauta:pensa*1.45] E você: ia, sabendo que não volta? [@noite; astronauta:camera*1.45] Comenta aí.

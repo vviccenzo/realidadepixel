@@ -1,0 +1,30 @@
+arquivo: a-origem-conversar-com-quem-sonha-narrado
+titulo: DENTRO DO SONHO / A ORIGEM
+mundo: quarto, noite, papel
+heroi: ladino
+traje ladino: preto2=breu, preto=cinza_; lapela('branco_'); gola('branco_'); capa('cinza_', .6, .7); cinto('breu', 'ouro_m'); luvas('couro_', None, .2); botas('breu', None, .3); cabelo('ouro_m', 'espeto')
+cena sinal: O SINAL
+cena conta: 8 MENOS 6
+cena ouve: COMO CHEGA LÁ
+cena planta: PLANTAR IDEIA
+
+# gancho #8cb8ff
+[@quarto; ladino:dorme; pecinha>184,240] Em A Origem, eles entram no sonho dos outros. [@lab; dorminhoco; "CONVERSARAM!"; !; t"COM QUEM DORMIA*"] E cientistas já conversaram com gente sonhando. Pergunta e resposta, na hora! [@papel; olho; ~squint; t"MAS SEM ABRIR A BOCA"] E a pessoa respondeu sem acordar. Como? [@quarto; ladino:pensa*1.45] O Remo, nossa cobaia, foi tirar uma soneca... [@quarto; ladino:deita; ~squint] e o Uót ficou do lado, fazendo pergunta.
+
+# sinal #5cd0ff
+[@papel; olho; "O OLHO MEXE"; t"O CORPO TRAVA"] Quando você sonha, o corpo fica travado, pra não sair correndo de verdade. Mas o olho continua solto. [@lab; dorminhoco; ecg>172,220*.6; "ESQUERDA, DIREITA"; ok; t"A SENHA*"] Então combinaram uma senha: percebeu que é sonho? Mexe o olho de um lado pro outro. Os aparelhos mostram.
+
+# conta #ffb040
+[@lab; dorminhoco; "8 - 6 = ?"; t"A PERGUNTA*"] Aí perguntaram, no sonho: quanto é oito menos seis? [@papel; olho; "DUAS VEZES"; !; t"A RESPOSTA: 2!*"] E o olho mexeu duas vezes. Certo! [@papel; barras(NADA=80, CERTO=20); "1 EM CADA 5"; t"NEM SEMPRE DÁ"] Foram trinta e seis pessoas. Mas calma: só uns vinte por cento das perguntas tiveram a resposta certa. Na maioria, silêncio.
+
+# ouve #c0a0ff
+[@papel; radio-sonho; "PELO RÁDIO"; !; t"A PERGUNTA VIRA CENA*"] E o mais legal é como a pergunta chega lá dentro. Para um deles, saiu do rádio do carro! [@noite; ladino:cima*1.4; "VOZ DO CÉU"; t"OU DE NARRADOR"] Para outro, era um narrador falando do céu, igual em filme. O sonho disfarça o que vem de fora.
+
+# planta #ff8a8a
+[@papel; cerebro(.4); semente>172; "PLANTAR IDEIA?"; t"E A PARTE DO FILME?"] E plantar uma ideia, como no filme? [@papel; semente; "NINGUÉM FEZ"; xis; t"CONVERSAR, SIM. MANDAR, NÃO*"] Ninguém fez. Dá pra perguntar, tocar um som, dar uma dica. Controlar o sonho do outro, não. Pode dormir tranquilo.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@lab; dorminhoco; ok] Conversar, dá. [@quarto; ladino:maos*1.4; xis] Roubar segredo, não.
+
+# loop #8cb8ff
+[@quarto; ladino:dorme; "QUANTO É 2+2?"] E o Remo? O Uót perguntou quanto é dois mais dois... [@quarto; ladino:festa*1.45; "PIZZA!"; !; t"RESPONDEU DORMINDO*"] e ele respondeu: pizza! [@noite; ladino:pensa*1.45] E você: qual sonho se repete com você? [@noite; ladino:camera*1.45] Comenta aí.

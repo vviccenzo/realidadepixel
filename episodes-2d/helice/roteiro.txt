@@ -1,0 +1,31 @@
+arquivo: doraemon-helice-na-cabeca-narrado
+titulo: HÉLICE NA CABEÇA / DORAEMON
+grafia: DORAÊMON=DORAEMON
+mundo: ceu-alto, campo, papel
+heroi: gato
+traje gato: preto2=azul, preto=azul; emblema('branco_', 'circulo', 3, 1.2); cinto('vermelho', 'ouro_m'); gola('vermelho'); luvas('branco_'); botas('branco_', None, .3); helice_cabeca()
+cena gira: QUEM GIRA?
+cena pescoco: O PESCOÇO
+cena real: O DE VERDADE
+cena drone: HOJE
+
+# gancho #5cb8ff
+[@ceu-alto; gato:voa>60,240>150,230*1.2] O Doraêmon põe uma helicezinha na cabeça e sai voando! [@campo; helice; "CABE NA MÃO"; t"SERÁ QUE DÁ?*"] Ela cabe na palma da mão. Dá pra voar com isso? [@papel; helicopedal; !; "JÁ VOARAM!"; t"MAS FOI ASSIM..."] Com força humana, já voaram. Mas a hélice era um pouquinho maior. [@campo; gato:cima*1.4] O Remo, nossa cobaia, já ligou o botão... [@campo; gato:segura*1.4; capacete>188*.6] e o Uót está segurando o pé dele.
+
+# gira #ffb040
+[@papel; helice; "GIRA PRA CÁ"; t"PROBLEMA NÚMERO 1"] Hélice gira prum lado. E quem está embaixo? [@campo; gato:danca*1.4; "E VOCÊ PRA LÁ"; !; t"VIROU PIÃO*"] Gira pro outro! Você vira um pião. [@papel; helicoptero; "A HÉLICE DE TRÁS"; ok; t"PRA ISSO ELA SERVE"] É por isso que o helicóptero tem aquela hélice pequena no rabo: ela segura o giro.
+
+# pescoco #ff8a8a
+[@papel; pescoco; "CABEÇA: 5 KG"; t"PROBLEMA NÚMERO 2"] Agora o pescoço. Ele foi feito pra equilibrar uma cabeça de cinco quilos. [@campo; gato:pula*1.35; "PUXA 70 KG"; !; t"PENDURADO*"] Voando assim, ele carrega o corpo inteiro... pendurado! [@papel; coluna; xis; t"NEM PENSAR"] Catorze vezes mais do que ele está acostumado. Sua coluna pediu pra sair.
+
+# real #58d090
+[@campo; helicopedal; "2013"; t"O PEDAL QUE VOOU"] Em dois mil e treze, um homem pedalou... e subiu! [@papel; conta(64, SEGUNDOS); "3,3 METROS"; !; t"64 SEGUNDOS NO AR*"] Foram sessenta e quatro segundos no ar, a mais de três metros do chão. [@papel; helicopedal; "47 METROS"; t"DE PONTA A PONTA*"] Sabe o tamanho? Quarenta e sete metros de ponta a ponta. É quase meio campo de futebol, com quatro hélices!
+
+# drone #c0a0ff
+[@papel; helice>62; helicopedal>150*.8; "GRANDE E LENTA"; t"POR QUE TÃO GRANDE?"] Por quê? Porque perna humana é fraca. Com pouca força, só empurrando muito ar, bem devagar. Hélice pequena precisa girar feito louca, com um motor enorme.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@papel; helice; xis] Na cabeça, só serve de ventilador.
+
+# loop #5cb8ff
+[@campo; gato:festa*1.35] E o Remo? Ligou no máximo... [@campo; peruca>118,210; "VOOU O CABELO"; !; t"SÓ O CABELO*"] e quem decolou foi a peruca! [@noite; gato:pensa*1.45] E você: qual invenção do Doraêmon queria ter? [@noite; gato:camera*1.45] Comenta aí.

@@ -1,0 +1,31 @@
+arquivo: doraemon-porta-magica-teletransporte-narrado
+titulo: A PORTA MÁGICA / DORAEMON
+grafia: DORAÊMON=DORAEMON
+mundo: quarto, praia, papel
+heroi: viajante
+traje viajante: preto2=celeste, preto=marrom; mochila_gas('laranja', 'couro_'); chapeu('celeste', 'branco_', 8, 6); cinto('couro_', 'ouro_m'); luvas('branco_', None, .1); botas('marrom', 'couro_', .5); cachecol('vermelho')
+cena feito: JÁ FIZERAM?
+cena copia: O SCANNER
+cena envio: O ENVIO
+cena quem: QUEM CHEGA?
+
+# gancho #ff8ac0
+[@quarto; porta-magica>150; viajante:anda>40>120*1.2] Você abre a porta no quarto... [@praia; porta-magica>66; viajante:festa>150*1.2] e sai na praia! É a porta mágica do Doraêmon. [@papel; atomo; "JÁ EXISTE!"; !; t"TELETRANSPORTE REAL*"] Teletransporte já existe de verdade. [@papel; atomo>66,260*.6; ~squint; t"MAS É BEM MENOR"] Só que não leva você. Leva uma coisinha bem menor. [@quarto; viajante:olha*1.45] O Remo, nossa cobaia, já fez a mala... [@quarto; viajante:surpresa*1.45; mochila>184] e o Uót quer saber quem limpa a areia.
+
+# feito #5cd0ff
+[@espaco; satelite; "1.400 KM"; !; t"O RECORDE*"] Em dois mil e dezessete, cientistas chineses fizeram isso da Terra até um satélite: mil e quatrocentos quilômetros! [@papel; brilho(118, 240, 50, ouro2); "UM GRÃO DE LUZ"; t"O QUE VIAJOU?"] Mas o que viajou foi o estado de um grão de luz. Não a coisa: a receita da coisa.
+
+# copia #ffb040
+[@lab; viajante:parado*1.4; "ESCANEAR"; t"E SE FOSSE VOCÊ?*"] Pra mandar você, a máquina precisa anotar cada pedacinho do seu corpo. [@papel; conta(7, OCTILHÕES); "DE ÁTOMOS"; !; t"7 COM 27 ZEROS*"] São uns sete octilhões de átomos. É o número sete com vinte e sete zeros! [@papel; pote-areia; "MAIS QUE GRÃOS"; t"NEM AS PRAIAS TODAS"] Tem mais átomo em você do que grão de areia no planeta inteiro.
+
+# envio #ff8a8a
+[@quarto; tv; "ENVIANDO..."; t"QUANTO DEMORA?"] Estudantes de física fizeram a conta do envio, com uma conexão muito mais rápida que a sua. [@papel; ampulheta; "QUATRILHÕES!"; !; t"DE ANOS*"] Deu quase cinco quatrilhões de anos. [@espaco; relogio(1.); t"350 MIL UNIVERSOS"] É umas trezentas e cinquenta mil vezes a idade do universo! Dava pra ir a pé. E voltar.
+
+# quem #c0a0ff
+[@lab; viajante:parado>62*1.2; viajante:parado>172*1.2; "QUAL É VOCÊ?"; t"A PARTE ESTRANHA*"] E tem o detalhe mais estranho: nesse processo, o original é apagado. [@quarto; porta-magica>158*.9; viajante:pensa>62*1.2; ~squint; "CÓPIA?"; t"VOCÊ ENTRAVA?"] Quem sai do outro lado tem a sua cara e as suas memórias. Mas é você... ou uma cópia?
+
+# placar #ffd34d
+Nota do Uót: impossível! [@papel; atomo; ok] Um grão de luz, dá. [@quarto; porta-magica; xis] Você com mala, não.
+
+# loop #ff8ac0
+[@quarto; porta-magica>150; viajante:puxa>70*1.2] E o Remo? Abriu a porta correndo... [@banheiro; viajante:surpresa*1.4; "ERA O BANHEIRO"; !; t"PORTA ERRADA*"] e era a do banheiro! [@noite; viajante:pensa*1.45] E você: pra onde ia agora mesmo? [@noite; viajante:camera*1.45] Comenta aí.

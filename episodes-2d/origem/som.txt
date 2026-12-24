@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 boing; =3.25 avalanche !; =15.47 laugh 0.4
+sinal | =18.69 bounce; =25.65 boop
+conta | =33.60 boop; =37.56 avalanche !; =41.30 scan
+ouve | =50.47 avalanche !; =56.38 bounce
+planta | =63.32 bounce; =66.10 bounce
+placar | =77.24 stamp !; =78.43 boop; =80.26 fail
+loop | =82.79 stamp; =86.32 avalanche !; =91.69 laugh 0.3

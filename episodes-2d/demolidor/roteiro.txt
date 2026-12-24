@@ -1,0 +1,30 @@
+arquivo: demolidor-enxergar-com-som-narrado
+titulo: VER COM O SOM / DEMOLIDOR
+mundo: noite, cidade, papel
+heroi: vigia
+traje vigia: preto2=vermelho, preto=vermelho; chapeu('vermelho', 'breu', 6, 7); mascara('vermelho'); luvas('breu', 'vermelho'); botas('breu', 'vermelho', .8); cinto('breu', 'ferro_', 2); emblema('breu', 'losango', 3, .8)
+cena clique: O ESTALO
+cena bicho: O BICHO MESTRE
+cena cerebro: O CÉREBRO
+cena voce: E VOCÊ?
+
+# gancho #ff5a5a
+[@noite; vigia:ergue*1.45] O Demolidor é cego... e desvia de tudo só ouvindo. [@papel; orelha; "EXISTE!"; !; t"TEM GENTE QUE FAZ*"] Isso não é só gibi: tem gente que enxerga com o som! [@cidade; vigia:anda>50>150*1.35; "TLEC!"; t"COM A LÍNGUA?"] E o segredo é um estalo com a língua. [@quarto; vigia:cego*1.45] O Remo, nossa cobaia, apagou a luz... [@quarto; vigia:cego*1.45; cadeira>184; ~squint] e o Uót tirou a cadeira da frente. Ou quase.
+
+# clique #5cd0ff
+[@papel; eco; "BATE E VOLTA"; t"COMO FUNCIONA"] A pessoa estala a língua: tlec! O som bate nas coisas e volta. [@papel; eco(1); "LONGE DEMORA"; t"O ECO CONTA TUDO*"] Voltou rápido? Está perto. Voltou fraco? É macio, tipo um arbusto. [@campo; vigia:aponta>60*1.3; carro>170; "3 GRAUS"; ok; t"PRECISÃO*"] Quem treinou a vida toda acerta a direção com erro de uns três graus. É a largura de dois dedos com o braço esticado! 
+
+# bicho #58d0c0
+[@fundo-mar; golfinho; "CLIQUES"; t"O MESTRE DISSO"] O golfinho faz isso o dia inteiro. Solta cliques e escuta o eco. [@noite; morcego; "NO ESCURO"; ok; t"E O MORCEGO TAMBÉM"] O morcego também. Assim ele pega um mosquito no ar, na escuridão total.
+
+# cerebro #ffb040
+[@papel; cerebro(.7); "ÁREA DA VISÃO"; !; t"A PARTE INCRÍVEL*"] Agora o mais incrível. Num exame, o eco acendeu a parte do cérebro que cuida da visão! [@papel; olho>62*.8; orelha>172*.7; "SOM VIRA VISTA"; t"ELE REAPROVEITA"] O cérebro não deixa essa parte parada. Ele usa pra ver... com o ouvido.
+
+# voce #c0a0ff
+[@lab; vigia:cego*1.4; folhinha(10, SEMANAS)>180,230; "10 SEMANAS"; t"DÁ PRA APRENDER?*"] E dá pra aprender! Num estudo, gente cega e gente que enxerga treinou dez semanas... e todo mundo melhorou. [@lab; grafico(satura, TREINO); "DE 21 A 79 ANOS"; t"QUALQUER IDADE"] Tinha gente de vinte e um a setenta e nove anos!
+
+# placar #ffd34d
+Nota do Uót: já existe! [@papel; eco; ok] Com treino, dá. [@noite; vigia:ninja*1.4; xis] Lutar com dez ninjas assim... é outra história.
+
+# loop #ff5a5a
+[@quarto; vigia:anda>40>140*1.35] E o Remo? Estalou a língua a noite inteira... [@quarto; cachorro; "ELE VEIO!"; !; t"TODOS OS CACHORROS*"] e só atraiu os cachorros da rua! [@noite; vigia:pensa*1.45] E você: acharia o seu quarto no escuro? [@noite; vigia:camera*1.45] Comenta aí.

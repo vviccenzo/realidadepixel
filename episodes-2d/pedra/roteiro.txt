@@ -1,0 +1,31 @@
+arquivo: pedra-filosofal-viver-para-sempre-narrado
+titulo: VIVER PRA SEMPRE / HARRY POTTER
+grafia: RÉRRI=HARRY; PÓTER=POTTER
+mundo: castelo, fundo-mar, papel
+heroi: alquimista
+traje alquimista: preto2=roxo, preto=breu; capa('roxo', 1.1, 1.1, 'ouro_m'); chapeu('roxo', 'ouro_m', 12, 14, True); oculos('breu', 'ouro_m'); cinto('ouro_m', 'vermelho', 2); luvas('couro_', None, .2); saiote('roxo', 14, True, 'ouro_m')
+cena gente: O RECORDE
+cena tubarao: 392 ANOS
+cena lento: O SEGREDO
+cena freio: O NOSSO LIMITE
+
+# gancho #ff6a8a
+[@castelo; pedra-magica; t"O ELIXIR"] Em Rérri Póter, uma pedra vermelha faz você viver pra sempre. [@fundo-mar; tubarao; "392 ANOS!"; !; t"SEM PEDRA NENHUMA*"] E no fundo do mar tem um bicho que pode ter nascido na época dos navegadores. Vivo! [@castelo; alquimista:pensa*1.45; ~squint] Qual é o segredo dele? [@castelo; alquimista:festa*1.45] O Remo, nossa cobaia, já bebeu um elixir... [@castelo; alquimista:surpresa*1.45; garrafa>184] e o Uót avisou que era suco de uva.
+
+# gente #ffb040
+[@sala; folhinha(122, ANOS); "122 ANOS"; !; t"A PESSOA MAIS VELHA*"] A pessoa que mais viveu chegou a cento e vinte e dois anos. Uma francesa. [@papel; torre-paris; "VIU CONSTRUIR"; t"NASCEU EM 1875"] Quando ela tinha catorze anos, inauguraram a torre Eiffel. E ela viu a internet nascer!
+
+# tubarao #5cd0ff
+[@fundo-mar; tubarao; "GROENLÂNDIA"; t"O CAMPEÃO*"] Mas o campeão com ossinhos... sem ossinhos, aliás, é o tubarão da Groenlândia. [@papel; olho; "IDADE PELO OLHO"; t"COMO SOUBERAM?"] Cientistas mediram a idade pelo miolo do olho dele, que nunca é trocado. [@papel; barras(GENTE=122, TUBARÃO=392); "UNS 392 ANOS"; !; t"PODE VARIAR 120*"] Deu uns trezentos e noventa e dois anos, com uma folga de cento e vinte pra mais ou pra menos.
+
+# lento #58d0c0
+[@fundo-mar; tubarao; "TUDO DEVAGAR"; t"VIVE EM CÂMERA LENTA*"] O segredo? Ele faz tudo devagar. Água gelada, corpo lento, crescimento de um centímetro por ano. [@papel; folhinha(150, ANOS); "ADULTO AOS 150"; !; t"ADOLESCENTE POR SÉCULOS"] Só vira adulto perto dos cento e cinquenta! Imagina ser adolescente por um século e meio.
+
+# freio #ff8a8a
+[@papel; dna(1); "COPIA E COPIA"; t"POR QUE ENVELHECEMOS?"] Já o seu corpo troca de peças o tempo todo. [@papel; diario; "CÓPIA DA CÓPIA"; xis; t"IGUAL A XEROX*"] E cada troca é uma cópia da cópia: vai ficando borrada. Não existe um botão que conserta tudo de uma vez. Por isso nenhum elixir funcionou.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@castelo; pedra-magica; xis] Pra sempre, não. [@fundo-mar; tubarao; ok] Quatro séculos, só se você topar ser um tubarão bem lento.
+
+# loop #ff6a8a
+[@quarto; alquimista:cansado*1.4; "BEM DEVAGAR"] E o Remo? Resolveu viver devagar igual ao tubarão... [@cidade; alquimista:surpresa*1.35; relogio(1.)>180,220*.6; "ATRASADO!"; !; t"PERDEU O ÔNIBUS*"] e chegou atrasado em tudo! [@noite; alquimista:pensa*1.45] E você: queria viver quantos anos? [@noite; alquimista:camera*1.45] Comenta aí.

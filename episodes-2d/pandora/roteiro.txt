@@ -1,0 +1,30 @@
+arquivo: avatar-pandora-existe-narrado
+titulo: PANDORA EXISTE? / AVATAR
+mundo: espaco, selva-noite, papel
+heroi: azulao
+traje azulao: preto2=celeste, preto=celeste; cabelo('breu', 'longo'); saiote('couro_', 8, False); correias('couro_', 'ouro_m', False); luvas('celeste', None, .1); botas('celeste', None, .2); gola('ouro_m'); cinto('couro_', 'verde')
+cena endereco: O ENDEREÇO
+cena achado: O ACHADO
+cena montanha: A MONTANHA
+cena luz: O BRILHO
+
+# gancho #5cd0ff
+[@selva-noite; montanha-voa>158,205*.75; azulao:cima>48*1.3] Pandora, do Avatar: floresta que brilha e montanha que flutua. [@espaco; planeta-anel; "TEM ALGO LÁ!"; !; t"NO MESMO ENDEREÇO*"] E um telescópio achou sinal de um planeta gigante... bem no endereço do filme! [@papel; ima; ~squint; t"E A MONTANHA?"] E a montanha voadora? Dá pra fazer com ímã? [@selva-noite; azulao:olha*1.45] O Remo, nossa cobaia, já se pintou de azul... [@selva-noite; azulao:surpresa*1.45; ~squint] e o Uót avisou que a tinta não sai.
+
+# endereco #ffb040
+[@espaco; planeta-anel; pandora-lua>66,250; "ALFA CENTAURI"; t"FICA AQUI*"] No filme, Pandora é a lua de um planetão, em Alfa Centauri. [@papel; estrela-luz; "4 ANOS-LUZ"; t"É A VIZINHA DO SOL"] Essa estrela existe, e é da turma mais perto da gente: uns quatro anos-luz.
+
+# achado #58d090
+[@espaco; telescopio; "2025"; !; t"O TELESCÓPIO VIU*"] Em dois mil e vinte e cinco, o telescópio James Webb viu um pontinho do lado dela. Pode ser um planeta gigante de gás, do peso de Saturno. [@espaco; planeta-anel; "FALTA CONFIRMAR"; ~squint; t"MAS SUMIU!"] Só que, quando olharam de novo, ele não estava lá. Pode ter passado pra perto da estrela. Ainda falta confirmar. [@espaco; pandora-lua; "E A LUA?"; t"UMA LUA HABITADA?"] Uma lua em volta dele? Ninguém consegue ver ainda.
+
+# montanha #c0a0ff
+[@papel; ima-flutua; "FLUTUA MESMO"; ok; t"ISSO EXISTE*"] Agora, a montanha. Existe um material que, bem gelado, flutua em cima de um ímã. Tem trem que anda assim! [@papel; montanha-voa; "ÍMÃ GIGANTE"; !; t"SÓ QUE PESA...*"] Estudantes fizeram a conta pra montanha: o ímã do planeta teria que ser muito mais forte do que no filme. [@selva-noite; azulao:segura*1.4; "PREGO VOANDO"; xis; t"IA DAR RUIM"] Aí, qualquer faca, helicóptero ou panela saía voando junto!
+
+# luz #58d0c0
+[@noite; vagalume; "VAGA-LUME"; t"E O BRILHO?"] E o brilho no escuro? Esse a Terra já tem. [@fundo-mar; agua-viva; "NO FUNDO DO MAR"; ok; t"PANDORA É AQUI*"] Vaga-lume, cogumelo, água-viva... No fundo do mar, a maioria dos bichos brilha! Pandora de verdade está embaixo da água.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@espaco; planeta-anel; ok] Planeta, talvez. [@papel; montanha-voa; xis] Montanha voadora, não.
+
+# loop #5cd0ff
+[@quarto; azulao:festa*1.35] E o Remo? Tentou tirar a tinta azul no banho... [@banheiro; azulao:surpresa*1.35; "FICOU VERDE"; !; t"AGORA É OUTRO FILME*"] e ficou verde! [@noite; azulao:pensa*1.45] E você: moraria em Pandora? [@noite; azulao:camera*1.45] Comenta aí.

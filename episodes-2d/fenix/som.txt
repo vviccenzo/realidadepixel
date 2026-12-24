@@ -1,0 +1,8 @@
+silencio existe
+gancho | =0.00 explosion; =4.37 avalanche !; =9.06 bolha; =15.65 laugh 0.4
+bicho | =18.01 bolha; =22.45 bolha; =28.34 avalanche !
+como | =31.61 bounce; =36.30 bounce
+morre | =46.63 avalanche !; =52.71 bolha
+fogo | =57.46 bounce; =61.36 avalanche !; =67.76 bounce
+placar | =73.65 stamp !; =74.90 bolha; =76.58 fail
+loop | =79.79 bounce; =83.36 avalanche !; =89.38 laugh 0.3

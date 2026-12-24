@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 step; =5.47 avalanche !; =8.94 holo; =14.44 holo; =14.77 laugh 0.4
+pulo | =18.16 holo; =23.31 avalanche !; =29.08 bounce
+chute | =34.30 seal; =41.12 avalanche !; =48.09 fail
+curva | =55.03 bounce; =60.99 avalanche !; =65.38 bounce
+corre | =70.54 bounce; =76.81 avalanche !
+placar | =83.65 stamp !; =84.84 holo; =87.54 fail
+loop | =90.01 step; =93.21 avalanche !; =100.56 laugh 0.3

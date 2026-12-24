@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 whoosh; =3.76 avalanche !; =8.45 holo; =14.24 scan; =14.54 laugh 0.4
+longe | =17.73 holo; =23.64 boop; =26.46 avalanche !
+sonda | =33.34 holo; =37.22 avalanche !; =40.98 stamp
+rapida | =46.87 avalanche !; =51.64 holo; =54.82 fail
+dobra | =60.10 bounce; =69.02 bounce
+placar | =76.55 stamp !; =78.76 fail
+loop | =83.94 bounce; =87.45 avalanche !; =92.79 laugh 0.3

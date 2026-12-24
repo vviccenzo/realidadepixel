@@ -1,8 +1,8 @@
 silencio impossível
 gancho | =0.00 rumble; =4.55 avalanche !; =9.80 rumble; =17.24 laugh 0.4
 pequeno | =19.45 bounce; =23.28 rumble; =28.80 bounce; =31.71 avalanche !
-grande | =35.81 avalanche !; =38.24 thud; =44.58 bounce; =47.31 bounce; =50.69 avalanche !
-tempo | =56.25 bounce; =60.75 bounce; =63.39 avalanche !; =67.63 bounce
-perto | =70.93 holo; =75.48 zap; =80.01 bounce
-placar | =83.46 stamp !; =84.89 bounce
-loop | =93.14 avalanche !; =99.61 laugh 0.3
+grande | =35.86 avalanche !; =38.29 thud; =44.63 bounce; =47.36 bounce; =50.74 avalanche !
+tempo | =56.30 bounce; =60.80 bounce; =63.44 avalanche !; =67.68 bounce
+perto | =70.98 holo; =75.53 whoosh; =80.06 bounce
+placar | =83.51 stamp !; =84.94 bounce
+loop | =93.18 avalanche !; =99.65 laugh 0.3

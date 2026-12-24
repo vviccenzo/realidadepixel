@@ -1,0 +1,31 @@
+arquivo: mandalorian-mochila-a-jato-narrado
+titulo: MOCHILA A JATO / THE MANDALORIAN
+grafia: MANDALÓRIAN=MANDALORIAN
+mundo: canyon, campo, papel
+heroi: cacador
+traje cacador: preto2=ferro_, preto=marrom; chapeu('ferro_', 'breu', 6, 8); mascara('ferro_'); ombreiras('ferro_', 'marrom', 6); mochila_gas('ferro_', 'couro_'); correias('couro_', 'ferro_', True, True); cinto('couro_', 'ferro_', 3); luvas('couro_', 'ferro_'); botas('couro_', 'ferro_', .8)
+cena existe: O TRAJE
+cena costas: SÓ NAS COSTAS
+cena tempo: O TANQUE
+cena uso: PRA QUE SERVE
+
+# gancho #ffb040
+[@canyon; cacador:voa>60,290>140,232*1.35; $whoosh] O Mandalórian aperta um botão, e a mochila leva ele pro céu. [@papel; mochila-jato(1); "136 KM/H!"; !; t"JÁ VOAM ASSIM*"] Na vida real já tem gente voando assim: a cento e trinta e seis por hora! [@papel; mochila-jato>66*.7; ~squint; t"MAS NÃO É NAS COSTAS"] Só que o segredo não está nas costas. [@canyon; cacador:aponta*1.4] O Remo, nossa cobaia, já ligou o motor... [@canyon; cacador:surpresa*1.4; extintor>184] e o Uót trouxe o extintor.
+
+# existe #5cd0ff
+[@campo; traje-jato; "5 TURBINAS"; t"O TRAJE REAL*"] Um inventor inglês fez um traje com cinco turbininhas. Duas em cada braço, e uma nas costas. [@papel; barras(CARRO=100, TRAJE=1000); "1.000 CAVALOS"; !; t"A FORÇA*"] Juntas, elas têm uns mil cavalos. É a força de dez carros populares! [@papel; traje-jato; "27 KG"; t"PESA COMO UMA MALA"] E tudo pesa vinte e sete quilos, igual a uma mala de viagem.
+
+# costas #ff8a8a
+[@papel; balanca-vassoura; "TOMBA!"; t"POR QUE NÃO SÓ ATRÁS?"] Por que não só nas costas, igual ao filme? Tenta equilibrar uma vassoura na ponta do dedo. Ela tomba. [@papel; tripe; "3 APOIOS"; ok; t"IGUAL UM TRIPÉ*"] Com jato nos dois braços e nas costas, você vira um tripé de ar. [@campo; cacador:flexao*1.3; "OS BRAÇOS MANDAM"; t"PRA DIRIGIR*"] E pra virar? É só mexer os braços. Quem pilota é o seu corpo.
+
+# tempo #c0a0ff
+[@papel; ampulheta; "1 A 4 MINUTOS"; !; t"O PROBLEMA*"] Agora, o problema: um voo dura de um a quatro minutos. Turbina pequena bebe muito. [@papel; pilha-tanque; "PESA MAIS"; xis; t"PÕE MAIS TANQUE?"] É só levar mais combustível? Aí fica mais pesado, e gasta mais pra carregar o próprio tanque.
+
+# uso #58d090
+[@neve; traje-jato>118,262*.75; "90 SEGUNDOS"; !; t"O RESGATE*"] Mesmo assim, já serve pra coisa séria. Num teste de resgate na montanha, o piloto chegou em noventa segundos. [@neve; resgate_:anda>40>150*1.2; "25 MINUTOS A PÉ"; t"E A PÉ?"] A pé, eram vinte e cinco minutos de subida!
+
+# placar #ffd34d
+Nota do Uót: já existe! [@campo; traje-jato; ok] Voa mesmo. [@canyon; cacador:maos*1.4; xis; "4 MINUTOS"] Só não marca nada longe.
+
+# loop #ffb040
+[@cidade; cacador:festa*1.35] E o Remo? Foi voando pro trabalho... [@cidade; cacador:cansado*1.35; "ACABOU NO MEIO"; !; t"VOLTOU DE ÔNIBUS*"] e o combustível acabou na metade: voltou de ônibus! [@noite; cacador:pensa*1.45] E você: ia pra onde em quatro minutos? [@noite; cacador:camera*1.45] Comenta aí.

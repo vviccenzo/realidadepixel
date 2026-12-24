@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 bolha; =3.28 avalanche !; =6.58 whoosh; =12.82 squeak; =13.12 laugh 0.4
+guelra | =15.59 bolha; =22.27 bounce; =27.40 avalanche !
+povo | =35.48 bounce; =42.25 avalanche !
+folego | =49.89 avalanche !; =53.67 bounce; =57.13 bounce
+hotel | =62.19 bolha; =70.94 bolha
+placar | =77.70 stamp !; =78.89 bolha; =80.54 fail
+loop | =86.55 avalanche !; =91.99 laugh 0.3

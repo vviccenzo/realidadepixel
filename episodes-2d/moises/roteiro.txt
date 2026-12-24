@@ -1,0 +1,30 @@
+arquivo: moises-abrir-o-mar-narrado
+titulo: ABRIR O MAR / MOISÉS
+mundo: praia, mar, papel
+heroi: viajante
+traje viajante: preto2=marrom, preto=marrom; saiote('marrom', 16, True, 'branco_'); capa('vermelho', 1., .9); cinto('couro_', 'ouro_m'); botas('couro_', None, .3); faixa('branco_'); luvas('pele_', None, .1)
+cena vento: O VENTO
+cena lugar: O LUGAR
+cena visto: JÁ VIRAM
+cena anda: PRA ATRAVESSAR
+
+# gancho #5cb8ff
+[@praia; mar-aberto; viajante:ergue>118*.9] O mar se abre no meio, e todo mundo passa a pé. [@papel; mar-aberto; "O COMPUTADOR FEZ"; !; t"DÁ NA CONTA?*"] Cientistas colocaram isso num computador. E, num lugar certo, a água abriu mesmo! [@praia; viajante:olha*1.4; ~squint; t"SÓ COM VENTO"] Sem mágica na conta: só vento. [@praia; viajante:aponta*1.4] O Remo, nossa cobaia, levantou o cajado... [@praia; viajante:surpresa*1.4; balde-azul(ÁGUA)>184] e o Uót trouxe um balde, por garantia.
+
+# vento #8cd0ff
+[@papel; copo-sopra; "SOPRA!"; t"TESTA NO PRATO"] Sopra um prato com água: ela foge pro outro lado. O vento faz isso com um lago inteiro. [@mar; medidor(100, 140, KM/H); "100 KM/H"; !; t"POR 12 HORAS*"] Na simulação, foi preciso um vento de cem por hora, soprando doze horas sem parar. [@papel; mar-aberto; "4 HORAS ABERTO"; ok; t"UM CAMINHO SECO*"] Aí apareceu um caminho de terra, com água dos dois lados. E ficou aberto por quatro horas.
+
+# lugar #ffb040
+[@papel; altura(VOCÊ=1.7, ÁGUA=1.8); "1,8 METRO"; t"SÓ SE FOR RASO*"] Mas tem um porém: só funciona em água rasa, com um metro e oitenta. Um pouquinho mais que você. [@papel; curva-rio; "A CURVA AJUDA"; t"E COM UMA CURVA"] E precisa de uma curva, onde um rio encontra uma lagoa. A água vai pros dois lados. [@fundo-mar; tubarao; "MAR FUNDO: NÃO"; xis; t"NO FUNDÃO, ESQUECE"] No meio do mar fundo, nem o vento mais forte do mundo.
+
+# visto #58d090
+[@campo; folhinha(1882); t"UM GENERAL VIU*"] E alguém já viu parecido! Em mil oitocentos e oitenta e dois, um general inglês estava no Egito. [@praia; barco-seco; "A ÁGUA SUMIU"; !; t"DE UM DIA PRO OUTRO"] Ventou a noite toda... e, de manhã, o lago raso tinha recuado quilômetros. Tinha gente andando na lama onde antes passava barco.
+
+# anda #c0a0ff
+[@praia; viajante:recua*1.4; "SEGURA!"; t"E DAVA PRA ANDAR?"] O difícil é atravessar. Com cem por hora na cara, você mal fica em pé. [@papel; relogio(1.); "NÃO ENROLA!"; t"E SE O VENTO PARA?*"] E, quando o vento para... a água volta de uma vez. O estudo não prova a história. Só mostra que a água obedece ao vento.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; mar-aberto; ok] Lagoa rasa, dá. [@mar; xis; "MAR FUNDO"] Mar fundo, não.
+
+# loop #5cb8ff
+[@banheiro; viajante:ergue*1.35; "ABRE!"] E o Remo? Treinou com um secador na banheira... [@banheiro; viajante:surpresa*1.35; banheira>170*.8; !; "SPLASH!"; t"MOLHOU TUDO*"] e agora está secando o banheiro inteiro! [@noite; viajante:pensa*1.45] E você: teria coragem de atravessar? [@noite; viajante:camera*1.45] Comenta aí.

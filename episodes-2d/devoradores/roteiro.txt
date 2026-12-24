@@ -1,0 +1,30 @@
+arquivo: devoradores-de-estrelas-microbio-come-sol-narrado
+titulo: QUEM COME O SOL? / DEVORADORES DE ESTRELAS
+mundo: espaco, lab, papel
+heroi: professor
+traje professor: preto2=laranja, preto=cinza_; oculos('breu', 'branco_'); gola('branco_', True); emblema('azul', 'circulo', 3, .8); cinto('breu', 'ferro_', 2); luvas('cinza_', None, .2); botas('branco_', 'laranja', .5)
+cena sol: 5.500 GRAUS
+cena duro: O CONAN
+cena apaga: SE APAGASSE
+cena certo: O QUE ACERTOU
+
+# gancho #ffb040
+[@espaco; sol>150,230; microbio>66*.7] Em Devoradores de Estrelas, um micróbio come a luz do Sol... e a Terra começa a congelar. [@lab; microbio(1); "CONAN"; !; t"EXISTE UM SUPER-MICRÓBIO*"] Um micróbio assim não existe. Mas existe um tão durão que o apelido dele é Conan! [@espaco; sol; ~squint; t"QUEM GANHA?"] Será que ele aguentava o Sol? [@lab; professor:pensa*1.45] O Remo, nossa cobaia, olhou no microscópio... [@lab; professor:surpresa*1.45; microbio>184,230*.5] e jura que o bichinho acenou pro Uót.
+
+# sol #ff8a3a
+[@papel; barras(VIDA=122, FOGÃO=250, SOL=5500); "5.500 GRAUS"; !; t"A CASCA DO SOL*"] A superfície do Sol tem uns cinco mil e quinhentos graus. [@fundo-mar; vulcaozinho; "122 GRAUS"; t"O RECORDE DA VIDA*"] O micróbio que mais aguenta calor vive num vulcão do fundo do mar, e se multiplica até cento e vinte e dois graus. [@papel; microbio; xis; "VIRA GÁS"; t"NO SOL..."] No Sol, qualquer célula vira gás antes de dar a primeira mordida.
+
+# duro #58d090
+[@lab; microbio(1); "RADIAÇÃO? DE BOA"; t"O CONAN DE VERDADE*"] Já o Conan aguenta radiação de reator nuclear e o vazio do espaço. [@papel; dna(1); "QUEBROU TUDO"; t"O DNA DELE QUEBRA..."] A radiação pica o DNA dele em pedacinhos... [@papel; dna; "COLOU DE VOLTA"; ok; !; t"E ELE MONTA DE NOVO*"] e ele monta tudo de volta, igual a um quebra-cabeça. Em horas!
+
+# apaga #8cb8ff
+[@espaco; sol>70,230*.7; terra>172*.6; "8 MINUTOS"; t"E SE O SOL SUMISSE?"] E se o Sol apagasse mesmo? Você só ia perceber oito minutos depois: é o tempo da luz chegar aqui. [@polo; termometro(.15); "-20°C EM 1 DIA"; !; t"NO PRIMEIRO DIA*"] No primeiro dia, o planeta já esfriava uns vinte graus. [@fundo-mar; vulcaozinho; "ELES FICAM"; ok; t"QUEM SOBREVIVE?"] Quem durava mais eram os micróbios do vulcão submarino. Eles nem usam o Sol!
+
+# certo #c0a0ff
+[@papel; microbio>66*.7; microbio(1)>172*.7; "SÃO OS PRIMEIROS"; t"O FILME ACERTOU ISSO*"] E uma coisa o filme acertou, segundo cientistas: se a gente achar vida fora da Terra, o mais provável é que seja um micróbio. Não um homenzinho verde.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@espaco; sol; xis] O Sol não tem gosto de nada. Tem gosto de gás.
+
+# loop #ffb040
+[@lab; professor:festa*1.45] E o Remo? Deixou um micróbio de estimação na geladeira... [@cozinha; geladeira; "COMEU O QUEIJO"; !; t"ERA MOFO*"] e ele comeu o queijo! Era mofo. [@noite; professor:pensa*1.45] E você: que nome dava pro seu micróbio? [@noite; professor:camera*1.45] Comenta aí.

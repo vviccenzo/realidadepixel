@@ -1,0 +1,30 @@
+arquivo: atlantida-respirar-debaixo-dagua-narrado
+titulo: MORAR NO MAR / ATLÂNTIDA
+mundo: fundo-mar, papel, mar
+heroi: atlante
+traje atlante: preto2=laranja, preto=verde; cinto('ouro_m', 'ouro_m', 0, 2); luvas('verde', 'ouro_m', .5); botas('verde', 'ouro_m', .8); cabelo('amarelo', 'longo'); gola('ouro_m'); listra('ouro_m', 2)
+cena guelra: E COM GUELRA?
+cena povo: O POVO DO MAR
+cena folego: O RECORDE
+cena hotel: MORAR LÁ
+
+# gancho #5cd0ff
+[@fundo-mar; cidade-mar; t"A CIDADE PERDIDA"] Atlântida: uma cidade inteira no fundo do mar. [@fundo-mar; hotel-mar; "JÁ MORARAM LÁ!"; !; t"CEM DIAS!*"] E um homem já morou no fundo da água por cem dias! [@papel; pulmao; ~squint; t"MAS RESPIRANDO O QUÊ?"] Só que ninguém respira água. Ou será que dá? [@mar; pier; atlante:pula*1.2] O Remo, nossa cobaia, já pulou... [@fundo-mar; atlante:flexao*1.2; boia-pato>184,220] e o Uót foi de boia de patinho.
+
+# guelra #58d0c0
+[@papel; peixe-guelra; "PEIXE CONSEGUE"; t"TEM AR NA ÁGUA*"] A água tem oxigênio dissolvido. O peixe tira com a guelra. Por que a gente não faz igual? [@papel; balde-azul(1 L); "POUQUINHO!"; t"TEM MUITO POUCO"] Porque é pouquinho: num litro de água, tem umas trinta vezes menos do que num litro de ar. [@papel; chuveiro; "192 LITROS"; !; t"POR MINUTO*"] Pra nadar, uma guelra sua teria que filtrar uns cento e noventa litros de água... por minuto! É uma banheira cheia, sem parar.
+
+# povo #ffb040
+[@fundo-mar; atlante:flexao*1.2; "HOJE EM DIA"; t"QUEM CHEGA PERTO"] Mas tem gente que chegou mais perto. No sudeste da Ásia, um povo mergulha há séculos pra buscar comida. [@papel; baco; "BAÇO 50% MAIOR"; !; t"O CORPO MUDOU*"] O baço deles ficou uns cinquenta por cento maior! Ele guarda sangue cheio de oxigênio, como um tanque reserva.
+
+# folego #ff8a8a
+[@papel; barras(VOCÊ=1, RECORDE=29); "29 MINUTOS"; !; t"SEM RESPIRAR*"] O recorde parado debaixo da água: vinte e nove minutos! [@papel; tubo-o2; "O TRUQUE"; t"OXIGÊNIO PURO ANTES"] O truque: antes, ele respirou oxigênio puro. [@piscina; atlante:cansado*1.3; "NUNCA TENTE"; xis; t"APAGA SEM AVISO*"] E nunca tente em casa: prendendo o ar, você desmaia sem aviso nenhum.
+
+# hotel #c0a0ff
+[@fundo-mar; hotel-mar; "100 DIAS"; t"UMA CASA COM AR*"] E morar lá, como faz? Levando o ar junto! O cientista ficou cem dias num hotel submerso, em dois mil e vinte e três. [@papel; copo-virado; "AR PRESO"; ok; t"TESTA NA PIA"] É como afundar um copo virado na pia: o ar fica preso dentro, e a água não entra.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@fundo-mar; hotel-mar; ok] Morar, dá. [@fundo-mar; atlante:boia; xis] Respirar água, não.
+
+# loop #5cd0ff
+[@fundo-mar; atlante:festa*1.2] E o Remo? Passou uma noite no hotel do mar... [@fundo-mar; tubarao; "VIZINHO CURIOSO"; !; t"DEU BOM DIA*"] e acordou com um tubarão na janela! [@noite; atlante:pensa*1.45] E você: moraria no fundo do mar? [@noite; atlante:camera*1.45] Comenta aí.

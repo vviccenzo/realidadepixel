@@ -1,0 +1,30 @@
+arquivo: lobisomem-lua-cheia-narrado
+titulo: A LUA CHEIA / LOBISOMEM
+mundo: noite-lua, noite, papel
+heroi: peludo
+traje peludo: preto2=vermelho, preto=azul; saiote('vermelho', 9); cabelo('marrom', 'longo'); luvas('marrom', None, .4); botas('marrom', None, .4); cinto('couro_', 'ferro_'); cachecol('marrom')
+cena sono: O SONO
+cena pelo: O PELO
+cena osso: O OSSO
+cena mare: A DESCULPA
+
+# gancho #ffd34d
+[@noite-lua; peludo:ergue*1.45] Lua cheia no céu... e o homem vira lobo! [@papel; lua-cheia; "ELA MEXE!"; !; t"COM VOCÊ!*"] Parece bobagem. Mas cientistas acharam uma coisa que a lua cheia faz com você. [@quarto; peludo:deita; "E VOCÊ NEM VÊ"; t"ENQUANTO VOCÊ DORME"] E acontece todo mês, com a janela fechada. [@noite-lua; peludo:olha*1.45] O Remo, nossa cobaia, está olhando a lua... [@noite-lua; peludo:surpresa*1.45; ~squint] e o Uót comprou uma coleira.
+
+# sono #8cc8ff
+[@lab; cama; "SEM VER A LUA"; t"O TESTE"] Voluntários dormiram num laboratório fechado, sem ver o céu. [@papel; lua-cheia>66*.7; relogio(.6)>168*.8; "20 MINUTOS"; !; t"DORMIRAM MENOS*"] Perto da lua cheia, eles dormiram vinte minutos a menos. [@papel; ecg; "-30%"; t"SONO MAIS LEVE*"] E o sinal do sono profundo caiu trinta por cento. Outros estudos não acharam nada, então ainda é um mistério.
+
+# pelo #ffb040
+[@papel; rosto-peludo; "ROSTO PELUDO"; t"E O PELO?"] E gente coberta de pelo? Existe! [@papel; dna(1); "UM GENE"; !; t"UMA CONDIÇÃO RARA*"] É uma condição muito rara: um tipo dela só tem uns cinquenta casos registrados desde a Idade Média. [@castelo; peludo:acena*1.25; "GENTE NORMAL"; ok; t"SÓ TEM MAIS PELO"] São pessoas normais. E muita gente acha que a lenda pode ter nascido daí.
+
+# osso #ff8a8a
+[@papel; lobo>156*.85; esqueleto>48*.7; t"VIRAR LOBO?"] Agora, virar lobo em um minuto? Impossível. [@papel; osso-vivo; "SEMANAS"; xis; t"OSSO É LENTO*"] Um osso quebrado leva semanas pra colar. O lobisomem refaz o esqueleto inteiro, e ainda sai correndo. [@cozinha; pilha-hamb; "DE ONDE VEM?"; !; t"E A ENERGIA?"] E os dentes, o focinho, o rabo... tudo isso é construção. Falta tijolo!
+
+# mare #58d090
+[@mar; lua-cheia>150,190*.6; "PUXA O MAR"; t"MAS E A MARÉ?"] A lua puxa o mar inteiro. Não ia puxar você? [@papel; gota>66; terra>168*.8; "VOCÊ É PEQUENO"; xis; t"MARÉ É COISA GRANDE*"] Não. Maré precisa de um oceano. Em você, a diferença é menor que a de um mosquito pousando.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@papel; lua-cheia; xis] No máximo, a lua te deixa com sono no trabalho.
+
+# loop #ffd34d
+[@noite-lua; peludo:festa*1.35] E o Remo? Uivou a noite inteira... [@noite; cachorro; "AUUU!"; !; t"FEZ AMIGOS*"] e agora é o líder dos cachorros da rua! [@noite; peludo:pensa*1.45] E você: dorme mal na lua cheia? [@noite; peludo:camera*1.45] Comenta aí.
