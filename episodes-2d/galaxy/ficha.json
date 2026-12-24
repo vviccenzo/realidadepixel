@@ -1,3 +1,25 @@
 {
- "arquivo": "mario-galaxy-planeta-minusculo-narrado"
+ "arquivo": "mario-galaxy-planeta-minusculo-narrado",
+ "titulo": "Super Mario Galaxy",
+ "pergunta": "dá pra morar num planetinha?",
+ "tags": "#mario #supermario #nintendo #ciencia #curiosidades #pixelart #shorts",
+ "tema": 316,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "Um planetinha de 50 m de raio com a gravidade da Terra teria densidade parecida com a de uma anã branca e explodiria",
+   "s": [
+    {
+     "n": "Gizmodo, sobre o artigo de Leicester",
+     "u": "https://gizmodo.com/physics-students-scrutinize-planetary-stability-in-supe-1663120904"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Volta de 314 m; órbita a 80 km/h; escape a 113 km/h; colher de chá com umas 3,5 toneladas",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

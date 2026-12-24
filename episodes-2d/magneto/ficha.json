@@ -1,3 +1,50 @@
 {
- "arquivo": "magneto-sapo-que-flutua-narrado"
+ "arquivo": "magneto-sapo-que-flutua-narrado",
+ "titulo": "Magneto",
+ "pergunta": "dá pra levitar um bicho com ímã?",
+ "tags": "#magneto #xmen #marvel #ciencia #curiosidades #pixelart #shorts",
+ "tema": 27,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "Já levitaram um sapo: com um campo de uns 16 tesla, um sapo vivo flutuou e voltou ao laboratório sem dano.",
+   "s": [
+    {
+     "n": "Harvard Gazette",
+     "u": "https://news.harvard.edu/gazette/story/2024/04/how-did-you-get-that-frog-to-float"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O prêmio: o cientista ganhou o Ig Nobel por isso em 2000 e o Nobel de verdade em 2010. É o único com os dois.",
+   "s": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2010/10/05/130353581/ig-nobel-to-nobel-creative-and-fun-science-wins"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O corpo tem uns 4 g de ferro",
+   "s": [
+    {
+     "n": "NCBI Bookshelf",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK540969/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Ímã de geladeira tem cerca de 0,01 tesla",
+   "s": [
+    {
+     "n": "ScienceAlert",
+     "u": "https://www.sciencealert.com/a-superconducting-magnet-has-just-broken-a-record-for-strongest-magnetic-field"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

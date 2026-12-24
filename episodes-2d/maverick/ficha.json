@@ -1,3 +1,20 @@
 {
- "arquivo": "top-gun-maverick-sr71-mach3-narrado"
+ "arquivo": "top-gun-maverick-sr71-mach3-narrado",
+ "titulo": "Top Gun",
+ "pergunta": "já cuspiram um piloto a Mach 3?",
+ "tags": "#topgun #maverick #aviao #ciencia #curiosidades #pixelart #shorts",
+ "tema": 338,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "Em 1966, o avião de Bill Weaver se desfez a Mach 3,18 e 24 km de altura; ele sobreviveu e o colega morreu",
+   "s": [
+    {
+     "n": "The Aviationist",
+     "u": "https://theaviationist.com/2015/03/17/sr-71-mid-air-disintegration/"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

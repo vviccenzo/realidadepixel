@@ -1,3 +1,30 @@
 {
- "arquivo": "ratatouille-rato-que-trabalha-narrado"
+ "arquivo": "ratatouille-rato-que-trabalha-narrado",
+ "titulo": "Ratatouille",
+ "pergunta": "um rato aprende a trabalhar?",
+ "tags": "#ratatouille #disney #pixar #ciencia #curiosidades #pixelart #shorts",
+ "tema": 310,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "17 ratos aprenderam a dirigir carrinhos elétricos em troca de cereal",
+   "s": [
+    {
+     "n": "NBC News",
+     "u": "https://www.nbcnews.com/mach/science/watch-these-lab-rats-drive-tiny-cars-get-froot-loops-ncna1072031"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "6 ratos aprenderam a procurar no esconde-esconde, e 5 também a se esconder",
+   "s": [
+    {
+     "n": "Smithsonian",
+     "u": "https://www.smithsonianmag.com/smart-news/rats-learned-play-hide-and-seek-help-study-brain-180973128/"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

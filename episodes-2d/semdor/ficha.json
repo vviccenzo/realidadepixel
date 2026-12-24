@@ -1,3 +1,40 @@
 {
- "arquivo": "deadpool-sem-dor-narrado"
+ "arquivo": "deadpool-sem-dor-narrado",
+ "titulo": "Deadpool",
+ "pergunta": "e se você nunca sentisse dor?",
+ "tags": "#deadpool #marvel #corpohumano #ciencia #curiosidades #pixelart #shorts",
+ "tema": 122,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "Existe: famílias do Paquistão com um defeito num único gene não sentem dor.",
+   "s": [
+    {
+     "n": "Cox et al., Nature 2006",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/17167479/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O gene vira remédio: esse canal virou alvo de novos analgésicos.",
+   "s": [
+    {
+     "n": "Nature",
+     "u": "https://www.nature.com/articles/nature05413"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O preço: quem não sente dor se machuca sem perceber; o homem mais alto da história morreu de uma ferida que não sentiu.",
+   "s": [
+    {
+     "n": "Guinness",
+     "u": "https://www.guinnessworldrecords.com/news/2022/6/the-tragic-death-of-robert-wadlow-the-tallest-man-ever-708849?fs=e"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

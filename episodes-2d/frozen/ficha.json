@@ -1,3 +1,40 @@
 {
- "arquivo": "frozen-castelo-de-gelo-calor-narrado"
+ "arquivo": "frozen-castelo-de-gelo-calor-narrado",
+ "titulo": "Frozen",
+ "pergunta": "pra onde vai o calor do gelo da Elsa?",
+ "tags": "#frozen #elsa #disney #ciencia #curiosidades #pixelart #shorts",
+ "tema": 305,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "Um estudante estimou 99 bilhões de kg de gelo cobrindo Arendelle",
+   "s": [
+    {
+     "n": "Phys.org",
+     "u": "https://phys.org/news/2014-08-science-ice-disney-frozen.pdf"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Se o calor fosse para o corpo dela, só a construção do gelo já daria 131 graus a mais",
+   "s": [
+    {
+     "n": "Frozen, Leicester",
+     "u": "https://journals.le.ac.uk/index.php/pst/article/view/2931"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Água super-resfriada congela na hora quando encosta num pedacinho de gelo",
+   "s": [
+    {
+     "n": "IFLScience",
+     "u": "https://www.iflscience.com/turn-water-ice-instantly-24959"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

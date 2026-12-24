@@ -1,3 +1,40 @@
 {
- "arquivo": "divertida-mente-emocoes-narrado"
+ "arquivo": "divertida-mente-emocoes-narrado",
+ "titulo": "Divertida Mente",
+ "pergunta": "são só cinco emoções?",
+ "tags": "#divertidamente #disney #pixar #ciencia #curiosidades #pixelart #shorts",
+ "tema": 311,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "Dois professores de psicologia ajudaram no filme",
+   "s": [
+    {
+     "n": "ScienceNordic",
+     "u": "https://www.sciencenordic.com/brain-dreams-memory/how-do-we-store-new-memories-while-we-sleep/2177102"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A ideia de que o sono arquiva as memórias do dia está certa em boa parte",
+   "s": [
+    {
+     "n": "Quartz",
+     "u": "https://qz.com/434464/does-pixars-inside-out-show-how-memory-actually-works"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Um estudo com mais de 2 mil vídeos separou 27 emoções",
+   "s": [
+    {
+     "n": "UC Berkeley",
+     "u": "https://news.berkeley.edu/2017/09/06/27-emotions/"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

@@ -1,3 +1,35 @@
 {
- "arquivo": "esqueceram-de-mim-armadilhas-narrado"
+ "arquivo": "esqueceram-de-mim-armadilhas-narrado",
+ "titulo": "Esqueceram de Mim",
+ "pergunta": "os ladrões sobreviveriam às armadilhas?",
+ "tags": "#esqueceramdemim #natal #filmes #ciencia #curiosidades #pixelart #shorts",
+ "tema": 348,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "Um médico analisou cada golpe, do ferro de passar às latas de tinta",
+   "s": [
+    {
+     "n": "The Week",
+     "u": "https://theweek.com/articles/469307/diagnosing-home-alone-burglars-injuries-professional-weighs"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Um intensivista também analisou os golpes, e os médicos não concordam entre si",
+   "s": [
+    {
+     "n": "IFLScience",
+     "u": "https://www.iflscience.com/would-the-burglars-have-survived-home-alone-we-asked-an-intensive-care-doctor-81863"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Ferro de passar caindo 4,5 m: cerca de 34 km/h",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

@@ -1,3 +1,40 @@
 {
- "arquivo": "tubarao-gota-de-sangue-narrado"
+ "arquivo": "tubarao-gota-de-sangue-narrado",
+ "titulo": "Tubarão",
+ "pergunta": "ele sente uma gota de sangue a 1 km?",
+ "tags": "#tubarao #mar #filmes #ciencia #curiosidades #pixelart #shorts",
+ "tema": 342,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "Ele sente uma gota numa piscina, não a quilômetros, e nada melhor que outros peixes",
+   "s": [
+    {
+     "n": "Inside Science",
+     "u": "https://www.aip.org/inside-science/shark-smell-myth-found-fishy"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "São umas seis mortes não provocadas por ano no mundo, na média de dez anos",
+   "s": [
+    {
+     "n": "Museu da Flórida",
+     "u": "https://www.floridamuseum.ufl.edu/shark-attacks/yearly-worldwide-summary/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A pesca mata mais de 80 milhões de tubarões por ano",
+   "s": [
+    {
+     "n": "UC Santa Barbara",
+     "u": "https://news.ucsb.edu/2024/021304/global-study-reveals-pathways-save-threatened-sharks-despite-rising-mortality-trends"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

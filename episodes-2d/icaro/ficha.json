@@ -1,3 +1,60 @@
 {
- "arquivo": "icaro-asas-de-cera-narrado"
+ "arquivo": "icaro-asas-de-cera-narrado",
+ "titulo": "Ícaro",
+ "pergunta": "dá pra voar batendo as próprias asas?",
+ "tags": "#icaro #mitologia #grecia #ciencia #curiosidades #pixelart #shorts",
+ "tema": 85,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "Já voaram com força humana: em 1988, um ciclista pedalou um avião ultraleve de Creta até perto de Santorini, 115 km. )",
+   "s": [
+    {
+     "n": "Guinness",
+     "u": "https://www.guinnessworldrecords.com/world-records/longest-human-powered-flight-(distance"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Quanto tempo: 3 horas e 54 minutos pedalando.",
+   "s": [
+    {
+     "n": "MIT News",
+     "u": "https://news.mit.edu/2008/daedalus-0422"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O fim: o vento quebrou a cauda e ele caiu no mar a 7 m da praia.",
+   "s": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/MIT_Daedalus"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Mais alto é mais frio; a cera de abelha derrete perto de 62 °C",
+   "s": [
+    {
+     "n": "Inside Science",
+     "u": "https://www.aip.org/inside-science/how-high-could-icarus-fly-before-his-wings-melted"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Uma pessoa precisaria de asas de uns 24 m",
+   "s": [
+    {
+     "n": "MIT",
+     "u": "https://engineering.mit.edu/ask-an-engineer/can-humans-fly-like-birds"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

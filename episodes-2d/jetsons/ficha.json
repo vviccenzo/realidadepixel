@@ -1,3 +1,40 @@
 {
- "arquivo": "jetsons-carro-voador-narrado"
+ "arquivo": "jetsons-carro-voador-narrado",
+ "titulo": "Os Jetsons",
+ "pergunta": "cadê o nosso carro voador?",
+ "tags": "#jetsons #carrovoador #futuro #ciencia #curiosidades #pixelart #shorts",
+ "tema": 74,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "Existe: em 2022, um carro que vira avião ganhou certificado para voar na Eslováquia.",
+   "s": [
+    {
+     "n": "Flying Magazine",
+     "u": "https://www.flyingmag.com/slovakian-flying-car-gains-airworthiness-certification/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O teste: mais de 70 horas de voo e mais de 200 decolagens e pousos.",
+   "s": [
+    {
+     "n": "Dezeen",
+     "u": "https://www.dezeen.com/2022/01/31/flying-aircar-airworthiness-certificate/amp/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A transformação: uns 2 minutos e 15 segundos, e precisa de pista para decolar. (pista: a confirmar)",
+   "s": [
+    {
+     "n": "New Atlas",
+     "u": "https://newatlas.com/aircraft/klein-vision-aircar-certificate-airworthiness-slovak-civil-aviation-authority"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

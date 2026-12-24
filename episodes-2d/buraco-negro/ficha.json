@@ -1,3 +1,40 @@
 {
- "arquivo": "interestelar-buraco-negro-narrado"
+ "arquivo": "interestelar-buraco-negro-narrado",
+ "titulo": "Interestelar",
+ "pergunta": "e se você caísse num buraco negro?",
+ "tags": "#interestelar #buraconegro #espaco #ciencia #curiosidades #pixelart #shorts",
+ "tema": 114,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "Viraria macarrão: a diferença de gravidade entre a cabeça e os pés estica o corpo.",
+   "s": [
+    {
+     "n": "NASA",
+     "u": "https://science.nasa.gov/universe/what-happens-when-something-gets-too-close-to-a-black-hole/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O pequeno é pior: num buraco negro do tamanho de uma estrela, essa força na borda é uns 10²⁰ vezes maior que num gigante.",
+   "s": [
+    {
+     "n": "arXiv 2203.04759",
+     "u": "https://arxiv.org/pdf/2203.04759"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O mais próximo conhecido, Gaia BH1, fica a uns 1.560 anos-luz",
+   "s": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Gaia_BH1"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

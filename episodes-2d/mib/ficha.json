@@ -1,3 +1,50 @@
 {
- "arquivo": "homens-de-preto-apagar-memoria-narrado"
+ "arquivo": "homens-de-preto-apagar-memoria-narrado",
+ "titulo": "Homens de Preto",
+ "pergunta": "dá pra apagar uma lembrança?",
+ "tags": "#homensdepreto #mib #memoria #ciencia #curiosidades #pixelart #shorts",
+ "tema": 336,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "Em ratos, destruir certos neurônios apagou um medo aprendido",
+   "s": [
+    {
+     "n": "National Geographic",
+     "u": "https://www.nationalgeographic.com/science/article/erasing-a-memory-reveals-the-neurons-that-encode-it"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Em outro estudo, luz trouxe de volta uma memória que parecia perdida",
+   "s": [
+    {
+     "n": "LiveScience",
+     "u": "https://www.livescience.com/51003-lost-memories-restored-in-mice.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Quem tinha medo de aranha tomou propranolol depois de vê-la, e o medo baixou",
+   "s": [
+    {
+     "n": "Univ. de Amsterdã",
+     "u": "https://dare.uva.nl/id/99bf39da-9aaa-4bb5-ab46-e8ae1558687a"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Testes seguintes tiveram resultado misturado",
+   "s": [
+    {
+     "n": "PMC8632940",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8632940/"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

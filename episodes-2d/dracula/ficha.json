@@ -1,3 +1,49 @@
 {
- "arquivo": "dracula-viver-de-sangue-narrado"
+ "arquivo": "dracula-viver-de-sangue-narrado",
+ "titulo": "Drácula",
+ "pergunta": "dá pra viver só de sangue?",
+ "tags": "#dracula #vampiro #terror #ciencia #curiosidades #pixelart #shorts",
+ "tema": 82,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "O morcego-vampiro vive: numa refeição, ele bebe até 60% do próprio peso em sangue.",
+   "s": [
+    {
+     "n": "ROM",
+     "u": "https://www.rom.on.ca/magazine/living-vampires"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Mas é no limite: duas noites sem comer e ele morre; os amigos dividem sangue para salvar quem passou fome.",
+   "s": [
+    {
+     "n": "Nat Geo Kids",
+     "u": "https://kids.nationalgeographic.com/animals/mammals/facts/vampire-bat"
+    },
+    {
+     "n": "Scientific American",
+     "u": "https://www.scientificamerican.com/author/gerald-s-wilkinson/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O morcego-vampiro perdeu genes e joga ferro fora pela digestão",
+   "s": [
+    {
+     "n": "Smithsonian",
+     "u": "https://www.smithsonianmag.com/smart-news/deleted-genes-allow-vampire-bats-to-survive-on-all-blood-diets-180979825/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "60% de 70 kg: 42 litros por noite, o sangue de umas 8 pessoas",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

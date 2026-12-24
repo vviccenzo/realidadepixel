@@ -1,3 +1,35 @@
 {
- "arquivo": "san-andreas-terremoto-narrado"
+ "arquivo": "san-andreas-terremoto-narrado",
+ "titulo": "San Andreas",
+ "pergunta": "um terremoto 9,6 pode acontecer ali?",
+ "tags": "#terremoto #sanandreas #filmes #ciencia #curiosidades #pixelart #shorts",
+ "tema": 330,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "Essa falha chega a uns 8,2 ou 8,3; o maior já medido foi 9,5, no Chile, em 1960",
+   "s": [
+    {
+     "n": "Los Angeles, NBC",
+     "u": "https://www.nbclosangeles.com/news/san-andreas-film-fact-fiction-earthquake-fault/52190/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Falha que desliza de lado não faz tsunami gigante",
+   "s": [
+    {
+     "n": "USC",
+     "u": "https://today.usc.edu/earthquake-experts-weigh-in-science-in-movie-san-andreas-a-bit-shaky/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "De 8,3 para 9,6: umas 90 vezes mais energia",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

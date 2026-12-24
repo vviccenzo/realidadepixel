@@ -1,3 +1,30 @@
 {
- "arquivo": "harry-potter-capa-invisibilidade-narrado"
+ "arquivo": "harry-potter-capa-invisibilidade-narrado",
+ "titulo": "Harry Potter",
+ "pergunta": "a capa da invisibilidade já existe?",
+ "tags": "#harrypotter #hogwarts #filmes #ciencia #curiosidades #pixelart #shorts",
+ "tema": 351,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "Em 2006, anéis de um material especial esconderam um cilindro de cobre, mas só de micro-ondas",
+   "s": [
+    {
+     "n": "Duke",
+     "u": "https://today.duke.edu/2006/10/cloakdemo.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Em 2011, um cristal de calcita escondeu um objeto pequeno à luz visível",
+   "s": [
+    {
+     "n": "arXiv 1012.2238",
+     "u": "https://arxiv.org/pdf/1012.2238"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

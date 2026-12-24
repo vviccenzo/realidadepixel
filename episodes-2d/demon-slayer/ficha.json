@@ -1,3 +1,54 @@
 {
- "arquivo": "demon-slayer-demonio-sol-regenera-narrado"
+ "arquivo": "demon-slayer-demonio-sol-regenera-narrado",
+ "titulo": "Demon Slayer",
+ "pergunta": "existe quem não pode pegar sol?",
+ "tags": "#demonslayer #kimetsunoyaiba #anime #ciencia #curiosidades #pixelart #shorts",
+ "tema": 323,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "Numa doença genética rara, o corpo não conserta o estrago do sol, e casos graves pedem evitar toda luz solar",
+   "s": [
+    {
+     "n": "LiveScience",
+     "u": "https://www.livescience.com/28266-7-strange-ways-humans-act-like-vampires.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Na xerodermia pigmentosa, o corpo não conserta o estrago do sol",
+   "s": [
+    {
+     "n": "MedlinePlus",
+     "u": "https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O sol pode causar uns 100 mil defeitos no DNA de cada célula por dia",
+   "s": [
+    {
+     "n": "MJA InSight",
+     "u": "https://insightplus.mja.com.au/2023/2/how-long-does-it-take-for-skin-to-repair-after-sun-exposure"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O axolote refaz a pata, a medula e partes do coração e do cérebro",
+   "s": [
+    {
+     "n": "BrainFacts",
+     "u": "https://www.brainfacts.org/diseases-and-disorders/injury/2022/a-rare-salamander-could-change-how-we-treat-spinal-cord-injuries-040422"
+    },
+    {
+     "n": "National Geographic",
+     "u": "https://www.nationalgeographic.com/health/article/axolotl-regrow-limbs-retinoic-acid-human-medicine"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

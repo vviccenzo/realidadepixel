@@ -1,3 +1,25 @@
 {
- "arquivo": "turma-da-monica-sansao-coelhada-narrado"
+ "arquivo": "turma-da-monica-sansao-coelhada-narrado",
+ "titulo": "Turma da Mônica",
+ "pergunta": "a que velocidade a coelhada nocauteia?",
+ "tags": "#turmadamonica #monica #sansao #ciencia #curiosidades #pixelart #shorts",
+ "tema": 360,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "A mão de boxeadores olímpicos chega a cerca de 9 m/s",
+   "s": [
+    {
+     "n": "Br J Sports Med",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1725037"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Coelho de 0,5 kg girando a 1 m: 79 km/h, 3,5 voltas por segundo, 25 kg de puxão na orelha",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

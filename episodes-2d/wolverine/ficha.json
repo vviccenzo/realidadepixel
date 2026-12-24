@@ -1,3 +1,45 @@
 {
- "arquivo": "wolverine-esqueleto-de-metal-narrado"
+ "arquivo": "wolverine-esqueleto-de-metal-narrado",
+ "titulo": "Wolverine",
+ "pergunta": "e se seus ossos fossem de metal?",
+ "tags": "#wolverine #xmen #marvel #ciencia #curiosidades #pixelart #shorts",
+ "tema": 350,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "Nos quadrinhos ele carrega 100 libras de metal, uns 45 kg, e chega a uns 136 kg",
+   "s": [
+    {
+     "n": "Popular Science",
+     "u": "https://www.popsci.com/science/article/2013-07/science-reveals-wolverines-real-weaknesses/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A medula faz uns 2 milhões de glóbulos vermelhos por segundo",
+   "s": [
+    {
+     "n": "BioNumbers, Harvard",
+     "u": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=102746"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O osso gruda no titânio",
+   "s": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Osseointegration"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Titânio (4,5) contra aço (7,9): 57% do peso",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

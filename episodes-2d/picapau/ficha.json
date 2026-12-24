@@ -1,3 +1,60 @@
 {
- "arquivo": "pica-pau-bicada-dor-de-cabeca-narrado"
+ "arquivo": "pica-pau-bicada-dor-de-cabeca-narrado",
+ "titulo": "Pica-Pau",
+ "pergunta": "por que ele não tem dor de cabeça?",
+ "tags": "#picapau #desenho #animais #ciencia #curiosidades #pixelart #shorts",
+ "tema": 72,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "O ritmo: até 20 bicadas por segundo (dado de estudo de modelagem).",
+   "s": [
+    {
+     "n": "Inside Science",
+     "u": "https://www.aip.org/inside-science/woodpecker-bodies-cushion-collision-impact-on-bird-brains"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A pancada medida: filmagens de 2022 mostraram picos de uns 400 g no cérebro; o número famoso de 1.200 g vinha de um modelo de computador.",
+   "s": [
+    {
+     "n": "Physics Today",
+     "u": "https://physicstoday.aip.org/quick-study/why-woodpeckers-dont-get-concussions"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A surpresa: a cabeça não amortece, funciona como um martelo duro. O cérebro pequeno é o que salva.",
+   "s": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2022/07/14/1110581385/a-woodpeckers-brain-takes-a-big-hit-with-every-peck-study"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "E no humano? Concussão pode vir com uns 90 a 100 g (estimativa).",
+   "s": [
+    {
+     "n": "ScienceAlert",
+     "u": "https://www.sciencealert.com/?p=50088"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O cérebro dele é cerca de 700 vezes menor que o nosso",
+   "s": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2022/07/14/1111577543/"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

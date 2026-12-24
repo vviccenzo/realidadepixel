@@ -1,3 +1,40 @@
 {
- "arquivo": "kraken-lula-colossal-narrado"
+ "arquivo": "kraken-lula-colossal-narrado",
+ "titulo": "Piratas do Caribe",
+ "pergunta": "o Kraken existe de verdade?",
+ "tags": "#piratasdocaribe #kraken #mar #ciencia #curiosidades #pixelart #shorts",
+ "tema": 88,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "Existe: a lula-colossal, com pelo menos 495 kg, é o invertebrado mais pesado conhecido.",
+   "s": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Colossal_squid"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O maior olho do mundo: uns 27 cm, do tamanho de uma bola de futebol.",
+   "s": [
+    {
+     "n": "Te Papa",
+     "u": "https://www.tepapa.govt.nz/discover-collections/read-watch-play/science/anatomy-colossal-squid/eyes-colossal-squid"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A primeira filmagem da lula-colossal viva no mar foi em 2025: um filhote de uns 30 cm",
+   "s": [
+    {
+     "n": "National Geographic",
+     "u": "https://www.nationalgeographic.com/animals/article/colossal-squid-sighting-deep-sea"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

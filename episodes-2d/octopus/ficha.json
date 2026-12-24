@@ -1,3 +1,30 @@
 {
- "arquivo": "homem-aranha-doutor-octopus-bracos-narrado"
+ "arquivo": "homem-aranha-doutor-octopus-bracos-narrado",
+ "titulo": "Homem-Aranha",
+ "pergunta": "seu cérebro controla 4 braços a mais?",
+ "tags": "#doutoroctopus #homemaranha #marvel #ciencia #curiosidades #pixelart #shorts",
+ "tema": 302,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "20 pessoas treinaram 5 dias com um polegar robótico extra, controlado pelos dedões do pé, e o cérebro mudou o mapa da mão",
+   "s": [
+    {
+     "n": "UCL",
+     "u": "https://www.ucl.ac.uk/news/2021/may/robotic-third-thumb-use-can-alter-brain-representation-hand"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Pianistas se adaptaram a um terceiro polegar em 1 hora",
+   "s": [
+    {
+     "n": "Imperial College",
+     "u": "https://www.imperial.ac.uk/news/232077/pianists-learn-play-with-robotic-third"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

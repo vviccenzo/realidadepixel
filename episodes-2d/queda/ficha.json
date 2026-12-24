@@ -1,3 +1,40 @@
 {
- "arquivo": "fortnite-queda-sem-paraquedas-narrado"
+ "arquivo": "fortnite-queda-sem-paraquedas-narrado",
+ "titulo": "Fortnite",
+ "pergunta": "dá pra cair do avião e sobreviver?",
+ "tags": "#fortnite #freefire #games #ciencia #curiosidades #pixelart #shorts",
+ "tema": 62,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "Aconteceu: em 1972, uma comissária de bordo sobreviveu a uma queda de 10.160 m, sem paraquedas, presa na cauda do avião.",
+   "s": [
+    {
+     "n": "Guinness",
+     "u": "https://www.guinnessworldrecords.com/world-records/highest-fall-survived-without-parachute"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Mas não saiu andando: ficou dias em coma e com ferimentos graves.",
+   "s": [
+    {
+     "n": "Guinness 2022",
+     "u": "https://www.guinnessworldrecords.com/news/2022/4/how-vesna-vulovic-survived-the-highest-fall-ever-with-no-parachute-697786.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Em 2016, Luke Aikins pulou de 7.600 m sem paraquedas e caiu numa rede",
+   "s": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/sections/thetwo-way/2016/07/30/488083554/"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }
