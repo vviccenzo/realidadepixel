@@ -1,0 +1,31 @@
+arquivo: black-mirror-copiar-a-mente-para-o-computador-narrado
+titulo: A MENTE NO COMPUTADOR / BLACK MIRROR
+grafia: BLÉC=BLACK; MÍROR=MIRROR
+mundo: sala-escura, papel, lab
+heroi: usuario
+traje usuario: preto2=cinza_, preto=breu; gola('celeste', True); listra('celeste'); oculos('celeste'); luvas('breu', 'celeste', .4); botas('breu', 'celeste', .5); emblema('celeste', 'círculo', -2, 4)
+cena mosca: A MOSCA
+cena conta: A CONTA
+cena mapa: SÓ O MAPA
+cena copia: QUEM É VOCÊ
+
+# gancho #5ae6dc
+[@sala-escura; cabeca-tela; $robo] Em Bléc Míror, a mente de uma pessoa vive dentro do computador. [@lab; mosca; "JÁ COPIARAM UM!"; !; t"UM CÉREBRO INTEIRO*"] E um cérebro inteiro já foi mapeado! [@papel; mosca-pessoa; ~squint; t"ERA DE UMA MOSCA"] Só que era de uma mosquinha de fruta. [@sala-escura; usuario:toca*1.35] O Remo, nossa cobaia, foi se copiar pro pendrive... [@sala-escura; pendrive>74; usuario:surpresa>172*1.2; ~squint] e o Uót achou que sobrou espaço.
+
+# mosca #ffb040
+[@lab; mosca; "MENOS DE 1 MM"; t"O CÉREBRO DELA*"] O cérebro da mosca tem menos de um milímetro. Fatiaram ele inteiro e fotografaram tudo. [@papel; mapa-cerebro; "139 MIL NEURÔNIOS"; !; t"EM 2024, FICOU PRONTO*"] Deu cento e trinta e nove mil neurônios, e mais de cinquenta milhões de ligações!
+
+# conta #ff5a5a
+[@papel; mosca-pessoa; "86 BILHÕES"; !; t"E O SEU?*"] E o seu? Tem uns oitenta e seis bilhões. É seiscentas mil vezes mais. [@papel; ampulheta; "UM DIA E MEIO"; t"CONTANDO UM POR SEGUNDO*"] Se você contar um neurônio por segundo, acaba a mosca em um dia e meio. [@papel; folhinha; "2.700 ANOS"; xis; t"E O SEU CÉREBRO*"] O seu cérebro ia levar dois mil e setecentos anos!
+
+# mapa #c0a0ff
+[@papel; mapa-cerebro; "MAPA NÃO É MENTE"; xis; t"E TEM OUTRO PROBLEMA*"] E mapa não é mente. É como ter o mapa das ruas de uma cidade. [@cidade; onibus; usuario:olha>190*.9; "SEM O TRÂNSITO"; t"FALTA O MOVIMENTO*"] Você vê as ruas, mas não sabe quem está passando, nem pra onde vai.
+
+# copia #5ae6dc
+[@sala-escura; cabeca-tela>76*.85; usuario:surpresa>184*1.1; "QUAL É VOCÊ?"; t"E SE DESSE CERTO?*"] E se um dia desse certo? A cópia ia acordar com as suas lembranças... [@sala-escura; usuario:aponta*1.4; "VOCÊ FICA AQUI"; !; t"MAS É UMA CÓPIA*"] mas você ia continuar aqui, do lado de fora, olhando pra ela.
+
+# placar #ffd34d
+Nota do Uót: hoje, impossível! [@lab; mosca; ok; "O MAPA DA MOSCA"] O mapa da mosca existe. [@papel; mosca-pessoa; xis; "O SEU, NÃO"] O seu, nem começou.
+
+# loop #5ae6dc
+[@sala-escura; usuario:toca*1.35] E o Remo? Terminou a cópia, todo orgulhoso... [@sala-escura; cabeca-tela>76*.85; usuario:cansado>184*1.1; "ELA MANDA NELE"; !; t"A CÓPIA É MAIS ESPERTA*"] e agora a cópia manda ele lavar a louça. [@noite; usuario:pensa*1.45] E você: faria uma cópia da sua mente? [@noite; usuario:camera*1.45] Comenta aí.

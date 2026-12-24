@@ -1,0 +1,7 @@
+gancho | =0.00 reveal; =4.06 avalanche !; =6.18 whoosh; =12.63 laugh 0.4
+achou | =15.45 scan; =20.14 avalanche !
+pisar | =26.50 bounce; =33.13 avalanche !
+comum | =41.37 avalanche !; =46.92 bounce
+dia | =49.30 avalanche !; =54.76 bounce
+placar | =62.15 bounce; =63.85 bounce
+loop | =70.26 avalanche !; =76.24 laugh 0.3

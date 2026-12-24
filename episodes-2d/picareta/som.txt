@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 clank; =3.57 avalanche !; =7.87 clank; =14.34 squeak; =14.63 laugh 0.4
+duro | =16.91 bounce; =24.18 bounce
+mundo | =30.48 avalanche !; =38.63 bounce
+fundo | =44.99 avalanche !; =53.94 bolha
+preco | =57.73 holo; =62.68 bounce
+placar | =66.85 stamp !; =68.04 bounce; =70.81 bounce
+loop | =76.64 avalanche !; =82.64 laugh 0.3

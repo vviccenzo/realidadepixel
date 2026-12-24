@@ -1,0 +1,30 @@
+arquivo: hercules-forca-de-semideus-narrado
+titulo: FORÇA DE SEMIDEUS / HÉRCULES
+mundo: santuario, papel, estadio
+heroi: semi
+traje semi: preto2=branco_, preto=marrom; capa('vermelho', 1., .8); cinto('couro_', 'ouro_m', 4); saiote('couro_', 10, True); luvas('couro_', 'ouro_m', .4); botas('couro_', 'ouro_m', .6); faixa('ouro_m')
+cena recorde: O RECORDE
+cena ceu: O PESO DO CÉU
+cena voce: EM VOCÊ
+cena freio: O LIMITE
+
+# gancho #ffb040
+[@santuario; atlas-ceu; $rumble] No mito, o Hércules segurou o céu inteiro nas costas. [@papel; coluna-ar; "TEM PESO!"; !; t"O CÉU PESA MESMO*"] E o céu pesa de verdade! São dez toneladas em cada metro quadrado de chão. [@santuario; semi:ergue*1.4; ~squint; t"INCLUSIVE EM VOCÊ"] Tem um pedaço dele em cima de você agora. [@santuario; semi:forca*1.4] O Remo, nossa cobaia, tentou levantar o céu... [@santuario; semi:cansado*1.4; ~squint] e o Uót avisou que ele esqueceu a barra.
+
+# recorde #ff5a5a
+[@estadio; barra-verga; "510 QUILOS"; !; t"O MÁXIMO DE UM HUMANO*"] O máximo que alguém já tirou do chão foi quinhentos e dez quilos, em dois mil e vinte e cinco. [@estadio; barra-verga>74*.8; semi:surpresa>182*1.1; "UM CAVALO"; ok; t"É COMO ERGUER...*"] É como levantar um cavalo adulto! [@papel; grafico; "10 QUILOS A MAIS"; t"E SUBIU DEVAGAR*"] E o recorde anda devagar: em nove anos, subiu só dez quilos.
+
+# ceu #5cd0ff
+[@papel; coluna-ar; "AR EMPILHADO"; t"POR QUE O CÉU PESA?*"] E o céu? O ar parece nada, mas tem quilômetros dele empilhados. [@papel; terra; "5 QUATRILHÕES"; !; t"O CÉU INTEIRO*"] Juntando o planeta todo, dá mais de cinco quatrilhões de toneladas! [@papel; barras(HOMEM=1, CÉU=100); t"NEM PERTO*"] Seriam dez trilhões de campeões, levantando juntos.
+
+# voce #58d090
+[@cidade; semi:parado*1.4; "UMA TONELADA"; t"SÓ EM CIMA DE VOCÊ*"] Só em cima da sua cabeça e dos ombros, dá quase uma tonelada de ar. E você nem sente. [@papel; coluna-ar; "EMPURRA IGUAL"; ok; t"PORQUE O AR...*"] É que ele empurra de todos os lados, e o seu corpo empurra de volta.
+
+# freio #ff8a8a
+[@papel; osso-perna; "O OSSO SEGURA"; t"E SE TREINAR MAIS?*"] E se treinar mais? O músculo cresce, mas o osso e o tendão têm limite. [@ginasio; formiga-forte>74*.8; semi:cansado>182*1.1; "ELA GANHA"; xis; t"E SOMOS GRANDES*"] Pro nosso tamanho, até uma formiga ganha da gente.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@estadio; barra-verga; ok; "UM CAVALO, SIM"] Um cavalo, já ergueram. [@santuario; atlas-ceu; xis; "O CÉU, NÃO"] O céu, nem todo mundo junto.
+
+# loop #ffb040
+[@santuario; semi:flex*1.4] E o Remo? Disse que segura uma tonelada de ar o dia inteiro... [@santuario; semi:festa*1.4; "VOCÊ TAMBÉM"; !; t"NÃO DEIXA DE SER VERDADE*"] e é verdade. Você também! [@noite; semi:pensa*1.45] E você: qual o maior peso que já levantou? [@noite; semi:camera*1.45] Comenta aí.

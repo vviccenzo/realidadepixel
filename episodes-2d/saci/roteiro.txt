@@ -1,0 +1,30 @@
+arquivo: saci-viver-numa-perna-so-narrado
+titulo: VIVER NUMA PERNA / SACI
+mundo: campo, papel, savana
+heroi: pererê
+traje pererê: preto2=vermelho, preto=vermelho; chapeu('vermelho', 'vermelho', 16, 5, 'bico'); cinto('couro_', 'ouro_m'); lapela('amarelo'); luvas('couro_', None, .3); botas('couro_', None, .4)
+cena recorde: 1 MILHA
+cena canguru: A MOLA
+cena voce: EM VOCÊ
+cena vento: O REDEMOINHO
+
+# gancho #ff5a5a
+[@campo; pula-um-pe; $boing] O Saci só tem uma perna, e ninguém consegue alcançar. [@savana; canguru; "PULAR É MELHOR!"; !; t"PRO CANGURU...*"] E, pro canguru, pular é mais econômico que correr! [@papel; osso-perna; ~squint; t"E PRA VOCÊ?"] Já pra sua perna... é bom sentar. [@campo; pererê:pula*1.35] O Remo, nossa cobaia, foi até a esquina num pé só... [@campo; pererê:cansado*1.4; ~squint] e o Uót foi buscar ele de carrinho de mão.
+
+# recorde #ffb040
+[@estadio; pula-um-pe; "18 MINUTOS"; !; t"O RECORDE*"] O recorde: um homem pulou uma milha inteira num pé só, um quilômetro e seiscentos, em dezoito minutos. [@papel; barras(ANDANDO=20, PULANDO=18); ~squint; t"E ANDANDO?*"] Andando, com calma, você faz isso em vinte. Tanto esforço pra ganhar dois minutos!
+
+# canguru #5cd0ff
+[@savana; canguru; "UMA MOLA"; ok; t"COMO O CANGURU FAZ?*"] E como o canguru faz? A perna dele tem um tendão enorme, que estica na descida e solta na subida. [@papel; mola-solta; "DE GRAÇA"; !; t"O SALTO VOLTA*"] É uma mola! Cada salto já paga uma parte do próximo. Ele acelera e quase não gasta mais.
+
+# voce #ff8a8a
+[@papel; osso-perna; "MOLA PEQUENA"; xis; t"E NO HUMANO?*"] E no humano? Você tem essa mola também, no calcanhar. Só que é pequena pro seu peso. [@papel; osso-perna; "3 VEZES O PESO"; xis; t"E A PANCADA...*"] E, sem outra perna pra dividir, cada pulo cai todo no mesmo joelho. O músculo desiste em poucos minutos.
+
+# vento #ffcf90
+[@campo; redemoinho-po; "CHÃO QUENTE"; t"E O REDEMOINHO DELE?*"] E o redemoinho do Saci? Esse existe! O sol esquenta o chão, o ar quente sobe girando e carrega a poeira. [@deserto; redemoinho-po; "1 QUILÔMETRO"; !; t"E PODE SER GIGANTE*"] No deserto, alguns passam de um quilômetro de altura. E sem peneira nenhuma!
+
+# placar #ffd34d
+Nota do Uót: impossível pra sempre! [@campo; pula-um-pe; xis; "VOCÊ CANSA"] Num pé só, você cansa. [@savana; canguru; ok; "COM MOLA, SIM"] Com a mola certa, ia longe.
+
+# loop #ff5a5a
+[@campo; redemoinho-po>74*.85; pererê:recua>184*1.1] E o Remo? Jogou uma peneira no redemoinho pra pegar o Saci... [@campo; pererê:surpresa*1.4; "SÓ POEIRA"; !; t"E O GORRO SUMIU*"] e pegou só poeira. Mas o gorro dele sumiu! [@noite; pererê:pensa*1.45] E você: que travessura do Saci já aconteceu na sua casa? [@noite; pererê:camera*1.45] Comenta aí.

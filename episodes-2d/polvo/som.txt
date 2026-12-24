@@ -1,0 +1,8 @@
+silencio possível
+gancho | =0.00 boop; =5.77 avalanche !; =9.00 pop; =14.25 bounce; =14.62 laugh 0.4
+numero | =18.18 boop; =22.67 avalanche !
+corta | =32.21 avalanche !; =37.25 bounce
+gosto | =42.43 bounce; =48.55 bounce
+voce | =53.22 avalanche !; =60.99 bounce
+placar | =68.32 stamp !; =70.44 boop; =72.41 bounce
+loop | =78.92 avalanche !; =85.37 laugh 0.3

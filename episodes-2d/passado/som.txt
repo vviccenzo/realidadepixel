@@ -1,0 +1,7 @@
+gancho | =0.00 clank; =3.55 avalanche !; =8.73 boop; =15.02 laugh 0.4
+sol | =18.85 seal; =25.70 avalanche !
+estrela | =32.40 bounce; =37.59 boop
+longe | =44.66 avalanche !; =50.71 bounce
+perto | =55.69 bounce; =63.07 avalanche !
+placar | =70.00 bounce; =72.39 bounce
+loop | =78.98 avalanche !; =85.47 laugh 0.3

@@ -1,0 +1,30 @@
+arquivo: ze-colmeia-hibernar-como-urso-narrado
+titulo: DORMIR O INVERNO TODO / ZÉ COLMEIA
+mundo: neve, papel, quarto
+heroi: ursao
+traje ursao: preto2=marrom, preto=marrom; gola('branco_'); cachecol('verde'); chapeu('verde', 'breu', 11, 9); luvas('couro_', None, .4); botas('couro_', None, .5); bolso('branco_')
+cena motor: MOTOR BAIXO
+cena xixi: SEM BANHEIRO
+cena osso: O OSSO
+cena voce: EM VOCÊ
+
+# gancho #a0d0ff
+[@campo; urso-cesta; $pop] O Zé Colmeia rouba cesta de piquenique porque, no inverno, urso não come nada. [@neve; urso-dorme; "SEIS MESES!"; !; t"DORMINDO DIRETO*"] São até seis meses deitado! Sem comer, sem beber e sem fazer xixi. [@neve; urso-dorme; ~squint; t"E LEVANTA INTEIRO"] E ele levanta forte, como se fosse segunda-feira. [@quarto; ursao:deita*1.3] O Remo, nossa cobaia, foi hibernar também... [@quarto; ursao:surpresa*1.4; ~squint] e o Uót contou: durou até a hora do lanche.
+
+# motor #ffb040
+[@neve; urso-dorme; "GASTA 75% MENOS"; !; t"O TRUQUE DO URSO*"] O corpo do urso baixa o motor: gasta setenta e cinco por cento menos energia. [@cidade; carro*1.5; "PARADO, LIGADO"; ok; t"COMO UM CARRO...*"] É como um carro parado no sinal, com o motor ligado. Ele quase não esfria. Se alguém mexer, ele acorda!
+
+# xixi #ffe060
+[@papel; gota; "NEM UM XIXI"; xis; t"E O BANHEIRO?*"] E o banheiro? Nada! Pra você, prender o xixi por tanto tempo seria veneno. [@papel; bolinhas-junta; "VIRA MÚSCULO"; !; t"ELE RECICLA*"] O urso pega essa sujeira do xixi e recicla. Vira proteína, e o músculo não some.
+
+# osso #ff8a8a
+[@papel; osso-tempo; "OSSO IGUAL"; t"E O MAIS DIFÍCIL*"] E o mais difícil: o osso. Osso parado enfraquece. O do urso sai do inverno do mesmo jeito que entrou. [@espaco; osso-tempo; "1% POR MÊS"; t"OLHA O ASTRONAUTA*"] Já o astronauta, que flutua, perde todo mês um pedacinho do osso do quadril.
+
+# voce #5cd0ff
+[@quarto; dorminhoco; "MÚSCULO SOME"; xis; t"E NO HUMANO?*"] E no humano? Seis meses de cama, e você ia levantar sem força nem pra ficar em pé. [@hospital; ursao:deita*1.2; "ESTUDAM O URSO"; ok; t"POR ISSO...*"] Por isso estudam o urso: pra ajudar quem fica muito tempo deitado, e quem um dia for pra Marte.
+
+# placar #ffd34d
+Nota do Uót: impossível pra você! [@neve; urso-dorme; ok; "O URSO, SIM"] O urso nasceu com o truque. [@quarto; dorminhoco; xis; "VOCÊ, NÃO"] Você nasceu com fome.
+
+# loop #a0d0ff
+[@quarto; ursao:dorme*1.3] E o Remo? Comeu por três meses pra se preparar pro inverno... [@campo; ursao:cansado>60*1.2; sol>176; "ESTÁ CALOR"; !; t"AQUI NEM NEVA*"] e lembrou que mora no Brasil. [@noite; ursao:pensa*1.45] E você: ia dormir quantos meses, se pudesse? [@noite; ursao:camera*1.45] Comenta aí.

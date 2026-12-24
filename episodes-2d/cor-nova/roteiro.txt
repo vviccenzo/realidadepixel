@@ -1,0 +1,30 @@
+arquivo: ver-uma-cor-que-ninguem-ve-narrado
+titulo: UMA COR QUE NINGUÉM VIU / SUPERVISÃO
+mundo: fundo-mar, papel, lab
+heroi: pintor
+traje pintor: preto2=branco_, preto=azul; lapela('celeste'); cinto('couro_', 'ouro_m'); luvas('laranja', None, .4); botas('laranja', None, .5); cachecol('rosa_'); chapeu('vermelho', 'breu', 13, 5)
+cena bicho: 12 SENSORES
+cena perde: ELA PERDE
+cena mulher: QUATRO CORES
+cena laser: A COR NOVA
+
+# gancho #00e6d2
+[@fundo-mar; camarao-cor; $pop] Este bicho tem doze tipos de sensor de cor no olho. Você tem três! [@lab; cor-nova; "COR INÉDITA!"; !; t"E CRIARAM UMA NOVA*"] E, em dois mil e vinte e cinco, cinco pessoas viram uma cor que ninguém nunca tinha visto. [@papel; olho; ~squint; t"SEM SAIR DO LUGAR"] Um laser acendeu ela dentro do olho. [@lab; pintor:pensa*1.4] O Remo, nossa cobaia, foi pintar essa cor... [@lab; lata-tinta>74; pintor:surpresa>180*1.15; ~squint] e o Uót olhou: era verde.
+
+# bicho #ff8a5a
+[@papel; cones-cor; "3 CONTRA 12"; t"COMO VOCÊ VÊ COR*"] Você vê cor misturando três sensores: um do vermelho, um do verde e um do azul. [@fundo-mar; camarao-cor; "A TAMARUTACA"; !; t"O CAMPEÃO*"] A tamarutaca, prima distante do camarão, tem doze. Devia ver um mundo muito mais colorido...
+
+# perde #ff5a5a
+[@papel; duas-cores; "ELA CONFUNDE"; xis; t"AÍ TESTARAM*"] Aí testaram, e ela foi pior que a gente! Dois tons de laranja que você separa fácil, ela acha iguais. [@papel; cerebro; "RÁPIDO, NÃO FINO"; t"O TRUQUE DELA*"] É que ela não mistura as cores no cérebro. Ela só reconhece rapidinho, e ataca.
+
+# mulher #c0a0ff
+[@papel; duas-cores; "O QUARTO SENSOR"; !; t"E NO HUMANO?*"] E no humano? Algumas mulheres têm um quarto sensor. Testaram vinte e cinco delas. [@papel; duas-cores>76*.85; pintor:surpresa>186*1.05; "SÓ UMA ACERTOU"; ok; t"TUDO CERTO*"] Uma delas, uma médica inglesa, acertou todas as cores que, pros outros, são iguais!
+
+# laser #00e6d2
+[@lab; cor-nova; "O NOME É OLO"; !; t"E A COR NOVA*"] E a cor nova? O laser acendeu só o sensor do verde, coisa que a luz normal nunca faz. [@lab; cor-nova; "VERDE-AZULADO"; t"QUEM VIU CONTA...*"] Quem viu fala num verde-azulado, tão forte que nenhuma tela consegue mostrar. Nem esta aqui.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@lab; cor-nova; ok; "COM LASER, SIM"] Com laser, já deu. [@papel; olho; xis; "A OLHO NU, NÃO"] A olho nu, só três sensores.
+
+# loop #00e6d2
+[@lab; pintor:festa*1.4] E o Remo? Inventou uma cor e batizou de remolino... [@lab; pintor:cansado*1.4; "É MARROM"; !; t"MISTUROU TUDO*"] mas era marrom. Misturou todas as tintas! [@noite; pintor:pensa*1.45] E você: que nome ia dar pra uma cor nova? [@noite; pintor:camera*1.45] Comenta aí.

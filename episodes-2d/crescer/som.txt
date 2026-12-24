@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 pop; =3.14 avalanche !; =8.36 pop; =11.13 step; =14.72 laugh 0.4
+cresce | =17.65 scan; =25.12 bounce
+gigante | =31.32 avalanche !; =38.54 bounce
+peso | =42.91 avalanche !; =48.57 crash
+fungo | =57.92 boing; =68.41 bounce
+placar | =72.85 stamp !; =74.28 bounce; =76.95 boing
+loop | =83.87 avalanche !; =91.61 laugh 0.3

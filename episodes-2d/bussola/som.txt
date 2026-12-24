@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 clank; =5.16 avalanche !; =8.93 holo; =14.62 laugh 0.4
+ave | =17.41 bounce; =24.10 bounce
+olho | =28.54 avalanche !; =35.60 bounce
+caixa | =43.94 bounce; =49.76 avalanche !
+resposta | =54.42 avalanche !; =59.40 bounce
+placar | =66.25 stamp !; =67.44 bounce; =69.55 bounce
+loop | =76.11 avalanche !; =83.57 laugh 0.3

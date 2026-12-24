@@ -1,0 +1,31 @@
+arquivo: procurando-dory-bracos-que-pensam-sozinhos-narrado
+titulo: BRAÇO QUE PENSA SOZINHO / PROCURANDO DORY
+grafia: DÓRI=DORY; RÊNQUI=HANK
+mundo: fundo-mar, papel, sala
+heroi: mergulho
+traje mergulho: preto2=laranja, preto=breu; listra('branco_'); cinto('breu', 'ferro_', 4); luvas('laranja', 'breu', .5); botas('breu', 'laranja', .5); oculos('celeste'); correias('breu', 'ferro_', True, True)
+cena numero: O CÉREBRO
+cena corta: SOZINHO
+cena gosto: O GOSTO
+cena voce: EM VOCÊ
+
+# gancho #ff8a50
+[@fundo-mar; polvo-pensa; $boop] Em Procurando Dóri, o polvo Rênqui faz tudo ao mesmo tempo. Dirige até caminhão! [@papel; braco-polvo; "PENSA SOZINHO!"; !; t"CADA BRAÇO DELE*"] E cada braço do polvo pensa um pouco sozinho! [@papel; braco-polvo; ~squint; t"ATÉ SEM O POLVO"] Funciona até separado do dono. [@sala; mergulho:cruza*1.4] O Remo, nossa cobaia, queria braços assim... [@sala; pipoca>74; mergulho:surpresa>180*1.15; ~squint] mas o Uót lembrou que a mão dele já acha o doce sozinha.
+
+# numero #ffb040
+[@papel; polvo-pensa; "500 MILHÕES"; t"QUANTOS NEURÔNIOS?*"] O polvo tem uns quinhentos milhões de neurônios, quase como um cachorro. [@papel; neuronios-braco; "2 DE CADA 3"; !; t"E ONDE ELES FICAM?*"] Só que, de cada três, dois ficam nos braços! A cabeça dá a ordem geral: pega aquilo ali. O braço resolve como.
+
+# corta #ff5a5a
+[@lab; braco-polvo; "UMA HORA DEPOIS"; !; t"A PROVA*"] A prova: em laboratório, um braço separado continuou reagindo por mais de uma hora. [@papel; braco-polvo; "CADÊ A BOCA?"; xis; t"E FEZ MAIS*"] E, quando achava comida, tentava levar pra uma boca que não estava mais lá.
+
+# gosto #5cd0ff
+[@fundo-mar; polvo-pedra; "PROVA COM A MÃO"; ok; t"E TEM MAIS TRUQUE*"] As ventosas ainda sentem gosto! O polvo enfia o braço num buraco e prova o que tem dentro. [@papel; lingua; "LAMBE COM O DEDO"; ~squint; t"É COMO SE VOCÊ...*"] É como se você enfiasse o dedo na mochila e soubesse o sabor do lanche.
+
+# voce #58d090
+[@papel; reflexo; "UM POUCO, SIM"; !; t"E NO HUMANO?*"] E no humano? O seu braço também tem um atalho. Encostou numa coisa quente, a mão volta antes de você sentir a dor. [@papel; coluna; "FOI A MEDULA"; ok; t"QUEM MANDOU?*"] Quem mandou foi a medula, nas costas. A cabeça só ficou sabendo depois!
+
+# placar #ffd34d
+Nota do Uót: possível, pro polvo! [@fundo-mar; polvo-pensa; ok; "ELE, SIM"] Ele tem miolo no braço. [@sala; mergulho:olha*1.4; xis; "VOCÊ, SÓ O SUSTO"] Você só tem o reflexo.
+
+# loop #ff8a50
+[@sala; mergulho:pensa*1.4] E o Remo? Pediu oito braços, pra fazer tudo mais rápido... [@sala; mergulho:cansado>62*1.2; bracos-mec>168*.75; "OITO PRA LAVAR"; !; t"SÃO OITO MÃOS*"] e agora são oito mãos pra lavar antes do almoço. [@noite; mergulho:pensa*1.45] E você: o que ia fazer com oito braços? [@noite; mergulho:camera*1.45] Comenta aí.

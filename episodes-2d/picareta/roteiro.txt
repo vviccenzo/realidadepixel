@@ -1,0 +1,31 @@
+arquivo: minecraft-picareta-de-diamante-narrado
+titulo: PICARETA DE DIAMANTE / MINECRAFT
+grafia: MÁINCRAFT=MINECRAFT
+mundo: caverna, papel, oficina
+heroi: mineiro
+traje mineiro: preto2=celeste, preto=azul; cinto('couro_', 'ferro_', 4); luvas('couro_', None, .4); botas('cinza_', None, .5); bolso('azul')
+cena duro: DURO OU FORTE
+cena mundo: NA OFICINA
+cena fundo: DE ONDE VEM
+cena preco: O PREÇO
+
+# gancho #5ae6e6
+[@caverna; picareta>76*.9; mineiro:festa>184*1.1; $clank] No Máincraft, a picareta de diamante quebra quase tudo. [@oficina; diamante-quebra; "ELE QUEBRA!"; !; t"MAS O DIAMANTE...*"] Só que, na vida real, um martelo comum esfarela um diamante! [@papel; picareta; ~squint; t"E QUEM IA QUEBRAR?"] Na primeira pancada, quem ia quebrar era a picareta. [@caverna; mineiro:soco*1.35] O Remo, nossa cobaia, foi quebrar uma árvore no soco... [@campo; tronco>74; mineiro:treme>182*1.15; ~squint] e o Uót foi buscar o gelo.
+
+# duro #ffb040
+[@papel; diamante; "RISCA TUDO"; ok; t"DURO É UMA COISA...*"] O diamante é a coisa natural mais dura que existe. Duro quer dizer que ele risca tudo, e quase nada risca ele. [@oficina; diamante-quebra; "MAS É FRÁGIL"; xis; t"FORTE É OUTRA*"] Mas duro não é forte! Um prato também é duro. Cai no chão e já era.
+
+# mundo #ff8a5a
+[@oficina; serra-diamante; "PÓ DE DIAMANTE"; !; t"E COMO USAM ENTÃO?*"] E como usam, então? Em pedacinhos, presos num metal. O metal aguenta a pancada, e o diamante rala. [@oficina; serra-diamante; "CORTA CONCRETO"; ok; t"A PICARETA REAL É...*"] É assim que cortam concreto e furam rocha em poço de petróleo. A picareta real é um disco!
+
+# fundo #ff5a5a
+[@papel; terra-funda; "150 KM PRA BAIXO"; !; t"E DÁ PRA CAVAR ATÉ LÁ?*"] E dá pra achar cavando, como no jogo? Ele nasce a uns cento e cinquenta quilômetros de fundura. O buraco mais fundo do mundo tem só doze. [@papel; vulcaozinho; "CARONA NO VULCÃO"; ok; t"COMO ELE SOBE?*"] Quem traz ele pra cima são vulcões muito antigos.
+
+# preco #58d090
+[@caverna; diamante>74*.9; mineiro:surpresa>182*1.1; "3 DIAMANTES"; t"E O PREÇO?*"] E uma picareta inteira? Teria que ser um diamante do tamanho do seu braço. [@papel; dinheiro; "NUNCA ACHARAM"; xis; t"O MAIOR DO MUNDO...*"] O maior já encontrado cabia na mão.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@oficina; serra-diamante; ok; "O DISCO, SIM"] O disco com diamante corta quase tudo. [@oficina; diamante-quebra; xis; "A PICARETA, NÃO"] A picareta quebra na primeira.
+
+# loop #5ae6e6
+[@caverna; mineiro:agacha*1.4] E o Remo? Cavou bem embaixo do próprio pé... [@caverna; mineiro:cai>118,246*1.3; "REGRA NÚMERO 1"; !; t"NUNCA CAVE PRA BAIXO*"] e esqueceu a regra número um do jogo. [@noite; mineiro:pensa*1.45] E você: qual foi o seu primeiro item de diamante? [@noite; mineiro:camera*1.45] Comenta aí.

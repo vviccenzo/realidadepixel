@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 sonar; =4.86 avalanche !; =8.21 pop; =14.39 laugh 0.4
+capsula | =18.04 boop; =24.43 avalanche !
+ima | =31.08 boop; =37.55 avalanche !
+mel | =43.41 bounce; =49.60 bounce
+voce | =56.94 bounce; =64.72 bounce
+placar | =71.05 stamp !; =72.24 boop; =74.23 bounce
+loop | =81.10 avalanche !; =87.10 laugh 0.3

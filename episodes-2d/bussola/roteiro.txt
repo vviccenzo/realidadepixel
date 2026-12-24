@@ -1,0 +1,30 @@
+arquivo: piratas-do-caribe-sentir-o-norte-narrado
+titulo: SENTIR O NORTE / PIRATAS DO CARIBE
+mundo: mar-tarde, praia, papel, lab
+heroi: pirata
+traje pirata: preto2=vinho, preto=marrom; lapela('ouro_m'); cinto('couro_', 'ouro_m', 5); cabelo('breu', 'longo'); chapeu('couro_', 'ouro_m', 16, 8); luvas('couro_', None, .3); botas('couro_', 'ouro_m', .8); espada('ferro_')
+cena ave: A AVE
+cena olho: NO OLHO
+cena caixa: O TESTE
+cena resposta: O RESULTADO
+
+# gancho #ffcf60
+[@mar-tarde; bussola-jack; $clank] A bússola do Capitão Jack não mostra o norte. Mostra o que você mais quer. [@lab; caixa-ima; "VOCÊ TEM UMA!"; !; t"NO CÉREBRO?*"] E talvez você também tenha uma bússola, dentro da cabeça! [@papel; cerebro; ~squint; t"SÓ QUE ELA NÃO AVISA"] O problema: ela não conta pra você. [@praia; pirata:aponta*1.4] O Remo, nossa cobaia, apontou pro norte... [@praia; pirata:surpresa*1.4; ~squint] e o Uót confirmou: era a padaria.
+
+# ave #ff9040
+[@ceu-alto; passaro-norte; "SEM MAPA"; t"QUEM FAZ ISSO BEM*"] Quem faz isso bem é o passarinho. Ele viaja milhares de quilômetros, até no escuro, e acerta o caminho. [@papel; campo-ima; "O ÍMÃ DA TERRA"; ok; t"COMO?*"] É que a Terra é um ímã gigante, e ele sente pra que lado ela puxa.
+
+# olho #6eaaff
+[@papel; passaro-norte; "NO OLHO DELE"; !; t"ONDE FICA A BÚSSOLA?*"] E onde fica essa bússola? A maior suspeita é o olho! Existe ali uma proteína que reage a ímã. [@lab; molecula; "SÓ EM LABORATÓRIO"; t"FALTA PROVAR*"] Já testaram num tubo de vidro, e funcionou. Falta provar dentro do passarinho. Pode ser que ele enxergue o norte!
+
+# caixa #ffb040
+[@lab; caixa-ima; "NO ESCURO"; t"E NO HUMANO?*"] E no humano? Sentaram voluntários numa caixa escura e silenciosa, com fios na cabeça. [@lab; caixa-ima; "GIRARAM O NORTE"; !; t"SEM AVISAR*"] Aí giraram um campo igualzinho ao da Terra em volta deles, sem avisar.
+
+# resposta #58d090
+[@papel; eeg; "O CÉREBRO MUDOU"; !; t"E O CÉREBRO...*"] E o cérebro de alguns reagiu! Uma das ondas caía na hora do giro. [@lab; pirata:ombros*1.4; "NINGUÉM SENTIU"; xis; t"MAS A PESSOA...*"] Mas ninguém sentiu nada. O cérebro percebeu, e não contou pro dono.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; eeg; ok; "O CÉREBRO REAGE"] O cérebro de alguns reage. [@praia; pirata:olha*1.4; xis; "VOCÊ NÃO SENTE"] Pra achar o caminho, não serve.
+
+# loop #ffcf60
+[@praia; pirata:aponta*1.4] E o Remo? Saiu pro mar confiando só na intuição... [@mar-tarde; navio-pirata>76*.8; pirata:cansado>186*1.05; "NO MESMO PORTO"; !; t"DEU UMA VOLTA*"] e descobriu um porto novo. Era o mesmo de onde ele saiu! [@noite; pirata:pensa*1.45] E você: sabe apontar pro norte agora? [@noite; pirata:camera*1.45] Comenta aí.

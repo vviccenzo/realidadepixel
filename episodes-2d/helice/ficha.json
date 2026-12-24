@@ -1,3 +1,30 @@
 {
- "arquivo": "doraemon-helice-na-cabeca-narrado"
+ "arquivo": "doraemon-helice-na-cabeca-narrado",
+ "titulo": "Doraemon",
+ "pergunta": "dá pra voar com hélice na cabeça?",
+ "tags": "#doraemon #anime #voar #ciencia #curiosidades #pixelart #shorts",
+ "tema": 69,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "Voar com força humana já foi feito: um helicóptero movido a pedal ficou 64 segundos no ar e subiu 3,3 m em 2013.",
+   "s": [
+    {
+     "n": "Dezeen",
+     "u": "https://www.dezeen.com/2013/07/15/human-powered-helicopter-wins-sikorsky-prize/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O Atlas tinha 47 m de ponta a ponta e 55 kg",
+   "s": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/AeroVelo_Atlas"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

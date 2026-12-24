@@ -1,3 +1,50 @@
 {
- "arquivo": "devoradores-de-estrelas-microbio-come-sol-narrado"
+ "arquivo": "devoradores-de-estrelas-microbio-come-sol-narrado",
+ "titulo": "Devoradores de Estrelas",
+ "pergunta": "um micróbio come o Sol?",
+ "tags": "#devoradoresdeestrelas #projecthailmary #filmes #ciencia #curiosidades #pixelart #shorts",
+ "tema": 332,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "Uma astrofísica diz que o filme força a barra às vezes, mas segue as próprias regras",
+   "s": [
+    {
+     "n": "Northeastern",
+     "u": "https://news.northeastern.edu/2026/03/19/project-hail-mary-accuracy-astrophysics/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O recorde de calor da vida: 122 °C, num micróbio do fundo do mar",
+   "s": [
+    {
+     "n": "PNAS, 2008",
+     "u": "https://ui.adsabs.harvard.edu/abs/2008PNAS..10510949T/abstract"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Deinococcus, o \"Conan\" das bactérias, aguenta radiação",
+   "s": [
+    {
+     "n": "Scitech",
+     "u": "https://particle.scitech.org.au/atoms-galaxies/does-project-hail-mary-find-the-limits-of-life/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Sem o Sol, a Terra perderia uns 20 °C no primeiro dia",
+   "s": [
+    {
+     "n": "Live Science",
+     "u": "https://www.livescience.com/planet-earth/what-would-happen-to-earth-if-the-sun-suddenly-vanished"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

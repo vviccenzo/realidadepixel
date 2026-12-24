@@ -1,3 +1,60 @@
 {
- "arquivo": "scooby-doo-faro-de-cachorro-narrado"
+ "arquivo": "scooby-doo-faro-de-cachorro-narrado",
+ "titulo": "Scooby-Doo",
+ "pergunta": "e se você tivesse o faro dele?",
+ "tags": "#scoobydoo #cachorro #desenho #ciencia #curiosidades #pixelart #shorts",
+ "tema": 105,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "Os receptores: um cão tem até 300 milhões de receptores de cheiro; nós, uns 6 milhões.",
+   "s": [
+    {
+     "n": "PBS NOVA",
+     "u": "https://www.pbs.org/wgbh/nova/article/dogs-sense-of-smell"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Quantas vezes melhor: as estimativas vão de mil a 100 mil vezes; não há um número único.",
+   "s": [
+    {
+     "n": "AKC",
+     "u": "https://www.akc.org/expert-advice/news/the-nose-knows/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Mas o humano não é tão ruim: um neurocientista revisou mais de mil estudos e concluiu que o nosso olfato é subestimado.",
+   "s": [
+    {
+     "n": "Smithsonian",
+     "u": "https://www.smithsonianmag.com/science-nature/you-actually-smell-better-dog-180963391/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Uma colher de chá de açúcar em duas piscinas olímpicas",
+   "s": [
+    {
+     "n": "NOVA/PBS",
+     "u": "https://www.pbs.org/wgbh/nova/article/dog-smell-olfaction-nose"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A área do cheiro é 40 vezes maior, na proporção, e o ar sai pelas fendas laterais",
+   "s": [
+    {
+     "n": "NOVA/PBS",
+     "u": "https://www.pbs.org/wgbh/nova/article/dogs-sense-of-smell"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

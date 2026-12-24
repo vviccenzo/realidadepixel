@@ -1,0 +1,31 @@
+arquivo: peter-pan-se-soltar-da-propria-sombra-narrado
+titulo: A SOMBRA QUE FOGE / PETER PAN
+grafia: PÍTER=PETER; PÃN=PAN
+mundo: quarto, papel, noite-lua
+heroi: voador
+traje voador: preto2=verde, preto=limao; saiote('verde', 8, True); cinto('couro_', 'ouro_m'); chapeu('verde', 'vermelho', 10, 6, 'bico'); luvas('verde', None, .2); botas('couro_', None, .5); espada('ferro_')
+cena nada: ELA É NADA
+cena corre: A MAIS RÁPIDA
+cena solta: DÁ PRA SOLTAR
+cena voa: E VOAR?
+
+# gancho #70e080
+[@quarto; sombra-foge; $whoosh] A sombra do Píter Pãn se solta e foge pelo quarto. [@papel; sombra-luz; "ELA SE SOLTA!"; !; t"A SUA TAMBÉM*"] E a sua também se solta. É só dar um pulo! [@papel; sapo-levita; ~squint; t"E TEM ALGO QUE JÁ VOOU"] E, sem pó mágico, um sapo já voou de verdade. [@campo; voador:corre*1.35] O Remo, nossa cobaia, foi correr mais que a própria sombra... [@campo; voador:cansado*1.4; ~squint] e o Uót deu empate.
+
+# nada #ffd34d
+[@papel; sombra-luz; "FALTA DE LUZ"; t"DO QUE ELA É FEITA?*"] Do que é feita a sombra? De nada! A luz bate em você e não passa. Atrás, fica o buraco. [@quarto; lanterna-olho>74*.8; voador:olha>186*1.1; "NÃO TEM PESO"; ok; t"POR ISSO...*"] Por isso ela não pesa, não rasga, e não dá pra costurar no pé.
+
+# corre #5cd0ff
+[@espaco; eclipse; "A DA LUA"; t"E ELA PODE CORRER?*"] E sombra corre? A da Lua corre muito! Num eclipse, ela passa pela Terra. [@cidade; voador:surpresa*1.4; "2.400 POR HORA"; !; t"MAIS QUE UM AVIÃO*"] Em dois mil e vinte e quatro, ela cruzou a América do Norte a uns dois mil e quatrocentos por hora. É o triplo de um avião!
+
+# solta #ff9a60
+[@campo; pulo-sombra; "SOLTOU!"; ok; t"DÁ PRA SOLTAR A SUA?*"] E dá pra soltar a sua? Dá! No pulo, ela fica no chão, e você, não. [@ceu-alto; aviao; "NO AVIÃO, SOME"; !; t"E MAIS ALTO AINDA...*"] De avião, ela vai ficando pequena e borrada, até sumir. Você deixa ela pra trás de verdade.
+
+# voa #c0a0ff
+[@lab; sapo-levita; "FLUTUOU"; !; t"E VOAR SEM PÓ?*"] E voar sem pó mágico? Em noventa e sete, cientistas fizeram um sapinho flutuar com um ímã muito forte. A água do corpo dele era empurrada. [@papel; ima>76; voador:pensa>184*1.1; "PRA GENTE, NÃO"; xis; t"E NO HUMANO?*"] E no humano? Você também é quase todo água. Só que ninguém tem um ímã desses do seu tamanho.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@campo; pulo-sombra; ok; "A SOMBRA SOLTA"] A sombra, um pulo já solta. [@quarto; sombra-foge; xis; "FUGIR, NÃO"] Fugir sozinha, nunca.
+
+# loop #70e080
+[@quarto; voador:danca*1.4] E o Remo? Ficou dançando com a sombra na parede... [@sala-escura; voador:ombros*1.4; "FOI EMBORA"; !; t"APAGOU A LUZ*"] aí o Uót apagou a luz, e ela foi embora sem se despedir. [@noite; voador:pensa*1.45] E você: qual bicho sabe fazer com a sombra da mão? [@noite; voador:camera*1.45] Comenta aí.

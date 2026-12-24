@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 pop; =3.29 avalanche !; =7.44 reveal; =13.39 laugh 0.4
+queda | =16.55 bounce; =22.95 fail
+vira | =30.75 bounce; =35.80 avalanche !
+certo | =43.12 avalanche !; =49.81 bounce
+subir | =57.66 bounce; =64.03 fail
+placar | =70.31 stamp !; =72.33 bounce; =74.24 holo
+loop | =81.22 avalanche !; =88.38 laugh 0.3

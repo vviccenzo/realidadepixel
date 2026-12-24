@@ -1,3 +1,50 @@
 {
- "arquivo": "netuno-planeta-chuva-de-diamante-narrado"
+ "arquivo": "netuno-planeta-chuva-de-diamante-narrado",
+ "titulo": "Netuno",
+ "pergunta": "chove diamante lá?",
+ "tags": "#netuno #planetas #diamante #ciencia #curiosidades #pixelart #shorts",
+ "tema": 116,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "Recriaram em laboratório: em 2017, um laser comprimiu plástico e quase todo o carbono virou diamantes minúsculos.",
+   "s": [
+    {
+     "n": "SLAC",
+     "u": "https://www6.slac.stanford.edu/news/2017-08-21-scientists-create-diamond-rain-forms-interior-icy-giant-planets"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Onde: a uns 8 a 10 mil km de profundidade dentro dos planetas gelados mais distantes do Sol.",
+   "s": [
+    {
+     "n": "Eos",
+     "u": "https://eos.org/articles/diamonds-really-do-rain-on-neptune-experiments-conclude"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Pode ser mais raso: um estudo de 2024 mostrou que a \"chuva\" pode começar com menos pressão.",
+   "s": [
+    {
+     "n": "SLAC 2024",
+     "u": "https://www6.slac.stanford.edu/news/2024-01-08-diamond-rain-icy-planets-offers-clues-magnetic-field-mysteries"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Ventos de até 2.000 km/h, e só a Voyager 2 passou por lá",
+   "s": [
+    {
+     "n": "NASA APOD",
+     "u": "https://science.nasa.gov/apod/?date=991005"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

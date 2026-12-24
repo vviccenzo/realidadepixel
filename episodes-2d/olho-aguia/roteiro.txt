@@ -1,0 +1,30 @@
+arquivo: gaviao-arqueiro-visao-de-aguia-narrado
+titulo: VISÃO DE ÁGUIA / GAVIÃO ARQUEIRO
+mundo: cidade, papel, canyon
+heroi: arqueiro
+traje arqueiro: preto2=roxo, preto=breu; correias('breu', 'ferro_', False, True); cinto('breu', 'roxo'); luvas('breu', 'roxo', .5); botas('breu', 'roxo', .6); oculos('roxo'); ombreiras('breu', 'roxo')
+cena teste: O TESTE
+cena voce: EM VOCÊ
+cena aves: AS OUTRAS AVES
+cena truque: O TRUQUE
+
+# gancho #c080ff
+[@cidade; arco-flecha>76*.9; arqueiro:aponta>182*1.15; $whoosh] O Gavião Arqueiro acerta tudo, porque tem olho de águia. [@canyon; cabeca-aguia; "O DOBRO!"; !; t"O OLHO DELA VÊ...*"] E a águia vê mais que o dobro de detalhes que você! [@papel; galinha; ~squint; t"MAS A MAIORIA DAS AVES..."] Só que quase toda ave enxerga pior do que a gente. [@cidade; arqueiro:olha*1.4] O Remo, nossa cobaia, mirou no alvo lá longe... [@cidade; arqueiro:surpresa*1.4; ~squint] e o Uót perguntou qual dos três ele estava vendo.
+
+# teste #ffb040
+[@lab; cabeca-aguia; "ELA FEZ O EXAME"; t"COMO SABEM DISSO?*"] Como sabem? Treinaram uma águia da Austrália pra olhar desenhos de listras. [@papel; barras(VOCÊ=60, ÁGUIA=140); "140 CONTRA 60"; !; t"LISTRAS CADA VEZ MAIS FINAS*"] As listras iam ficando mais finas. Você para em sessenta. A águia foi até uns cento e quarenta!
+
+# voce #5cd0ff
+[@papel; tabela-letras; "A LINHA MIÚDA"; t"NO EXAME DE VISTA...*"] No oculista, ela ia ler uma linha que, pra você, é só poeira. [@campo; longe-rato; "100 METROS"; ok; t"NA PRÁTICA*"] Um ratinho que você só reconhece a quarenta metros, ela reconhece a quase cem.
+
+# aves #ff8a8a
+[@papel; galinha; "NOTA 10"; xis; t"E OS OUTROS PÁSSAROS?*"] E os outros pássaros? Nas mesmas listras, a média das aves dá uns dez. [@papel; barras(AVES=10, VOCÊ=60, ÁGUIA=140); "VOCÊ É BOM NISSO"; t"SEIS VEZES PIOR*"] É seis vezes pior que você. Pra um bicho, você enxerga muito bem!
+
+# truque #58d090
+[@cidade; binoculo>74*.9; arqueiro:olha>180*1.15; "8 VEZES"; ok; t"DÁ PRA PASSAR A ÁGUIA?*"] E dá pra passar a águia? Dá! Um binóculo comum aumenta oito vezes. [@canyon; cabeca-aguia; "ELA PERDEU"; !; t"COM LENTE, VOCÊ GANHA*"] Com ele na cara, quem vê melhor é você.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; tabela-letras; xis; "SÓ NO OLHO, NÃO"] No olho puro, a águia ganha. [@papel; binoculo; ok; "COM LENTE, SIM"] Com lente, ela perde.
+
+# loop #c080ff
+[@cidade; arqueiro:aponta*1.4] E o Remo? Comprou um binóculo e foi treinar a mira... [@cidade; binoculo>74*.85; arqueiro:cansado>182*1.15; "AO CONTRÁRIO"; !; t"SEGUROU VIRADO*"] mas segurou virado. O alvo ficou lá em Marte! [@noite; arqueiro:pensa*1.45] E você: consegue ler até qual linha do exame? [@noite; arqueiro:camera*1.45] Comenta aí.

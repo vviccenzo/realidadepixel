@@ -1,0 +1,30 @@
+arquivo: curupira-andar-com-os-pes-virados-narrado
+titulo: OS PÉS VIRADOS / CURUPIRA
+mundo: selva, papel, campo
+heroi: mata
+traje mata: preto2=marrom, preto=marrom; cabelo('laranja', 'espeto'); saiote('verde', 11, True); faixa('verde'); cachecol('verde'); luvas('verde', None, .3); botas('marrom', None, .3)
+cena rastro: O RASTRO
+cena alavanca: A ALAVANCA
+cena gasta: O DOBRO
+cena homem: UM HOMEM FEZ
+
+# gancho #ff8a3a
+[@selva; pe-virado; $pop] O Curupira tem os pés virados pra trás, e engana todo caçador. [@papel; pe-virado; "JÁ EXISTE UM!"; !; t"DE VERDADE*"] E existe um homem que vira os pés assim, e ainda anda! [@papel; alavanca-pe; ~squint; t"MAS CORRER..."] Só que correr desse jeito é outra história. [@selva; mata:anda*1.35] O Remo, nossa cobaia, calçou o tênis ao contrário... [@selva; mata:cai*1.2; ~squint] e o Uót contou dois passos. Contando a queda.
+
+# rastro #5cd070
+[@papel; pegadas-falsas; "SETA AO CONTRÁRIO"; ok; t"O TRUQUE FUNCIONA?*"] O truque funciona? Muito! A pegada é uma seta: os dedos mostram pra onde a pessoa foi. [@selva; lupa>74; mata:festa>184*1.1; "FOI PRA LÁ"; !; t"E O CAÇADOR...*"] Com o pé virado, o caçador segue o rastro certinho... pro lado errado!
+
+# alavanca #ffb040
+[@papel; alavanca-pe; "UMA ALAVANCA"; t"POR QUE O PÉ É ASSIM?*"] Por que o seu pé aponta pra frente? Porque ele é uma alavanca. O calcanhar sobe, os dedos empurram o chão, e você vai. [@papel; pe-virado; "SEM IMPULSO"; xis; t"AO CONTRÁRIO...*"] Virado, não tem dedo atrás do passo pra empurrar. É como remar com o cabo do remo.
+
+# gasta #ff5a5a
+[@campo; mata:recua*1.4; "O DOBRO"; !; t"QUER SENTIR ISSO?*"] Quer sentir isso? Ande de costas! No chão plano, você gasta quase o dobro da energia. [@papel; barras(FRENTE=50, COSTAS=100); t"E É MAIS LENTO*"] Numa fuga, o Curupira ia cansar na metade do caminho.
+
+# homem #5cd0ff
+[@papel; pe-virado; "QUASE 180 GRAUS"; !; t"E NO HUMANO?*"] E no humano? Um americano nasceu com as juntas tão soltas que gira os pés até quase apontar pra trás. [@estadio; medalha; "20 METROS"; ok; t"E VIROU RECORDE*"] Ele bateu o recorde de andar vinte metros assim! Não tente: num pé comum, isso rasga o joelho.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; pegadas-falsas; ok; "ENGANAR, SIM"] Pra enganar, é genial. [@papel; alavanca-pe; xis; "CORRER, NÃO"] Pra correr, é péssimo.
+
+# loop #ff8a3a
+[@selva; mata:anda*1.35] E o Remo? Andou de costas na mata, pra confundir todo mundo... [@selva; mata:cansado*1.4; "SE PERDEU"; !; t"SEGUIU O PRÓPRIO RASTRO*"] e seguiu o próprio rastro até se perder. [@noite; mata:pensa*1.45] E você: conhece alguém que já viu o Curupira? [@noite; mata:camera*1.45] Comenta aí.

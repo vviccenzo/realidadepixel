@@ -1,0 +1,31 @@
+arquivo: mary-poppins-voar-de-guarda-chuva-narrado
+titulo: VOAR DE GUARDA-CHUVA / MARY POPPINS
+grafia: MÉRI=MARY; PÓPINS=POPPINS
+mundo: ceu-alto, papel, cidade
+heroi: baba
+traje baba: preto2=breu, preto=breu; capa('breu', .9, .9, 'vinho'); lapela('branco_'); cachecol('vermelho'); chapeu('breu', 'vermelho', 13, 7); luvas('branco_', None, .3); botas('marrom', None, .6); bolso('vermelho')
+cena queda: A QUEDA
+cena vira: ELE VIRA
+cena certo: O TAMANHO
+cena subir: PRA SUBIR
+
+# gancho #ff7a9a
+[@ceu-alto; guarda-chuva>74*.9; baba:voa>180,250*1.15; $whoosh] A Méri Pópins desce do céu segurando um guarda-chuva. [@papel; guarda-vira; "120 POR HORA!"; !; t"COM UM NORMAL...*"] Com um guarda-chuva normal, você chega no chão a cento e vinte por hora! [@papel; para-tamanho; ~squint; t"MAS HÁ UM TAMANHO..."] Mas existe um tamanho que funciona. [@cidade; baba:pula*1.35] O Remo, nossa cobaia, pulou do sofá com um deles... [@sala; baba:cansado*1.4; ~squint] e o Uót marcou: voo de meio segundo.
+
+# queda #5cd0ff
+[@papel; guarda-chuva; "O AR SEGURA"; t"QUEM SEGURA VOCÊ?*"] Quem segura quem cai é o ar. Quanto maior o pano, mais ar ele empurra, e mais devagar você desce. [@papel; barras(NADA=200, COM=120); t"AJUDA, MAS POUCO*"] Sem nada, você cai a uns duzentos. Com ele, cento e vinte. Ajuda, mas não salva!
+
+# vira #ffb040
+[@ceu-alto; guarda-vira; "VIROU DO AVESSO"; xis; t"E ELE NEM AGUENTA*"] E ele nem ia aguentar. Num ventinho de rua, o seu já vira do avesso. [@papel; mao; "UM CARRO ABERTO"; !; t"IMAGINE O TRANCO*"] A cento e vinte, é como abrir ele na janela de um carro na estrada. E você ainda tem que segurar com uma mão só!
+
+# certo #58d090
+[@papel; para-tamanho; "7 METROS"; !; t"O TAMANHO CERTO*"] E o tamanho certo? Sete metros de ponta a ponta. É quase a largura de uma sala de aula. [@ceu-alto; paraquedas; "JÁ INVENTARAM"; ok; t"PARECE FAMILIAR?*"] Com isso, você desce a dezoito por hora, como quem pula de um muro. Só que isso já tem nome: paraquedas!
+
+# subir #c0a0ff
+[@ceu-alto; vento-empurra; "SÓ COM VENTANIA"; ~squint; t"E PRA SUBIR?*"] E pra subir, como ela? O vento teria que soprar de baixo pra cima, mais forte que a sua queda. [@papel; guarda-vira; "120 POR HORA"; xis; t"COM O NORMAL...*"] Com o guarda-chuva comum, precisava de um vento de furacão, vindo do chão.
+
+# placar #ffd34d
+Nota do Uót: impossível com o normal! [@papel; guarda-vira; xis; "O SEU, NÃO"] O seu vira do avesso. [@papel; para-tamanho; ok; "7 METROS, SIM"] Com sete metros, você desce.
+
+# loop #ff7a9a
+[@cidade-gelo; baba:treme*1.4] E o Remo? Fez um guarda-chuva de sete metros e saiu na rua... [@ceu-alto; para-tamanho>76*.85; baba:surpresa>188,300*1.05; "O VENTO LEVOU"; !; t"CHOVEU E VENTOU*"] aí ventou. Mandou lembranças de outro estado! [@noite; baba:pensa*1.45] E você: quantos guarda-chuvas já perdeu? [@noite; baba:camera*1.45] Comenta aí.

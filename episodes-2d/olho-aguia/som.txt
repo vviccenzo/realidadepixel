@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 whoosh; =3.56 avalanche !; =6.82 pop; =13.41 laugh 0.4
+teste | =16.72 boop; =21.63 avalanche !
+voce | =29.24 bounce; =33.59 holo
+aves | =38.68 fail; =44.16 bounce
+truque | =49.76 holo; =55.51 avalanche !
+placar | =59.96 stamp !; =61.15 bounce; =63.50 bounce
+loop | =69.21 avalanche !; =76.48 laugh 0.3

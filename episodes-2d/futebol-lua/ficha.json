@@ -1,3 +1,40 @@
 {
- "arquivo": "space-jam-futebol-na-lua-narrado"
+ "arquivo": "space-jam-futebol-na-lua-narrado",
+ "titulo": "Space Jam",
+ "pergunta": "e se a partida fosse na Lua?",
+ "tags": "#spacejam #futebol #lua #ciencia #curiosidades #pixelart #shorts",
+ "tema": 115,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "A gravidade: a da Lua é 16,6% da da Terra.",
+   "s": [
+    {
+     "n": "Astronomy",
+     "u": "https://www.astronomy.com/astronomy-for-beginners/michaels-miscellany-10-more-cool-things-about-the-moon-2/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O pulo: sem traje, você pularia umas 6 vezes mais alto. Com o traje pesado, bem menos.",
+   "s": [],
+   "c": "conta"
+  },
+  {
+   "t": "As bolas de golfe de 1971 foram parar a 22 m e 37 m",
+   "s": [
+    {
+     "n": "Astronomy",
+     "u": "https://www.astronomy.com/observing/alan-shepard-smacked-golf-balls-on-the-moon-and-now-we-know-where-they-landed/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Chute de 100 km/h a 45 graus, sem ar: 79 m na Terra e 476 m na Lua",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

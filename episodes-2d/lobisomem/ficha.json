@@ -1,3 +1,40 @@
 {
- "arquivo": "lobisomem-lua-cheia-narrado"
+ "arquivo": "lobisomem-lua-cheia-narrado",
+ "titulo": "Lobisomem",
+ "pergunta": "a lua cheia muda você?",
+ "tags": "#lobisomem #terror #lua #ciencia #curiosidades #pixelart #shorts",
+ "tema": 81,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "Mexe um pouco: perto da lua cheia, voluntários dormiram 20 minutos a menos e levaram 5 minutos a mais para pegar no sono, mesmo sem ver a lua.",
+   "s": [
+    {
+     "n": "Cajochen et al., Current Biology 2013",
+     "u": "https://www.sciencedaily.com/releases/2013/07/130725125303.htm"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Sono mais leve: o sinal de sono profundo caiu 30%.",
+   "s": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/sections/health-shots/2013/07/26/205458669/dont-blame-your-lousy-nights-sleep-on-the-moon-yet"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Cerca de 50 casos do tipo mais conhecido de hipertricose registrados desde a Idade Média",
+   "s": [
+    {
+     "n": "NBC News",
+     "u": "https://www.nbcnews.com/health/body-odd/forget-team-jacob-are-there-real-life-werewolves-flna1C9386870"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

@@ -1,3 +1,39 @@
 {
- "arquivo": "canario-negro-grito-quebra-vidro-narrado"
+ "arquivo": "canario-negro-grito-quebra-vidro-narrado",
+ "titulo": "Canário Negro",
+ "pergunta": "a voz quebra vidro mesmo?",
+ "tags": "#canarionegro #dc #herois #ciencia #curiosidades #pixelart #shorts",
+ "tema": 34,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "O grito mais alto: 129 decibéis, de uma auxiliar de sala de aula, em 2000.",
+   "s": [
+    {
+     "n": "Guinness",
+     "u": "https://www.guinnessworldrecords.com/news/2018/4/schoolkids-try-to-beat-record-for-the-worlds-loudest-shout-522222"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Derrubar parede: exigiria milhares de vezes mais energia sonora.",
+   "s": [],
+   "c": "conta"
+  },
+  {
+   "t": "Jaime Vendera quebrou a taça na 12ª tentativa, sem amplificador, com uns 105 dB",
+   "s": [
+    {
+     "n": "Scientific American",
+     "u": "https://www.scientificamerican.com/article/fact-or-fiction-opera-singer-can-shatter-glass/"
+    },
+    {
+     "n": "EarthSky",
+     "u": "https://earthsky.org/human-world/resonant-frequency/"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

@@ -1,0 +1,31 @@
+arquivo: star-wars-planeta-com-dois-sois-narrado
+titulo: O PLANETA DE DOIS SÓIS / STAR WARS
+grafia: ISTAR=STAR; UÓRS=WARS; TATUÍNE=TATOOINE; QUÉPLER=KEPLER
+mundo: dois-sois, papel, espaco
+heroi: fazendeiro
+traje fazendeiro: preto2=branco_, preto=cinza_; gola('branco_'); faixa('couro_'); cinto('couro_', 'ferro_', 5); luvas('couro_', None, .3); botas('couro_', None, .8); saiote('branco_', 9, True)
+cena achou: ELE EXISTE
+cena pisar: DÁ PRA PISAR?
+cena comum: É COMUM
+cena dia: UM DIA LÁ
+
+# gancho #ffb060
+[@dois-sois; fazendeiro:olha*1.4; $reveal] Em Istar Uórs, tem um planeta onde dois sóis se põem juntos. [@espaco; dois-sois-gira; "ACHARAM UM!"; !; t"DE VERDADE*"] E acharam um de verdade! [@espaco; dois-sois-gira; ~squint; t"MAS ESQUEÇA A PRAIA"] Só que, com dois sóis, ele é um freezer. [@dois-sois; fazendeiro:festa*1.4] O Remo, nossa cobaia, passou protetor em dobro... [@neve; fazendeiro:treme*1.4; ~squint] e o Uót devia ter avisado do casaco.
+
+# achou #5cd0ff
+[@espaco; telescopio; "QUÉPLER 16 B"; t"QUEM ACHOU?*"] Em dois mil e onze, um telescópio viu duas estrelas piscando de um jeito estranho. [@espaco; dois-sois-gira; "229 DIAS"; !; t"ELE PASSA NA FRENTE*"] Era um planeta passando na frente das duas! O ano dele tem duzentos e vinte e nove dias.
+
+# pisar #a0d0ff
+[@papel; planeta-anel; "SÓ GÁS"; xis; t"DÁ PRA MORAR?*"] E dá pra morar? Nem pisar! Ele é do tamanho de Saturno, e feito quase todo de gás. [@papel; termometro; "-70 GRAUS"; !; t"E O FRIO...*"] E faz mais de setenta graus negativos. É que os dois sóis são pequenos e fracos: somando, dão bem menos luz que o nosso.
+
+# comum #ffd34d
+[@papel; barras(SOZINHA=50, DUPLA=50); "METADE"; !; t"DOIS SÓIS É RARO?*"] E ter dois sóis é raro? Não! Metade das estrelas parecidas com a nossa tem um par. [@espaco; sol>76; fazendeiro:ombros>184*1.1; "SOL SOLTEIRO"; ~squint; t"E O NOSSO SOL...*"] O nosso é que está sozinho.
+
+# dia #ff9a60
+[@papel; sombras-duas; "DUAS SOMBRAS"; !; t"COMO SERIA UM DIA LÁ?*"] E como seria um dia lá? Você ia ter duas sombras, uma pra cada sol. [@dois-sois; fazendeiro:olha*1.4; "NUNCA É IGUAL"; ok; t"E O PÔR DO SOL...*"] E cada pôr do sol ia ser diferente, porque eles giram um em volta do outro.
+
+# placar #ffd34d
+Nota do Uót: existe! [@espaco; dois-sois-gira; ok; "O PLANETA, SIM"] O planeta está lá. [@papel; planeta-anel; xis; "MORAR LÁ, NÃO"] Só não tem onde pisar.
+
+# loop #ffb060
+[@dois-sois; fazendeiro:cruza*1.4] E o Remo? Quis tirar foto da sombra dele, lá no Tatuíne... [@dois-sois; fazendeiro:surpresa>62*1.2; sombras-duas>172*.8; "TEM DUAS!"; !; t"QUAL É A MINHA?*"] e as duas saíram de olho fechado. [@noite; fazendeiro:pensa*1.45] E você: ia querer dois sóis ou duas luas? [@noite; fazendeiro:camera*1.45] Comenta aí.

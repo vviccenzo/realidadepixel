@@ -1,0 +1,30 @@
+arquivo: super-mario-comer-e-dobrar-de-tamanho-narrado
+titulo: COMER E FICAR GIGANTE / SUPER MARIO
+mundo: blocos, papel, campo
+heroi: encanador
+traje encanador: preto2=vermelho, preto=azul; correias('azul', 'ouro_m', True, False); luvas('branco_', None, .3); botas('couro_', None, .4); chapeu('vermelho', 'vermelho', 9, 8); bolso('azul')
+cena cresce: CRESCER DEMORA
+cena gigante: O MAIS ALTO
+cena peso: O PESO
+cena fungo: O COGUMELO
+
+# gancho #ff5a5a
+[@blocos; cogumelo-poder>74; encanador:festa>182*1.15; $pop] O Mario come um cogumelo e dobra de tamanho na hora. [@campo; cogumelo-noite; "EM UMA NOITE!"; !; t"QUEM CRESCE ASSIM...*"] Na vida real, quem cresce assim não é quem come. É o próprio cogumelo! [@papel; homem-alto; ~squint; t"E TEVE UM HOMEM..."] E teve um homem que nunca parou de crescer. [@blocos; encanador:corre*1.35] O Remo, nossa cobaia, comeu três pizzas de cogumelo... [@blocos; encanador:cansado*1.4; ~squint] e o Uót mediu: cresceu só pro lado.
+
+# cresce #ffb040
+[@papel; altura(ANTES=1.50, DEPOIS=1.56); "SÓ 6 POR ANO"; t"E NO HUMANO?*"] E no humano? Uma criança cresce uns seis centímetros por ano. Quem manda é um hormônio, que age bem devagar. [@papel; osso-vivo; "PONTA QUE FECHA"; xis; t"E TEM DATA PRA ACABAR*"] O osso cresce pelas pontas. Quando elas fecham, no fim da adolescência, acabou.
+
+# gigante #c0a0ff
+[@papel; homem-alto; "2 METROS E 72"; !; t"O MAIS ALTO DA HISTÓRIA*"] O homem mais alto da história tinha dois metros e setenta e dois. O corpo dele fazia hormônio demais, e não parava. [@papel; coracao; "SÓ 22 ANOS"; xis; t"E O CORPO COBROU*"] Ele andava com apoio nas pernas, e morreu com vinte e dois anos.
+
+# peso #ff8a8a
+[@papel; muitos-cubos; "8 VEZES O PESO"; !; t"E DOBRAR DE TAMANHO?*"] E dobrar de tamanho de verdade? Dobrou a altura, o peso fica oito vezes maior. [@papel; osso-perna; "560 QUILOS"; xis; t"70 QUILOS VIRAM...*"] Setenta quilos virariam quinhentos e sessenta! E o osso só fica quatro vezes mais forte. O primeiro pulo do Mario ia ser o último.
+
+# fungo #58d090
+[@campo; cogumelo-noite; "É SÓ ÁGUA"; ok; t"E O COGUMELO?*"] E o cogumelo, como faz? Ele já nasce com quase todas as células prontas, bem miudinhas. Aí chove, elas enchem de água, e ele estica em horas. [@papel; balao-pele; "COMO UM BALÃO"; ok; t"ELE NÃO CRESCE, ENCHE*"] É um balão: ele não cresce, ele enche!
+
+# placar #ffd34d
+Nota do Uót: impossível! [@blocos; cogumelo-poder; xis; "VOCÊ, NÃO"] Você, comendo, não dobra. [@campo; cogumelo-noite; ok; "O COGUMELO, SIM"] O cogumelo, com chuva, dobra.
+
+# loop #ff5a5a
+[@blocos; encanador:ergue*1.35] E o Remo? Achou um cogumelo no quintal e ia provar... [@campo; cogumelo-noite>74*.85; encanador:recua>186*1.1; "NÃO COMA!"; !; t"PODE SER VENENOSO*"] mas o Uót gritou! Cogumelo do mato pode ser veneno. [@noite; encanador:pensa*1.45] E você: ia querer ficar gigante ou pequenininho? [@noite; encanador:camera*1.45] Comenta aí.

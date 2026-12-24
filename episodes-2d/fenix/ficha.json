@@ -1,3 +1,50 @@
 {
- "arquivo": "fenix-animal-que-renasce-narrado"
+ "arquivo": "fenix-animal-que-renasce-narrado",
+ "titulo": "A Fênix",
+ "pergunta": "existe um bicho que renasce?",
+ "tags": "#fenix #mitologia #natureza #ciencia #curiosidades #pixelart #shorts",
+ "tema": 86,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "Existe: uma água-viva, quando está velha ou ferida, volta a ser um \"bebê\" preso no fundo do mar (pólipo).",
+   "s": [
+    {
+     "n": "AMNH",
+     "u": "https://www.amnh.org/explore/news-blogs/research-posts/the-immortal-jellyfish"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Em quanto tempo: em 24 a 36 horas.",
+   "s": [
+    {
+     "n": "Discover",
+     "u": "https://www.discovermagazine.com/the-immortal-jellyfish-cheats-death-by-reverting-to-a-polyp-when-injured-or-stressed-49845"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Não é imortal: morre comida ou doente.",
+   "s": [
+    {
+     "n": "The Scientist",
+     "u": "https://www.the-scientist.com/an-immortal-jellyfish-offers-clues-into-biological-aging-73346"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "As pinhas do pinheiro-lodgepole são lacradas com resina, e o fogo abre",
+   "s": [
+    {
+     "n": "National Park Service",
+     "u": "https://www.nps.gov/articles/wildland-fire-lodgepole-pine.htm"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

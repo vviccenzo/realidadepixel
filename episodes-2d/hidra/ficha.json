@@ -1,3 +1,50 @@
 {
- "arquivo": "hidra-hercules-cabeca-que-cresce-narrado"
+ "arquivo": "hidra-hercules-cabeca-que-cresce-narrado",
+ "titulo": "Hércules",
+ "pergunta": "existe bicho que ganha duas cabeças?",
+ "tags": "#hercules #hidra #mitologia #ciencia #curiosidades #pixelart #shorts",
+ "tema": 91,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "Existe: um verme achatado foi cortado em pedaços; um fragmento de 1/279 do tamanho refez o verme inteiro.",
+   "s": [
+    {
+     "n": "Whitehead Institute",
+     "u": "https://wi.mit.edu/news/new-tools-old-can-worms"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "E com duas cabeças: bloquear a comunicação entre as células por 48 horas fez vermes com duas cabeças.",
+   "s": [
+    {
+     "n": "revisão, PMC6195476",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6195476"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Vermes treinados por 10 dias reaprenderam mais rápido depois de refazer a cabeça",
+   "s": [
+    {
+     "n": "Smithsonian",
+     "u": "https://www.smithsonianmag.com/science-nature/these-decapitated-worms-regrow-old-memories-along-with-new-heads-9497048/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A hidra de água doce tem mortalidade constante, sem sinal de envelhecer",
+   "s": [
+    {
+     "n": "Instituto Max Planck",
+     "u": "https://www.demogr.mpg.de/en/news_press/news/press/forever_young_4396.htm"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

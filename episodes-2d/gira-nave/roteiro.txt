@@ -1,0 +1,30 @@
+arquivo: 2001-uma-odisseia-no-espaco-gravidade-que-gira-narrado
+titulo: A NAVE QUE GIRA / 2001: UMA ODISSEIA
+mundo: espaco, papel, nave-in
+heroi: astro
+traje astro: preto2=vermelho, preto=vermelho; cinto('cinza_', 'ferro_', 4); luvas('cinza_', 'ferro_', .4); botas('cinza_', 'ferro_', .5); mochila_gas('vermelho', 'cinza_'); correias('cinza_', 'ferro_', True, True); placa_peito('cinza_')
+cena balde: O BALDE
+cena tamanho: O TAMANHO
+cena enjoo: O ENJOO
+cena precisa: PRA QUÊ?
+
+# gancho #80b0ff
+[@espaco; nave-roda; $whoosh] Em dois mil e um, Uma Odisseia no Espaço, a nave gira, e todo mundo anda normal lá dentro. [@papel; balde-gira; "DÁ NO QUINTAL!"; !; t"ESSA FÍSICA EXISTE*"] E você pode testar isso no quintal, com um balde! [@papel; campo-estadios; ~squint; t"SÓ QUE A NAVE..."] Só que a nave ia ter que ser do tamanho de quatro campos de futebol. [@nave-in; astro:boia*1.35] O Remo, nossa cobaia, mandou girar a nave... [@nave-in; astro:cansado*1.4; ~squint] e o Uót já trouxe o saquinho.
+
+# balde #5cd0ff
+[@campo; balde-gira; "NÃO CAI"; ok; t"O TRUQUE DO BALDE*"] Gire um balde de água bem rápido. De cabeça pra baixo, a água não cai! Ela quer seguir reto, e o fundo do balde não deixa. [@papel; dentro-roda; "A PAREDE É O CHÃO"; !; t"NA NAVE, A ÁGUA É VOCÊ*"] Na nave, a água é você. A parede de fora te empurra, e o seu pé sente isso como peso.
+
+# tamanho #ffb040
+[@papel; campo-estadios; "448 METROS"; !; t"QUAL O TAMANHO?*"] Pra você pesar igual na Terra, com duas voltas por minuto, a roda teria quatrocentos e quarenta e oito metros. [@espaco; estacao-iss; "A NOSSA TEM 109"; xis; t"E A ESTAÇÃO DE HOJE?*"] A estação espacial de hoje tem uns cento e nove. E levou mais de dez anos pra montar.
+
+# enjoo #a0e060
+[@papel; pendulo-giro; "13 VOLTAS"; xis; t"E SE FOR PEQUENA?*"] E se a roda for pequena, com cinco metros até o centro? Tem que dar treze voltas por minuto. [@nave-in; astro:desmaia*1.35; "ENJOO GARANTIDO"; !; t"MEXEU A CABEÇA...*"] Aí, cada vez que você mexe a cabeça, o ouvido se confunde. É o brinquedo do parque, pra sempre!
+
+# precisa #ff8a8a
+[@papel; osso-tempo(NA TERRA); "O OSSO SOME"; xis; t"E PRA QUE SERVE?*"] E pra que tanto trabalho? Porque, flutuando, o astronauta perde osso todo mês. [@espaco; marte; "ATÉ MARTE"; ok; t"E A VIAGEM É LONGA*"] Até Marte são uns sete meses. Uma nave que gira ia entregar ele inteiro lá.
+
+# placar #ffd34d
+Nota do Uót: possível! [@papel; balde-gira; ok; "A FÍSICA, SIM"] O balde prova. [@papel; campo-estadios; xis; "O TAMANHO..."] Falta quem pague a roda.
+
+# loop #80b0ff
+[@nave-in; astro:anda*1.35] E o Remo? Correu na roda, no sentido contrário do giro... [@nave-in; astro:boia*1.35; "PERDEU O PESO"; !; t"CORREU DEMAIS*"] e saiu flutuando! Correndo contra, o peso some. [@noite; astro:pensa*1.45] E você: ia morar numa nave que gira? [@noite; astro:camera*1.45] Comenta aí.

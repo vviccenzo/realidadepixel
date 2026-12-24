@@ -1,3 +1,44 @@
 {
- "arquivo": "twisters-matar-um-tornado-narrado"
+ "arquivo": "twisters-matar-um-tornado-narrado",
+ "titulo": "Twisters",
+ "pergunta": "dá pra matar um tornado?",
+ "tags": "#twisters #tornado #filmes #ciencia #curiosidades #pixelart #shorts",
+ "tema": 329,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "Nem foguete nem bomba: o tornado é só a ponta de uma tempestade muito maior, que faria outro",
+   "s": [
+    {
+     "n": "Laboratório de Tempestades da NOAA",
+     "u": "https://nssl.noaa.gov/education/svrwx101/tornadoes/faq"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O pó do filme é da família do que vai na fralda",
+   "s": [
+    {
+     "n": "Science News",
+     "u": "https://www.sciencenews.org/article/twisters-movie-tame-tornado-fire"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Uma tempestade tem a energia de 8 a mais de 600 bombas de Hiroshima",
+   "s": [
+    {
+     "n": "NOAA/NSSL",
+     "u": "https://nssl.noaa.gov/education/svrwx101/tornadoes/faq"
+    },
+    {
+     "n": "Penn State",
+     "u": "https://iee.psu.edu/news/sorry-twisters-science-says-we-probably-cant-tame-tornadoes"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

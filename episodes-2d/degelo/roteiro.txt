@@ -18,7 +18,7 @@ cena grande: O TAMANHO
 [@papel; floco; "PONTA DE FACA"; xis; t"E NO HUMANO?*"] E no humano? A água da célula vira cristal com ponta. [@papel; tomate; "VIRA PAPA"; !; t"FAZ O TESTE*"] É igual a tomate no congelador: descongelou, virou papa. As células rasgam.
 
 # bebe #ffb040
-[@papel; embriao-tubo; "DE 1994"; t"O MAIS VELHO DO MUNDO*"] Mas em dois mil e vinte e cinco nasceu um bebê que era um embrião guardado desde mil novecentos e noventa e quatro! [@papel; dedo-prego; "MENOR QUE UM GRÃO"; t"POR QUE DEU CERTO?*"] Deu certo porque um embrião é menor que um grão de areia. Dá pra congelar ele inteiro, bem rápido.
+[@papel; embriao-tubo; "DE 1994"; t"O MAIS VELHO DO MUNDO*"] Mas em dois mil e vinte e cinco nasceu um bebê que era um embrião guardado desde mil novecentos e noventa e quatro! [@papel; bolinhas-junta; "MENOR QUE UM GRÃO"; t"POR QUE DEU CERTO?*"] Deu certo porque um embrião é menor que um grão de areia. Dá pra congelar ele inteiro, bem rápido.
 
 # grande #c0a0ff
 [@polo; bloco-gelo; "DEVAGAR DEMAIS"; xis; t"O SEU PROBLEMA*"] Você é grande. O frio leva horas pra chegar no meio. Aí dá tempo do cristal crescer. [@papel; coracao; "NENHUM ADULTO"; xis; t"ATÉ HOJE*"] Até hoje, ninguém congelou um adulto e trouxe de volta.

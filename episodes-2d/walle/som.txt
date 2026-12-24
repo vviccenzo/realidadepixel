@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 robo; =3.62 avalanche !; =6.99 crash; =13.89 laugh 0.4
+lua | =17.46 pop; =23.50 avalanche !
+stress | =30.80 bounce; =38.72 bounce
+lixo | =45.67 avalanche !; =51.13 fail
+falta | =56.86 bounce; =63.14 avalanche !
+placar | =69.20 stamp !; =70.39 bounce; =73.00 bounce
+loop | =80.10 avalanche !; =85.45 laugh 0.3

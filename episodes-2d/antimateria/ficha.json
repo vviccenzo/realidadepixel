@@ -1,3 +1,45 @@
 {
- "arquivo": "anjos-e-demonios-antimateria-narrado"
+ "arquivo": "anjos-e-demonios-antimateria-narrado",
+ "titulo": "Anjos e Demônios",
+ "pergunta": "um grama disso explode uma cidade?",
+ "tags": "#anjosedemonios #cern #fisica #ciencia #curiosidades #pixelart #shorts",
+ "tema": 345,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "Fazer 1 grama levaria cerca de um bilhão de anos",
+   "s": [
+    {
+     "n": "CERN",
+     "u": "https://angelsanddemons.web.cern.ch/node/19.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O preço famoso de 62,5 trilhões de dólares por grama vem de uma estimativa da NASA",
+   "s": [
+    {
+     "n": "Sciencing",
+     "u": "https://www.sciencing.com/1891047/why-does-antimatter-cost-so-much"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Uma banana solta uns pósitrons, por causa do potássio-40; as estimativas variam muito",
+   "s": [
+    {
+     "n": "CERN, visita virtual",
+     "u": "https://indico.cern.ch/event/1058016/attachments/2278827/3895791/IntroductionAntimatterFactoryVirtualTour.pdf"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "1 g de antimatéria com 1 g de matéria: 1,8 x 10¹⁴ J, uns 43 mil toneladas de TNT, quase 3 bombas de Hiroshima",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

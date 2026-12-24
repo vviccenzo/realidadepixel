@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 zap; =3.51 avalanche !; =8.29 boop; =14.86 laugh 0.4
+olho | =17.80 bounce; =23.70 bounce
+navio | =27.65 avalanche !; =34.25 scan
+calor | =38.13 boop; =44.31 avalanche !
+comida | =50.46 bounce; =55.80 bounce
+placar | =60.88 stamp !; =62.66 bounce; =64.85 boop
+loop | =72.10 avalanche !; =77.82 laugh 0.3

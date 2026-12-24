@@ -1,3 +1,40 @@
 {
- "arquivo": "dia-depois-de-amanha-congelar-em-dias-narrado"
+ "arquivo": "dia-depois-de-amanha-congelar-em-dias-narrado",
+ "titulo": "O Dia Depois de Amanhã",
+ "pergunta": "o mundo congela em dias?",
+ "tags": "#odiadepoisdeamanha #clima #filmes #ciencia #curiosidades #pixelart #shorts",
+ "tema": 331,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "Se a corrente do Atlântico parar, o esfriamento leva décadas, não dias",
+   "s": [
+    {
+     "n": "Univ. de Southampton",
+     "u": "https://www.southampton.ac.uk/news/2015/10/could-the-day-after-tomorrow-happen.page"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Um estudo com 34 modelos acha o colapso improvável neste século",
+   "s": [
+    {
+     "n": "CBC",
+     "u": "https://www.cbc.ca/news/science/amoc-study-1.7469051"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Há uns 11.600 anos, a Groenlândia esquentou uns 7 °C em poucas décadas",
+   "s": [
+    {
+     "n": "NOAA",
+     "u": "https://www.ncei.noaa.gov/sites/g/files/anmtlf171/files/2023-01/3%20The%20Younger%20Dryas%20-Jan%202023.pdf"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

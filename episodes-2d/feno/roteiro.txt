@@ -1,0 +1,31 @@
+arquivo: assassins-creed-salto-de-fe-no-feno-narrado
+titulo: O SALTO DE FÉ / ASSASSINS CREED
+grafia: ASSÁSSINS=ASSASSINS; CRIDE=CREED
+mundo: torre, papel, campo
+heroi: saltador
+traje saltador: preto2=branco_, preto=cinza_; gola('branco_', True); faixa('vermelho'); cinto('couro_', 'ferro_', 5); capa('branco_', .8, .8); luvas('couro_', 'ferro_', .6); botas('couro_', None, .8)
+cena estudo: A CONTA
+cena torre: DA TORRE
+cena freio: O FREIO
+cena certo: O JEITO CERTO
+
+# gancho #ffcf60
+[@torre; torre-pulo; $whoosh] Em Assássins Cride, ele pula da torre, cai no feno e sai andando. [@papel; metros-feno; "ATÉ 4 ANDARES!"; !; t"O FENO SALVA...*"] E o feno salva mesmo! Só que até uns quatro andares. [@papel; metros-feno; ~squint; t"E SAI MACHUCADO"] E você não sai andando. [@torre; saltador:olha*1.4] O Remo, nossa cobaia, subiu na torre e olhou pra baixo... [@torre; saltador:recua*1.4; ~squint] e o Uót achou linda a coragem dele de descer pela escada.
+
+# estudo #ffb040
+[@papel; monte-feno; "1 METRO E MEIO"; t"ESTUDANTES CALCULARAM*"] Estudantes de física de uma universidade inglesa pegaram o monte de feno do jogo: um metro e meio de altura. [@papel; metros-feno; "12 METROS"; !; t"O LIMITE*"] Deu que ele segura uma queda de uns doze metros. Mais que isso, não.
+
+# torre #ff5a5a
+[@papel; predio; "160 POR HORA"; !; t"E DE UMA TORRE?*"] E de uma torre de cem metros? Você chega lá embaixo a quase cento e sessenta por hora. [@cidade; carro-bate; "SEM CINTO"; xis; t"É COMO BATER O CARRO*"] É bater o carro na estrada, sem cinto, num sofá de palha.
+
+# freio #c0a0ff
+[@papel; monte-feno; "FALTA ESPAÇO"; xis; t"POR QUE NÃO SEGURA?*"] Por que não segura? O que salva não é ser macio. É ter espaço pra frear aos poucos. [@papel; barras(QUEDA=100, FENO=2); "67 VEZES O PESO"; !; t"A CONTA*"] Parar de cem metros em um e meio faz você pesar sessenta e sete vezes mais. O corpo não aguenta.
+
+# certo #58d090
+[@estudio; colchao-ar; "COLCHÃO DE AR"; ok; t"E NO CINEMA?*"] E no cinema? Os dublês caem num colchão de ar enorme, que esvazia devagar. [@estudio; colchao-ar; "SEMPRE DE COSTAS"; ok; t"E CAEM ASSIM*"] E caem de costas, pra espalhar a pancada no corpo inteiro. De cabeça, como no jogo, nunca!
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; metros-feno; ok; "4 ANDARES"] Quatro andares, com sorte. [@torre; torre-pulo; xis; "A TORRE, NÃO"] A torre, jamais.
+
+# loop #ffcf60
+[@campo; monte-feno>74*.9; saltador:pula>184*1.1] E o Remo? Pulou no feno de cima de um banquinho... [@campo; monte-feno>74*.9; saltador:cansado>184*1.1; "ESPIRROU MUITO"; !; t"ERA ALERGIA*"] e descobriu que tem alergia. [@noite; saltador:pensa*1.45] E você: de que altura já pulou na piscina? [@noite; saltador:camera*1.45] Comenta aí.

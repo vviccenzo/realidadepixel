@@ -1,0 +1,31 @@
+arquivo: x-men-raio-que-sai-do-olho-narrado
+titulo: RAIO QUE SAI DO OLHO / X-MEN
+grafia: ÉQUIS=X; MÉN=MEN
+mundo: cidade, papel, lab
+heroi: mutante
+traje mutante: preto2=azul, preto=azul; correias('ouro_m', 'vermelho', True, True); cinto('ouro_m', 'vermelho', 4); luvas('amarelo', None, .5); botas('amarelo', None, .6); mascara('ouro_m'); emblema('ouro_m', 'círculo', -2, 4)
+cena olho: 5 MILÉSIMOS
+cena navio: O CANHÃO
+cena calor: O CALOR
+cena comida: A COMIDA
+
+# gancho #ff4a5a
+[@cidade; visor-laser; $zap] Nos Équis Mén, o Ciclope derruba parede com o olhar. [@mar; laser-navio; "JÁ EXISTE!"; !; t"UM RAIO DESSES*"] Um raio desses já existe! Ele fica num navio e derruba drone. [@papel; cabeca-quente; ~squint; t"MAS PÕE ISSO NA CABEÇA..."] Agora imagina guardar o canhão dentro da cabeça. [@cidade; mutante:aponta*1.4] O Remo, nossa cobaia, encarou a parede com raiva... [@cidade; mutante:ombros*1.4; ~squint] e o Uót anotou: a parede venceu.
+
+# olho #ffb040
+[@lab; ponteira-laser; "CANETINHA"; t"O OLHO É FRÁGIL*"] O olho não gosta de laser. Uma canetinha dessas de apresentação tem cinco milésimos de Uót. [@papel; ponteira-laser; "ISSO JÁ MACHUCA"; xis; t"NUNCA APONTE PRO OLHO*"] E ela já machuca a retina, se você ficar encarando.
+
+# navio #5cd0ff
+[@mar; laser-navio; "60 MIL WATTS"; !; t"E O DO NAVIO?*"] E o do navio? Sessenta mil. É como se fossem doze milhões de canetinhas juntas! [@papel; barras(CANETA=1, NAVIO=100); "12 MILHÕES"; t"A DIFERENÇA*"] E ele precisa de motor, bateria e muito resfriamento.
+
+# calor #ff5a5a
+[@papel; cabeca-quente; "METADE VIRA CALOR"; xis; t"E NO HUMANO?*"] E no humano? Todo laser desperdiça energia em calor. Se metade ficar dentro da cabeça... [@papel; cabeca-quente; "18 SEGUNDOS"; !; t"PRA FERVER*"] ela ferve em uns dezoito segundos. Dá pra derrubar um drone. Um só.
+
+# comida #58d090
+[@cozinha; pilha-hamb; "UM DIA DE COMIDA"; t"E QUEM PAGA A CONTA?*"] E quem paga a conta? Um minuto de raio gasta quase tudo o que você come num dia. [@cozinha; prato>74; mutante:cansado>182*1.1; "E JÁ ACABOU"; xis; t"ENTÃO, ANTES DA BRIGA...*"] Antes de cada briga, ia ter que almoçar três vezes.
+
+# placar #ffd34d
+Nota do Uót: impossível no olho! [@mar; laser-navio; ok; "NO NAVIO, SIM"] No navio, funciona. [@papel; cabeca-quente; xis; "NA CABEÇA, NÃO"] Na cabeça, vira sopa.
+
+# loop #ff4a5a
+[@cidade; mutante:forca*1.4] E o Remo? Colocou um óculos vermelho e encarou o Uót por dez minutos... [@cidade; mutante:cego*1.4; "ELE PISCOU"; !; t"SAIU ÁGUA*"] e saiu alguma coisa do olho: lágrima! [@noite; mutante:pensa*1.45] E você: o que ia derreter primeiro? [@noite; mutante:camera*1.45] Comenta aí.

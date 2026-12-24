@@ -1,0 +1,30 @@
+arquivo: a-era-do-gelo-46-mil-anos-congelado-narrado
+titulo: 46 MIL ANOS NO GELO / A ERA DO GELO
+mundo: neve, papel, lab
+heroi: pre
+traje pre: preto2=marrom, preto=marrom; gola('branco_', True); cinto('couro_', 'ouro_m'); luvas('branco_', None, .4); botas('branco_', None, .7); cabelo('laranja', 'espeto'); saiote('marrom', 9, True)
+cena achado: O ACHADO
+cena truque: O TRUQUE
+cena filho: ACORDOU E...
+cena voce: EM VOCÊ
+
+# gancho #a0e6ff
+[@neve; esquilo-noz; $pop] Em A Era do Gelo, o esquilo congela, descongela e volta a correr atrás da noz. [@lab; verme-gelo; "46 MIL ANOS!"; !; t"E ISSO ACONTECEU*"] E um bicho de verdade acordou depois de quarenta e seis mil anos no gelo! [@papel; cranio-elefante; ~squint; t"DO TEMPO DO MAMUTE"] Quando ele dormiu, ainda existia mamute. [@neve; pre:treme*1.4] O Remo, nossa cobaia, entrou no congelador... [@cozinha; geladeira>74*.9; pre:surpresa>182*1.1; ~squint] e o Uót viu que ele só queria o sorvete.
+
+# achado #5cd0ff
+[@neve; chao-gelado; "SIBÉRIA"; t"ONDE ELE ESTAVA?*"] Ele estava na Sibéria, num chão que nunca descongela, a uns quarenta metros de fundura. [@lab; verme-gelo; "UM VERMINHO"; !; t"QUEM ERA ELE?*"] É um vermezinho menor que uma formiga. Deram água e calor, e ele começou a se mexer!
+
+# truque #ffd34d
+[@papel; bloco-gelo; "VIRA FACA"; xis; t"POR QUE GELO MATA?*"] Congelar costuma matar, porque a água vira agulha de gelo e fura as células. [@papel; acucar; "UM AÇÚCAR"; ok; t"O SEGREDO DELE*"] O verme se prepara: ele seca um pouco e fabrica um açúcar, que segura tudo no lugar. É como embrulhar os copos antes da mudança.
+
+# filho #ff9ad0
+[@lab; verme-gelo; "TEVE FILHOTES"; !; t"E A PRIMEIRA COISA...*"] E, depois de acordar, ele teve filhotes! Sozinho, sem precisar de par. [@neve; chao-gelado; "HÁ DÚVIDAS"; ~squint; t"MAS CALMA*"] Mas calma: tem cientista que duvida da idade. A conta foi feita com as plantas congeladas do lado dele.
+
+# voce #ff8a8a
+[@papel; bloco-gelo; "NÃO FUNCIONA"; xis; t"E NO HUMANO?*"] E no humano? Você tem trilhões de células, e nenhuma sabe fazer esse açúcar. [@lab; embriao-tubo; "SÓ BEM PEQUENO"; ok; t"MAS COM POUCAS...*"] Só dá certo com pouquinhas células: embriões de laboratório já ficaram trinta anos no gelo e nasceram bem.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@lab; verme-gelo; ok; "O VERME, SIM"] O verme fez isso. [@neve; esquilo-noz; xis; "O ESQUILO, NÃO"] O esquilo, não aguentava.
+
+# loop #a0e6ff
+[@neve; esquilo-noz>74*.9; pre:agacha>180*1.15] E o Remo? Guardou uma noz no gelo, pra comer daqui a mil anos... [@neve; pre:cansado*1.4; "SUMIU A NOZ"; !; t"ADIVINHA QUEM FOI*"] e o esquilo já levou. [@noite; pre:pensa*1.45] E você: ia querer acordar em que ano? [@noite; pre:camera*1.45] Comenta aí.

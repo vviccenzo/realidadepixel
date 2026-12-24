@@ -1,0 +1,31 @@
+arquivo: sherlock-holmes-memoria-fotografica-narrado
+titulo: MEMÓRIA FOTOGRÁFICA / SHERLOCK HOLMES
+grafia: XÉRLOQUE=SHERLOCK; RÔUMIS=HOLMES
+mundo: sala, papel, noite
+heroi: detetive
+traje detetive: preto2=marrom, preto=cinza_; capa('marrom', .7, .9, 'cinza_'); gola('branco_'); cachecol('vinho'); chapeu('marrom', 'breu', 9, 11); luvas('couro_', None, .4); botas('couro_', None, .7)
+cena foto: A FOTO
+cena trinta: OS 33
+cena palacio: O PALÁCIO
+cena treino: SEIS SEMANAS
+
+# gancho #ffcf60
+[@sala; lupa>74; detetive:olha>182*1.15; $pop] O Xérloque Rôumis olha uma vez e nunca mais esquece. [@papel; foto-mente; "NUNCA PROVARAM!"; !; t"MEMÓRIA FOTOGRÁFICA*"] Só que ninguém nunca provou que memória fotográfica existe em adulto! [@papel; palacio-memoria; ~squint; t"MAS HÁ UM TRUQUE"] Mas o truque que ele usa funciona de verdade. E você pode aprender. [@sala; detetive:pensa*1.4] O Remo, nossa cobaia, decorou a lista do mercado... [@sala; detetive:ombros*1.4; ~squint] e o Uót viu que ele esqueceu o mercado.
+
+# foto #ff8a8a
+[@papel; foto-mente; "ELA BORRA"; xis; t"A SUA MEMÓRIA*"] A sua memória não tira foto. Ela guarda uns pedaços e, na hora de lembrar, monta de novo. [@papel; quebra-cabeca; "INVENTA O RESTO"; t"E O QUE FALTA...*"] O que falta, ela inventa. Por isso duas pessoas lembram da mesma festa de jeitos diferentes.
+
+# trinta #c0a0ff
+[@papel; folhinha; "CADA DIA DA VIDA"; !; t"MAS EXISTE GENTE ASSIM*"] Mas existe gente que lembra de cada dia da vida! O que comeu, com quem estava, se choveu. [@papel; barras(TESTE=500, TINHAM=33); "33 PESSOAS"; t"É RARÍSSIMO*"] Testaram mais de quinhentas pessoas que diziam ter isso. Só trinta e três tinham. [@papel; lista; "NÃO É COM TUDO"; ~squint; t"E NA PROVA?*"] E é só com a própria vida. Numa lista qualquer, elas vão como você.
+
+# palacio #ffb040
+[@papel; palacio-memoria; "UMA CASA"; !; t"O TRUQUE DO DETETIVE*"] E o truque? Imagine uma casa que você conhece. Em cada cômodo, deixe uma coisa bem maluca. [@papel; palacio-memoria; "PATO NA SALA"; ok; t"DEPOIS É SÓ PASSEAR*"] Precisa de ovo? Um pato na sala. Queijo? Uma lua no quarto. Pra lembrar, é só passear pela casa. [@papel; baralho; "20 SEGUNDOS"; !; t"OS CAMPEÕES*"] Com isso, campeões decoram um baralho embaralhado em menos de vinte segundos!
+
+# treino #58d090
+[@papel; barras(ANTES=26, DEPOIS=62); "26 PRA 62"; !; t"E NO HUMANO COMUM?*"] E no humano comum? Treinaram pessoas por seis semanas, meia hora por dia. De setenta e duas palavras, elas lembravam vinte e seis. Passaram pra sessenta e duas!
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; foto-mente; xis; "FOTO, NÃO"] Foto na cabeça, não. [@papel; palacio-memoria; ok; "CASA, SIM"] Uma casa na cabeça, sim.
+
+# loop #ffcf60
+[@sala; detetive:aponta*1.4] E o Remo? Montou o palácio da memória, com cem quartos... [@papel; palacio-memoria>76*.85; detetive:cansado>188*1.05; "SE PERDEU LÁ"; !; t"CADÊ A PORTA?*"] e se perdeu lá dentro. Esqueceu onde era a porta! [@noite; detetive:pensa*1.45] E você: qual a sua lembrança mais antiga? [@noite; detetive:camera*1.45] Comenta aí.

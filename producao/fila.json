@@ -1,1 +1,30 @@
-{"plano": "182 vídeos em 7 ondas de 26; um artefato por onda", "ondas": {"1": {"lista": "tools/ondas/onda1.py", "estado": "em render"}, "2": {"nota": "tema 323 voltou com 'mudar': refazer mais trabalhado, em Demon Slayer (regeneração e espada do sol)"}}}
+{
+ "plano": "182 vídeos em 7 ondas de 26; um artefato por onda",
+ "ondas": {
+  "1": {
+   "lista": "tools/ondas/onda1.py",
+   "estado": "pronta"
+  },
+  "2": {
+   "nota": "tema 323 voltou com 'mudar': refazer mais trabalhado, em Demon Slayer (regeneração e espada do sol)",
+   "lista": "tools/ondas/onda2.py",
+   "estado": "pronta"
+  },
+  "3": {
+   "lista": "tools/ondas/onda3.py",
+   "estado": "pronta"
+  },
+  "4": {
+   "lista": "tools/ondas/onda4.py",
+   "estado": "em render"
+  },
+  "5": {
+   "lista": "tools/ondas/onda5.py",
+   "estado": "roteiro e voz prontos, na fila"
+  },
+  "6": {
+   "lista": "tools/ondas/onda6.py",
+   "estado": "roteiro e voz prontos, na fila"
+  }
+ }
+}

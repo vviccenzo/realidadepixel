@@ -1,3 +1,60 @@
 {
- "arquivo": "atlantida-respirar-debaixo-dagua-narrado"
+ "arquivo": "atlantida-respirar-debaixo-dagua-narrado",
+ "titulo": "Atlântida",
+ "pergunta": "dá pra morar no fundo do mar?",
+ "tags": "#atlantida #aquaman #mar #ciencia #curiosidades #pixelart #shorts",
+ "tema": 94,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "O recorde: 29 minutos e 3 segundos, em 2025, mas respirando oxigênio puro antes.",
+   "s": [
+    {
+     "n": "Guinness",
+     "u": "https://guinnessworldrecords.com/news/2025/9/freediver-holds-breath-underwater-for-almost-half-an-hour-to-smash-iconic-record"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Um povo adaptado: mergulhadores do Sudeste Asiático têm o baço uns 50% maior, uma reserva de sangue com oxigênio.",
+   "s": [
+    {
+     "n": "UC Berkeley",
+     "u": "https://news.berkeley.edu/2018/04/19/enlarged-spleen-key-to-diving-endurance-of-sea-nomads/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Morar no fundo: um cientista viveu 100 dias num hotel submerso, em 2023.",
+   "s": [
+    {
+     "n": "Guinness",
+     "u": "https://www.guinnessworldrecords.com/world-records/longest-time-spent-living-underwater"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Uma guelra artificial precisaria filtrar uns 192 litros de água por minuto",
+   "s": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Artificial_gills_(human)"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Hiperventilar antes de mergulhar faz desmaiar sem aviso",
+   "s": [
+    {
+     "n": "Cruz Vermelha",
+     "u": "https://redcross.org/take-a-class/resources/articles/shallow-water-hypoxic-blackout"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

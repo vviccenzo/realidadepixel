@@ -1,0 +1,30 @@
+arquivo: avatar-brilhar-no-escuro-narrado
+titulo: BRILHAR NO ESCURO / AVATAR
+mundo: selva-noite, papel, lab
+heroi: azulado
+traje azulado: preto2=azul, preto=celeste; faixa('couro_'); correias('couro_', 'limao', False, True); saiote('couro_', 9, True); cabelo('breu', 'longo'); luvas('couro_', 'limao', .3); emblema('limao', 'círculo', -2, 4)
+cena voce: VOCÊ BRILHA
+cena hora: O HORÁRIO
+cena bichos: OS CAMPEÕES
+cena planta: A FLOR
+
+# gancho #78ffb0
+[@selva-noite; azulado:anda*1.35; $reveal] Em Avatar, o povo de Pandora tem pontinhos que brilham no escuro. [@lab; corpo-brilha; "VOCÊ TAMBÉM!"; !; t"JÁ FOTOGRAFARAM*"] E você também brilha! Já fotografaram isso. [@lab; corpo-brilha; ~squint; t"SÓ QUE BEM FRAQUINHO"] Só que é mil vezes mais fraco do que o seu olho consegue ver. [@selva-noite; azulado:olha*1.4] O Remo, nossa cobaia, apagou a luz pra se ver... [@sala-escura; azulado:cai*1.2; ~squint] e o Uót ouviu ele achar a mesa. Com o dedinho.
+
+# voce #78ffb0
+[@lab; corpo-brilha; "NO ESCURO TOTAL"; t"COMO VIRAM ISSO?*"] No Japão, colocaram voluntários num quarto totalmente escuro, com uma câmera supersensível. [@papel; molecula; "É QUÍMICA"; ok; t"DE ONDE VEM A LUZ?*"] A luz sai da pele. É uma sobra da química que o corpo faz pra se manter vivo.
+
+# hora #ffb040
+[@papel; relogio-hora(10); "10 DA MANHÃ"; t"E TEM HORÁRIO*"] E tem horário! De manhã, lá pelas dez, você está apagadinho. [@papel; corpo-brilha>76*.85; relogio-hora(4)>190*.62; "4 DA TARDE"; !; t"O SEU PICO*"] Às quatro da tarde, chega no brilho máximo. E o rosto é o que mais brilha!
+
+# bichos #5cd0ff
+[@noite; vagalume; "ESSE CAPRICHA"; ok; t"QUEM BRILHA DE VERDADE*"] Quem brilha de verdade é o vaga-lume. Ele tem uma mistura própria, que acende quando encontra o ar. [@fundo-mar; agua-viva; "LUZ FRIA"; t"E QUASE NÃO ESQUENTA*"] A água-viva faz parecido no mar. É luz sem calor de lâmpada.
+
+# planta #ff9ad0
+[@selva-noite; petunia-luz; "VENDE EM VASO"; !; t"E PANDORA EM CASA?*"] E uma planta de Pandora? Já existe! Colocaram genes de um cogumelo que brilha numa petúnia. [@sala-escura; petunia-luz>76*.9; azulado:surpresa>184*1.1; "29 DÓLARES"; ok; t"DESDE 2024*"] Nos Estados Unidos, vendem por vinte e nove dólares. Ela brilha a noite toda, sozinha.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@lab; corpo-brilha; ok; "VOCÊ BRILHA"] Brilhar, você brilha. [@papel; olho; xis; "NINGUÉM VÊ"] Mas só a câmera percebe.
+
+# loop #78ffb0
+[@selva-noite; azulado:flex*1.4] E o Remo? Marcou um encontro pras quatro da tarde, pra estar no auge... [@campo; azulado:cansado*1.4; "ERA DE DIA"; !; t"NO SOL, NÃO DÁ PRA VER*"] mas de dia ninguém viu brilho nenhum. [@noite; azulado:pensa*1.45] E você: de que cor queria brilhar? [@noite; azulado:camera*1.45] Comenta aí.

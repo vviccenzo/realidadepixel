@@ -1,3 +1,34 @@
 {
- "arquivo": "a-origem-conversar-com-quem-sonha-narrado"
+ "arquivo": "a-origem-conversar-com-quem-sonha-narrado",
+ "titulo": "A Origem",
+ "pergunta": "dá pra conversar com quem sonha?",
+ "tags": "#aorigem #sonhos #filmes #ciencia #curiosidades #pixelart #shorts",
+ "tema": 335,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "Num estudo com 36 pessoas, sonhadores responderam a contas e perguntas de sim ou não, com os olhos e o rosto",
+   "s": [
+    {
+     "n": "Current Biology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/33607035/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Uns 20% das perguntas tiveram resposta certa",
+   "s": [
+    {
+     "n": "NSF",
+     "u": "https://www.nsf.gov/science-matters/scientists-break-through-wall-sleep-untapped-world-dreams"
+    },
+    {
+     "n": "PMC8162929",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8162929/"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

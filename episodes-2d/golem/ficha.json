@@ -1,3 +1,40 @@
 {
- "arquivo": "golem-boneco-que-ganha-vida-narrado"
+ "arquivo": "golem-boneco-que-ganha-vida-narrado",
+ "titulo": "Golem",
+ "pergunta": "já criaram um robô vivo?",
+ "tags": "#golem #xenobots #biologia #ciencia #curiosidades #pixelart #shorts",
+ "tema": 92,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "Já montaram: em 2020, cientistas montaram \"robôs vivos\" com células de sapo, menores que 1 mm.",
+   "s": [
+    {
+     "n": "UVM",
+     "u": "https://www.uvm.edu/news/story/team-builds-first-living-robots-can-reproduce"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Eles se copiam: em 2021, juntaram células soltas e fizeram cópias de si mesmos.",
+   "s": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2021/12/01/1060027395/robots-xenobots-living-self-replicating-copy"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Mas só uma vez: os \"filhos\" são pequenos demais para ter \"netos\".",
+   "s": [
+    {
+     "n": "Smithsonian",
+     "u": "https://www.smithsonianmag.com/smart-news/scientists-unveiled-the-worlds-first-living-robots-last-year-now-they-can-now-reproduce-180979150/"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

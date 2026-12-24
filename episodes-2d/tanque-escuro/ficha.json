@@ -1,3 +1,44 @@
 {
- "arquivo": "stranger-things-tanque-sensorial-narrado"
+ "arquivo": "stranger-things-tanque-sensorial-narrado",
+ "titulo": "Stranger Things",
+ "pergunta": "o tanque sensorial existe?",
+ "tags": "#strangerthings #netflix #mente #ciencia #curiosidades #pixelart #shorts",
+ "tema": 326,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "O tanque usa água com sal na temperatura da pele e pode provocar alucinações; poder mental, não",
+   "s": [
+    {
+     "n": "Popular Science",
+     "u": "https://www.popsci.com/what-would-it-take-to-make-sensory-deprivation-tank-from-stranger-things/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Uma sessão baixou a ansiedade em pessoas muito ansiosas",
+   "s": [
+    {
+     "n": "PMC5796691",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5796691"
+    },
+    {
+     "n": "PMC11039655",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11039655/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Em 15 minutos sem luz e sem som, alguns voluntários tiveram alucinações",
+   "s": [
+    {
+     "n": "Phys.org",
+     "u": "https://phys.org/news/2009-10-sensory-deprivation-hallucinations-minutes.html"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

@@ -1,3 +1,44 @@
 {
- "arquivo": "demolidor-enxergar-com-som-narrado"
+ "arquivo": "demolidor-enxergar-com-som-narrado",
+ "titulo": "Demolidor",
+ "pergunta": "dá pra enxergar com o som?",
+ "tags": "#demolidor #marvel #cerebro #ciencia #curiosidades #pixelart #shorts",
+ "tema": 80,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "Humanos fazem: pessoas cegas usam estalos de língua e localizam objetos com precisão de uns 3 graus.",
+   "s": [
+    {
+     "n": "National Geographic",
+     "u": "https://www.nationalgeographic.com/science/article/the-brain-on-sonar-how-blind-people-find-their-way-around-with-echoes"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O cérebro reaproveita: o eco ativa a área visual do cérebro.",
+   "s": [
+    {
+     "n": "Thaler et al., PLoS ONE 2011",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3102086"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Em 10 semanas de treino, pessoas cegas e pessoas que enxergam aprenderam",
+   "s": [
+    {
+     "n": "PMC8171922",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8171922"
+    },
+    {
+     "n": "Univ. de Durham",
+     "u": "https://www.durham.ac.uk/news-events/latest-news/2024/06/echolocation-psychology-research"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

@@ -1,3 +1,44 @@
 {
- "arquivo": "mandalorian-mochila-a-jato-narrado"
+ "arquivo": "mandalorian-mochila-a-jato-narrado",
+ "titulo": "The Mandalorian",
+ "pergunta": "a mochila a jato já existe?",
+ "tags": "#mandalorian #starwars #tecnologia #ciencia #curiosidades #pixelart #shorts",
+ "tema": 328,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "Recorde de 136,891 km/h em 14 de novembro de 2019",
+   "s": [
+    {
+     "n": "Guinness",
+     "u": "https://www.guinnessworldrecords.com/world-records/494369-fastest-speed-in-a-body-controlled-jet-engine-powered-suit"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O traje tem cinco turbinas, uns 1.050 cavalos e 27 kg; voos típicos de 1 a 4 minutos",
+   "s": [
+    {
+     "n": "IMechE",
+     "u": "https://imeche.org/news/news-article/feature-meet-the-man-who-defies-gravity"
+    },
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Daedalus_Flight_Pack"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "No teste de resgate, chegou em 90 segundos; a pé seriam uns 25 minutos",
+   "s": [
+    {
+     "n": "AirMed&Rescue",
+     "u": "https://www.airmedandrescue.com/latest/news/worlds-first-jet-suit-paramedic-test-flight"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

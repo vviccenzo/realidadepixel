@@ -1,3 +1,50 @@
 {
- "arquivo": "avatar-pandora-existe-narrado"
+ "arquivo": "avatar-pandora-existe-narrado",
+ "titulo": "Avatar",
+ "pergunta": "Pandora existe?",
+ "tags": "#avatar #pandora #espaco #ciencia #curiosidades #pixelart #shorts",
+ "tema": 334,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "O telescópio Webb achou sinais de um planeta gigante em Alfa Centauri A, em 2025; ainda não confirmado",
+   "s": [
+    {
+     "n": "NASA",
+     "u": "https://science.nasa.gov/missions/webb/nasas-webb-finds-new-evidence-for-planet-around-closest-solar-twin/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O candidato sumiu nas observações de 2025; pode ter passado perto demais da estrela",
+   "s": [
+    {
+     "n": "NASA",
+     "u": "https://science.nasa.gov/missions/webb/nasas-webb-finds-new-evidence-for-planet-around-closest-solar-twin/"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Montanha flutuante exigiria um campo magnético muito mais forte",
+   "s": [
+    {
+     "n": "Univ. de Leicester",
+     "u": "https://journals.le.ac.uk/index.php/pst/article/view/2193"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Na coluna de água, 76% dos animais observados brilham",
+   "s": [
+    {
+     "n": "MBARI, Scientific Reports",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5379559/"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

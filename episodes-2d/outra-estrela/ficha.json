@@ -1,3 +1,60 @@
 {
- "arquivo": "interestelar-viagem-ate-outra-estrela-narrado"
+ "arquivo": "interestelar-viagem-ate-outra-estrela-narrado",
+ "titulo": "Interestelar",
+ "pergunta": "quanto demora até outra estrela?",
+ "tags": "#interestelar #espaco #nasa #ciencia #curiosidades #pixelart #shorts",
+ "tema": 102,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "A distância: a estrela mais próxima está a 4,24 anos-luz.",
+   "s": [
+    {
+     "n": "Sky at Night",
+     "u": "https://www.skyatnightmagazine.com/space-missions/how-long-voyager-1-one-lightyear-away"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A nave mais distante: a sonda que saiu do sistema solar levaria mais de 73 mil anos para chegar lá.",
+   "s": [
+    {
+     "n": "NASA",
+     "u": "https://www.nasa.gov/image-article/reaching-stars"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Ela levou quase 50 anos para ficar a um dia-luz da Terra.",
+   "s": [
+    {
+     "n": "Live Science",
+     "u": "https://livescience.com/space/space-exploration/out-there-moving-into-the-unknown-as-voyager-1-reaches-one-light-day-from-earth-scientists-reflect-on-its-past-and-its-future"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A sonda Parker passou de 690 mil km/h",
+   "s": [
+    {
+     "n": "NASA",
+     "u": "https://science.nasa.gov/blogs/parker-solar-probe/2018/10/29/parker-solar-probe-becomes-fastest-ever-spacecraft"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "4,24 anos-luz a 692 mil km/h: uns 6.600 anos",
+   "s": [],
+   "c": "conta"
+  },
+  {
+   "t": "Se o Sol fosse um grão de 1 mm, a estrela vizinha estaria a uns 29 km",
+   "s": [],
+   "c": "conta"
+  }
+ ]
 }

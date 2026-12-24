@@ -1,0 +1,30 @@
+arquivo: maquina-do-tempo-dar-pra-ver-o-passado-narrado
+titulo: DÁ PRA VER O PASSADO / MÁQUINA DO TEMPO
+mundo: noite, papel, espaco
+heroi: viajante
+traje viajante: preto2=vinho, preto=cinza_; lapela('ouro_m'); oculos('ouro_m'); cinto('couro_', 'ouro_m'); luvas('couro_', None, .4); botas('couro_', 'ouro_m', .7); chapeu('couro_', 'ouro_m', 12, 13); emblema('ouro_m', 'círculo', -2, 4)
+cena sol: 8 MINUTOS
+cena estrela: JÁ MORREU
+cena longe: O COMEÇO
+cena perto: AQUI DO LADO
+
+# gancho #a0a0ff
+[@oficina; relogio>74; viajante:aponta>180*1.15; $clank] Nos filmes, ver o passado exige uma máquina do tempo. [@noite; viajante:olha*1.4; "VOCÊ JÁ VÊ!"; !; t"TODA NOITE*"] Na vida real, é só olhar pra cima! O céu que você vê é antigo. [@papel; estrela-apaga; ~squint; t"E TEM FANTASMA LÁ"] Tem luz chegando de estrela que nem existe mais. [@noite; viajante:acena*1.4] O Remo, nossa cobaia, deu tchau pra uma estrela... [@noite; viajante:ombros*1.4; ~squint] e o Uót calculou: ela responde daqui a uns cem anos.
+
+# sol #ffd34d
+[@espaco; sol-terra; "NÃO É NA HORA"; t"A LUZ DEMORA*"] A luz é rapidíssima, mas não é instantânea. Do Sol até aqui, são oito minutos e vinte segundos. [@campo; sol>70; viajante:olha>180*1.15; "SE ELE APAGASSE"; !; t"VOCÊ VÊ O SOL DE ANTES*"] Se o Sol apagasse agora, você ainda ia ter oito minutos de dia. Dá pra passar um café!
+
+# estrela #ff8a8a
+[@espaco; telescopio; "A MAIS DISTANTE"; t"UM TELESCÓPIO ACHOU*"] Um telescópio achou uma estrela tão longe que a luz dela viajou quase treze bilhões de anos. [@papel; estrela-apaga; "JÁ ERA"; xis; t"ESTRELA ASSIM VIVE POUCO*"] Estrela daquele tipo vive bem menos que isso. Então, o que a gente vê é a foto de alguém que já se foi.
+
+# longe #c0a0ff
+[@espaco; galaxia; "280 MILHÕES"; !; t"E O MAIS ANTIGO?*"] E o mais antigo? Uma galáxia de quando o universo tinha só duzentos e oitenta milhões de anos. [@papel; folhinha(8,JANEIRO); "UM ANO SÓ"; t"SE FOSSE UM CALENDÁRIO*"] Se a história do universo fosse um ano, ela seria do dia oito de janeiro!
+
+# perto #58d090
+[@sala; viajante:acena>70*1.2; mestre>182*.9; "ATRASADO"; ok; t"E AQUI PERTO?*"] E aqui perto? Também! Quem está a três metros, você vê com dez bilionésimos de segundo de atraso. [@sala; viajante:camera*1.4; "TUDO É PASSADO"; !; t"NUNCA É O AGORA*"] Ninguém nunca viu o agora. Só o quase agora.
+
+# placar #ffd34d
+Nota do Uót: ver, sim! [@espaco; galaxia; ok; "VER, SIM"] Olhou longe, viu o passado. [@papel; relogio; xis; "VOLTAR, NÃO"] Voltar pra lá, não dá.
+
+# loop #a0a0ff
+[@noite; viajante:olha*1.4] E o Remo? Quis assistir ao próprio nascimento num telescópio... [@papel; telescopio>76*.85; viajante:cansado>186*1.05; "SÓ DE LONGE"; !; t"TERIA QUE ESTAR LÁ*"] mas só dá pra ver isso lá de longe, olhando pra cá! [@noite; viajante:pensa*1.45] E você: que dia do passado queria ver? [@noite; viajante:camera*1.45] Comenta aí.

@@ -104,3 +104,13 @@ Duração: o Instagram aceita Reels de até 3 minutos, então 100 a 120 s não �
 - **Cenário de água** (`mar`, `rio`, `lago`): personagem de pé precisa de `pier`; o diretor já o coloca em cima dele.
 - **Aspas na fala** viram "?" na legenda (a fonte não tem o sinal). Escrever sem aspas.
 - **Objeto genérico engana:** uma lista de compras no papel de laudo médico passou no roteiro e só foi vista na folha. Conferir se o desenho diz a mesma coisa que a fala.
+
+## Diretor: o que costuma dar errado (ondas 3 a 6)
+
+- Narração sem aspas nem apóstrofo; argumento de objeto dentro da cena também sem aspas, e rótulo de barra sem sublinhado.
+- Painel com mais de 16 letras encolhe até ficar ilegível; título de cima com mais de 4 linhas (título + obra) trava o render. Rodar a folha de cenas pega os dois.
+- `ok` e `xis` caem em cima do rótulo da direita em `barras` e `osso-tempo`: não usar nesses.
+- `corre` e `ninja` em cenário fechado mostram esteira; para correr de verdade, usar cidade ou campo.
+- O nome do objeto engana (relogio marca hora aleatória, planeta-azul não é a Terra, medula é um osso cortado). Olhar a folha antes de mandar para o render e conferir se a hora, o planeta e o rótulo batem com a fala.
+- `altura(NOME=1.50)` é em metros; `g.t` escreve centralizado no x.
+- `capa` recebe comprimento e largura como fator (perto de 1), não em pixels: capa(vermelho, 34, 30) cobre a tela.

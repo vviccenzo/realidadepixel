@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 pop; =5.12 avalanche !; =15.85 stamp; =16.14 laugh 0.4
+bicho | =18.69 pop; =23.92 avalanche !
+perde | =30.94 bounce; =37.85 bounce
+mulher | =43.82 avalanche !; =50.00 bounce
+laser | =56.43 avalanche !; =62.72 bounce
+placar | =70.48 stamp !; =71.66 bounce; =73.76 bounce
+loop | =80.39 avalanche !; =87.49 laugh 0.3

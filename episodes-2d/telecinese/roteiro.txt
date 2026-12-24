@@ -1,0 +1,31 @@
+arquivo: jean-grey-mover-coisas-com-a-mente-narrado
+titulo: MOVER COM A MENTE / JEAN GREY
+grafia: DJIN=JEAN; GREI=GREY
+mundo: sala, papel, lab
+heroi: mental
+traje mental: preto2=verde, preto=breu; faixa('ouro_m'); cinto('ouro_m', 'verde', 4); luvas('amarelo', None, .5); botas('amarelo', None, .7); emblema('ouro_m', 'círculo', -2, 5); cabelo('laranja', 'longo')
+cena campo: O CAMPO
+cena mulher: O CAFÉ
+cena como: COMO FUNCIONA
+cena troco: O EMPURRÃO
+
+# gancho #c080ff
+[@sala; coisas-flutuam>76*.95; mental:forca>184*1.1; $reveal] A Djin Grei levanta as coisas só com o pensamento. [@lab; braco-cafe; "JÁ ACONTECEU!"; !; t"SÓ PENSANDO*"] E uma mulher já pegou o próprio café só pensando! [@lab; braco-cafe; ~squint; t"FAZIA 15 ANOS"] Ela não mexia os braços havia quase quinze anos. [@sala; mental:pensa*1.4] O Remo, nossa cobaia, mandou o controle vir até ele... [@sala; tv(festa)>76; mental:cansado>182*1.15; ~squint] e o Uót levantou e pegou. Foi quase isso.
+
+# campo #6eaaff
+[@papel; campo-fraco; "FRAQUÍSSIMO"; t"O CÉREBRO TEM FORÇA?*"] O seu cérebro até produz um campo magnético. Só que ele é milhões de vezes mais fraco que o da Terra. [@papel; clipe; "NEM UM CLIPE"; xis; t"E O DA TERRA...*"] E o da Terra já não consegue levantar nem um clipe de papel!
+
+# mulher #ffb040
+[@hospital; braco-cafe; "2011"; t"MAS TEM OUTRO JEITO*"] Mas tem outro jeito. Em dois mil e onze, colocaram um sensor bem pequeno no cérebro dela. [@hospital; braco-cafe; "ELA BEBEU SOZINHA"; !; t"E ELA PENSOU EM BEBER*"] Ela pensou em mexer o braço, e um braço de robô levou o café até a boca. Depois, ela sorriu.
+
+# como #58d090
+[@papel; mapa-cerebro; "ESCUTA NEURÔNIOS"; ok; t"COMO FUNCIONA?*"] Como funciona? O sensor escuta os neurônios que mandam no braço, e o computador traduz. [@papel; cabo-nuca; "SEM MÁGICA"; ok; t"TEM UM FIO NO MEIO*"] É a mente mandando mesmo. Só que tem um fio no meio.
+
+# troco #ff8a8a
+[@cidade; carro>76; mental:forca>188*1.1; "ELE EMPURRA VOCÊ"; !; t"E SE FOSSE DE VERDADE?*"] E se a força da Djin fosse de verdade? Tudo que você empurra te empurra de volta. [@cidade; carro>64; mental:voa>184,240*1.1; "VOCÊ VOARIA"; xis; t"JOGOU UM CARRO...*"] Jogou um carro pra frente? Você ia sair voando pra trás!
+
+# placar #ffd34d
+Nota do Uót: sem máquina, impossível! [@papel; campo-fraco; xis; "SÓ A MENTE, NÃO"] Só com a mente, nem um clipe. [@lab; braco-cafe; ok; "COM ROBÔ, SIM"] Com um robô, até o café.
+
+# loop #c080ff
+[@cozinha; xicara>76; mental:forca>182*1.15] E o Remo? Ficou uma hora mandando a xícara vir... [@cozinha; xicara>76; mental:cansado>182*1.15; "O CAFÉ ESFRIOU"; !; t"NEM SE MEXEU*"] e a única coisa que mudou foi a temperatura do café. [@noite; mental:pensa*1.45] E você: o que ia puxar com a mente agora? [@noite; mental:camera*1.45] Comenta aí.

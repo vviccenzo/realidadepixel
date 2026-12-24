@@ -1,0 +1,8 @@
+silencio possível
+gancho | =0.00 whoosh; =5.56 avalanche !; =8.94 pop; =16.17 laugh 0.4
+balde | =18.49 bounce; =27.30 avalanche !
+tamanho | =34.08 avalanche !; =40.30 fail
+enjoo | =46.51 fail; =52.60 avalanche !
+precisa | =60.10 bounce; =65.86 bounce
+placar | =72.70 stamp !; =74.06 bounce; =75.65 bounce
+loop | =78.11 step; =82.04 avalanche !; =89.56 laugh 0.3

@@ -1,0 +1,31 @@
+arquivo: wall-e-plantar-num-planeta-morto-narrado
+titulo: PLANTAR NUM MUNDO MORTO / WALL-E
+grafia: UÓLI=WALL-E
+mundo: lua, papel, espaco
+heroi: jardineiro
+traje jardineiro: preto2=amarelo, preto=cinza_; correias('couro_', 'ferro_', True, True); cinto('couro_', 'ferro_', 4); luvas('verde', None, .5); botas('couro_', None, .7); oculos('celeste'); bolso('verde')
+cena lua: NA LUA
+cena stress: SOFRENDO
+cena lixo: O LIXO
+cena falta: O QUE FALTA
+
+# gancho #8adc60
+[@deserto; robo-lixeiro; $robo] O Uóli acha uma plantinha viva num planeta coberto de lixo. [@lab; vasos-lua; "NASCEU NA LUA!"; !; t"QUASE ISSO*"] E uma planta já brotou em terra da Lua de verdade! [@papel; lixo-espacial; ~squint; t"E O LIXO TAMBÉM É REAL"] E aquela nuvem de sucata em volta da Terra também existe. [@lua; jardineiro:ajoelha*1.4] O Remo, nossa cobaia, plantou um feijão na Lua... [@lua; jardineiro:olha*1.4; ~squint] e o Uót avisou que lá a rega é por fora do capacete.
+
+# lua #c0c8e0
+[@lua; vasos-lua; "GUARDADA 50 ANOS"; t"DE ONDE VEIO A TERRA?*"] Os astronautas trouxeram um pouco de poeira da Lua. Ela ficou guardada por cinquenta anos. [@lab; vasos-lua; "BROTOU TUDO!"; !; t"AÍ TENTARAM*"] Aí puseram sementes nela, com água, luz e comida de planta. Em dois dias, todas brotaram!
+
+# stress #c080d0
+[@papel; vasos-lua; "ROXA E PEQUENA"; xis; t"MAS NÃO GOSTARAM*"] Mas elas não gostaram. Cresceram menores, mais devagar, e algumas ficaram roxas. É sinal de sofrimento. [@papel; vidro-racha; "PONTAS AFIADAS"; t"POR QUE SOFREM?*"] A poeira da Lua não tem nada vivo, e os grãos parecem caquinhos de vidro. Terra boa é cheia de vida.
+
+# lixo #ff8a5a
+[@espaco; lixo-espacial; "40 MIL OBJETOS"; !; t"E A SUCATA NO CÉU?*"] E a sucata no céu? Hoje, vigiam uns quarenta mil objetos em volta da Terra. [@espaco; satelite; "11 MIL FUNCIONAM"; xis; t"O RESTO É LIXO*"] Só uns onze mil são satélites funcionando. A maior parte do resto é lixo.
+
+# falta #58d090
+[@papel; bota-planta; "ÁGUA, AR E LUZ"; ok; t"E NUM MUNDO MORTO?*"] E numa bota, num mundo morto? Se tiver água, ar e luz, uma semente teimosa nasce. [@cidade; bota-planta; "ATÉ NO ASFALTO"; !; t"VOCÊ JÁ VIU ISSO*"] Você já viu isso: é aquele matinho que nasce na rachadura da calçada!
+
+# placar #ffd34d
+Nota do Uót: em parte! [@cidade; bota-planta; ok; "NA BOTA, SIM"] Na bota, com água, nasce. [@lua; vasos-lua; xis; "SOLTA NA LUA, NÃO"] Solta na Lua, sem ar, não.
+
+# loop #8adc60
+[@lua; jardineiro:festa*1.4] E o Remo? Cuidou da plantinha por um mês, com todo o carinho... [@sala; jardineiro:surpresa>62*1.2; bota-planta>170; "ERA DE PLÁSTICO"; !; t"POR ISSO NÃO MURCHAVA*"] e descobriu que era de plástico! [@noite; jardineiro:pensa*1.45] E você: que planta ia levar pra Lua? [@noite; jardineiro:camera*1.45] Comenta aí.

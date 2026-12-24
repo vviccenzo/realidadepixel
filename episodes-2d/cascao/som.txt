@@ -1,0 +1,8 @@
+silencio possível
+gancho | =0.00 pop; =2.66 avalanche !; =12.90 laugh 0.4
+cheiro | =15.13 bounce; =19.23 avalanche !
+pele | =28.47 avalanche !; =35.07 bounce
+medico | =41.75 avalanche !; =47.53 bounce
+recorde | =54.68 bounce; =60.21 avalanche !
+placar | =71.44 stamp !; =74.00 bounce; =75.45 bounce
+loop | =80.83 avalanche !; =86.18 laugh 0.3

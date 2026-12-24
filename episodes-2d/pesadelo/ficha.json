@@ -1,3 +1,60 @@
 {
- "arquivo": "hora-do-pesadelo-ficar-sem-dormir-narrado"
+ "arquivo": "hora-do-pesadelo-ficar-sem-dormir-narrado",
+ "titulo": "A Hora do Pesadelo",
+ "pergunta": "quanto tempo dá pra ficar sem dormir?",
+ "tags": "#ahoradopesadelo #freddykrueger #terror #ciencia #curiosidades #pixelart #shorts",
+ "tema": 123,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "O recorde famoso: um estudante ficou 264 horas acordado, uns 11 dias, em 1964.",
+   "s": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Depois disso: o livro dos recordes parou de aceitar tentativas em 1997, por ser perigoso.",
+   "s": [
+    {
+     "n": "Guinness",
+     "u": "https://guinnessworldrecords.com/news/2023/1/whats-the-limit-to-how-long-a-human-can-stay-awake-733188"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O preço: anos depois, ele teve insônia. apresentar como perigo, nunca como desafio.",
+   "s": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Ficar 24 horas acordado se parece com ter 0,10% de álcool no sangue",
+   "s": [
+    {
+     "n": "CDC/NIOSH",
+     "u": "https://archive.cdc.gov/www_cdc_gov/niosh/emres/longhourstraining/impaired.html"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Golfinhos dormem com metade do cérebro por vez",
+   "s": [
+    {
+     "n": "PMC4948738",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4948738"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

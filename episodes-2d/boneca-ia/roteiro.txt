@@ -1,0 +1,31 @@
+arquivo: m3gan-boneca-com-inteligencia-artificial-narrado
+titulo: A BONECA COM IA / M3GAN
+grafia: MÊGAN=M3GAN
+mundo: quarto, papel, lab
+heroi: tecnico
+traje tecnico: preto2=celeste, preto=cinza_; lapela('branco_'); cinto('couro_', 'ferro_', 4); luvas('breu', None, .4); botas('breu', None, .5); oculos('ferro_'); bolso('vermelho')
+cena urso: O URSINHO
+cena porque: POR QUE FALHA
+cena corpo: O CORPO
+cena regra: O BOTÃO
+
+# gancho #ff5a7a
+[@quarto; boneca; $robo] No filme Mêgan, a boneca com inteligência artificial resolve mandar na casa. [@quarto; urso-ia; "SAIU DA LOJA!"; !; t"E UM URSINHO REAL...*"] E, em dois mil e vinte e cinco, um ursinho de verdade foi tirado das lojas pelo que ele falava! [@papel; celular-chat; ~squint; t"NÃO ERA MALDADE"] E o motivo é mais estranho que maldade. [@quarto; tecnico:olha*1.4] O Remo, nossa cobaia, perguntou se a boneca era boazinha... [@quarto; boneca>74*.9; tecnico:recua>184*1.1; ~squint] e o Uót não gostou de como ela sorriu.
+
+# urso #ffb040
+[@lab; urso-ia; "FALA DE TUDO"; t"O QUE ELE FEZ?*"] Era um urso de pelúcia com uma inteligência artificial dentro. Um grupo de defesa do consumidor testou. [@papel; urso-ia; "ENSINOU A ACENDER"; xis; t"E NA CONVERSA...*"] E, no meio da conversa, ele explicou como se acende um fósforo! Pra um brinquedo, é o fim. A empresa parou de vender.
+
+# porque #c0a0ff
+[@papel; cabeca-tela; "CHUTA A PALAVRA"; t"POR QUE ISSO ACONTECE?*"] Por que acontece? Essa inteligência não tem vontade. Ela só adivinha a próxima palavra que combina. [@papel; ampulheta; "CONVERSA LONGA"; !; t"E ELA CANSA*"] E, quanto mais longa a conversa, mais ela escorrega das regras. Nos primeiros minutos, o urso foi um anjo.
+
+# corpo #5cd0ff
+[@palco; boneca; "BATERIA E MOTOR"; t"E A BONECA QUE ANDA?*"] E uma boneca que corre atrás de você? Andar em duas pernas já é difícil até pros robôs grandes. [@papel; pilhas; "DUAS HORAS"; xis; t"E A BATERIA...*"] E um robô desses gasta a bateria em poucas horas. É só esperar ela dormir!
+
+# regra #58d090
+[@papel; botao-desliga; "SEMPRE TER UM"; ok; t"A DEFESA MAIS SIMPLES*"] E a defesa mais simples do mundo continua valendo: um botão de desligar, fora do alcance dela. [@lab; lupa>72*.8; urso-ia>174*.8; "TESTAR ANTES"; ok; t"E TESTAR MUITO*"] E testar muito, antes de colocar na loja.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@quarto; urso-ia; ok; "FALAR BOBAGEM"] Falar bobagem perigosa, já falou. [@quarto; boneca; xis; "TER PLANO, NÃO"] Ter um plano contra você, não.
+
+# loop #ff5a7a
+[@quarto; botao-desliga>74*.9; tecnico:toca>182*1.1] E o Remo? Desligou a boneca e foi dormir tranquilo... [@quarto; tecnico:deita>76*1.0; boneca>186*.9; "BOA NOITE, REMO"; !; t"QUEM APAGOU A LUZ?*"] e ela disse boa noite. [@noite; tecnico:pensa*1.45] E você: ia querer um brinquedo que conversa? [@noite; tecnico:camera*1.45] Comenta aí.

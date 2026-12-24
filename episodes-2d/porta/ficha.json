@@ -1,3 +1,34 @@
 {
- "arquivo": "doraemon-porta-magica-teletransporte-narrado"
+ "arquivo": "doraemon-porta-magica-teletransporte-narrado",
+ "titulo": "Doraemon",
+ "pergunta": "a porta mágica já existe?",
+ "tags": "#doraemon #anime #teletransporte #ciencia #curiosidades #pixelart #shorts",
+ "tema": 76,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "O recorde: 1.400 km, só o estado de uma partícula de luz.",
+   "s": [
+    {
+     "n": "Ren et al., 2017",
+     "u": "https://arxiv.org/abs/1707.00934"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Enviar os dados de uma pessoa levaria 4,85 quatrilhões de anos, 350 mil vezes a idade do universo",
+   "s": [
+    {
+     "n": "Phys.org",
+     "u": "https://phys.org/news/2013-07-infinity-teleporting-humans-space.pdf"
+    },
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2013/07/130730091152.htm"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

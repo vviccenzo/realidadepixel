@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 robo; =4.63 avalanche !; =10.11 boop; =16.27 robo; =16.54 laugh 0.4
+urso | =19.31 bounce; =25.64 bounce
+porque | =34.40 bounce; =41.45 avalanche !
+corpo | =49.07 bounce; =55.39 bounce
+regra | =61.04 boop; =66.82 bounce
+placar | =71.51 stamp !; =72.70 bounce; =75.54 bounce
+loop | =78.40 boop; =81.80 avalanche !; =87.03 laugh 0.3

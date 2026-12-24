@@ -1,3 +1,45 @@
 {
- "arquivo": "evangelion-robo-gigante-narrado"
+ "arquivo": "evangelion-robo-gigante-narrado",
+ "titulo": "Evangelion",
+ "pergunta": "o robô gigante já existe?",
+ "tags": "#evangelion #anime #mecha #ciencia #curiosidades #pixelart #shorts",
+ "tema": 14,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "Já existe um: no Japão, um robô de 18 m e 25 toneladas, com 24 articulações, se mexeu em 2020.",
+   "s": [
+    {
+     "n": "SoftBank",
+     "u": "https://www.softbank.jp/en/sbnews/entry/20201208_01"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Mas ele não anda sozinho: fica preso a uma torre de apoio e só dá alguns passos curtos.",
+   "s": [
+    {
+     "n": "IEEE Spectrum",
+     "u": "https://spectrum.ieee.org/japan-building-giant-gundam-robot"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Se fosse maciço como gente: um humano ampliado para 18 m pesaria umas 76 toneladas. O robô pesa 25 porque é oco.",
+   "s": [],
+   "c": "conta"
+  },
+  {
+   "t": "O Archax tem 4,5 m e 3,5 t, anda a 2 km/h como robô e uns 10 km/h como veículo, e custa cerca de 3 milhões de dólares",
+   "s": [
+    {
+     "n": "Popular Science",
+     "u": "https://www.popsci.com/technology/archax-mech-suit-robot/"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

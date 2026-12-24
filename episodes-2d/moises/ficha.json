@@ -1,3 +1,40 @@
 {
- "arquivo": "moises-abrir-o-mar-narrado"
+ "arquivo": "moises-abrir-o-mar-narrado",
+ "titulo": "Moisés",
+ "pergunta": "dá pra abrir o mar?",
+ "tags": "#moises #biblia #ciencia #ciencia #curiosidades #pixelart #shorts",
+ "tema": 89,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "Uma simulação diz que sim: um vento de uns 100 km/h (28 m/s), soprando por 12 horas, empurraria água de 1,8 m de fundo.",
+   "s": [
+    {
+     "n": "NCAR/UCAR",
+     "u": "https://news.ucar.edu/2663/parting-waters-computer-modeling-applies-physics-red-sea-escape-route"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A janela: o caminho ficaria aberto por umas 4 horas.",
+   "s": [
+    {
+     "n": "Drews e Han, PLoS ONE 2010",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2932978"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "Já foi visto: em 1882, um general britânico viu o vento secar parte de um lago no Egito.",
+   "s": [
+    {
+     "n": "PMC2932978",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2932978"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

@@ -1,0 +1,30 @@
+arquivo: cascao-nunca-tomar-banho-narrado
+titulo: NUNCA MAIS TOMAR BANHO / CASCÃO
+mundo: campo, papel, banheiro
+heroi: sujinho
+traje sujinho: preto2=amarelo, preto=vermelho; correias('vermelho', 'ouro_m', False, True); cabelo('breu', 'topete'); botas('marrom', None, .4); luvas('marrom', None, .3); bolso('vermelho')
+cena cheiro: O CHEIRO
+cena pele: A PELE
+cena medico: O MÉDICO
+cena recorde: O RECORDE
+
+# gancho #a0d060
+[@campo; sujo-banho; $pop] O Cascão foge até de poça de água. [@papel; sujo-banho; "MAIS DE 50 ANOS!"; !; t"UM HOMEM FEZ ISSO*"] E um homem de verdade ficou mais de cinquenta anos sem banho! [@banheiro; chuveiro; ~squint; t"E O FINAL É ESTRANHO"] O mais estranho foi o que aconteceu quando ele tomou. [@campo; sujinho:cruza*1.4] O Remo, nossa cobaia, está há três dias sem banho... [@campo; sujinho:surpresa*1.4; ~squint] e o Uót mudou de cidade.
+
+# cheiro #b0e060
+[@papel; gota; "SEM CHEIRO"; ok; t"O SUOR FEDE?*"] Uma surpresa: o suor, sozinho, quase não tem cheiro! [@papel; bacteria-suor; "ELAS COMEM"; !; t"QUEM FEDE É O COCÔ DELAS*"] Quem faz o cheiro são as bactérias que moram na sua pele. Elas comem o suor e soltam o resto. O cecê é sobra de almoço de bactéria.
+
+# pele #ffb040
+[@papel; pele-camadas; "MILHÕES POR DIA"; !; t"E A SUJEIRA CAI?*"] E a sujeira cai sozinha? Um pouco. A pele solta milhões de células mortas por dia. [@papel; sujo-banho; "VIRA CROSTA"; xis; t"MAS NAS DOBRAS...*"] Mas nas dobras junta gordura, pele velha e pó. Vira crosta, coça e pode infeccionar.
+
+# medico #5cd0ff
+[@hospital; sabonete; "5 ANOS SEM SABÃO"; !; t"UM MÉDICO TESTOU*"] Um médico americano passou cinco anos sem usar sabão nem xampu no corpo. Só água. [@hospital; bacteria-suor; "MUDARAM OS BICHOS"; ok; t"E ELE CONTA...*"] Ele conta que, com o tempo, o cheiro forte sumiu. Mas a mão ele lavava com sabão, sempre!
+
+# recorde #ff8a8a
+[@papel; sujo-banho; "MEDO DE ÁGUA"; t"E O HOMEM DOS 50 ANOS?*"] E o homem dos cinquenta anos? Era do Irã, e achava que banho dava doença. [@banheiro; box-banheiro; "94 ANOS"; !; t"ATÉ QUE CONVENCERAM ELE*"] Um dia, os vizinhos convenceram ele a se lavar. Poucos meses depois, ele morreu, com noventa e quatro anos. Foi a idade, não o sabão!
+
+# placar #ffd34d
+Nota do Uót: possível, mas péssima ideia! [@papel; sujo-banho; ok; "DÁ PRA VIVER"] Dá pra viver. [@papel; bacteria-suor; xis; "FICAR PERTO, NÃO"] Ruim é pra quem fica perto.
+
+# loop #a0d060
+[@banheiro; chuveiro>74; sujinho:recua>184*1.1] E o Remo? Finalmente entrou no chuveiro... [@banheiro; chuveiro>74; sujinho:surpresa>184*1.1; "ERA BRONZEADO"; !; t"SAIU TUDO NA ÁGUA*"] e descobriu que não estava bronzeado. [@noite; sujinho:pensa*1.45] E você: banho de manhã ou de noite? [@noite; sujinho:camera*1.45] Comenta aí.

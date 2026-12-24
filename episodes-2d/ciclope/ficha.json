@@ -1,3 +1,30 @@
 {
- "arquivo": "odisseia-ciclope-era-elefante-narrado"
+ "arquivo": "odisseia-ciclope-era-elefante-narrado",
+ "titulo": "A Odisseia",
+ "pergunta": "o ciclope era um elefante?",
+ "tags": "#aodisseia #ciclope #mitologia #ciencia #curiosidades #pixelart #shorts",
+ "tema": 333,
+ "onda": 3,
+ "fatos": [
+  {
+   "t": "Em 1914, um paleontólogo sugeriu que crânios de elefantes-anões pareciam de gigantes de um olho; é hipótese, sem prova",
+   "s": [
+    {
+     "n": "Discover Wildlife",
+     "u": "https://www.discoverwildlife.com/prehistoric-life/cyclops-myth-theories"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "O elefante-anão da Sicília tinha uns 1 m e 250 kg, 2% do peso do ancestral",
+   "s": [
+    {
+     "n": "Scientific Reports",
+     "u": "https://link.springer.com/article/10.1038/s41598-021-02192-4"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

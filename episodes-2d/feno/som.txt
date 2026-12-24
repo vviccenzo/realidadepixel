@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 whoosh; =4.22 avalanche !; =8.68 pop; =14.29 laugh 0.4
+estudo | =17.80 seal; =23.93 avalanche !
+torre | =29.40 avalanche !; =34.92 bounce
+freio | =39.28 bounce; =45.80 avalanche !
+certo | =52.69 bounce; =57.95 bounce
+placar | =66.28 stamp !; =67.46 holo; =69.80 bounce
+loop | =72.40 thud; =75.58 avalanche !; =80.85 laugh 0.3
