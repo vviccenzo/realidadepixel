@@ -3,6 +3,6 @@ gancho | =0.00 whoosh; =3.53 avalanche !; =7.00 whoosh; =14.01 laugh 0.4
 forca | =17.10 avalanche !; =23.45 bounce
 truques | =28.47 bounce; =31.18 bounce; =33.89 bounce
 vento | =39.21 avalanche !; =45.67 bounce; =49.92 holo
-conta | =55.93 fail; =62.98 bounce
+conta | =55.93 scan; =62.98 bounce
 placar | =67.69 stamp !; =68.88 bounce; =71.46 bounce
 loop | =77.60 bounce; =82.84 laugh 0.3

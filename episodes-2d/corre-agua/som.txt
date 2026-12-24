@@ -1,8 +1,8 @@
 silencio parte
 gancho | =0.00 splash; =3.78 avalanche !; =6.61 splash; =9.95 step; =13.17 laugh 0.4
 lagarto | =15.97 avalanche !; =21.54 splash
-passo | =28.61 bounce; =35.10 avalanche !
-conta | =39.14 avalanche !; =46.36 fail
+passo | =28.61 seal; =35.10 avalanche !
+conta | =39.14 avalanche !; =46.36 scan
 limite | =50.14 bounce; =58.29 fail
 placar | =62.94 stamp !; =64.13 bounce; =66.50 bounce
 loop | =69.59 step; =72.40 bounce; =77.07 laugh 0.3

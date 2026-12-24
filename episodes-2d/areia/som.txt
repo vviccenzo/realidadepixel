@@ -2,7 +2,7 @@ silencio parte
 gancho | =0.00 rumble; =2.88 avalanche !; =7.14 bounce; =13.04 laugh 0.4
 seca | =15.71 bounce; =19.27 bounce
 agua | =24.87 avalanche !; =30.62 avalanche !; =36.84 bounce
-torre | =41.01 avalanche !; =46.42 holo
+torre | =41.01 avalanche !; =46.42 scan
 soco | =52.54 bounce; =58.51 bounce
 placar | =62.89 stamp !; =64.08 bounce; =66.37 bounce
 loop | =72.18 bounce; =77.00 laugh 0.3

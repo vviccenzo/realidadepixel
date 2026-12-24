@@ -1,5 +1,5 @@
 gancho | =0.00 rumble; =3.58 avalanche !; =6.42 crash; =9.31 step; =13.00 laugh 0.4
-linha | =15.93 seal; =19.84 fail; =26.03 avalanche !
+linha | =15.93 seal; =19.84 scan; =26.03 avalanche !
 erro | =31.49 avalanche !; =38.97 bounce
 vivo | =43.94 avalanche !; =48.64 bounce
 carro | =52.64 bounce; =58.13 bounce
