@@ -1,0 +1,31 @@
+arquivo: plants-vs-zombies-planta-que-atira-narrado
+titulo: PLANTA QUE ATIRA / PLANTS VS ZOMBIES
+grafia: PLÉNTS=PLANTS; ZÔMBIS=ZOMBIES
+mundo: campo, papel, selva
+heroi: jardineiro
+traje jardineiro: preto2=celeste, preto=azul; chapeu('amarelo', 'vermelho', 8, 6); gola('vermelho'); luvas('verde', None, .3); botas('verde', None, .7); cinto('couro_', 'ouro_m'); bolso('azul')
+cena pepino: O PEPINO
+cena arvore: A DINAMITE
+cena porque: POR QUE ATIRAR
+cena zumbi: CONTRA ZUMBI
+
+# gancho #58d090
+[@campo; planta-tiro>60*.95; zumbi>184] Em Plénts versus Zômbis, a planta cospe ervilha pra defender a casa. [@papel; pepino-esguicho; "ELA ATIRA!"; !; t"PLANTA DE VERDADE*"] E existe planta de verdade que atira! [@selva; arvore-dinamite; ~squint; t"E UMA QUE EXPLODE"] E tem uma árvore, aqui na Amazônia, que explode. [@campo; jardineiro:anda>50>140*1.35] O Remo, nossa cobaia, foi regar o jardim... [@campo; jardineiro:recua*1.35; pepino-esguicho>180,262*.6; ~squint] e o Uót pegou o escudo.
+
+# pepino #ffd34d
+[@campo; pepino-esguicho; "SOLTA DO CABO"; t"O ESGUICHADOR*"] Este pepininho peludo vai enchendo de suco, até ficar igual a um balão no limite. [@papel; pepino-esguicho; "72 KM/H"; !; t"NUM PISCAR DE OLHO*"] Quando solta do cabo, as sementes saem pelo buraquinho a uns setenta e dois quilômetros por hora! [@papel; onibus; "10 METROS"; t"E VAI LONGE"] Elas caem a dez metros. É o tamanho de um ônibus.
+
+# arvore #ff8a8a
+[@selva; arvore-dinamite; "250 KM/H"; !; t"A ÁRVORE DINAMITE*"] Já esta árvore tem espinho no tronco e um fruto em gomos. Ele seca, entorta e estoura: a semente sai a duzentos e cinquenta por hora! [@papel; carro-corrida; "CARRO DE CORRIDA"; t"PRA COMPARAR"] É velocidade de carro de corrida. E faz barulho de tiro.
+
+# porque #5cd0ff
+[@campo; mae-filha; "SOMBRA DA MÃE"; t"POR QUE ATIRAR?*"] Mas por que uma planta atira? Não é pra brigar. Semente que cai do lado da mãe fica na sombra, sem água. [@campo; mae-filha(1); "LONGE É MELHOR"; ok; t"ELA NÃO TEM PERNA*"] Como planta não anda, ela arremessa o filho pra longe.
+
+# zumbi #c0a0ff
+[@campo; zumbi>172; planta-tiro>60*.95; "UM TIRO SÓ"; xis; t"E CONTRA ZUMBI?*"] E contra zumbi? O pepininho atira uma vez só, e acabou. [@papel; arvore-dinamite; "SEM MIRA"; !; t"E ATIRA PRA TODO LADO*"] E a árvore estoura pra todo lado, sem mirar. Ela acertava o zumbi, a janela e você!
+
+# placar #ffd34d
+Nota do Uót: já existe! [@papel; pepino-esguicho; ok] Planta atira, e bem. [@campo; zumbi; xis; "MIRA RUIM"] Mas segurança de jardim, não é.
+
+# loop #58d090
+[@campo; jardineiro:festa*1.35] E o Remo? Plantou vinte pepininhos na porta de casa... [@campo; jardineiro:recua*1.35; "ERA O CARTEIRO"; !; t"ACERTOU QUEM?*"] e acertou o carteiro! [@noite; jardineiro:pensa*1.45] E você: qual planta ia pôr no portão? [@noite; jardineiro:camera*1.45] Comenta aí.

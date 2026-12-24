@@ -1,0 +1,31 @@
+arquivo: luke-cage-pele-a-prova-de-bala-narrado
+titulo: PELE DE AÇO / LUKE CAGE
+grafia: LÚQUI=LUKE; QUÊIDJI=CAGE
+mundo: cidade, papel, lab
+heroi: durao
+traje durao: preto2=amarelo, preto=breu; cinto('ferro_', 'ouro_m', 3); luvas('ferro_', None, .5); botas('amarelo', 'breu', .7); faixa('ferro_'); correias('ferro_', 'ouro_m', False, True)
+cena bala: A BALA
+cena teia: PELE COM TEIA
+cena teste: O TESTE
+cena bicho: E OS BICHOS
+
+# gancho #ffd34d
+[@cidade; durao:cruza>76*1.35; bala>170] No Lúqui Quêidji, a bala bate na pele e cai amassada no chão. [@lab; bala-pele; "PAROU A BALA!"; !; t"PELE DE LABORATÓRIO*"] Na vida real, uma artista fez uma pele que já parou uma bala! [@papel; teia; ~squint; t"FEITA COM ARANHA"] E o ingrediente secreto veio de uma aranha. [@cidade; durao:flex*1.4] O Remo, nossa cobaia, bateu no peito... [@cidade; durao:surpresa*1.4; tomate>184; ~squint] e o Uót quis testar com tomate.
+
+# bala #ff8a8a
+[@papel; bala; "1.350 KM/H"; t"O INIMIGO*"] A bala de uma pistola comum sai a uns mil trezentos e cinquenta quilômetros por hora. É mais rápida que o som. [@papel; dedo-prego; "NUM PONTINHO"; !; t"O PROBLEMA*"] E toda essa força bate num pontinho menor que a unha. Sua pele rasga antes de esticar.
+
+# teia #5cd0ff
+[@papel; aranha; "FORTE E ELÁSTICA"; t"O INGREDIENTE*"] Já a teia de aranha faz as duas coisas: é forte e estica muito antes de quebrar. [@lab; pratinho; "PELE + TEIA"; ok; t"A MISTURA*"] A artista pôs essa seda no meio de pele humana, cultivada em laboratório.
+
+# teste #58d090
+[@lab; bala-pele; "ELA ABRAÇOU"; !; t"BALA DEVAGAR*"] Primeiro, atiraram com uma bala mais lenta. A pele afundou, abraçou a bala, e não rasgou! [@lab; bala-pele(0); "FUROU"; xis; t"BALA NORMAL*"] Depois, com a bala na velocidade normal. Aí ela atravessou. [@papel; teia; "ERA ARTE"; t"E A IDEIA ERA ESSA"] E ela nem queria criar um herói. Queria perguntar: quanta segurança a gente precisa?
+
+# bicho #c0a0ff
+[@campo; tatu; "CASCA DE OSSO"; t"E OS BICHOS?*"] E os bichos de armadura? O tatu tem placas de osso, ótimas contra dente e espinho. Contra tiro, não. [@cidade; durao:socou*1.4; "O TRANCO FICA"; !; t"E MESMO SE SEGURASSE"] E mesmo se a pele segurasse, o soco da bala ia chegar no seu osso.
+
+# placar #ffd34d
+Nota do Uót: impossível, por enquanto. [@lab; bala-pele; ok; "BALA LENTA"] Devagar, a pele aguenta. [@papel; colete; xis; "USE COLETE"] De verdade, só com colete.
+
+# loop #ffd34d
+[@cozinha; durao:flex*1.4] E o Remo? Diz que nada fura a pele dele... [@cozinha; durao:recua*1.4; "FOLHA DE PAPEL"; !; t"CORTOU O DEDO*"] e cortou o dedo numa folha de papel! [@noite; durao:pensa*1.45] E você: pele de aço ou força gigante? [@noite; durao:camera*1.45] Comenta aí.

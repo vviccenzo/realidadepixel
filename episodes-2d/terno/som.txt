@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 step; =4.36 avalanche !; =7.54 tap; =14.07 stamp; =14.38 laugh 0.4
+loja | =16.55 avalanche !; =21.65 bounce
+pano | =26.62 bounce; =30.69 bounce
+soco | =36.04 avalanche !; =43.57 bounce; =49.13 bounce
+cara | =53.07 bounce; =59.50 avalanche !
+placar | =66.76 stamp !; =67.94 bounce; =69.98 bounce
+loop | =75.70 avalanche !; =81.39 laugh 0.3

@@ -1,0 +1,30 @@
+arquivo: medusa-virar-pedra-narrado
+titulo: VIRAR PEDRA / MEDUSA
+mundo: castelo, papel, caverna
+heroi: grego
+traje grego: preto2=branco_, preto=couro_; saiote('couro_', 9, True); cinto('couro_', 'ouro_m', 3); espada('ferro_', 'ouro_m'); correias('couro_', 'ouro_m', False, True); botas('couro_', 'ouro_m', .6); faixa('ouro_m'); capa('vermelho')
+cena olhar: O OLHAR
+cena osso: VIRAR OSSO
+cena pedra: VIRAR PEDRA
+cena rapido: DAVA TEMPO
+
+# gancho #58d090
+[@castelo; cabeca-cobras>70,250; grego:treme>172*1.25] Quem olha pra Medusa vira pedra na hora. [@papel; esqueleto; "MÚSCULO EM OSSO!"; !; t"UMA DOENÇA REAL*"] Pois existe uma doença real que troca músculo por osso! [@caverna; fossil; ~squint; t"E DÁ PRA VIRAR PEDRA"] E virar pedra de verdade também dá. Só demora um pouquinho. [@castelo; grego:cruza*1.4] O Remo, nossa cobaia, foi encarar a Medusa... [@castelo; grego:recua*1.4; espelho-mao>184*.8] e o Uót levou um espelho.
+
+# olhar #5cd0ff
+[@papel; olho; "SÓ RECEBE"; xis; t"O OLHAR FAZ O QUÊ?*"] Primeiro, o olhar. Olho não solta raio: ele só recebe luz. [@papel; cerebro; "TRAVOU DE SUSTO"; ok; t"MAS VOCÊ TRAVA*"] Mas dá pra ficar parado igual a estátua: no susto, muito bicho congela. Quem não se mexe chama menos atenção.
+
+# osso #ff8a8a
+[@papel; esqueleto; "1 EM 2 MILHÕES"; t"A DOENÇA RARA*"] Numa doença muito rara, uma em dois milhões de pessoas, o corpo erra o conserto. [@papel; osso-vivo; "OSSO NO LUGAR"; !; t"UM GENE TROCADO*"] Uma batida no braço vira osso novo, no lugar do músculo. Aos poucos, as juntas travam. [@lab; dna; "HÁ PESQUISA"; ok; t"E JÁ ESTUDAM REMÉDIO*"] Os cientistas já acharam o gene culpado, e trabalham em remédio.
+
+# pedra #ffb040
+[@caverna; fossil; "OSSO VIRA PEDRA"; t"E PEDRA MESMO?*"] E pedra mesmo? É o fóssil. O bicho morre e é enterrado rapidinho na lama. [@papel; fossil; "GRÃO POR GRÃO"; ok; t"A ÁGUA FAZ A TROCA*"] A água passa pelo osso e deixa minério em cada buraquinho. Devagar, o osso vira rocha com a mesma forma!
+
+# rapido #c0a0ff
+[@papel; ampulheta; "MILHARES DE ANOS"; !; t"QUANTO DEMORA?*"] Só que isso leva milhares de anos. [@castelo; grego:anda>50>150*1.3; "SEM PRESSA"; t"ENTÃO, CALMA"] Se a Medusa funcionasse assim, você olhava pra ela, ia embora, casava e se aposentava.
+
+# placar #ffd34d
+Nota do Uót: com o olhar, impossível. [@papel; cabeca-cobras; xis] Olho não faz pedra. [@caverna; fossil; ok; "COM O TEMPO, SIM"] Com lama e paciência, dá.
+
+# loop #58d090
+[@castelo; cabeca-cobras>70,250; grego:olha>172*1.25] E o Remo? Olhou bem no olho dela... [@castelo; grego:surpresa*1.4; "FICOU PARADO"; !; t"ERA VERGONHA*"] e travou! Mas foi de vergonha. [@noite; grego:pensa*1.45] E você: o que faz você travar na hora? [@noite; grego:camera*1.45] Comenta aí.

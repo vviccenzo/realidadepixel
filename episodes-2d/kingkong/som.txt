@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 rumble; =3.46 avalanche !; =6.45 tap; =12.16 rumble; =12.46 laugh 0.4
+real | =14.63 avalanche !; =20.51 bounce
+dente | =26.43 bounce; =33.85 bounce
+sumiu | =40.29 bounce; =46.53 bounce
+predio | =53.70 rumble; =58.88 avalanche !; =65.53 bounce
+placar | =72.42 stamp !; =73.61 holo; =76.13 fail
+loop | =78.95 rumble; =82.47 avalanche !; =87.93 laugh 0.3

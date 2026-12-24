@@ -1,0 +1,30 @@
+arquivo: papai-noel-velocidade-do-treno-narrado
+titulo: UMA NOITE SÓ / PAPAI NOEL
+mundo: telhado-natal, sala-natal, papel
+heroi: duende
+traje duende: preto2=verde, preto=vermelho; chapeu('vermelho', 'branco_', 5, 12, True); cinto('breu', 'ouro_m', 3); luvas('vermelho'); botas('vermelho', 'branco_', .5); gola('branco_')
+cena tempo: 31 HORAS
+cena treno: A VELOCIDADE
+cena fisica: A FÍSICA AJUDA
+cena chamine: A CHAMINÉ
+
+# gancho #ff5a5a
+[@telhado-natal; treno(1)>124,238] Numa noite só, o Papai Noel passa em milhões de casas. [@papel; medidor(100, 100, KM/H); "10 MILHÕES KM/H"; !; t"NA PONTA DO TRENÓ*"] Uma cientista fez a conta: o trenó voa a dez milhões de quilômetros por hora! [@telhado-natal; treno(1)>124,238; ~squint; t"E ISSO EXPLICA TUDO"] E essa velocidade explica por que ninguém nunca viu. [@sala-natal; duende:segura*1.4] O Remo, nossa cobaia, virou ajudante... [@sala-natal; duende:surpresa*1.35; saco-presentes>182*.7] e o Uót já está enjoado.
+
+# tempo #ffb040
+[@papel; mapa-fusos; "31 HORAS"; t"A NOITE É COMPRIDA*"] Primeiro, o truque do tempo. A noite não chega junto no mundo todo. [@papel; terra; "GIRA JUNTO"; ok; t"ELE FOGE DO SOL*"] Indo contra o Sol, ele ganha fuso por fuso, e a noite dele dura trinta e uma horas. [@telhado-natal; saco-presentes; "700 MILHÕES"; !; t"DE ENTREGAS*"] Só que são setecentos milhões de presentes!
+
+# treno #5cd0ff
+[@telhado-natal; treno(1)>124,238; "10 MILHÕES KM/H"; t"SEM ESCALA PRO CAFÉ"] Por isso os dez milhões de quilômetros por hora. [@papel; mapa-fusos>118,236*.8; "NUMA PISCADA"; !; t"SÃO PAULO AO RIO*"] É ir de São Paulo ao Rio antes de você terminar uma piscada!
+
+# fisica #c0a0ff
+[@telhado-natal; treno(1, 1)>124,238; "MUDA DE COR"; t"POR QUE NINGUÉM VÊ?*"] E nessa velocidade, a luz prega uma peça. Chegando perto, o vermelho da roupa vira verde. [@noite; estrela-luz; "E SOME!"; !; t"RÁPIDO DEMAIS*"] Mais rápido ainda, ele some da vista. [@papel; orelha; "SEM BARULHO"; ok; t"E O HO HO HO?"] E o som também muda de tom, até o seu ouvido não pegar mais.
+
+# chamine #58d090
+[@telhado-natal; chamine; "ELE ENCOLHE"; !; t"E A CHAMINÉ?*"] E a chaminé? Quem anda rápido assim fica achatado pra quem olha de fora. Isso é Einstein! [@sala-natal; saco-presentes; "CABE!"; ok; t"MISTÉRIO RESOLVIDO"] Ele e o saco de presentes passam apertadinhos.
+
+# placar #ffd34d
+Nota do Uót: pra nós, impossível. [@papel; sonda; xis; "15 VEZES MENOS"] Nossa nave mais rápida ainda perde feio. [@telhado-natal; treno(1)>124,238; ok] Pra ele, é só mais um Natal.
+
+# loop #ff5a5a
+[@sala-natal; duende:dorme>110*1.3] E o Remo? Ficou acordado pra ver ele chegar... [@sala-natal; duende:surpresa*1.35; saco-presentes>184*.65; "PISCOU!"; !; t"E PERDEU*"] piscou uma vez, e o presente já estava lá! [@noite; duende:pensa*1.45] E você: já tentou ficar acordado pra ver? [@noite; duende:camera*1.45] Comenta aí.

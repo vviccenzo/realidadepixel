@@ -1,0 +1,31 @@
+arquivo: sonic-correr-num-looping-narrado
+titulo: CORRER NO LOOPING / SONIC
+grafia: SÔNIC=SONIC
+mundo: campo, papel, blocos
+heroi: corredor
+traje corredor: preto2=azul, preto=azul; cabelo('azul', 'tras'); luvas('branco_', None, .15); botas('vermelho', 'branco_', .35); cinto('branco_', 'ouro_m'); emblema('rosa_', 'circulo', 5, 1.2)
+cena cola: O QUE SEGURA
+cena conta: A CONTA
+cena real: ELE CONSEGUIU
+cena corpo: E O CORPO
+
+# gancho #5cd0ff
+[@campo; looping; $whoosh] O Sônic corre num looping, de cabeça pra baixo, e não cai. [@papel; looping; "ELE CONSEGUIU!"; !; t"UM HOMEM, A PÉ*"] Pois em dois mil e catorze, um dublê fez isso de verdade, a pé! [@papel; looping(1); ~squint; t"MAS HÁ UM TRUQUE"] Só que o truque está no tamanho do looping. [@campo; corredor:corre>50>150*1.35] O Remo, nossa cobaia, amarrou o tênis... [@campo; corredor:surpresa*1.4; travesseiro>184] e o Uót pôs um travesseiro embaixo.
+
+# cola #58d090
+[@campo; balde-azul(ÁGUA); "NÃO CAI"; ok; t"O QUE TE SEGURA?*"] Gira um balde de água bem rápido por cima da cabeça. A água não cai! [@papel; looping; "QUER IR RETO"; t"É A PRESSA*"] Com você é igual. Seu corpo quer seguir reto, e a pista empurra você pra dentro. Rápido, você gruda.
+
+# conta #ffb040
+[@papel; looping(2); "10 M DE ALTURA"; t"O LOOPING DO JOGO"] Num looping de dez metros de altura, você precisa passar lá no topo a vinte e cinco por hora. Parece fácil! [@papel; medidor(56, 80, KM/H); "56 KM/H"; !; t"MAS NA ENTRADA...*"] Só que subir freia você. Pra sobrar isso, tem que entrar a cinquenta e seis. [@papel; barras(BOLT=44, PRECISA=56); "44 KM/H"; t"O MAIS RÁPIDO DO MUNDO*"] O homem mais rápido do mundo chegou a quarenta e quatro.
+
+# real #c0a0ff
+[@blocos; looping*.8; "3 METROS"; t"ENTÃO DIMINUI!*"] E o dublê? Diminuiu o looping: três metros de altura. [@blocos; corredor:corre>50>150*1.35; "14 KM/H"; !; t"RITMO DE CORRIDINHA*"] Aí bastaram uns catorze por hora. É um trote no parque! [@papel; looping(1); "NÃO FREAR"; xis; t"O DIFÍCIL É A CABEÇA*"] O difícil é não frear de medo na subida. Quem freia, despenca.
+
+# corpo #ff8a8a
+[@papel; corredor:forca*1.4; "O PESO SOBE"; !; t"E O CORPO?*"] E no looping do jogo, embaixo, seu corpo pesaria umas seis vezes mais. A perna dobra. [@campo; carro; "DE CARRO, DÁ"; ok; t"POR ISSO USAM RODA"] Por isso, nos grandes, só passa quem tem roda.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@blocos; looping*.8; ok; "O PEQUENO, SIM"] No pequeno, já deu, com dublê treinado. [@papel; looping(1); xis; "O GRANDE, NÃO"] No do jogo, não.
+
+# loop #5cd0ff
+[@campo; corredor:corre>50>150*1.35] E o Remo? Fez o looping inteirinho... [@sala; corredor:festa*1.35; "NO VIDEOGAME"; !; t"SENTADO NO SOFÁ*"] sentado no sofá! [@noite; corredor:pensa*1.45] E você: qual fase de jogo ia tentar de verdade? [@noite; corredor:camera*1.45] Comenta aí.

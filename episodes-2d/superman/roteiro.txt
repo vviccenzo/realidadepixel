@@ -1,0 +1,31 @@
+arquivo: superman-visao-de-raio-x-narrado
+titulo: VISÃO DE RAIO X / SUPERMAN
+grafia: SUPERMÉN=SUPERMAN; UÁI-FAI=WI-FI
+mundo: cidade, papel, hospital
+heroi: super
+traje super: preto2=azul, preto=azul; capa('vermelho'); cinto('amarelo', 'vermelho'); emblema('amarelo', 'losango', 4, 1.2); botas('vermelho', None, .8); cabelo('breu', 'topete')
+cena olho: O OLHO
+cena falta: FALTA A CHAPA
+cena dose: A CONTA
+cena radio: OUTRO JEITO
+
+# gancho #5cd0ff
+[@cidade; super:voa>70,280>150,240*1.3; $whoosh] O Supermén olha pra parede e vê o que tem do outro lado. [@papel; parede-boneco; "JÁ VEEM!"; !; t"ISSO EXISTE*"] Cientistas já fizeram uma máquina que vê gente atrás da parede! [@papel; raio-x; ~squint; t"MAS NÃO É RAIO X"] Só que não usa raio X. E ainda bem. [@hospital; super:olha*1.4] O Remo, nossa cobaia, tentou enxergar o próprio osso... [@hospital; super:surpresa*1.4; esqueleto>184*.8; ~squint] e o Uót saiu de perto.
+
+# olho #ffb040
+[@papel; olho; "SÓ RECEBE"; t"COMO VOCÊ VÊ*"] Seu olho não solta nada. Ele só recebe a luz que bateu nas coisas e voltou. [@papel; raio-x; "ATRAVESSA"; xis; t"O RAIO X NÃO VOLTA*"] O raio X quase não volta: ele atravessa e vai embora. Não sobra nada pro olho pegar.
+
+# falta #c0a0ff
+[@hospital; raio-x; "DO OUTRO LADO"; t"NO HOSPITAL"] Por isso, no hospital, a máquina fica de um lado e a chapa fica do outro. [@cidade; super:aponta>50*1.2; muralha>164*.5; "CADÊ A CHAPA?"; xis; t"E O HERÓI?*"] O herói precisaria de alguém segurando a chapa atrás de cada parede!
+
+# dose #ff8a8a
+[@papel; raio-x>80*.9; folhinha(10, DIAS)>176*.7; "10 DIAS"; t"UMA RADIOGRAFIA"] Uma radiografia do peito dá a mesma radiação que você já recebe do ambiente em dez dias. É pouquinho. [@papel; relogio; "1.000 EXAMES"; !; t"EM 17 MINUTOS*"] Mas e olhar sem parar? Uma imagem por segundo dá mil exames em dezessete minutos. Coitado de quem ele encarar!
+
+# radio #58d090
+[@papel; antena; "ONDA DE RÁDIO"; t"O JEITO DE VERDADE*"] A máquina de verdade usa onda de rádio, prima do seu uái-fai. Ela passa pela parede e bate em você, que é quase todo água. [@papel; parede-boneco; "BONECO DE PALITO"; !; t"SEM VER O ROSTO*"] O computador transforma o eco num boneco de palito, que anda junto com a pessoa. [@papel; barras(ACERTA=83, ERRA=17); "83 DE CADA 100"; ok; t"PELO JEITO DE ANDAR*"] E só pelo jeito de andar, acerta quem é em oitenta e três de cada cem vezes!
+
+# placar #ffd34d
+Nota do Uót: com o olho, impossível. [@papel; olho; xis] Falta a chapa. [@papel; parede-boneco; ok; "COM RÁDIO, SIM"] Com rádio, já funciona.
+
+# loop #5cd0ff
+[@quarto; super:olha*1.35] E o Remo? Ficou uma hora encarando a parede... [@quarto; super:cansado*1.35; "ERA A JANELA"; !; t"ABRIU A CORTINA*"] e aí abriu a cortina. [@noite; super:pensa*1.45] E você: ia querer que alguém tivesse esse poder? [@noite; super:camera*1.45] Comenta aí.

@@ -1,0 +1,8 @@
+silencio possível
+gancho | =0.00 splash; =4.32 avalanche !; =8.19 boop; =15.78 boop; =16.07 laugh 0.4
+ator | =18.73 bounce; =23.13 scan
+corpo | =28.04 bolha; =32.85 bounce; =35.89 bounce; =40.39 bounce
+recorde | =45.07 avalanche !; =50.32 bounce; =53.28 scan
+perigo | =57.01 bounce; =61.96 avalanche !
+placar | =71.12 stamp !; =72.47 holo; =75.60 bounce
+loop | =81.33 avalanche !; =88.19 laugh 0.3

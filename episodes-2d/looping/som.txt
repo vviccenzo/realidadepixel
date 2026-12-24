@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 whoosh; =4.07 avalanche !; =8.13 whoosh; =10.79 step; =13.36 whoosh; =13.63 laugh 0.4
+cola | =16.24 bounce; =21.20 bounce
+conta | =29.62 seal; =36.47 avalanche !; =41.88 fail
+real | =45.67 seal; =49.99 avalanche !; =54.34 bounce
+corpo | =59.72 avalanche !; =66.10 bounce
+placar | =71.12 stamp !; =72.31 bounce; =75.55 bounce
+loop | =78.01 step; =80.71 avalanche !; =86.15 laugh 0.3

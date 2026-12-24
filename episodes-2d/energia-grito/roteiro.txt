@@ -1,0 +1,30 @@
+arquivo: monstros-sa-energia-de-grito-narrado
+titulo: ENERGIA DE GRITO / MONSTROS S.A.
+mundo: quarto, papel, cidade
+heroi: monstrinho
+traje monstrinho: preto2=celeste, preto=roxo; ombreiras('roxo', 'celeste', 5); luvas('roxo', None, .4); botas('roxo', None, .5); listra('roxo', 0); cabelo('roxo', 'espeto'); cinto('amarelo', 'roxo')
+cena alto: O MAIS ALTO
+cena fraco: O SOM É FRACO
+cena cafe: O CAFÉ
+cena cidade: A CIDADE
+
+# gancho #c0a0ff
+[@quarto; porta-magica>70; monstrinho:maos>170*1.25] Em Monstros S.A., um grito enche o tanque e acende a cidade. [@papel; medidor(129, 140, DB); "129 DECIBÉIS!"; !; t"O GRITO RECORDE*"] O grito mais alto do mundo tem cento e vinte e nove decibéis. É quase um avião! [@papel; lampada; ~squint; t"ACENDE UMA LÂMPADA?"] Mas será que ele acende uma lâmpada só? [@quarto; monstrinho:maos*1.4] O Remo, nossa cobaia, encheu o pulmão... [@quarto; monstrinho:surpresa*1.4; orelha>184*.7; ~squint] e o Uót tapou o ouvido.
+
+# alto #ffb040
+[@papel; orelha; "FERE O OUVIDO"; !; t"É MUITO BARULHO*"] Cento e vinte e nove decibéis chega a doer. Mas seu ouvido engana você. [@papel; formiga; "OUVE O MÍNIMO"; t"ELE É SENSÍVEL DEMAIS*"] Ele é tão sensível que um tiquinho de energia já parece um estrondo.
+
+# fraco #5cd0ff
+[@papel; barras(GRITO=1, LÂMPADA=10); "1 WATT"; t"A FORÇA DO BERRO*"] Um berro muito forte solta cerca de um watt de som. Uma lâmpada de casa gasta dez. [@papel; plateia; "10 PESSOAS"; !; t"BERRANDO SEM PARAR*"] Então são dez pessoas, berrando no máximo, sem respirar, pra uma lâmpada só! [@papel; barras(FALA=1, BERRO=1000); "MIL VEZES MENOS"; t"E FALANDO NORMAL?"] E conversando normal? É mil vezes menos.
+
+# cafe #ff8a8a
+[@cozinha; xicara; "17 HORAS"; !; t"PRA UM CAFÉ*"] Quer esquentar um café só no grito? Você ia berrar por dezessete horas. [@cozinha; monstrinho:cansado*1.4; "SEM DESPERDÍCIO"; t"E ISSO NO MELHOR CASO"] E isso se todo o som entrasse na xícara. Era mais fácil pôr no micro-ondas.
+
+# cidade #58d090
+[@cidade; pedala; "100 WATTS"; t"TEM COISA MELHOR*"] Quer usar o corpo pra fazer luz? Pedala! Uma pessoa pedalando faz uns cem watts. É como cem berros! [@papel; pedala; "10 LÂMPADAS"; ok; t"NUMA BICICLETA*"] Dá pra acender dez lâmpadas. Os monstros precisavam de bicicleta, não de susto.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@papel; lampada(0); xis; "FICA NO ESCURO"] No grito, a cidade fica no escuro. [@papel; pedala; ok] Na bicicleta, melhora.
+
+# loop #c0a0ff
+[@quarto; monstrinho:maos*1.4] E o Remo? Berrou pra acender a luz do quarto... [@quarto; monstrinho:festa*1.35; lampada>184*.8; "ACENDEU!"; !; t"FOI O VIZINHO*"] e acendeu! A do vizinho, que acordou. [@noite; monstrinho:pensa*1.45] E você: o que faz você gritar mais alto? [@noite; monstrinho:camera*1.45] Comenta aí.

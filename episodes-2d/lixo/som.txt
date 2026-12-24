@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 crash; =4.38 avalanche !; =11.02 crash; =17.00 stamp; =17.26 laugh 0.4
+quanto | =19.86 bounce; =25.90 stamp; =29.10 avalanche !
+tinta | =33.15 avalanche !; =41.09 crash
+domino | =47.11 bounce; =56.18 bounce
+errou | =62.46 bounce; =74.05 bounce
+placar | =81.13 stamp !; =82.32 bounce; =84.17 bounce
+loop | =86.87 step; =90.16 avalanche !; =96.95 laugh 0.3

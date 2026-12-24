@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 whoosh; =2.79 avalanche !; =6.33 tap; =13.57 chime; =13.85 laugh 0.4
+olhar | =15.95 bounce; =20.91 bounce
+osso | =28.64 seal; =33.75 avalanche !; =40.07 bounce
+pedra | =44.59 bounce; =50.65 bounce
+rapido | =57.94 avalanche !; =60.47 bounce
+placar | =68.53 stamp !; =69.92 fail; =71.70 bounce
+loop | =74.48 whoosh; =77.20 avalanche !; =83.28 laugh 0.3

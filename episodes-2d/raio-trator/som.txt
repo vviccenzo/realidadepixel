@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 holo; =3.88 avalanche !; =8.95 splat; =14.93 step; =15.22 laugh 0.4
+luz | =17.75 bounce; =21.83 bounce; =26.17 avalanche !
+som | =30.82 boop; =37.89 boop; =43.38 avalanche !
+vaca | =47.37 holo; =53.24 bounce
+uso | =62.17 bounce; =69.37 bounce
+placar | =75.16 stamp !; =76.34 bounce; =78.73 bounce
+loop | =85.27 avalanche !; =90.43 laugh 0.3

@@ -1,3 +1,39 @@
 {
- "arquivo": "tocha-humana-comida-energia-narrado"
+ "arquivo": "tocha-humana-comida-energia-narrado",
+ "titulo": "Tocha Humana",
+ "pergunta": "quanta comida ele precisa pra pegar fogo?",
+ "tags": "#tochahumana #quartetofantastico #marvel #ciencia #curiosidades #pixelart #shorts",
+ "tema": 303,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "Estudantes de física calcularam cerca de 10,9 GJ só para aquecer o corpo já em plasma a 10.000 K",
+   "s": [
+    {
+     "n": "The Human Barbecue, Leicester",
+     "u": "https://journals.le.ac.uk/index.php/pst/article/view/2242"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "10,9 bilhões de joules: 3 anos e meio de comida, ou uns 4.700 hambúrgueres",
+   "s": [],
+   "c": "conta"
+  },
+  {
+   "t": "O gel dos dublês é feito quase só de água e protege por poucos segundos",
+   "s": [
+    {
+     "n": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Fire-retardant_gel"
+    },
+    {
+     "n": "Popular Science",
+     "u": "https://www.popsci.com/science/article/2010-10/gray-matter-which-i-set-myself-fire/"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

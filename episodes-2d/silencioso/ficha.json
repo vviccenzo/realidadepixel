@@ -1,3 +1,30 @@
 {
- "arquivo": "um-lugar-silencioso-ouvido-narrado"
+ "arquivo": "um-lugar-silencioso-ouvido-narrado",
+ "titulo": "Um Lugar Silencioso",
+ "pergunta": "quem tem o melhor ouvido do mundo?",
+ "tags": "#umlugarsilencioso #terror #animais #ciencia #curiosidades #pixelart #shorts",
+ "tema": 340,
+ "onda": 2,
+ "fatos": [
+  {
+   "t": "A mariposa-da-cera ouve sons de até uns 300 kHz, o maior agudo já registrado num animal",
+   "s": [
+    {
+     "n": "Biology Letters",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3730633"
+    }
+   ],
+   "c": ""
+  },
+  {
+   "t": "A sala mais quieta do mundo fica nos Estados Unidos",
+   "s": [
+    {
+     "n": "Guinness",
+     "u": "https://www.guinnessworldrecords.com/world-records/quietest-place-"
+    }
+   ],
+   "c": ""
+  }
+ ]
 }

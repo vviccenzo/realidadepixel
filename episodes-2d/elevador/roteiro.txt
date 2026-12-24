@@ -1,0 +1,30 @@
+arquivo: elevador-espacial-narrado
+titulo: ELEVADOR ESPACIAL / NA VIDA REAL
+mundo: espaco, papel, cidade
+heroi: ascensor
+traje ascensor: preto2=vermelho, preto=breu; chapeu('vermelho', 'ouro_m', 1, 5); lapela('ouro_m'); cinto('ouro_m', 'breu'); luvas('branco_', None, .1); botas('breu', None, .4); ombreiras('ouro_m', 'vermelho', 3)
+cena segura: O QUE SEGURA
+cena cabo: O CABO
+cena fio: O MATERIAL
+cena viagem: A VIAGEM
+
+# gancho #5cd0ff
+[@espaco; elevador-espaco] E se você apertasse um botão e subisse de elevador até o espaço? [@papel; elevador-espaco; "JÁ TEM PLANO!"; !; t"DE VERDADE*"] Uma construtora do Japão já desenhou o projeto inteiro! [@papel; nanotubo; ~squint; t"MAS FALTA UMA COISA"] Só falta uma coisa: o cabo. E esse é o problema. [@cidade; ascensor:aponta*1.4] O Remo, nossa cobaia, apertou o último andar... [@cidade; ascensor:surpresa*1.4; ~squint] e o Uót perguntou onde fica a escada.
+
+# segura #58d090
+[@papel; pendulo-giro; "GIRA E ESTICA"; t"O QUE SEGURA EM CIMA?*"] Preso onde? Em nada! Amarra uma pedra num barbante e gira: o barbante fica esticado. [@espaco; elevador-espaco; "A TERRA GIRA"; ok; t"E ELA É A MÃO*"] A Terra gira também. Com um peso lá longe, o cabo fica esticado sozinho, sem torre nenhuma.
+
+# cabo #ffb040
+[@papel; terra; "36 MIL KM"; t"A PARADA PRINCIPAL"] Mas tem que ser longe. A estação fica a trinta e seis mil quilômetros. [@papel; barras(VOLTA=40, CABO=96); "96 MIL KM"; !; t"O CABO TODO*"] E o cabo inteiro teria noventa e seis mil. Dá mais de duas voltas na Terra!
+
+# fio #ff8a8a
+[@oficina; pilha-carros; "O PRÓPRIO PESO"; xis; t"POR QUE NÃO AÇO?*"] De aço não dá: um cabo desse tamanho arrebenta com o próprio peso. [@papel; nanotubo; "TUBO DE CARBONO"; ok; t"O CANDIDATO*"] O candidato é um tubinho de carbono, muito mais fino que um cabelo, e muito mais forte que o aço. [@papel; regua; "SÓ CENTÍMETROS"; !; t"O PROBLEMA*"] Só que hoje a gente faz ele em pedacinhos de centímetros. Faltam uns bilhões.
+
+# viagem #c0a0ff
+[@espaco; elevador-espaco; "200 KM/H"; t"E A SUBIDA?*"] E a subida? A duzentos por hora, até a estação... [@papel; folhinha(7, DIAS); "MAIS DE 7 DIAS"; !; t"DENTRO DO ELEVADOR*"] são sete dias e meio, dentro do elevador, com gente olhando pro teto! [@papel; dinheiro; "BEM MAIS BARATO"; ok; t"MAS VALERIA A PENA*"] Mas valeria: sem queimar toneladas de combustível, mandar coisa pro espaço ficaria bem mais barato.
+
+# placar #ffd34d
+Nota do Uót: hoje, impossível. [@papel; nanotubo; xis; "FALTA O CABO"] Falta o cabo. [@espaco; elevador-espaco; ok; "A CONTA FECHA"] O resto da conta fecha.
+
+# loop #5cd0ff
+[@espaco; ascensor:festa*1.35] E o Remo? Subiu os sete dias e chegou lá em cima... [@espaco; ascensor:cansado*1.35; "ESQUECEU A CHAVE"; !; t"E VOLTA TUDO*"] e esqueceu a chave no térreo! [@noite; ascensor:pensa*1.45] E você: com quem não ia querer ficar preso sete dias? [@noite; ascensor:camera*1.45] Comenta aí.

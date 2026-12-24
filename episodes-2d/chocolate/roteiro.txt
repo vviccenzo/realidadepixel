@@ -1,0 +1,30 @@
+arquivo: fantastica-fabrica-rio-de-chocolate-narrado
+titulo: RIO DE CHOCOLATE / FANTÁSTICA FÁBRICA
+mundo: rio-chocolate, papel, cozinha
+heroi: doceiro
+traje doceiro: preto2=roxo, preto=breu; chapeu('roxo', 'laranja', 3, 12); lapela('laranja'); gola('laranja'); saiote('roxo', 11, False); luvas('branco_', None, .12); botas('breu', 'ouro_m', .4)
+cena filme: O RIO DO FILME
+cena nadar: NADAR NELE
+cena quente: O TERMÔMETRO
+cena fabrica: O DE VERDADE
+
+# gancho #ff8ac0
+[@rio-chocolate; doceiro:festa*1.35] Na Fantástica Fábrica, tem um rio inteiro de chocolate, com cachoeira! [@rio-chocolate; doceiro:recua*1.35; "FEDIA!"; !; t"O RIO ERA REAL*"] O rio do filme existiu. E fedia muito! [@papel; mede-grosso; ~squint; t"DÁ PRA NADAR NELE?"] Mas e num rio de chocolate puro? Você afunda, boia ou trava? [@rio-chocolate; doceiro:pula*1.35] O Remo, nossa cobaia, já está de sunga... [@rio-chocolate; doceiro:surpresa*1.35; colher>184] e o Uót trouxe a colher.
+
+# filme #ffb040
+[@rio-chocolate; balde-azul(ÁGUA)>70; pipoca>172*.8; "570 MIL LITROS"; t"A RECEITA*"] No filme de mil novecentos e setenta e um, jogaram uns quinhentos e setenta mil litros de água, com pó de sorvete de chocolate. [@rio-chocolate; doceiro:recua*1.4; "AZEDOU"; xis; t"SOB A LUZ QUENTE*"] Debaixo da luz quente do estúdio, aquilo azedou. O elenco reclamou do cheiro até o fim!
+
+# nadar #5cd0ff
+[@papel; mede-grosso; "MIL VEZES"; !; t"MAIS GROSSO QUE ÁGUA*"] Agora, o de verdade. Chocolate derretido é umas mil vezes mais grosso que a água. [@rio-chocolate; doceiro:boia>118,300*1.25; "VOCÊ BOIA"; ok; t"A BOA NOTÍCIA*"] A boa notícia: ele também é mais pesado que a água. Então você boia fácil, igual no Mar Morto. [@rio-chocolate; doceiro:nada>70,300>150,300*1.25; "BRAÇO DE CHUMBO"; xis; t"A MÁ NOTÍCIA*"] A má: cada braçada puxa um tijolo mole. Em dois metros, você cansou.
+
+# quente #ff5a5a
+[@papel; termometro; "UNS 32 GRAUS"; t"PRA FICAR MOLE"] E ele tem que ficar morno, senão endurece com você dentro! [@rio-chocolate; estatua; "VIROU BOMBOM"; !; t"E SE ESFRIAR?*"] Você vira recheio de bombom. [@papel; pulmao; "ENGOLIR, NÃO"; xis; t"O PERIGO REAL*"] E o perigo é a cara afundar: líquido grosso entope, e tossir não resolve.
+
+# fabrica #58d090
+[@cozinha; chafariz-choco; "MANTEIGA DE CACAU"; t"E CACHOEIRA?*"] E a cachoeira? Essa existe, na festa! A fonte de chocolate leva gordura a mais, pra ficar fininho e escorrer liso.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@rio-chocolate; doceiro:boia>118,300*1.25; ok; "BOIAR, SIM"] Boiar, dá. [@papel; mede-grosso; xis; "NADAR, NÃO"] Nadar, esquece.
+
+# loop #ff8ac0
+[@rio-chocolate; doceiro:nada>60,300>150,300*1.25] E o Remo? Decidiu atravessar o rio comendo... [@rio-chocolate; doceiro:deita>110*1.3; "DOR DE BARRIGA"; !; t"PAROU NA METADE*"] e parou na metade, com dor de barriga! [@noite; doceiro:pensa*1.45] E você: ia querer um rio de quê? [@noite; doceiro:camera*1.45] Comenta aí.

@@ -1,0 +1,30 @@
+arquivo: king-kong-gorila-gigante-narrado
+titulo: O GORILA GIGANTE / KING KONG
+mundo: selva, papel, cidade
+heroi: piloto
+traje piloto: preto2=couro_, preto=marrom; chapeu('couro_', 'breu', 4, 7); oculos('couro_', 'azul'); cachecol('branco_'); cinto('couro_', 'ouro_m'); luvas('couro_'); botas('breu', None, .8)
+cena real: O DE VERDADE
+cena dente: SÓ DENTES
+cena sumiu: POR QUE SUMIU
+cena predio: DO TAMANHO
+
+# gancho #ffb040
+[@cidade; predio>62; gorila>160*.95; $rumble] O King Kong é do tamanho de um prédio e brinca com avião. [@selva; gorila; "EXISTIU UM!"; !; t"UM MACACO GIGANTE*"] Pois já existiu um macaco gigante de verdade! [@papel; dente-gigante; ~squint; t"E QUASE FOI REMÉDIO"] E ele foi descoberto numa farmácia. [@selva; piloto:olha*1.4] O Remo, nossa cobaia, foi pra floresta com uma banana... [@selva; piloto:surpresa>66*1.25; gorila>168*.85; ~squint] e o Uót subiu na árvore.
+
+# real #58d090
+[@papel; altura(VOCÊ=1.7, ELE=3); "3 METROS"; !; t"O MAIOR DE TODOS*"] Ele tinha uns três metros, e pesava trezentos quilos. É o maior macaco que já viveu. [@selva; gorila; "ASSUSTAVA"; t"UMA CESTA DE BASQUETE"] Em pé, ele encostava a cabeça numa cesta de basquete. E comia só planta.
+
+# dente #5cd0ff
+[@papel; dente-gigante; "VENDIAM O DENTE"; t"ACHADO NA FARMÁCIA*"] Em mil novecentos e trinta e cinco, um cientista viu um dente enorme numa farmácia da China. Vendiam como dente de dragão! [@papel; lista(DENTES, 4 QUEIXOS); "SÓ ISSO"; xis; t"E O RESTO?*"] E até hoje só acharam dentes e uns pedaços de queixo. O corpo é um chute bem calculado.
+
+# sumiu #c0a0ff
+[@selva; bambus; "A MATA MUDOU"; t"POR QUE SUMIU?*"] E cadê ele? Há mais de duzentos mil anos, o clima mudou, e a floresta ficou mais seca. [@papel; bambus(1); "SÓ TINHA CASCA"; xis; t"ELE NÃO SE ADAPTOU*"] A fruta rareou, e ele passou a comer casca e galho. Grande demais pra subir em árvore, não deu conta.
+
+# predio #ff8a8a
+[@cidade; gorila>164; predio>62; "20 METROS"; t"E DO TAMANHO DO PRÉDIO?"] E o do filme, com vinte metros? Vamos crescer um gorila doze vezes. [@papel; barras(OSSO=144, PESO=1728); "12 VEZES MAIS"; !; t"O PESO GANHA*"] O osso fica cento e quarenta e quatro vezes mais grosso. Mas o peso fica mil e setecentas vezes maior! [@papel; osso-perna; "CREC!"; xis; t"NO PRIMEIRO PASSO*"] É como carregar doze de você nas costas. A perna quebra no primeiro passo.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@selva; gorila; ok; "3 METROS, SIM"] De três metros, existiu. [@cidade; predio; xis; "20 METROS, NÃO"] Do tamanho do prédio, não.
+
+# loop #ffb040
+[@selva; piloto:acena>66*1.25; gorila>168*.85] E o Remo? Ofereceu a banana com todo respeito... [@selva; piloto:corre>50>150*1.3; "QUERIA A CAIXA"; !; t"UMA SÓ NÃO DÁ*"] e o gorila queria a caixa inteira! [@noite; piloto:pensa*1.45] E você: qual bicho não ia querer gigante? [@noite; piloto:camera*1.45] Comenta aí.

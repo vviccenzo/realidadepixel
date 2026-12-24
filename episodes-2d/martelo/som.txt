@@ -1,0 +1,8 @@
+silencio existe
+gancho | =0.00 crash; =4.12 avalanche !; =7.47 crash; =14.87 crash; =15.17 laugh 0.4
+peso | =17.70 seal; =23.89 bounce; =29.21 bounce
+estrela | =31.85 bounce; =39.37 avalanche !; =42.77 holo
+ima | =48.57 bounce; =54.80 avalanche !
+falha | =61.66 bounce
+placar | =69.28 stamp !; =70.53 holo; =72.59 bounce
+loop | =75.52 crash; =78.20 avalanche !; =83.67 laugh 0.3

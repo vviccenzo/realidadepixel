@@ -1,0 +1,31 @@
+arquivo: thor-martelo-que-so-voce-levanta-narrado
+titulo: SÓ VOCÊ LEVANTA / THOR
+grafia: THÓR=THOR
+mundo: canyon, papel, lab
+heroi: trovao
+traje trovao: preto2=ferro_, preto=breu; capa('vermelho'); cinto('ouro_m', 'ferro_', 3); ombreiras('ferro_', 'ouro_m', 5); luvas('couro_', 'ferro_'); botas('ferro_', 'ouro_m', .8); cabelo('amarelo', 'longo'); placa_peito('ferro_', 'ouro_m')
+cena peso: E SE FOR PESO
+cena estrela: A ESTRELA
+cena ima: O TRUQUE
+cena falha: A FALHA
+
+# gancho #5cd0ff
+[@canyon; martelo-raio>70*.95; trovao:puxa>168*1.2; $crash] Ninguém levanta o martelo do Thór. Só quem é digno. [@papel; martelo-raio; "ALGUÉM FEZ UM!"; !; t"NA VIDA REAL*"] Só que um engenheiro construiu um que só ele levanta! [@cidade; martelo-raio>70*.9; trovao:forca>168*1.2; ~squint; t"E NÃO É O PESO"] Muita gente forte puxou, e nada. E o segredo não é o peso. [@canyon; trovao:flex*1.4] O Remo, nossa cobaia, se achou digno... [@canyon; trovao:cansado>164*1.2; martelo-raio>70*.9; ~squint] e o Uót nem se mexeu pra ajudar.
+
+# peso #ffb040
+[@papel; halter; "510 QUILOS"; t"O MÁXIMO HUMANO*"] Primeira ideia: fazer pesado. O recorde de levantar do chão é de quinhentos e dez quilos. [@papel; barras(RECORDE=510, CARRO=1000); "MEIO CARRO"; t"PRA COMPARAR"] É meio carro popular. Então um martelo de uma tonelada segura todo mundo. [@oficina; trovao:puxa*1.35; "NEM VOCÊ!"; xis; t"SÓ QUE...*"] Só que segura você também.
+
+# estrela #c0a0ff
+[@espaco; estrela-luz; "ESTRELA MORTA"; t"NO FILME*"] No filme, ele nasce no coração de uma estrela. Existe estrela morta tão apertada que é a coisa mais pesada que dá pra pegar. [@papel; colher-estrela; "1 BILHÃO DE T"; !; t"NUMA COLHERZINHA*"] Uma colherzinha dela pesaria um bilhão de toneladas! [@papel; torre-paris; "100 MIL TORRES"; t"IGUAL A..."] São cem mil torres Eiffel na sua mão. O martelo afundaria no chão na hora.
+
+# ima #58d090
+[@oficina; ima; "ÍMÃ ELÉTRICO"; ok; t"O TRUQUE DE VERDADE*"] E o engenheiro? Pôs um ímã elétrico dentro do martelo, e deixou em cima de uma tampa de metal. [@papel; mao; "LEU O DEDO"; !; t"ELE RECONHECE VOCÊ*"] Segurou o cabo, o ímã gruda. Mas se o sensor reconhece o dedo do dono, ele desliga!
+
+# falha #ff8a8a
+[@campo; martelo-raio>70*.9; trovao:festa>168*1.2; "NA GRAMA, SOLTA"; xis; t"A FALHA*"] A falha? Precisa de metal embaixo. Na grama, qualquer um leva embora.
+
+# placar #ffd34d
+Nota do Uót: já existe! [@papel; ima; ok] Com ímã e sensor de dedo. [@papel; martelo-raio; xis; "SER DIGNO"] Medir quem é digno, ainda não.
+
+# loop #5cd0ff
+[@canyon; trovao:puxa>168*1.2; martelo-raio>70*.9] E o Remo? Puxou por três horas... [@canyon; trovao:surpresa>168*1.2; martelo-raio>70*.9; "ERA A TRAVA"; !; t"LUVA NÃO VALE*"] e esqueceu de tirar a luva! [@noite; trovao:pensa*1.45] E você: o que só você devia conseguir levantar? [@noite; trovao:camera*1.45] Comenta aí.

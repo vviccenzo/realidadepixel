@@ -1,0 +1,31 @@
+arquivo: groot-viver-de-sol-narrado
+titulo: VIVER DE SOL / GROOT
+grafia: GRUTI=GROOT
+mundo: selva, papel, fundo-mar
+heroi: folha
+traje folha: preto2=marrom, preto=marrom; cabelo('verde', 'espeto'); cinto('couro_', 'verde'); saiote('verde', 9, False); botas('couro_', 'verde', .5); luvas('verde', None, .3); listra('verde', 0)
+cena lesma: A LADRA
+cena conta: A CONTA
+cena parado: POR QUE PARADO
+cena folhas: QUANTA FOLHA
+
+# gancho #58d090
+[@selva; arvore-gente] O Gruti é uma árvore que anda, luta e nunca para pra almoçar. [@fundo-mar; lesma-sol; "BICHO DE SOL!"; !; t"ISSO EXISTE*"] Pois existe um bicho de verdade que também usa luz do Sol! [@papel; sol; ~squint; t"E ELE ROUBOU O TRUQUE"] E ele não nasceu assim. Ele rouba. [@campo; folha:festa*1.4] O Remo, nossa cobaia, se pintou de verde... [@campo; folha:deita>110*1.3; ~squint] e o Uót já pediu a comida.
+
+# lesma #5cd0ff
+[@fundo-mar; lesma-sol; "ELA ROUBA"; t"A LADRA VERDE*"] É uma lesma-do-mar em forma de folha. Ela come alga, mas não digere as pecinhas verdes que fazem comida com luz. [@fundo-mar; lesma-sol; "MESES SEM COMER"; !; t"FICA COM AS PEÇAS*"] Ela guarda tudo na pele, e aguenta meses sem comer nada!
+
+# conta #ffb040
+[@campo; folha:flex*1.4; "2 M² DE PELE"; t"E NO HUMANO?*"] E no humano? Você tem uns dois metros quadrados de pele. Imagina ela toda verdinha, um dia inteiro no Sol. [@papel; banana; "MEIA BANANA"; !; t"É TUDO O QUE RENDE*"] Sabe quanto rende? Umas quarenta calorias. É meia banana! [@papel; barras(PRECISA=2000, GANHA=40); "FALTA MUITO"; t"POR DIA"] E você gasta umas duas mil por dia.
+
+# parado #c0a0ff
+[@selva; folha:corre>50>150*1.3; "GASTA MUITO"; t"O SEU PROBLEMA*"] O problema é que você se mexe, pensa e fica quentinho o dia todo. Isso gasta muito. [@selva; bambus; "SÓ ESPERA"; ok; t"O SEGREDO DA ÁRVORE"] A árvore vive de luz porque economiza. Fica parada, fria e sem pressa.
+
+# folhas #58d090
+[@papel; casa; "50 M²"; !; t"DE FOLHA NAS COSTAS*"] E se você quisesse mesmo viver de Sol? Ia precisar de uns cinquenta metros quadrados de folha. É um apartamento de dois quartos nas costas! [@selva; arvore-gente; "COPA MAIOR"; ~squint; t"FALTOU FOLHA NELE"] O Gruti do filme é quase careca. Ele devia estar morrendo de fome.
+
+# placar #ffd34d
+Nota do Uót: pra gente, impossível. [@papel; banana; xis] Meia banana não paga o dia. [@fundo-mar; lesma-sol; ok; "PRA LESMA, SIM"] Pra lesma, paga.
+
+# loop #58d090
+[@praia; folha:deita>110*1.3] E o Remo? Passou o dia no Sol, esperando o almoço... [@praia; folha:cansado*1.4; "SÓ QUEIMOU"; !; t"VIROU CAMARÃO*"] e só ficou vermelho! [@noite; folha:pensa*1.45] E você: trocava a comida pelo Sol? [@noite; folha:camera*1.45] Comenta aí.

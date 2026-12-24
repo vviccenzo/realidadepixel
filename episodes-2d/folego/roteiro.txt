@@ -1,0 +1,31 @@
+arquivo: missao-impossivel-folego-narrado
+titulo: SEIS MINUTOS / MISSÃO IMPOSSÍVEL
+grafia: CRUZ=CRUISE
+mundo: fundo-mar, papel, hospital
+heroi: agente
+traje agente: preto2=breu, preto=breu; correias('cinza_', 'ferro_', True, True); cinto('cinza_', 'ferro_', 3); luvas('cinza_'); oculos('breu', 'azul'); botas('cinza_', None, .6); listra('azul', 0)
+cena ator: O ATOR
+cena corpo: MODO GOLFINHO
+cena recorde: O RECORDE
+cena perigo: O PERIGO
+
+# gancho #5cd0ff
+[@fundo-mar; cofre-agua>70*.95; agente:nada>172,262*1.2; $splash] Em Missão Impossível, o herói mergulha num cofre cheio sem tanque de ar. [@papel; relogio; "6 MINUTOS!"; !; t"E NÃO ERA SÓ TRUQUE*"] E o ator treinou de verdade pra ficar seis minutos sem respirar! [@papel; bochecha; ~squint; t"MAS TEM UM PERIGO"] Só que o perigo de verdade não é a falta de ar. É não sentir a falta. [@piscina; agente:olha*1.4] O Remo, nossa cobaia, encheu a bochecha... [@piscina; agente:surpresa*1.4; bochecha>184*.6] e o Uót foi buscar o salva-vidas.
+
+# ator #ffb040
+[@piscina; agente:nada>70,262>160,262*1.3; "COM EQUIPE"; t"MESES DE TREINO*"] Tom Cruz treinou com mergulhadores profissionais e chegou perto dos seis minutos. [@papel; barras(VOCÊ=1, ATOR=6); "1 MINUTO"; t"E UMA PESSOA COMUM?"] Muita gente não passa de um minuto. Como alguém chega a seis?
+
+# corpo #58d090
+[@fundo-mar; golfinho; "O TRUQUE"; t"VOCÊ TEM UM MODO*"] Seu corpo tem um modo golfinho. É só a água fria tocar no rosto. [@papel; coracao; "MAIS DEVAGAR"; t"PRIMEIRO, O CORAÇÃO"] O coração desacelera, pra gastar menos. [@papel; veia; "SÓ O IMPORTANTE"; t"DEPOIS, O SANGUE*"] E o sangue sai do braço e da perna, e corre pro cérebro e pro coração. [@papel; baco; "TANQUE RESERVA"; t"E O BAÇO AJUDA"] Até o baço ajuda: ele solta uma reserva de sangue com oxigênio.
+
+# recorde #c0a0ff
+[@fundo-mar; agente:boia*1.3; "29 MINUTOS"; !; t"SEM RESPIRAR*"] O recorde mundial é de vinte e nove minutos! Mais que um episódio de série. [@papel; tubo-o2; "OXIGÊNIO PURO"; t"MAS TEM UM DETALHE"] Só que ele respirou oxigênio puro antes. [@papel; barras(COM O2=29, SEM=10); "10 MINUTOS"; t"SEM O TANQUE ANTES*"] Sem isso, o melhor tempo dele cai pra dez.
+
+# perigo #ff5a5a
+[@papel; cerebro; "NÃO HÁ AVISO"; xis; t"O PERIGO REAL*"] E o perigo? Quem força a respiração antes engana o alarme do cérebro. [@piscina; boia>80; agente:boia>170,270*1.1; "APAGA SEM SENTIR"; !; t"ATÉ NO RASO*"] A pessoa desmaia debaixo da água, sem sentir nada. Até no raso! Por isso, nunca tente em casa.
+
+# placar #ffd34d
+Nota do Uót: possível! [@papel; medalha; ok] Mas só pra profissional, com equipe do lado. [@piscina; agente:maos*1.35; xis; "SOZINHO, NUNCA"] Sozinho, nunca.
+
+# loop #5cd0ff
+[@sala; agente:segura*1.4] E o Remo? Aguentou firme, fora da piscina... [@sala; agente:cansado*1.4; "11 SEGUNDOS"; !; t"E JÁ DESISTIU*"] por onze segundos! E pediu pizza. [@noite; agente:pensa*1.45] E você: qual cena de filme achava que era truque? [@noite; agente:camera*1.45] Comenta aí.

@@ -1,0 +1,31 @@
+arquivo: deadpool-pouso-de-super-heroi-narrado
+titulo: POUSO DE HERÓI / DEADPOOL
+grafia: DÉDPUL=DEADPOOL
+mundo: cidade, papel, hospital
+heroi: mascarado
+traje mascarado: preto2=vermelho, preto=breu; mascara('breu'); correias('couro_', 'ferro_', True, True); cinto('couro_', 'ferro_', 3); luvas('breu', None, .4); botas('breu', None, .6); espada('ferro_', 'breu')
+cena tranco: O TRANCO
+cena joelho: O JOELHO
+cena certo: O JEITO CERTO
+cena alto: DE MAIS ALTO
+
+# gancho #ff5a5a
+[@cidade; mascarado:cai>118,220*1.35; $whoosh] Você conhece: o herói cai do céu, bate o joelho no chão e olha pra cima. [@cidade; mascarado:ajoelha*1.4; "ACABA COM VOCÊ!"; !; t"O POUSO DE HERÓI*"] O Dédpul avisa no filme que isso acaba com o joelho. E ele tem razão! [@papel; osso-perna; ~squint; t"E NEM PRECISA SER ALTO"] Fizeram a conta, e nem precisa cair de um prédio. [@cidade; mascarado:flex*1.4] O Remo, nossa cobaia, subiu no muro... [@cidade; mascarado:surpresa*1.4; ambulancia>184*.6; ~squint] e o Uót já ligou pro hospital.
+
+# tranco #ffb040
+[@papel; altura(MURO=3, VOCÊ=1.7); "3 METROS"; t"UM MURO COMUM"] Imagina um muro de três metros. Você chega no chão a vinte e oito por hora. [@papel; travesseiro*1.1; "A PARADA"; t"NÃO É A QUEDA*"] Mas a queda não machuca. O que machuca é parar. Parar no colchão é bom. No cimento, não.
+
+# joelho #ff8a8a
+[@papel; mascarado:ajoelha>74*1.2; regua>172*.7; "10 CENTÍMETROS"; t"NA POSE DE HERÓI"] Na pose, a perna já desce dobrada, e sobram uns dez centímetros pra frear. [@papel; barras(SEU PESO=1, TRANCO=31); "30 VEZES"; !; t"O SEU PESO*"] Dá um tranco de umas trinta vezes o seu peso. Numa perna só! [@papel; osso-perna; "TUDO NUM OSSO"; xis; t"E O JOELHO É PEQUENO*"] E ele cai numa pecinha: a bolinha do joelho, que quase não tem carne em volta.
+
+# certo #58d090
+[@cidade; mascarado:agacha*1.4; "MOLA!"; ok; t"O JEITO CERTO*"] E o jeito certo? Os dois pés juntos, e a perna vira uma mola, dobrando até o fim. [@papel; barras(POSE=31, MOLA=7); "4 VEZES MENOS"; !; t"NO MESMO MURO*"] Freando em meio metro, o tranco cai pra umas sete vezes. [@campo; paraquedas; "ELES ROLAM"; ok; t"IGUAL PARAQUEDISTA"] E paraquedista ainda rola de lado, pra espalhar a pancada pelo corpo.
+
+# alto #5cd0ff
+[@cidade; predio>70; mascarado:cai>172,262*1.05; "NÃO HÁ POSE"; xis; t"E DE UM PRÉDIO?*"] E de um prédio? Aí não tem jeito certo. Um estudo calculou que uma pessoa se machuca feio já de poucos metros nessa pose.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@papel; osso-perna; xis] O joelho perde do chão. [@cidade; mascarado:agacha*1.4; ok; "FEIO E INTEIRO"] Pousa igual a um sapo, que é melhor.
+
+# loop #ff5a5a
+[@quarto; mascarado:ajoelha*1.4] E o Remo? Treinou a pose, pulando da cama... [@hospital; mascarado:cansado*1.35; "NA PECINHA!"; !; t"DOEU MAIS*"] e pousou em cima de uma pecinha de montar! [@noite; mascarado:pensa*1.45] E você: qual pose de herói já tentou fazer? [@noite; mascarado:camera*1.45] Comenta aí.

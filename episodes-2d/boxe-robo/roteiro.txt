@@ -1,0 +1,30 @@
+arquivo: gigantes-de-aco-boxe-de-robos-narrado
+titulo: BOXE DE ROBÔS / GIGANTES DE AÇO
+mundo: ringue, papel, oficina
+heroi: boxeador
+traje boxeador: preto2=vermelho, preto=breu; saiote('vermelho', 9, False); cinto('ouro_m', 'vermelho', 3); luvas('vermelho', 'branco_', .7); botas('branco_', 'vermelho', .6); faixa('vermelho')
+cena luta: A LUTA REAL
+cena quem: QUEM MANDA
+cena dificil: O DIFÍCIL
+cena dor: E COM VOCÊ
+
+# gancho #ff5a5a
+[@ringue; robo-boxe>66; robo-boxe(1, -1)>172] Em Gigantes de Aço, robôs lutam boxe no lugar das pessoas. [@ringue; robo-boxe>66; robo-boxe(1, -1)>172; "JÁ ACONTECEU!"; !; t"NÃO É MAIS FILME*"] Pois em dois mil e vinte e cinco isso aconteceu, com juiz e plateia! [@ringue; boxeador:aponta*1.35; ~squint; t"MAS TEM UM SEGREDO"] Só que tinha gente escondida atrás dos golpes. [@ringue; boxeador:soco*1.4] O Remo, nossa cobaia, pediu pra lutar também... [@ringue; boxeador:surpresa>60*1.3; robo-boxe(1, -1)>168; ~squint] e o Uót já chamou a ambulância.
+
+# luta #ffb040
+[@ringue; robo-boxe>66*.85; robo-boxe(1, -1)>172*.85; "4 ROBÔS"; t"NA CHINA*"] Foi na China: quatro robôs, em lutas de três rounds de dois minutos. [@papel; altura(ROBÔ=1.32, VOCÊ=1.7); "1,32 METRO"; t"O TAMANHO DELES"] Mas não eram gigantes. Tinham um metro e trinta e dois, e trinta e cinco quilos. [@ringue; robo-boxe>118; ok; "LEVANTA SOZINHO"; !; t"CAIU? LEVANTOU*"] E quando um caía, ele mesmo se levantava. A plateia foi à loucura!
+
+# quem #5cd0ff
+[@sala; boxeador:segura>70*1.2; tv>170*.9; "CONTROLE REMOTO"; t"O SEGREDO*"] E o segredo? Cada robô tinha uma pessoa no controle, igual a um videogame. [@papel; cerebro(1)>62*.7; robo-boxe>168*.85; "DIVIDEM"; ok; t"CADA UM FAZ UMA PARTE"] A pessoa escolhia o golpe. O robô cuidava do resto: não cair.
+
+# dificil #c0a0ff
+[@papel; balanca-vassoura; "NÃO CAIR"; t"O MAIS DIFÍCIL*"] E não cair é o mais difícil. Todo soco empurra o próprio robô pra trás. [@oficina; robo-boxe; "MIL AJUSTES"; t"O TEMPO TODO"] Ele precisa acertar a perna e o quadril o tempo todo, igual a quem anda num ônibus sem segurar.
+
+# dor #58d090
+[@ringue; boxeador:socou*1.4; "35 QUILOS"; !; t"DE METAL*"] E você contra um deles? São trinta e cinco quilos de metal que não sentem dor. [@papel; mao; "OSSO CONTRA AÇO"; xis; t"QUEM QUEBRA PRIMEIRO?"] Seu soco machuca a sua mão, e ele nem percebe. [@ringue; boxeador:cansado*1.35; "ACABA A BATERIA"; ok; t"MAS VOCÊ TEM UMA SAÍDA*"] Sua chance é fugir até a bateria dele acabar.
+
+# placar #ffd34d
+Nota do Uót: já existe! [@ringue; robo-boxe>66; robo-boxe(1, -1)>172; ok] O boxe de robô é real. [@ringue; robo-boxe*.8; xis; "GIGANTE, NÃO"] Só falta crescer.
+
+# loop #ff5a5a
+[@ringue; boxeador:festa*1.35] E o Remo? Venceu a luta por falta de energia... [@ringue; boxeador:flex*1.4; "DO ROBÔ!"; !; t"PUXOU DA TOMADA*"] do robô! Ele puxou da tomada. [@noite; boxeador:pensa*1.45] E você: robô contra robô, ou gente contra robô? [@noite; boxeador:camera*1.45] Comenta aí.

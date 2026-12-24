@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 holo; =4.06 avalanche !; =7.35 holo; =13.73 step; =14.00 laugh 0.4
+terra | =16.60 bounce; =21.99 bounce
+para | =29.04 bounce; =33.00 bounce
+janela | =38.66 bounce; =45.79 avalanche !; =51.87 bounce
+bala | =56.05 bounce; =60.31 avalanche !
+placar | =70.84 stamp !; =72.02 holo; =74.71 bounce
+loop | =79.90 avalanche !; =86.89 laugh 0.3

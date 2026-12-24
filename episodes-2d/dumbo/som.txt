@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 whoosh; =2.57 avalanche !; =7.38 boop; =13.94 whoosh; =14.23 laugh 0.4
+tamanho | =16.89 scan; =22.06 bounce; =26.82 avalanche !
+ou | =31.92 avalanche !
+motor | =39.45 bounce; =46.23 bounce
+real | =52.66 avalanche !; =56.68 bounce
+placar | =64.91 stamp !; =66.34 bounce; =68.82 boop
+loop | =74.66 avalanche !; =79.52 laugh 0.3

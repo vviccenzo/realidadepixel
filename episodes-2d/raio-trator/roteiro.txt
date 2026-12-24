@@ -1,0 +1,31 @@
+arquivo: star-trek-raio-que-puxa-narrado
+titulo: O RAIO QUE PUXA / STAR TREK
+grafia: TRÉK=TREK
+mundo: nave-in, papel, lab
+heroi: capitao
+traje capitao: preto2=amarelo, preto=breu; emblema('ouro_m', 'estrela', 4, 1.2); gola('breu', True); cinto('breu', 'ouro_m'); botas('breu', None, .7); luvas('ouro_m', None, .12)
+cena luz: COM LUZ
+cena som: COM SOM
+cena vaca: E UMA VACA
+cena uso: PRA QUE SERVE
+
+# gancho #58d090
+[@noite; disco-voador] Em Star Trék, um raio de luz agarra uma nave inteira e puxa. [@papel; pinca-luz; "GANHOU NOBEL!"; !; t"JÁ EXISTE UM RAIO*"] Pois já existe um raio que segura as coisas. E ele ganhou um Prêmio Nobel! [@papel; microbio; ~squint; t"MAS OLHA O TAMANHO"] Só que o máximo que ele puxa cabe na ponta de uma agulha. [@campo; capitao:aponta*1.4] O Remo, nossa cobaia, mirou numa vaca... [@campo; capitao:surpresa>66*1.25; vaca>172*.9; ~squint] e o Uót foi avisar o fazendeiro.
+
+# luz #5cd0ff
+[@papel; lampada; "A LUZ EMPURRA"; t"UM FATO ESTRANHO*"] A luz empurra. É tão fraquinho que você nunca sente. [@lab; pinca-luz; "PRESA NO FOCO"; ok; t"A PINÇA DE LUZ*"] Mas um laser bem apertado prende uma coisa minúscula bem no meio do foco. [@papel; pinca-luz; "UMA CÉLULA"; !; t"SEM ENCOSTAR*"] Dá pra pegar uma bactéria viva e levar pra passear, sem encostar!
+
+# som #ffb040
+[@lab; caixas-flutua; "SOM SEGURA"; t"PRA COISA MAIOR*"] Quer puxar coisa maior? Troca a luz por som. Uma roda de alto-falantes faz bolinhas flutuarem no ar. [@papel; caixas-flutua; "192 CAIXINHAS"; ok; t"UM REDEMOINHO DE SOM*"] Na Inglaterra, usaram cento e noventa e duas caixinhas, num som tão agudo que você não ouve. [@papel; regua; "2 CENTÍMETROS"; !; t"O RECORDE DELES*"] E seguraram uma bolinha de isopor de dois centímetros!
+
+# vaca #ff8a8a
+[@noite; disco-voador; "500 QUILOS"; t"E UMA VACA?*"] E uma vaca? Isopor não pesa quase nada. A vaca pesa meia tonelada. [@papel; tornado; "VIRA VENTANIA"; xis; t"ANTES DE SUBIR...*"] E som precisa de ar. Com força pra erguer uma vaca, ele virava uma pancada antes. E no espaço, sem ar, nem funciona.
+
+# uso #c0a0ff
+[@hospital; microbio; "CIRURGIA SEM FURO"; t"PRA QUE SERVE?*"] Então pra que serve? Pra medicina! A ideia é empurrar um remédio dentro do corpo, sem corte. [@lab; dna; "MEDE UM DNA"; ok; t"E JÁ USAM*"] E a pinça de luz já estica um fio de DNA pra medir a força dele.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@lab; pinca-luz; ok; "CÉLULA, SIM"] Célula e bolinha, já dá. [@noite; disco-voador; xis; "VACA, NÃO"] Vaca e nave, não.
+
+# loop #58d090
+[@quarto; capitao:aponta*1.4] E o Remo? Ligou o raio pra pegar o controle da TV... [@quarto; capitao:deita>110*1.3; "ERA PREGUIÇA"; !; t"O CONTROLE NÃO VEIO*"] e dormiu esperando. [@noite; capitao:pensa*1.45] E você: o que ia puxar sem levantar da cama? [@noite; capitao:camera*1.45] Comenta aí.

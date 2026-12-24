@@ -1,0 +1,8 @@
+silencio parte
+gancho | =4.63 avalanche !; =8.30 splash; =15.95 coin; =16.26 laugh 0.4
+filme | =18.28 bounce; =25.39 bounce
+nadar | =31.95 avalanche !; =37.60 bounce; =44.39 bounce
+quente | =50.42 scan; =54.09 avalanche !; =56.35 bounce
+fabrica | =61.45 bounce
+placar | =71.56 stamp !; =72.74 bounce; =74.44 bounce
+loop | =80.06 avalanche !; =85.68 laugh 0.3

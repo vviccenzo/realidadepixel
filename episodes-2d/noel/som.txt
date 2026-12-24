@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 chime; =3.68 avalanche !; =8.77 chime; =14.74 pop; =15.04 laugh 0.4
+tempo | =17.25 holo; =22.10 bounce; =27.17 avalanche !
+treno | =30.84 chime; =33.86 avalanche !
+fisica | =38.11 bounce; =44.57 avalanche !; =47.40 bounce
+chamine | =51.87 avalanche !; =58.49 bounce
+placar | =63.73 stamp !; =65.10 fail; =67.91 chime
+loop | =73.96 avalanche !; =80.27 laugh 0.3

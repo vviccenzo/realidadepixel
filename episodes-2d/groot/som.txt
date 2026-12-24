@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 rumble; =3.60 avalanche !; =13.64 laugh 0.4
+lesma | =15.93 bounce; =23.06 avalanche !
+conta | =27.44 seal; =35.05 avalanche !; =40.53 bounce
+parado | =43.67 bounce; =49.43 bounce
+folhas | =55.23 avalanche !; =64.40 bounce
+placar | =71.48 stamp !; =72.93 fail; =74.98 bounce
+loop | =81.12 avalanche !; =85.81 laugh 0.3

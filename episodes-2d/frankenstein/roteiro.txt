@@ -1,0 +1,31 @@
+arquivo: frankenstein-raio-ressuscita-narrado
+titulo: DE VOLTA À VIDA / FRANKENSTEIN
+grafia: FRANQUENSTÁIN=FRANKENSTEIN
+mundo: lab-raio, papel, hospital
+heroi: doutor
+traje doutor: preto2=branco_, preto=breu; saiote('branco_', 12, False); lapela('branco_'); oculos('ferro_', 'verde'); luvas('breu', None, .5); botas('breu', None, .6); cabelo('branco_', 'espeto'); gola('cinza_')
+cena sapo: A RÃ
+cena choque: O CHOQUE
+cena porco: O PORCO
+cena raio: E O RAIO
+
+# gancho #c0a0ff
+[@lab-raio; monstro-parafuso>76; raios>172; $zap] Um raio cai, e a criatura do doutor Franquenstáin abre os olhos. [@lab; porco; "4 HORAS DEPOIS!"; !; t"ISSO ACONTECEU*"] Pois cientistas já ligaram de novo partes de um cérebro, quatro horas depois da morte! [@papel; cerebro; ~squint; t"MAS NÃO COM RAIO"] Era de porco, e não usaram raio nenhum. [@lab-raio; doutor:festa*1.4] O Remo, nossa cobaia, puxou a alavanca... [@lab-raio; doutor:surpresa*1.4; tomada>184] e o Uót tirou o fio da tomada.
+
+# sapo #58d090
+[@lab; sapo; "ELA CHUTOU!"; !; t"DE ONDE VEIO A IDEIA*"] A história nasceu de um teste real. Há mais de duzentos anos, um cientista encostou metal na perna de uma rã morta. E ela chutou! [@papel; nervo; "FIO ELÉTRICO"; ok; t"O CORPO USA CHOQUE*"] Porque o nervo é um fio, e o músculo obedece a choquinhos. A autora do livro conhecia essas experiências.
+
+# choque #ffb040
+[@hospital; desfibrilador; "REINICIA"; t"O CHOQUE DO HOSPITAL*"] E o choque do hospital? Ele serve pra coração que está tremendo, todo bagunçado. O choque para tudo, e o ritmo volta certo. [@papel; desfibrilador(1); "LINHA RETA, NÃO"; xis; t"O FILME MENTIU*"] Mas na linha reta, sem batida nenhuma, o choque não liga nada. Todo filme erra isso!
+
+# porco #ff8ac0
+[@lab; porco; "LÍQUIDO COM O2"; t"O TESTE DE 2019*"] E o porco? Bombearam um líquido com oxigênio em cérebros vindos de um frigorífico. [@papel; cerebro; "CÉLULAS VIVAS"; !; t"PARTE VOLTOU*"] E uma parte das células voltou a funcionar! [@papel; ecg(1, 1); "SEM PENSAMENTO"; xis; t"MAS CALMA*"] Mas não teve pensamento nenhum. Era célula acesa, não um porco acordado.
+
+# raio #5cd0ff
+[@tempestade; raios; "300 MILHÕES V"; !; t"E O RAIO DE VERDADE?*"] E um raio de verdade? São uns trezentos milhões de volts. Isso não acorda ninguém: queima e para o coração. [@hospital; coracao; "MÃO NO PEITO"; ok; t"O QUE SALVA MESMO*"] O que salva é massagem no peito, rápido, e chamar ajuda.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@lab-raio; raios; xis] Raio não ressuscita. [@hospital; desfibrilador; ok; "CONSERTA RITMO"] Mas o choque certo salva muita gente.
+
+# loop #c0a0ff
+[@lab-raio; doutor:maos>66*1.25; monstro-parafuso(0)>168] E o Remo? Gritou: está vivo! [@lab-raio; doutor:cansado>66*1.25; monstro-parafuso>168; "SÓ DORMINDO"; !; t"QUERIA MAIS 5 MINUTOS*"] Mas a criatura só estava dormindo, e pediu mais cinco minutos. [@noite; doutor:pensa*1.45] E você: qual bicho extinto ia trazer de volta? [@noite; doutor:camera*1.45] Comenta aí.

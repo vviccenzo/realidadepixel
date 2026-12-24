@@ -1,0 +1,8 @@
+silencio parte
+gancho | =0.00 pop; =4.25 avalanche !; =8.05 boop; =15.21 pop; =15.51 laugh 0.4
+kanzi | =17.73 bounce; =21.78 bounce; =27.19 avalanche !
+garganta | =33.80 boop; =38.04 avalanche !
+cerebro | =45.74 bounce; =49.38 avalanche !
+nossa | =58.21 boop; =65.88 boop
+placar | =74.10 stamp !; =75.29 bounce; =77.81 bounce
+loop | =79.96 pop; =83.11 avalanche !; =89.12 laugh 0.3

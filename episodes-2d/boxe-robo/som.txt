@@ -1,0 +1,8 @@
+silencio existe
+gancho | =0.00 tap; =4.08 avalanche !; =14.18 tap; =14.47 laugh 0.4
+luta | =17.01 seal; =21.59 scan; =26.87 avalanche !
+quem | =32.38 bounce; =37.69 bounce
+dificil | =43.10 bounce; =48.32 bounce
+dor | =54.15 avalanche !; =59.31 bounce; =62.86 bounce
+placar | =67.53 stamp !; =68.78 holo; =70.87 bounce
+loop | =76.49 avalanche !; =83.61 laugh 0.3

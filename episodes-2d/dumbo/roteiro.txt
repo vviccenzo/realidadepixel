@@ -1,0 +1,31 @@
+arquivo: dumbo-elefante-que-voa-narrado
+titulo: O ELEFANTE VOA / DUMBO
+grafia: DÂMBO=DUMBO
+mundo: ceu-alto, papel, campo
+heroi: circo
+traje circo: preto2=vermelho, preto=branco_; chapeu('breu', 'vermelho', 3, 11); lapela('ouro_m'); gola('branco_'); cinto('ouro_m', 'breu'); botas('breu', 'ouro_m', .8); luvas('branco_', None, .12)
+cena tamanho: A ORELHA
+cena ou: OU O CONTRÁRIO
+cena motor: FALTA O MOTOR
+cena real: PRA QUE SERVE
+
+# gancho #ff8ac0
+[@ceu-alto; elefante-voa>118,240] O Dâmbo bate as orelhas e sai voando. [@papel; elefante-voa(1)>118,250; "20 M² CADA!"; !; t"FIZERAM A CONTA*"] Cientistas fizeram a conta da orelha: cada uma teria vinte metros quadrados! [@campo; elefantinho; ~squint; t"E A ORELHA FAZ ALGO"] E a orelha do elefante de verdade tem um poder que o filme esqueceu. [@campo; circo:acena*1.35] O Remo, nossa cobaia, ganhou a pena mágica... [@campo; circo:surpresa*1.35; paraquedas>184*.7] e o Uót confia mais no paraquedas.
+
+# tamanho #ffb040
+[@papel; barras(ELEFANTE=100, REMO=70); "100 QUILOS"; t"UM FILHOTE*"] Um filhote de elefante nasce com uns cem quilos. É peso de gente grande! [@papel; asa-delta>118,240; "ASA DE GENTE"; t"ENTÃO PRECISA DE..."] Pra planar devagar, um peso desses pede mais de quarenta metros quadrados de asa. [@papel; elefante-voa(1)>118,250; "UMA SALA CADA"; !; t"64 VEZES MAIOR*"] Cada orelha teria o tamanho de uma sala, sessenta e quatro vezes maior que a dele!
+
+# ou #5cd0ff
+[@papel; elefante-voa>84,250*.7; coelho>176*.7; "1,2 QUILO"; !; t"OU EMAGRECE*"] Ou o contrário: com a orelha do tamanho certo, ele teria que pesar um quilo e duzentos. É menos que um coelho!
+
+# motor #c0a0ff
+[@papel; orelha; "SÓ CARTILAGEM"; xis; t"FALTA O MOTOR*"] E tem outro problema: orelha não tem osso nem músculo forte. É cartilagem mole, igual à sua. [@ceu-alto; aguia-gigante>118,240; "PEITO DE AVE"; ok; t"COMPARA COM A AVE"] A ave tem um peito enorme só pra bater a asa. O Dâmbo precisava ter peito na cabeça!
+
+# real #58d090
+[@campo; elefantinho; "AR-CONDICIONADO"; !; t"O PODER DE VERDADE*"] E pra que serve a orelha dele? É um ar-condicionado! [@papel; veia; "ESFRIA O SANGUE"; ok; t"CHEIA DE VEIA*"] Ela é fina e cheia de veias. Ele abana, o sangue esfria ali, e volta fresquinho pro corpo todo.
+
+# placar #ffd34d
+Nota do Uót: impossível! [@papel; elefante-voa(1)>118,250; xis; "ORELHA-SALA"] Só com orelha do tamanho da sala. [@campo; elefantinho; ok; "ABANAR, SIM"] Mas abanar, ela sabe.
+
+# loop #ff8ac0
+[@campo; circo:voa>70,270>150,250*1.3] E o Remo? Bateu a própria orelha com força... [@campo; circo:cansado*1.35; mosca>184,250*.6; "ESPANTOU"; !; t"UMA MOSCA*"] e só espantou uma mosca! [@noite; circo:pensa*1.45] E você: qual bicho merecia voar? [@noite; circo:camera*1.45] Comenta aí.

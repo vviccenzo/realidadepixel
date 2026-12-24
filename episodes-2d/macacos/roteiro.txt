@@ -1,0 +1,31 @@
+arquivo: planeta-dos-macacos-macaco-que-fala-narrado
+titulo: MACACO QUE FALA / PLANETA DOS MACACOS
+grafia: CÂNZI=KANZI
+mundo: selva, papel, lab
+heroi: explora
+traje explora: preto2=couro_, preto=marrom; correias('couro_', 'ouro_m', True, True); cinto('couro_', 'ferro_', 3); luvas('couro_', None, .2); botas('couro_', None, .6); cachecol('rosa_'); bolso('marrom')
+cena kanzi: O KANZI
+cena garganta: A GARGANTA
+cena cerebro: O MOTORISTA
+cena nossa: A SUA VOZ
+
+# gancho #ffb040
+[@selva; chimpanze(1)>168; explora:surpresa>66*1.25] Em Planeta dos Macacos, um macaco abre a boca e diz: não! [@lab; chimpanze>66; teclado-simbolos>168*.8; "300 PALAVRAS!"; !; t"UM DE VERDADE*"] Pois um macaco de verdade aprendeu mais de trezentas palavras! [@papel; garganta; ~squint; t"MAS NÃO PELA BOCA"] Só que nenhuma saiu pela boca. E a culpa não é da garganta. [@selva; explora:acena*1.4] O Remo, nossa cobaia, foi bater um papo... [@selva; explora:surpresa>66*1.25; chimpanze>168; ~squint] e o Uót levou o dicionário.
+
+# kanzi #58d090
+[@lab; chimpanze; "KANZI"; t"O ALUNO*"] Ele se chamava Cânzi, e era um bonobo, primo do chimpanzé. [@lab; teclado-simbolos; "APONTAVA"; ok; t"UM DESENHO, UMA PALAVRA"] Ele usava um painel de desenhos. Cada desenho era uma palavra, e ele apontava. [@lab; orelha; "ENTENDIA A FALA"; !; t"E OUVIA TUDO*"] E entendia quando as pessoas falavam com ele! O mais louco: ele aprendeu olhando a aula da mãe.
+
+# garganta #5cd0ff
+[@papel; garganta; "ESTÁ PRONTA"; t"SERÁ A GARGANTA?*"] Então por que ele não fala? Muita gente culpa a garganta. [@papel; chimpanze(1); "DARIA PRA FALAR"; !; t"O COMPUTADOR TESTOU*"] Mas cientistas filmaram a garganta de um macaco por dentro, e o computador mostrou: daria pra falar, e a gente ia entender!
+
+# cerebro #c0a0ff
+[@papel; carro; "FALTA MOTORISTA"; t"O CARRO ESTÁ BOM*"] O carro está bom. O que falta é o motorista. [@papel; cerebro; "100 MÚSCULOS"; !; t"FALAR É DIFÍCIL*"] Pra falar, o cérebro comanda uns cem músculos ao mesmo tempo, da barriga até a língua. O cérebro do macaco não tem esse controle fino.
+
+# nossa #ff8ac0
+[@papel; garganta(1); "UMA FITINHA"; t"E A NOSSA VOZ?*"] E a sua voz tem outro segredo: ela perdeu uma peça. Os macacos têm uma fitinha extra na garganta, que deixa o som áspero. [@papel; garganta; "SOM LIMPINHO"; ok; t"MENOS FOI MAIS*"] Os nossos avós perderam essa fitinha, e a voz ficou limpa. A gente fala melhor porque tem menos!
+
+# placar #ffd34d
+Nota do Uót: em parte! [@lab; teclado-simbolos; ok; "COM O DEDO, SIM"] Conversar apontando, já deu. [@papel; chimpanze(1); xis; "COM A BOCA, NÃO"] Falar, não.
+
+# loop #ffb040
+[@selva; explora:acena>66*1.25; chimpanze>168] E o Remo? Perguntou o que o macaco achava dele... [@selva; explora:cansado>66*1.25; chimpanze>168; "APONTOU: BOBO"; !; t"RESPOSTA RÁPIDA*"] e ele apontou um desenho só: bobo. [@noite; explora:pensa*1.45] E você: o que o seu bicho ia falar primeiro? [@noite; explora:camera*1.45] Comenta aí.

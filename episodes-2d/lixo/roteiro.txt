@@ -1,0 +1,30 @@
+arquivo: gravidade-lixo-espacial-narrado
+titulo: CHUVA DE SUCATA / GRAVIDADE
+mundo: espaco, papel, nave-in
+heroi: orbita
+traje orbita: preto2=branco_, preto=cinza_; mochila_gas('branco_', 'azul'); gola('ferro_', True); emblema('azul', 'losango', 3, 1.2); cinto('cinza_', 'azul', 3); luvas('cinza_', None, .2); botas('cinza_', 'azul', .5); listra('vermelho', 0)
+cena quanto: QUANTO LIXO
+cena tinta: A TINTA
+cena domino: O DOMINÓ
+cena errou: O ERRO
+
+# gancho #5cd0ff
+[@espaco; satelite; $crash] Em Gravidade, uma nuvem de lixo passa voando e destrói tudo em minutos. [@espaco; lixo-espacial(16); "1,2 MILHÃO!"; !; t"ESSA NUVEM EXISTE*"] Essa nuvem existe. São mais de um milhão e duzentos mil pedaços, agora, em cima de você! [@papel; janela-trinca; ~squint; t"E ATÉ TINTA MACHUCA"] E até uma lasquinha de tinta já trincou janela de nave. [@espaco; orbita:boia*1.4] O Remo, nossa cobaia, saiu pra passear... [@espaco; orbita:surpresa*1.4; prego>184; ~squint] e o Uót viu um parafuso chegando.
+
+# quanto #ffb040
+[@papel; satelite; "RESTO DE TUDO"; t"DE ONDE VEM?*"] De onde vem? Satélite morto, pedaço de foguete, parafuso e lasca de batida. [@papel; dedao; "1 CENTÍMETRO"; t"DO TAMANHO DA UNHA"] Esse um milhão conta só o que é maior que um centímetro. [@papel; bola-fut; "50 MIL"; !; t"MAIORES QUE A MÃO*"] E mais de cinquenta mil pedaços são maiores que a sua mão!
+
+# tinta #ff8a8a
+[@papel; barras(BALA=1.3, LIXO=14); "14 MIL KM/H"; !; t"O PROBLEMA É A PRESSA*"] O problema é a velocidade. Numa batida, chega a catorze mil por hora. É dez vezes mais rápido que uma bala! [@nave-in; janela-trinca; "0,3 MILÍMETRO"; t"UM GRÃOZINHO*"] Por isso uma lasca de tinta, menor que um grão de sal, estragou janela de ônibus espacial.
+
+# domino #c0a0ff
+[@papel; domino; "UM QUEBRA O OUTRO"; t"O EFEITO DOMINÓ*"] E o dominó do filme? É real. Um satélite bate em outro, e vira milhares de pedaços. Cada pedaço pode bater em mais um. [@papel; ampulheta; "DÉCADAS"; xis; t"MAS NÃO EM MINUTOS*"] Só que isso leva dezenas de anos, não noventa minutos. É um dominó em câmera lenta.
+
+# errou #58d090
+[@papel; telescopio>58*.7; satelite>176*.62; "NÃO DÁ PRA IR"; xis; t"O MAIOR ERRO*"] E o maior erro? Ela pula do telescópio pra estação. Na vida real, eles ficam em alturas e caminhos diferentes. Era como pular de um trem pra outro, em outra cidade! [@nave-in; radar-tela; "ELES DESVIAM"; ok; t"E COMO SE PROTEGEM?*"] De verdade, radares seguem os pedaços grandes, e a estação desvia quando um chega perto.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@espaco; lixo-espacial(16); ok; "O LIXO É REAL"] O lixo é de verdade. [@papel; domino; xis; "EM MINUTOS, NÃO"] A chuva relâmpago, não.
+
+# loop #5cd0ff
+[@espaco; orbita:anda>50>150*1.35] E o Remo? Foi limpar o espaço com uma vassoura... [@espaco; orbita:cansado*1.35; lixo-espacial>184,250*.5; "SOLTOU A PÁ"; !; t"MAIS UM PEDAÇO*"] e deixou a pá cair. Agora tem mais um! [@noite; orbita:pensa*1.45] E você: qual lixo ia mandar pro espaço? [@noite; orbita:camera*1.45] Comenta aí.

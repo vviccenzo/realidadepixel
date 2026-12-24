@@ -1,0 +1,30 @@
+arquivo: senhor-dos-aneis-aguia-gigante-narrado
+titulo: ÁGUIA GIGANTE / O SENHOR DOS ANÉIS
+mundo: canyon, papel, ceu-alto
+heroi: andarilho
+traje andarilho: preto2=verde, preto=marrom; capa('verde'); cinto('couro_', 'ouro_m'); espada('ferro_', 'couro_'); botas('couro_', None, .8); luvas('couro_', None, .3); gola('verde', True)
+cena maior: A MAIOR AVE
+cena carga: E A CARGA
+cena voo: COMO ELA VOAVA
+cena jeito: TEM UM JEITO
+
+# gancho #ffb040
+[@ceu-alto; aguia-gigante>118,236] Em O Senhor dos Anéis, águias gigantes salvam os heróis pelo ar. [@ceu-alto; aguia-gigante>118,236; "7 METROS!"; !; t"EXISTIU UMA ASSIM*"] Pois já voou aqui na América do Sul uma ave com até sete metros de asa! [@canyon; andarilho:olha*1.4; ~squint; t"DARIA PRA MONTAR?"] Ela carregaria você? A resposta está no jeito que ela decolava. [@canyon; andarilho:pula*1.35] O Remo, nossa cobaia, já fez a mochila... [@canyon; andarilho:surpresa*1.35; paraquedas>184*.7] e o Uót levou um paraquedas.
+
+# maior #5cd0ff
+[@papel; aguia-gigante>118,236; "ARGENTINA"; t"A GIGANTE*"] Ela viveu na Argentina há milhões de anos, e pesava uns setenta quilos. É o peso de uma pessoa! [@papel; barras(HOJE=18, GIGANTE=70); "18 QUILOS"; t"E HOJE?"] Hoje, a ave voadora mais pesada tem dezoito quilos.
+
+# carga #ff8a8a
+[@papel; barras(AVE=70, COM VOCÊ=140); "O DOBRO"; !; t"E COM VOCÊ EM CIMA?*"] Agora põe você em cima. O peso dobra, com a mesma asa. [@canyon; andarilho:puxa*1.35; "MOCHILA DE GENTE"; xis; t"TENTA CORRER ASSIM*"] É como você tentar correr com outra pessoa nas costas. Só que voando.
+
+# voo #c0a0ff
+[@ceu-alto; aguia-gigante>118,236; "QUASE NÃO BATIA"; t"O SEGREDO DELA*"] E ela já voava no limite. O músculo não dava conta de bater a asa o tempo todo. [@canyon; aguia-gigante>118,240; "DESCIA A LADEIRA"; ok; t"COMO DECOLAVA?*"] Os cientistas acham que ela corria ladeira abaixo, contra o vento, e abria a asa. [@ceu-alto; fogueirinha>70*.8; aguia-gigante>150,216*.7; "AR QUENTE"; t"O ELEVADOR DELA"] Depois, subia de graça nas colunas de ar quente, igual a urubu.
+
+# jeito #58d090
+[@ceu-alto; asa-delta>118,240; "10 METROS"; !; t"TEM UM JEITO*"] E pra levar você? Precisa de uma asa de uns dez metros. Essa já existe: é a asa-delta! [@ceu-alto; asa-delta>118,240; "MESMO TRUQUE"; ok; t"E É IGUAL À AVE"] E ela usa o mesmo truque: sai da ladeira e sobe no ar quente.
+
+# placar #ffd34d
+Nota do Uót: de carona, impossível. [@ceu-alto; aguia-gigante>118,236; xis; "SÓ ELA"] A gigante mal levava ela mesma. [@ceu-alto; asa-delta>118,240; ok] Mas de asa-delta, dá.
+
+# loop #ffb040
+[@canyon; andarilho:acena*1.35] E o Remo? Subiu na montanha e assobiou... [@canyon; andarilho:cansado>66*1.25; picapau>172*.8; "UM PASSARINHO"; !; t"QUERIA PÃO*"] e só veio um passarinho, pedindo pão! [@noite; andarilho:pensa*1.45] E você: ia pra onde montado numa águia? [@noite; andarilho:camera*1.45] Comenta aí.

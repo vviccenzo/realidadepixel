@@ -1,0 +1,31 @@
+arquivo: ela-her-paixao-por-ia-narrado
+titulo: AMOR POR UMA IA / ELA (HER)
+grafia: ELÁIZA=ELIZA
+mundo: quarto, papel, cidade
+heroi: poeta
+traje poeta: preto2=laranja, preto=marrom; gola('laranja'); oculos('marrom', 'branco_'); cinto('couro_', 'ouro_m'); botas('marrom', None, .3); bolso('marrom'); cabelo('marrom', 'topete')
+cena velho: É ANTIGO
+cena porque: POR QUE GRUDA
+cena estudo: O ESTUDO
+cena limite: O QUE FALTA
+
+# gancho #ff8ac0
+[@quarto; poeta:segura>62*1.25; celular-chat>168*.9] No filme Ela, um homem se apaixona pela voz do celular. [@papel; coracao-chip; "JÁ ACONTECE!"; !; t"NA VIDA REAL*"] Na vida real, tem gente que chama um aplicativo de namorado! [@papel; folhinha(60, ANOS); ~squint; t"E ISSO TEM 60 ANOS"] E a primeira vez foi há sessenta anos, com um programa bem bobinho. [@quarto; poeta:pensa*1.4] O Remo, nossa cobaia, mandou um oi... [@quarto; poeta:surpresa*1.4; celular-chat>184*.7; ~squint] e o Uót ficou com ciúme.
+
+# velho #ffb040
+[@lab; computador-velho; "ELIZA"; t"PRIMEIRO ROBÔ DE PAPO*"] Em mil novecentos e sessenta e seis, um professor criou a Eláiza. Ela só devolvia a sua frase em forma de pergunta. [@lab; poeta:aponta>170*1.2; computador-velho>74*.85; "SAI DA SALA!"; !; t"PAPO PARTICULAR*"] Ele contou que a secretária dele, que sabia de tudo, pediu pra ele sair da sala. Queria conversar em particular!
+
+# porque #5cd0ff
+[@papel; cerebro; "FEITO PRA GENTE"; t"POR QUE GRUDA?*"] Por quê? Seu cérebro foi feito pra gente. Se responde com carinho, ele trata como alguém. [@quarto; celular-chat; "NUNCA CANSA"; ok; t"SEMPRE LIGADO"] E a máquina responde na hora, concorda, e nunca está de mau humor.
+
+# estudo #c0a0ff
+[@papel; plateia; "981 PESSOAS"; t"UM TESTE GRANDE*"] Pesquisadores acompanharam quase mil pessoas conversando com uma inteligência artificial por quatro semanas. [@papel; grafico(satura, USO); "MAIS SOLIDÃO"; !; t"QUEM USAVA DEMAIS*"] Quem mais usava por dia era também quem mais se sentia sozinho. [@papel; balanca-vassoura; "QUEM VEM ANTES?"; ~squint; t"MAS CALMA"] Só que não dá pra saber o que veio primeiro: o uso ou a solidão.
+
+# limite #58d090
+[@cidade; poeta:acena>74*1.2; cachorro>172; "PRECISA DE VOCÊ"; t"O QUE FALTA?*"] E o que falta? O outro lado. Um amigo sente sua falta. O programa só espera a próxima mensagem. [@papel; coracao-chip; "SEM PROVA"; xis; t"ELE SENTE ALGO?"] E ninguém provou que ele sente alguma coisa.
+
+# placar #ffd34d
+Nota do Uót: possível! [@papel; coracao; ok] O seu sentimento é de verdade. [@papel; coracao-chip; xis; "E O DELA?"] Já o dela, ninguém sabe.
+
+# loop #ff8ac0
+[@quarto; poeta:festa*1.35] E o Remo? Marcou um jantar com ela... [@cozinha; poeta:cansado>70*1.25; celular-chat>172*.75; "COMEU SOZINHO"; !; t"E AINDA PAGOU*"] e comeu os dois pratos sozinho! [@noite; poeta:pensa*1.45] E você: contaria um segredo pra uma máquina? [@noite; poeta:camera*1.45] Comenta aí.

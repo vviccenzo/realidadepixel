@@ -1,0 +1,31 @@
+arquivo: matrix-baixar-kung-fu-narrado
+titulo: BAIXAR KUNG FU / MATRIX
+grafia: MÊITRIX=MATRIX
+mundo: dojo, papel, lab
+heroi: hacker
+traje hacker: preto2=breu, preto=breu; saiote('breu', 14, False); oculos('breu', 'verde'); gola('breu', True); lapela('cinza_'); botas('cinza_', None, .7); cinto('cinza_', 'verde')
+cena onde: ONDE FICA
+cena mosca: A MOSCA
+cena voce: SEU CÉREBRO
+cena musculo: FALTA O CORPO
+
+# gancho #58d090
+[@lab; cabo-nuca] Em Mêitrix, ele liga um cabo na nuca, e dez segundos depois já sabe kung fu. [@papel; mapa-cerebro; "COPIARAM UM!"; !; t"UM CÉREBRO INTEIRO*"] Na vida real, cientistas já copiaram o mapa de um cérebro inteiro! [@papel; mosca; ~squint; t"MAS OLHA DE QUEM"] Só que era de uma mosca. [@dojo; hacker:soco*1.4] O Remo, nossa cobaia, plugou o cabo... [@dojo; hacker:surpresa*1.4; tomada>184] e o Uót viu que era o da torradeira.
+
+# onde #5cd0ff
+[@papel; computador-velho; "NÃO É ARQUIVO"; xis; t"ONDE FICA UM GOLPE?*"] No computador, um golpe seria um arquivo. No cérebro, não tem arquivo nenhum. [@papel; mapa-cerebro; "SÃO OS FIOS"; ok; t"FICA NA LIGAÇÃO*"] O que você sabe está nas ligações entre os neurônios. Aprender é mudar esses fios. [@dojo; hacker:soco*1.4; "MUDA AOS POUCOS"; t"CADA TREINO, UM FIO"] E você muda um pouquinho a cada treino.
+
+# mosca #ffb040
+[@papel; mosca; "139 MIL"; t"O MAPA DA MOSCA*"] Em dois mil e vinte e quatro, saiu o mapa de uma mosquinha: cento e trinta e nove mil neurônios, com cinquenta milhões de ligações. [@papel; pote-areia; "UM GRÃO"; !; t"O CÉREBRO DELA*"] Tudo isso num cérebro do tamanho de um grão de areia!
+
+# voce #c0a0ff
+[@papel; mapa-cerebro(1); "86 BILHÕES"; !; t"E O SEU?*"] E o seu? São oitenta e seis bilhões de neurônios. É o cérebro de seiscentas mil moscas. [@papel; dna; "CADA UM É ÚNICO"; xis; t"E PIORA"] E o seu fio não é igual ao meu. O golpe de outra pessoa não encaixa na sua cabeça.
+
+# musculo #ff8a8a
+[@dojo; hacker:flex*1.4; "FALTA O CORPO"; t"E SE DESSE CERTO?*"] E se desse certo? Ainda faltava o corpo. Chute alto pede perna que abre e músculo que aguenta. [@dojo; hacker:cai*1.35; "SABE, MAS CAI"; !; t"ELE TEVE SORTE*"] Você ia saber o golpe inteiro, e cair no primeiro chute!
+
+# placar #ffd34d
+Nota do Uót: impossível, por enquanto. [@papel; mosca; ok; "O MAPA, SIM"] Ler uma mosca, já dá. [@papel; cabo-nuca; xis; "ESCREVER, NÃO"] Escrever em você, não.
+
+# loop #58d090
+[@dojo; hacker:soco*1.4] E o Remo? Jura que o cabo funcionou... [@dojo; hacker:danca*1.4; "BAIXOU ERRADO"; !; t"ERA DANÇA*"] mas baixou aula de dança! [@noite; hacker:pensa*1.45] E você: ia baixar o que primeiro? [@noite; hacker:camera*1.45] Comenta aí.

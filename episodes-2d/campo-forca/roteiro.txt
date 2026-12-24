@@ -1,0 +1,30 @@
+arquivo: quarteto-fantastico-campo-de-forca-narrado
+titulo: CAMPO DE FORÇA / QUARTETO FANTÁSTICO
+mundo: cidade, papel, espaco
+heroi: escudeira
+traje escudeira: preto2=azul, preto=celeste; emblema('branco_', 'circulo', 4, 1.2); cinto('branco_', 'azul'); gola('branco_'); luvas('branco_', None, .3); botas('branco_', None, .5); cabelo('amarelo', 'longo')
+cena terra: O DA TERRA
+cena para: O QUE ELE PARA
+cena janela: A JANELA
+cena bala: E A BALA
+
+# gancho #5cd0ff
+[@cidade; bolha-escudo>118; escudeira:maos>118*.95; $holo] A Mulher Invisível levanta a mão, e nada passa pela bolha dela. [@espaco; campo-ima; "VOCÊ TEM UM!"; !; t"AGORA MESMO*"] Pois você está dentro de um campo de força agora mesmo! [@papel; terra; ~squint; t"E DEPENDE DELE"] E sem ele, a vida aqui ia ficar bem mais difícil. [@cidade; escudeira:maos*1.4] O Remo, nossa cobaia, levantou a mão também... [@cidade; escudeira:surpresa*1.4; bola-fut>184] e o Uót jogou uma bola pra testar.
+
+# terra #58d090
+[@espaco; sol; "VENTO DO SOL"; t"QUEM ATACA?"] O Sol sopra na gente um vento de partículas, a mais de um milhão e meio de quilômetros por hora. [@espaco; campo-ima; "O ÍMÃ GIGANTE"; ok; t"QUEM DEFENDE?*"] Só que a Terra é um ímã gigante. O campo dela desvia quase tudo pros lados, sem parede nenhuma!
+
+# para #c0a0ff
+[@papel; ima; "SÓ COM CARGA"; t"A REGRA*"] Mas tem uma regra: ímã só desvia o que tem carga elétrica. [@papel; pedra-rio; "PASSA DIRETO"; xis; t"PEDRA, NÃO"] Uma pedra não tem. Passa direto, como se não existisse campo nenhum.
+
+# janela #ffb040
+[@lab; bolha-escudo; "GÁS QUENTE"; t"CHEGARAM PERTO*"] Dá pra fazer um campo que segura ar? Em mil novecentos e noventa e cinco, um físico fez uma janela de gás superquente. [@papel; camara; "AR DE UM LADO"; !; t"VAZIO DO OUTRO*"] De um lado, ar. Do outro, vazio. E no meio, nada sólido! [@papel; regua; "MENOR QUE O DEDO"; t"SÓ QUE É MINÚSCULA"] Só que a janelinha é pequenininha, e gasta muita energia.
+
+# bala #ff5a5a
+[@papel; bala; "PRA ONDE VAI?"; t"E UMA BALA?*"] E uma bala? Toda a força dela tem que ir pra algum lugar. [@cidade; escudeira:recua*1.4; "VAI PRA VOCÊ"; !; t"NO FILME ELA CANSA*"] Se a bolha sai da sua mão, o tranco vai pra você. Por isso, na história, ela sangra pelo nariz quando exagera. Faz sentido!
+
+# placar #ffd34d
+Nota do Uót: em parte! [@espaco; campo-ima; ok] Pra partícula do Sol, funciona. [@papel; bolha-escudo; xis; "PRA TUDO, NÃO"] Pra bala e pedra, não.
+
+# loop #5cd0ff
+[@campo; escudeira:maos*1.4] E o Remo? Achou que tinha conseguido... [@campo; escudeira:surpresa*1.4; janela-sol>184*.8; "ERA UM VIDRO"; !; t"BEM LIMPINHO*"] mas era uma porta de vidro! E ele deu de cara. [@noite; escudeira:pensa*1.45] E você: ia proteger o quê com essa bolha? [@noite; escudeira:camera*1.45] Comenta aí.

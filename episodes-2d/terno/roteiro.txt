@@ -1,0 +1,31 @@
+arquivo: john-wick-terno-a-prova-de-bala-narrado
+titulo: TERNO BLINDADO / JOHN WICK
+grafia: DJÓN=JOHN; UÍQUE=WICK
+mundo: cidade, papel, palco
+heroi: elegante
+traje elegante: preto2=breu, preto=breu; lapela('cinza_'); gola('branco_'); cinto('couro_', 'ferro_'); botas('breu', None, .3); luvas('cinza_', None, .1); cabelo('breu', 'longo')
+cena loja: A LOJA
+cena pano: O PANO
+cena soco: O SOCO
+cena cara: E A CABEÇA
+
+# gancho #ffd34d
+[@cidade; elegante:anda>50>140*1.4] O Djón Uíque levanta o paletó na frente do rosto, e a bala não passa. [@papel; colete(1); "ESTÁ À VENDA!"; !; t"ESSE TERNO EXISTE*"] Pois esse terno existe, e um alfaiate vende! [@papel; argila; ~squint; t"MAS OLHA O QUE SOBRA"] Só que o filme esconde o que acontece com o corpo por baixo dele. [@palco; elegante:cruza*1.4] O Remo, nossa cobaia, vestiu o paletó... [@palco; elegante:surpresa*1.4; multa>184*.8; ~squint] e o Uót mostrou o preço.
+
+# loja #ffb040
+[@palco; colete(1); "20 MIL DÓLARES"; !; t"O PREÇO*"] Uma alfaiataria do Canadá lançou o dela em dois mil e treze: a partir de vinte mil dólares. [@papel; barras(TERNO=1, COLETE=2); "METADE DO PESO"; t"FINO E LEVE*"] Ela diz que ele segura tiro de pistola, com metade do peso de um colete.
+
+# pano #5cd0ff
+[@papel; nanotubo; "TUBO DE CARBONO"; t"O QUE TEM DENTRO?*"] No forro vão camadas de tubinhos de carbono, finos demais pra ver. [@papel; rede; "IGUAL REDE DE GOL"; ok; t"COMO ELE PARA*"] Funciona igual à rede do gol: muitos fios puxam juntos, e a bala vai parando.
+
+# soco #ff8a8a
+[@papel; argila; "ATÉ 4 CM"; !; t"O QUE O FILME ESCONDE*"] Mas parar a bala não para o soco. No teste de colete, a polícia aceita que o pano afunde até quatro centímetros no corpo! [@papel; coluna; "COSTELA QUEBRA"; xis; t"QUATRO CENTÍMETROS*"] Isso quebra costela e machuca por dentro. E o terno é ainda mais mole que o colete. [@cidade; elegante:deita>110*1.3; "NO CHÃO"; t"NA VIDA REAL"] Ninguém leva cinco tiros e sai andando com elegância.
+
+# cara #c0a0ff
+[@cidade; elegante:maos*1.4; "PANO SOLTO"; xis; t"E O PALETÓ NO ROSTO?*"] E o truque de levantar o paletó? Pano solto, segurado com a mão, vira um martelo na sua cara. [@papel; mira; "MÃO E PERNA"; !; t"E O RESTO FICA FORA*"] E mão, perna e cabeça continuam de fora. Alfaiate nenhum resolve isso.
+
+# placar #ffd34d
+Nota do Uót: em parte! [@papel; colete(1); ok; "PARA A BALA"] Parar uma bala, dá. [@papel; coluna; xis; "SAIR ANDANDO"] Sair andando, não.
+
+# loop #ffd34d
+[@palco; elegante:flex*1.4] E o Remo? Saiu na rua se achando blindado... [@cidade; elegante:cansado*1.4; tomate>184*.7; "MOLHO DE TOMATE"; !; t"ISSO ELE NÃO PARA*"] e manchou o terno de vinte mil com molho! [@noite; elegante:pensa*1.45] E você: qual roupa de filme ia querer? [@noite; elegante:camera*1.45] Comenta aí.

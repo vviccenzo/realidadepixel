@@ -1,0 +1,8 @@
+silencio impossível
+gancho | =0.00 rumble; =3.90 avalanche !; =7.35 holo; =14.55 laugh 0.4
+segura | =17.29 bounce; =24.12 bounce
+cabo | =31.11 holo; =35.99 avalanche !
+fio | =40.77 bounce; =44.89 bounce; =50.56 avalanche !
+viagem | =56.58 rumble; =60.19 avalanche !; =64.80 bounce
+placar | =72.98 stamp !; =74.42 bounce; =75.89 bounce
+loop | =82.01 avalanche !; =87.97 laugh 0.3
