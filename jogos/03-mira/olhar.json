@@ -1,0 +1,27 @@
+{
+ "video": "0cef59db0d76",
+ "vi": [
+  "0:00 imagem congelada, mira no chão",
+  "0:04 linha da cabeça e distância até a mira",
+  "0:09 três passos seus contra um dele",
+  "0:12 morte, TARDE",
+  "0:16 inimigo aparece já na linha",
+  "0:22 caixa, porta e marca na mesma altura",
+  "0:27 escada: linha sobe no corte e na tela",
+  "0:30 rampa: linha desce",
+  "0:34 pés e pedras na rua",
+  "0:41 mira colada, ele já passou",
+  "0:46 espaço e acerto",
+  "0:50 treino em mapa vazio, relógio de 2 minutos",
+  "0:58 morte e onde a mira parou",
+  "1:03 congela de novo"
+ ],
+ "respostas": {
+  "fala_e_imagem": "Sim, conferido em folha a cada 0,8 s",
+  "legivel": "ESQUECEU cobria o inimigo e subiu; rótulo SUA MIRA encostava em NO CHÃO e saiu",
+  "numeros": "Munição 30, 27, 24 bate com os tiros; relógio só desce de 1:52 a 1:23 e recomeça na emenda",
+  "detalhe": "Pés, pedras, escada, rampa e corte lateral; mira se move com o passo",
+  "emenda": "Último e primeiro quadro com a mesma imagem congelada"
+ },
+ "corrigir": []
+}

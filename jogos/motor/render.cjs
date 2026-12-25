@@ -2,7 +2,8 @@
 // node motor/render.cjs PASTA video            -> PASTA/mudo.mp4 (4 partes em paralelo)
 const{chromium}=require('playwright'),fs=require('fs'),{spawn,execFileSync}=require('child_process'),path=require('path');
 const[P,modo,arg]=[path.resolve(process.argv[2]),process.argv[3],process.argv[4]],D=JSON.parse(fs.readFileSync(P+'/tempos.json')),FPS=30;
-const js=[__dirname+'/base.js',__dirname+'/mundo.js',P+'/cena.js'].map(f=>fs.readFileSync(f,'utf8')).join('\n;\n');
+const propria=/^const V=|,V='#7be36b'/m.test(fs.readFileSync(P+'/cena.js','utf8')); // a quina (01) traz os próprios ajudantes
+const js=[__dirname+'/base.js',__dirname+'/mundo.js',...(propria?[]:[__dirname+'/armas.js']),...(propria||/const raj=/.test(fs.readFileSync(P+'/cena.js','utf8'))?[]:[__dirname+'/comum.js']),P+'/cena.js'].map(f=>fs.readFileSync(f,'utf8')).join('\n;\n');
 const abre=async()=>{const b=await chromium.launch(),p=await b.newPage();p.on('pageerror',e=>{console.error('ERRO',e.message)});await p.setContent('<canvas id=t width=270 height=480></canvas>');await p.addScriptTag({content:js+';var D='+JSON.stringify(D)+';window.X=document.getElementById("t").getContext("2d");window.Q=t=>{desenha(X,t,D);return document.getElementById("t").toDataURL("image/png").slice(22)};window.EV=()=>{W_=D.w;return eventos()}'});return[b,p]};
 (async()=>{
  if(modo=='folha'){const[b,p]=await abre(),ts=arg.split(',').map(Number),n=Math.min(8,ts.length);const r=await p.evaluate(([ts,n])=>{const v=document.createElement('canvas');v.width=274*n;v.height=484*Math.ceil(ts.length/n);const g=v.getContext('2d');const a=performance.now();ts.forEach((t,i)=>{desenha(X,t,D);g.drawImage(X.canvas,i%n*274,Math.floor(i/n)*484)});return[v.toDataURL('image/png').slice(22),(performance.now()-a)/ts.length]},[ts,n]);fs.writeFileSync(P+'/folha.png',Buffer.from(r[0],'base64'));console.log('ms por quadro',Math.round(r[1]));await b.close();return}

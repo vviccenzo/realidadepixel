@@ -39,6 +39,13 @@ def sfx(n,a=0):
     if n=='quica': return .22*(tom(900,.07,45,'tri')+.6*np.pad(filt(rd(.03),800)*ex(.03,80),(0,int(.04*SR)))[:int(.07*SR)])
     if n=='luz': return .6*eco(filt(rd(.35),300,9000)*ex(.35,16)+.8*desce(260,60,.35,12),3,.1,.3)
     if n=='alvo': return .14*tom(988,.12,16)
+    met=lambda f,d,k:tom(f,d,k,'sin')+.6*tom(f*1.51,d,k*1.3,'sin')+.4*tom(f*2.76,d,k*1.8,'sin')
+    if n=='solta': return .16*np.concatenate([filt(rd(.02),1800)*ex(.02,120)+tom(1900,.02,90,'sin'),filt(rd(.13),700,5000)*np.sin(np.pi*tt(.13)/.13)*.5])
+    if n=='encaixa': return .30*(desce(210,90,.12,34)+.7*filt(rd(.12),900,6500)*ex(.12,55)+.3*met(1250,.12,38))
+    if n=='ferrolho': return .24*np.concatenate([filt(rd(.09),1100,7000)*np.sin(np.pi*tt(.09)/.09),(desce(260,110,.12,34)+filt(rd(.12),1500,8000)*ex(.12,60)+.3*met(1700,.12,34))])
+    if n=='seco': return .22*(filt(rd(.05),2200)*ex(.05,110)+tom(1400,.05,80,'sin'))
+    if n=='lata': return .26*eco(met(410,.4,11)+.5*filt(rd(.4),400,4000)*ex(.4,26)+.6*desce(150,70,.4,20),2,.07,.3)
+    if n=='moedas': return .06*sum(np.pad(tom(2600+rng.random()*1900,.05,55,'sin'),(int(k*.055*SR),int((13-k)*.055*SR))) for k in range(14))
     raise SystemExit('efeito desconhecido '+n)
 def poe(B,t,x): i=int(t*SR); x=x[:max(0,N-i)]; B[i:i+len(x)]+=x
 voz=filt(le(f'{P}/voz.wav'),75); voz/=np.sqrt(np.mean(voz[abs(voz)>.02]**2)); voz*=.16

@@ -1,0 +1,28 @@
+{
+ "video": "53e480b015af",
+ "vi": [
+  "0:01 matou, contagem de 2 s",
+  "0:03 morre no mesmo lugar",
+  "0:05 amigo dele vê o companheiro cair",
+  "0:11 mira parada no seu lugar",
+  "0:15 clique e você cai",
+  "0:17 dá a volta na caixa",
+  "0:21 pega ele olhando para o outro lado",
+  "0:25 planta: outro lado e dois passos atrás",
+  "0:32 canto sem saída",
+  "0:39 três lugares numerados",
+  "0:44 saídas 0",
+  "0:52 não olha o corpo",
+  "0:57 aviso no rádio e mapa",
+  "1:06 quatro mortes no mesmo ponto",
+  "1:10 volta à abertura"
+ ],
+ "respostas": {
+  "fala_e_imagem": "Sim, conferido em folha a cada 0,8 s",
+  "legivel": "Rótulo O QUE ELE VÊ ficava embaixo do placar e do aviso de abate: foi para a esquerda; títulos afastados da planta",
+  "numeros": "Três lugares e quatro mortes batem com a tela; relógio só desce de 1:56 a 1:22 e recomeça na emenda",
+  "detalhe": "Planta ganhou caixas, paredes e arma ao fundo; inimigos mais perto",
+  "emenda": "Últimos 0,3 s na pose da abertura"
+ },
+ "corrigir": []
+}

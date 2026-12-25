@@ -1,0 +1,30 @@
+{
+ "video": "4b604dc0de26",
+ "vi": [
+  "0:01 amigo entra e cai",
+  "0:04 você entra 5 s depois",
+  "0:07 dois duelos",
+  "0:10 fita voltando",
+  "0:12 entra a 2 passos",
+  "0:16 ele mira no amigo",
+  "0:18 você atira na mesma hora",
+  "0:21 espaço pintado na planta",
+  "0:23 trade = troca",
+  "0:26 relógio até 3 s",
+  "0:31 ele recarrega e mira de novo",
+  "0:38 rajada leva os dois",
+  "0:42 perto e de lado",
+  "0:49 preso atrás do amigo",
+  "0:56 fogo cruzado",
+  "1:03 aviso VOU",
+  "1:07 volta à abertura"
+ ],
+ "respostas": {
+  "fala_e_imagem": "Sim, conferido em folha a cada 0,8 s",
+  "legivel": "Aspas da palavra vou não existem na fonte e saem da legenda; planta ampliada",
+  "numeros": "5 s, 3 s e um por um batem com a voz; relógio só desce de 1:54 a 1:21 e recomeça na emenda",
+  "detalhe": "Os dois colados agora aparecem; porta, toldo e caixas",
+  "emenda": "Últimos 0,35 s na pose da abertura"
+ },
+ "corrigir": []
+}

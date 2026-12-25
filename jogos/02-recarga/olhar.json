@@ -1,0 +1,27 @@
+{
+ "video": "497feaee01ba",
+ "vi": [
+  "0:00 cinco tiros, 30 para 25",
+  "0:04 pente com 25 balas cai na lixeira",
+  "0:08 sobra volta para a reserva, 25/90 a 30/85",
+  "0:14 pente cai no chão e some",
+  "0:20 três pentes numerados",
+  "0:23 três pentes riscados, reserva 0",
+  "0:32 segundo inimigo aparece durante a recarga",
+  "0:36 esconde atrás da caixa",
+  "0:42 não recarrega e pega o segundo",
+  "0:49 pistola resolve",
+  "0:54 barras de 1 s e mais de 2 s",
+  "0:58 tecla R segurada, som some do mapa",
+  "1:09 caderno soma 65",
+  "1:13 morte e volta à abertura"
+ ],
+ "respostas": {
+  "fala_e_imagem": "Sim, cada cena dispara na palavra; conferido em folha a cada 0,8 s",
+  "legivel": "Corrigido: interrogação saiu de cima do título, 1 e ESCONDE separados, pente sem mão na frente",
+  "numeros": "30-5=25; 25+90=115, menos 30 dá 85; 25+18+22=65; relógio só desce de 1:58 a 1:18 e recomeça na emenda",
+  "detalhe": "Inimigo ficava atrás da arma na recarga: a arma agora baixa e a câmera vira para ele",
+  "emenda": "Últimos quadros já na pose da abertura, 30 balas e inimigo no mesmo lugar"
+ },
+ "corrigir": []
+}

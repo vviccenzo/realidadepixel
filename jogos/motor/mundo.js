@@ -93,9 +93,9 @@ function arma(t,mv=0,tiro=0,baixa=0){const p=mv?Math.sin(t*11)*5:Math.sin(t*2)*1
 const mira=(k='#7be36b',ab=0,y=224)=>{for(const[a,b,w,h]of[[-13-ab,-1,8,2],[5+ab,-1,8,2],[-1,-13-ab,2,8],[-1,5+ab,2,8]]){R(134+a,y+b-1,w+2,h+2,'rgba(10,8,20,.55)');R(135+a,y+b,w,h,k)}};
 const acerto=k=>{for(const[a,b]of[[-1,-1],[1,-1],[-1,1],[1,1]])linha(135+a*7,224+b*7,135+a*14,224+b*14,k,2)};
 /* placar, vida e munição (pente inteiro na reserva, como no jogo desde março de 2026) */
-function painel(v,bala,seg=72,pl=[7,6]){R(83,8,104,20,'rgba(20,16,34,.72)');R(83,8,26,20,'#2f62b8');R(161,8,26,20,'#b8402e');T(''+pl[0],96,11,2,'#fff');T(''+pl[1],174,11,2,'#fff');T('1:'+String(seg).padStart(2,'0').slice(-2),135,11,2,'#fff');
+function painel(v,bala,seg=72,pl=[7,6],pen=3){R(83,8,104,20,'rgba(20,16,34,.72)');R(83,8,26,20,'#2f62b8');R(161,8,26,20,'#b8402e');T(''+pl[0],96,11,2,'#fff');T(''+pl[1],174,11,2,'#fff');T('1:'+String(seg).padStart(2,'0').slice(-2),135,11,2,'#fff');
  const y=442;R(8,y-6,98,28,'rgba(20,16,34,.72)');const k=v>50?'#7be36b':v>0?'#ff9a3a':'#ff5a4e';R(14,y+5,12,4,k);R(18,y+1,4,12,k);T(''+v,32,y,2,'#fff','l');R(14,y+17,86,3,'#3a3450');R(14,y+17,Math.round(86*v/100),3,k);
- R(168,y-6,94,28,'rgba(20,16,34,.72)');T(''+bala,206,y,2,bala<8?'#ff8a7e':'#fff','r');T('/',212,y,2,'#8d86a8','l');for(let i=0;i<3;i++){R(228+i*10,y,7,13,'#e8c46a');R(229+i*10,y+2,5,9,'#8a6a34')}}
+ R(168,y-6,94,28,'rgba(20,16,34,.72)');T(''+bala,206,y,2,bala<8?'#ff8a7e':'#fff','r');T('/',212,y,2,'#8d86a8','l');for(let i=0;i<3;i++){R(228+i*10,y,7,13,i<pen?'#e8c46a':'#3a3450');R(229+i*10,y+2,5,9,i<pen?'#8a6a34':'#221d36')}}
 function abate(a,ka,b,kb,u){const w=108,x=262-Math.round(w*ez(u/.18));R(x,34,w,20,'rgba(20,16,34,.8)');R(x,34,w,1,'#ff5a4e');R(x,53,w,1,'#ff5a4e');const l=larg(a,1);T(a,x+7,40,1,ka,'l',false);const X=x+14+l;R(X,43,22,3,'#fff');R(X+4,41,10,2,'#fff');R(X+9,46,4,5,'#fff');R(X+19,46,3,3,'#fff');T(b,X+30,40,1,kb,'l',false)}
 /* radar da mesma cena */
 /* ponto do mundo -> tela */

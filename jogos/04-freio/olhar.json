@@ -1,0 +1,25 @@
+{
+ "video": "e8dad6aefb54",
+ "vi": [
+  "0:01 inimigo a 2 m e 12 tiros em volta dele",
+  "0:05 câmera desce para os pés",
+  "0:09 correndo, a cruz abre e os furos espalham",
+  "0:15 gráfico: velocidade cai devagar",
+  "0:23 tecla A freia na hora",
+  "0:29 segurou, corre para o outro lado",
+  "0:33 três tiros e cai",
+  "0:41 cabeça de quem agachou, vista por ele",
+  "0:45 faca mais rápida que fuzil",
+  "0:54 treino no alvo de papel",
+  "0:57 furos juntos e espalhados",
+  "1:04 ritmo anda, freia, atira"
+ ],
+ "respostas": {
+  "fala_e_imagem": "Sim, conferido em folha a cada 0,8 s",
+  "legivel": "A tecla W cobria o título e o inimigo: ficaram só A e D grandes; frase do outro lado aumentou",
+  "numeros": "Munição do trecho final corrigida: 30, 29, 28 a cada tiro; relógio só desce e recomeça na emenda",
+  "detalhe": "Poeira nos furos, teclas acendem, pés, cartaz tirado de trás do alvo",
+  "emenda": "Últimos 0,4 s já na pose e na corrida da abertura"
+ },
+ "corrigir": []
+}
