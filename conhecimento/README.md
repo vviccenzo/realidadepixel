@@ -39,3 +39,5 @@ Tudo o que já foi pesquisado e aprendido para produzir a série, num lugar só.
 | Física do pulo (gamedev) | `episodes/pulo` | tutorial 2D | 2:42 |
 | Ler mentes | `episodes/mente` | reel 2D | 1:30 |
 | Virar bruxo mutante | `episodes/bruxo` | reel 3D | 1:12 |
+
+- `monetizacao-e-redes.md`: regras de monetização e de publicação por rede (25/12/2026).

@@ -26,3 +26,8 @@ motor2d/stills/
 episodes-2d/*/stills/
 episodes-2d/*/capa.png
 episodes-2d/*/lista.txt
+
+# painel de publicação: vídeos e estado ficam só no computador
+publicar/fila/
+publicar/pronto/
+publicar/estado.json*

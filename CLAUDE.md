@@ -44,6 +44,7 @@ Os episódios desde o supersoldado usam o **motor 2D em Python** (`motor2d/`), e
 - `common/`: motor compartilhado (quadro, paleta, materiais, personagem, HUD, fonte, áudio).
 - `episodes/<ep>/`: `timeline.js` (roteiro em dados), `scenes.js`/`scene.js`, `fx.js`, `models.js`; o bruxo tem `anim.js`, `hero.js` e `organic.js`.
 - `conhecimento/`: pesquisas, fontes, técnicas e lições.
+- `publicar/`: painel local que prepara os vídeos para cada rede (a publicação é manual, decisão do usuário em 25/12/2026); regras em `conhecimento/monetizacao-e-redes.md`.
 - `docs/melhorias.md`: melhorias pendentes do código.
 - `tools/teste-sem-filtro/`: comparação sem o filtro pixel.
 
