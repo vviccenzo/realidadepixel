@@ -23,6 +23,313 @@
   "cuidado": "Nem todo inimigo faz isso: dizer 'alguns'. Escolher um chefe com comportamento confirmado antes de citar nome."
  },
  {
+  "id": "lol-aggro",
+  "jogo": "League of Legends",
+  "grupo": "popular",
+  "titulo": "Quem ganhou a troca foram as tropas",
+  "gancho": "Você bateu nele uma vez. Seis tropas bateram em você.",
+  "ideia": "Quando você ataca um campeão com o básico, as tropas inimigas por perto passam a mirar em você por alguns segundos. No começo do jogo isso dói mais que o próprio campeão. Troque dano quando houver poucas tropas dele, ou entre no mato: sem visão, elas desistem.",
+  "cena": "Vista de cima da rota: um ataque sai e seis linhas vermelhas viram para o campeão. Ele entra no mato e as linhas se apagam.",
+  "camera": "de cima",
+  "fontes": [
+   {
+    "url": "https://wiki.leagueoflegends.com/en-us/Minion_(League_of_Legends)",
+    "diz": "bater em campeão atrai as tropas próximas por alguns segundos"
+   },
+   {
+    "url": "https://mobafire.com/league-of-legends/wiki/maps/brush",
+    "diz": "entrar no mato faz as tropas pararem de perseguir"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "e33-som",
+  "jogo": "Clair Obscur: Expedition 33",
+  "grupo": "rpg",
+  "titulo": "Feche os olhos para aparar",
+  "gancho": "O golpe parou no ar de propósito. Seu olho caiu nessa.",
+  "ideia": "Os inimigos aceleram e freiam o movimento para enganar o olho. O estúdio usou o som para ajudar no tempo da aparada, então muita gente melhora abaixando a música e escutando. Descubra qual é o sinal de cada inimigo, porque nem todos avisam pelo ouvido.",
+  "cena": "Inimigo em pose congelada e uma linha de som embaixo, com um pico no instante certo. O jogador erra olhando e acerta seguindo o pico.",
+  "camera": "turnos",
+  "fontes": [
+   {
+    "url": "https://gamedev.net/news/5168-audio-cues-for-parry-timing-in-expedition-33/",
+    "diz": "o jogo usa pistas de som para ajudar no tempo da aparada"
+   },
+   {
+    "url": "https://kotaku.com/clair-obscure-parry-sakapetate-chromatic-troubadour-1851781507",
+    "diz": "os inimigos aceleram e desaceleram para enganar"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Jogadores relatam sons que também enganam. 'Feche os olhos' é imagem, não método."
+ },
+ {
+  "id": "ss-diagonal",
+  "jogo": "Hollow Knight: Silksong",
+  "grupo": "soulslike",
+  "titulo": "Por que você erra todo quique em Silksong",
+  "gancho": "Você bateu para baixo. Ela foi para o lado.",
+  "ideia": "A Hornet não bate reto para baixo como o Cavaleiro: no começo, o golpe sai na diagonal. Por isso mirar em cima do alvo erra; é preciso pular um pouco antes e deixar o mergulho te levar até ele. Se não combinar com você, uma das cristas do jogo traz de volta o golpe reto.",
+  "cena": "Vista lateral com linha tracejada de 45 graus saindo da Hornet. Primeiro ela pula em cima da flor e passa do ponto; depois recua um passo e acerta.",
+  "camera": "lateral",
+  "fontes": [
+   {
+    "url": "https://www.pcgamesn.com/hollow-knight-silksong/diagonal-dive-attack",
+    "diz": "o ataque diagonal é a maior novidade e a maior frustração"
+   },
+   {
+    "url": "https://www.nintendolife.com/guides/hollow-knight-silksong-crests-guide-all-crest-locations-and-effects",
+    "diz": "o golpe em 45 graus e as cristas que mudam isso"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "mc-tocha",
+  "jogo": "Minecraft",
+  "grupo": "popular",
+  "titulo": "Você está gastando tocha à toa",
+  "gancho": "Tocha em todo bloco, e o creeper nasceu dentro de casa.",
+  "ideia": "Monstro comum só nasce onde a luz de bloco é zero. Uma tocha clareia longe, então não precisa encher o chão: precisa não deixar canto escuro. Procure os lugares que você esquece, como telhado, atrás do baú e embaixo da escada.",
+  "cena": "Casa em corte visto de cima, com números de luz no chão. Tochas espalhadas deixam só um canto com zero, e é ali que o monstro aparece.",
+  "camera": "primeira pessoa",
+  "fontes": [
+   {
+    "url": "https://minecraft.wiki/w/Tutorials/Spawn-proofing",
+    "diz": "monstros nascem com luz de bloco zero; distância eficiente entre tochas"
+   },
+   {
+    "url": "https://progameguides.com/minecraft/what-light-level-do-mobs-spawn-at-in-minecraft/",
+    "diz": "nível de luz em que os monstros nascem"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Slimes e alguns outros ignoram a luz. Regra vale desde a versão 1.18."
+ },
+ {
+  "id": "bg3-empurrar",
+  "jogo": "Baldur's Gate 3",
+  "grupo": "rpg",
+  "titulo": "O melhor ataque do jogo é um empurrão",
+  "gancho": "Ele tinha a vida cheia. Você só deu um empurrão.",
+  "ideia": "Empurrar é ação bônus: cabe no mesmo turno do ataque. Se houver um abismo atrás do inimigo, ele morre na hora, com qualquer vida. O custo é que o corpo cai junto, e o que ele carregava quase sempre se perde: não empurre quem tem algo que você quer.",
+  "cena": "Ponte vista de cima, inimigo de costas para o abismo, seta do empurrão. Ele cai, e a espada brilhante dele cai atrás.",
+  "camera": "de cima",
+  "fontes": [
+   {
+    "url": "https://bg3.wiki/wiki/Shove",
+    "diz": "no abismo a morte é certa e o corpo e os itens geralmente se perdem"
+   },
+   {
+    "url": "https://www.windowscentral.com/gaming/this-baldurs-gate-3-strategy-is-easy-hilarious-and-wildly-op-but-theres-a-catch",
+    "diz": "a tática é forte e divertida, mas tem um porém"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "pbz-cores",
+  "jogo": "Phantom Blade Zero",
+  "grupo": "soulslike",
+  "titulo": "Azul você apara, vermelho você foge",
+  "gancho": "A lâmina brilhou. Você tem um instante para saber a cor.",
+  "ideia": "Em Phantom Blade Zero o brilho do golpe já diz a resposta. Azul pode ser aparado, e aparar tira energia do inimigo; só bloquear custa caro. Vermelho não aceita bloqueio nem aparada: é sair. No tempo certo, os dois levam você para as costas dele.",
+  "cena": "Duelo com brilho azul e brilho vermelho alternando. Em cada um, a resposta certa em câmera lenta e o salto fantasma para as costas do inimigo.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://mobalytics.gg/gamebase/guides/phantom-blade-zero-combat",
+    "diz": "guia do combate, com os avisos de golpe"
+   },
+   {
+    "url": "https://www.noobfeed.com/articles/phantom-blade-zero-parry-perfect-dodge",
+    "diz": "como aparar e esquivar no tempo certo"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Um guia cita um terceiro aviso, preto: conferir."
+ },
+ {
+  "id": "ff-gelo",
+  "jogo": "Free Fire",
+  "grupo": "popular",
+  "titulo": "Seu gelo sai tarde demais",
+  "gancho": "Você levou três tiros e aí lembrou do gelo.",
+  "ideia": "O erro mais comum com a parede de gelo é esperar a vida baixar. Ela serve para o primeiro tiro, não para o último. Coloque, agache e já decida a próxima posição, porque o inimigo vai jogar granada atrás. Gelo atrasado e gelo torto dão no mesmo.",
+  "cena": "Relógio parado entre o primeiro tiro e o gelo, barra de vida ao lado. Primeira vez: gelo com a vida no fim. Segunda: gelo no primeiro estalo e agachada.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://sportskeeda.com/free-fire/3-common-mistakes-free-fire-players-make-placing-gloo-walls",
+    "diz": "esperar até o último momento é erro comum"
+   },
+   {
+    "url": "https://www.bluestacks.com/blog/game-guides/free-fire-battlegrounds/ff-gloo-wall-techniques-guide-en.html",
+    "diz": "técnicas de uso da parede de gelo"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Falar do momento, não de clicar no pé (já está na lista de dicas de tiro)."
+ },
+ {
+  "id": "er-peso-rolamento",
+  "jogo": "Elden Ring",
+  "grupo": "soulslike",
+  "titulo": "Tirar a armadura não melhora seu rolamento",
+  "gancho": "Você jogou de cueca para esquivar melhor. Não adiantou quase nada.",
+  "ideia": "O que muda de verdade é passar do limite de 70% de carga: aí o rolamento vira um tombo pesado, com menos proteção e recuperação bem mais lenta. Entre leve e médio, a proteção e a recuperação são as mesmas; o leve só leva você mais longe. Então dá para vestir armadura até perto do limite.",
+  "cena": "Três cavaleiros lado a lado com medidor de carga: 25%, 65% e 75%. Os dois primeiros levantam juntos, o primeiro só vai mais longe; o terceiro cai de barriga e apanha.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://eldenring.wiki.gg/wiki/Equipment_Load",
+    "diz": "leve e médio são igualmente eficazes e com a mesma recuperação; o leve vai mais longe"
+   },
+   {
+    "url": "https://gamertagmythras.com/blog/elden-ring/elden-ring-equip-load-guide",
+    "diz": "a carga leve compra distância, não mais proteção no rolamento"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Vários guias antigos dizem que leve tem mais proteção. Não usar número de quadros: as fontes dão 13 ou 14."
+ },
+ {
+  "id": "pk-botao",
+  "jogo": "Pokémon",
+  "grupo": "rpg",
+  "titulo": "Segurar o botão não ajuda a capturar",
+  "gancho": "A bola balança. Seu dedo aperta sozinho. Confessa.",
+  "ideia": "Nenhum botão muda a chance de captura. O jogo faz a conta com a espécie, a vida que resta, a bola e o estado do Pokémon. Quem aperta e captura lembra; quem aperta e perde esquece, e o mito sobrevive. O que ajuda mesmo é baixar a vida e colocar para dormir.",
+  "cena": "Tela de batalha antiga com a bola balançando e um polegar apertando sem efeito. Depois quatro alavancas de verdade: espécie, vida, bola e sono.",
+  "camera": "turnos",
+  "fontes": [
+   {
+    "url": "https://kotaku.com/the-pokemon-superstition-that-will-never-die-1695615871",
+    "diz": "nenhum botão muda a captura"
+   },
+   {
+    "url": "https://bulbapedia.bulbagarden.net/wiki/Catch_rate",
+    "diz": "fórmula: espécie, vida, bola e estado"
+   },
+   {
+    "url": "https://www.nintendolife.com/news/2016/01/lets_debunk_some_of_pokemons_biggest_myths_ahead_of_this_years_virtual_console_resurrection",
+    "diz": "desmonta mitos antigos da série"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Nos jogos em que se mira a bola (Legends, GO), a pontaria conta: falar dos principais."
+ },
+ {
+  "id": "sk-segurar-guarda",
+  "jogo": "Sekiro",
+  "grupo": "soulslike",
+  "titulo": "Descansar em Sekiro é ficar de guarda",
+  "gancho": "Você baixou a espada para descansar. Fez o contrário.",
+  "ideia": "Quem vem de Dark Souls solta o escudo para recuperar fôlego. Em Sekiro é o oposto: com a guarda levantada, a sua postura baixa mais rápido. Afaste-se, segure a guarda e ande; só não faça isso sem vida, porque vida baixa deixa a recuperação lenta.",
+  "cena": "Duas telas: em uma ele anda com a espada baixa, na outra com ela erguida. A barra de postura da segunda esvazia primeiro.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://www.gamespot.com/gallery/sekiro-guide-14-best-tips-to-help-you-survive/2900-2656/",
+    "diz": "baixar a guarda atrasa a recuperação; ficar em guarda acelera"
+   },
+   {
+    "url": "https://www.supercheats.com/sekiro-walkthrough-guide/what-is-posture",
+    "diz": "segurar o botão de guarda recupera mais postura"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "fn-direita",
+  "jogo": "Fortnite",
+  "grupo": "popular",
+  "titulo": "Encoste do lado certo da parede",
+  "gancho": "Você viu ele inteiro. Ele só viu o seu ombro.",
+  "ideia": "A câmera do Fortnite fica atrás do ombro direito. Saindo pela direita da parede, ela enxerga antes de o corpo aparecer. Pela esquerda, o corpo sai primeiro e você ainda não vê nada. Então, sempre que puder, fique com a cobertura à sua esquerda.",
+  "cena": "A mesma parede vista de cima, com o cone da câmera e o pedaço de corpo exposto pintado. Direita: quase nada. Esquerda: o corpo inteiro.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://esports.gg/news/fortnite/fortnite-mechanics-right-hand-peaks-and-angles-fortnite-pro-tips",
+    "diz": "o que é a saída pela direita e os ângulos"
+   },
+   {
+    "url": "https://www.dbltap.com/posts/6018415-fortnite-desperately-needs-an-option-to-shoulder-swap",
+    "diz": "não dá para trocar o ombro da câmera"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Conferir se o jogo ganhou troca de ombro ou modo em primeira pessoa em 2026."
+ },
+ {
+  "id": "sky-arqueiro",
+  "jogo": "Skyrim",
+  "grupo": "rpg",
+  "titulo": "Por que todo mundo vira arqueiro escondido",
+  "gancho": "Você jurou jogar de guerreiro. Olha você agachado com um arco.",
+  "ideia": "Não é falta de criatividade: o jogo paga por isso. A flecha disparada escondido multiplica o dano, com risco quase zero, e errar custa pouco porque o inimigo está longe. Quando o caminho mais seguro é também o mais forte, todo personagem acaba escorregando para ele.",
+  "cena": "Primeira pessoa: guerreiro de machado entra na caverna, apanha, agacha, o olho no centro da tela se fecha e a flecha resolve. Corte rápido com três raças diferentes terminando igual.",
+  "camera": "primeira pessoa",
+  "fontes": [
+   {
+    "url": "https://knowyourmeme.com/memes/stealth-archer",
+    "diz": "a piada de que toda partida acaba em arqueiro furtivo"
+   },
+   {
+    "url": "https://gamerant.com/skyrim-archery-builds-popularity-explained-versatile-stealth/",
+    "diz": "por que o arco é tão popular e versátil"
+   },
+   {
+    "url": "https://skyrim.wiki.fextralife.com/Sneak",
+    "diz": "multiplicador de dano escondido"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "hk-quicar",
+  "jogo": "Hollow Knight",
+  "grupo": "soulslike",
+  "titulo": "Os espinhos também são chão",
+  "gancho": "Espinho mata. Menos quando você bate nele de cima.",
+  "ideia": "Bater para baixo no ar faz o Cavaleiro quicar em inimigos e também em espinhos. Cada quique ainda devolve o pulo duplo, então um corredor de espinhos vira uma escada. Treine em um inimigo lento: olhe a ponta do ferrão, não os pés.",
+  "cena": "Vista lateral de uma caverna: o Cavaleiro cruza um fosso de espinhos quicando, com marcas no ar em cada batida e o símbolo do pulo voltando.",
+  "camera": "lateral",
+  "fontes": [
+   {
+    "url": "https://hollowknight.wiki/w/Monarch_Wings?oldid=188096",
+    "diz": "as asas se renovam ao quicar com o ferrão"
+   },
+   {
+    "url": "https://steamcommunity.com/app/367520/discussions/0/2568690592363928014",
+    "diz": "jogadores explicam que o quique é automático quando o ferrão acerta"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Não afirmar que devolve a investida: não foi confirmado."
+ },
+ {
   "id": "er-golpe-atrasado",
   "jogo": "Elden Ring",
   "grupo": "soulslike",
@@ -50,490 +357,22 @@
   "cuidado": ""
  },
  {
-  "id": "er-rolar-para-frente",
-  "jogo": "Elden Ring",
-  "grupo": "soulslike",
-  "titulo": "Pare de rolar para trás",
-  "gancho": "Você rolou para longe e o martelo te achou mesmo assim.",
-  "ideia": "Rolar para trás parece seguro, mas muitos golpes avançam e alcançam você quando a proteção já acabou. Rolando para dentro ou para o lado do golpe, a arma passa por você durante a proteção e você sai perto, pronto para bater. Não vale para tudo: há golpes à frente do chefe em que recuar é o certo.",
-  "cena": "Vista de trás e depois de cima: rastro do martelo em arco, com duas setas de rolamento. A de trás termina dentro do arco, a da frente termina nas costas do chefe.",
+  "id": "w3-esquiva",
+  "jogo": "The Witcher 3",
+  "grupo": "rpg",
+  "titulo": "Geralt tem duas esquivas. Você usa a errada",
+  "gancho": "Você rola de tudo. Por isso nunca consegue revidar.",
+  "ideia": "O passo curto mantém Geralt perto e não atrapalha o fôlego: serve para garras, mordidas e espadas. O rolamento vai longe, mas pausa a recuperação do fôlego e tira você do alcance de bater. Guarde-o para investidas, saltos e pancadas de área.",
+  "cena": "Mesmo monstro atacando duas vezes. No passo curto Geralt sai do lado e corta; no rolamento vai parar longe e a brecha passa. Barra de fôlego em destaque.",
   "camera": "terceira pessoa",
   "fontes": [
    {
-    "url": "https://screenrant.com/dark-souls-remastered-advanced-tips-tricks/",
-    "diz": "rolar para trás é um dos piores usos do rolamento, porque muitos golpes avançam"
+    "url": "https://consolepulse.com/multiplatform/the-witcher/guides/the-witcher-3-parry-counterattack-dodge-roll-guide",
+    "diz": "quando usar o passo e quando usar o rolamento"
    },
    {
-    "url": "https://gamegrin.com/articles/elden-ring-margit-the-fell-omen-boss-guide",
-    "diz": "no golpe do martelo, manda correr na direção de Margit e rolar através dele"
-   },
-   {
-    "url": "https://www.pcgamer.com/uk/dark-souls-3-the-ringed-city-demon-prince-boss-guide/",
-    "diz": "contraexemplo: chefe em que alguns golpes pedem recuo e outros pedem lado"
-   }
-  ],
-  "procura": "alta",
-  "confianca": "alta",
-  "cuidado": "Manter a exceção no texto: 'quase sempre', nunca 'sempre'."
- },
- {
-  "id": "er-peso-rolamento",
-  "jogo": "Elden Ring",
-  "grupo": "soulslike",
-  "titulo": "Tirar a armadura não melhora seu rolamento",
-  "gancho": "Você jogou de cueca para esquivar melhor. Não adiantou quase nada.",
-  "ideia": "O que muda de verdade é passar do limite de 70% de carga: aí o rolamento vira um tombo pesado, com menos proteção e recuperação bem mais lenta. Entre leve e médio, a proteção e a recuperação são as mesmas; o leve só leva você mais longe. Então dá para vestir armadura até perto do limite.",
-  "cena": "Três cavaleiros lado a lado com medidor de carga: 25%, 65% e 75%. Os dois primeiros levantam juntos, o primeiro só vai mais longe; o terceiro cai de barriga e apanha.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://eldenring.wiki.gg/wiki/Equipment_Load",
-    "diz": "leve e médio são igualmente eficazes e com a mesma recuperação; o leve vai mais longe"
-   },
-   {
-    "url": "https://gamertagmythras.com/blog/elden-ring/elden-ring-equip-load-guide",
-    "diz": "a carga leve compra distância, não mais proteção no rolamento"
-   }
-  ],
-  "procura": "alta",
-  "confianca": "alta",
-  "cuidado": "Vários guias antigos dizem que leve tem mais proteção. Não usar número de quadros: as fontes dão 13 ou 14."
- },
- {
-  "id": "er-postura",
-  "jogo": "Elden Ring",
-  "grupo": "soulslike",
-  "titulo": "O chefe tem uma barra que você não vê",
-  "gancho": "Do nada o chefe ajoelhou. Você sabe o que você fez?",
-  "ideia": "Além da vida, o inimigo tem uma barra de equilíbrio escondida. Golpes fortes carregados e ataques no pulo tiram muito dela; quando zera, ele cai e abre o golpe crítico. O detalhe é que ela se enche de novo se você passa alguns segundos sem acertar, então recuar demais joga o esforço fora.",
-  "cena": "Barra amarela inventada por nós aparece sobre o chefe e desce a cada golpe forte. O jogador foge, a barra sobe de volta. Na segunda tentativa ele mantém a pressão e o chefe ajoelha.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://eldenring.wiki.gg/wiki/Stance",
-    "diz": "descreve o equilíbrio escondido e o golpe crítico quando ele quebra"
-   },
-   {
-    "url": "https://steamcommunity.com/app/1245620/discussions/0/3729575042620520686/",
-    "diz": "jogadores descrevem que o equilíbrio volta rápido depois de alguns segundos sem levar dano"
-   }
-  ],
-  "procura": "alta",
-  "confianca": "alta",
-  "cuidado": "O tempo de 6 segundos vem de fórum: dizer 'alguns segundos'."
- },
- {
-  "id": "er-contra-guarda",
-  "jogo": "Elden Ring",
-  "grupo": "soulslike",
-  "titulo": "O escudo também ataca, e quase ninguém usa",
-  "gancho": "Você bloqueia, recua e espera. E se bloquear já fosse o ataque?",
-  "ideia": "Logo depois de bloquear, aperte o ataque forte: sai um contra-ataque que machuca e desequilibra o inimigo. É mais fácil que aparar, porque não precisa acertar o instante exato do golpe. O preço é o fôlego: se ele acabar no bloqueio, você apanha, então use contra golpes leves e fuja dos pesados.",
-  "cena": "Close no escudo recebendo a pancada, faísca, e a espada saindo na resposta. Barra verde de fôlego grande embaixo, mostrando um caso com sobra e outro zerando.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://wccftech.com/elden-ring-guard-counters-and-how-to-use-them/",
-    "diz": "explica como fazer o contra-ataque de guarda"
-   },
-   {
-    "url": "https://www.nme.com/features/how-elden-rings-guard-counters-act-as-a-stepping-stone-to-parrying-3277906",
-    "diz": "mostra o contra-ataque como degrau para aprender a aparar"
-   }
-  ],
-  "procura": "alta",
-  "confianca": "alta",
-  "cuidado": "'Quase ninguém usa' é força de expressão: trocar se soar como dado."
- },
- {
-  "id": "er-pular-onda",
-  "jogo": "Elden Ring",
-  "grupo": "soulslike",
-  "titulo": "Tem golpe que não se rola. Se pula",
-  "gancho": "Você rolou certinho no pisão do Godfrey. E morreu mesmo assim.",
-  "ideia": "Ondas de choque correm pelo chão e duram mais que a proteção do rolamento. A resposta é o pulo: no ar, a onda passa por baixo. Para o pisão do Godfrey, o momento é quando o pé toca o chão, e ainda dá para cair batendo.",
-  "cena": "Arena vista por trás do jogador, pé gigante descendo e anel de poeira se abrindo. Primeiro ele rola e o anel o pega; depois pula e o anel passa embaixo.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://gamespot.com/articles/elden-ring-how-to-beat-godfrey-first-elden-lord/1100-6503471/",
-    "diz": "rolar não evita o dano em área do pisão; é preciso pular quando o pé bate"
-   },
-   {
-    "url": "https://primagames.com/gaming/elden-ring-how-to-beat-godfrey-hoarah-loux",
-    "diz": "na segunda fase, pular o primeiro tremor e atacar no pulo durante o segundo"
-   }
-  ],
-  "procura": "alta",
-  "confianca": "alta",
-  "cuidado": "Alguns jogadores conseguem rolar certas ondas: falar deste golpe, não de todos."
- },
- {
-  "id": "er-trava-mira",
-  "jogo": "Elden Ring",
-  "grupo": "soulslike",
-  "titulo": "Contra dragão, solte a mira travada",
-  "gancho": "O dragão levanta a cabeça e você só vê o céu.",
-  "ideia": "A mira travada gruda na cabeça ou no meio do corpo. Em bicho gigante, a câmera sobe junto e esconde justo o que vai te acertar: patas e cauda. Soltando a trava, você enquadra o chão e bate no que alcança; trave de novo só quando a cabeça descer.",
-  "cena": "Mesma luta em duas telas: com a trava, a câmera aponta para cima e o jogador some; sem ela, dá para ver a pata subindo.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://steamcommunity.com/app/1245620/discussions/0/4343240481093057874",
-    "diz": "jogadores reclamam da câmera travada em chefes grandes e recomendam não travar"
-   },
-   {
-    "url": "https://uxdesign.cc/improving-elden-rings-lock-on-experience-3207035bea28",
-    "diz": "análise de design sobre os problemas da trava de mira do jogo"
-   }
-  ],
-  "procura": "alta",
-  "confianca": "media",
-  "cuidado": "Jogadores divergem: há quem prefira travar na cabeça. Apresentar como teste, não regra."
- },
- {
-  "id": "er-duas-maos",
-  "jogo": "Elden Ring",
-  "grupo": "soulslike",
-  "titulo": "Segure com as duas mãos e fique mais forte",
-  "gancho": "A espada pede 40 de força. Você tem 27. Dá para usar.",
-  "ideia": "Ao segurar uma arma só com as duas mãos, o jogo conta a sua força como uma vez e meia. 27 vira 40, e a espada pesada passa a funcionar sem gastar mais nenhum nível. Vale só para força: destreza e magia continuam iguais, e duas armas, uma em cada mão, não ganham o bônus.",
-  "cena": "Personagem mal levanta o espadão com uma mão, número 27 na tela. Ele junta as duas mãos, o número sobe para 40 e o golpe sai inteiro.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://mobalytics.gg/gamebase/guides/elden-ring-strength-build",
-    "diz": "dá o exemplo de 27 de força valendo 40 com as duas mãos"
-   },
-   {
-    "url": "https://eldenring.wiki.gg/wiki/Strength",
-    "diz": "aumento de 50%, valendo para o requisito e para o dano"
-   }
-  ],
-  "procura": "alta",
-  "confianca": "alta",
-  "cuidado": "Exceção: armas em par e a espada do Radahn."
- },
- {
-  "id": "er-vigor",
-  "jogo": "Elden Ring",
-  "grupo": "soulslike",
-  "titulo": "Você não está ruim. Está sem vida",
-  "gancho": "Um golpe e acabou. Será que o problema é a sua mão?",
-  "ideia": "Muita gente gasta tudo em dano e chega no meio do jogo morrendo com uma pancada. Até o nível 40, cada ponto de vigor rende bastante vida, e cada golpe a mais que você aguenta é mais tempo para aprender o chefe. Dano demais com vida de menos só encurta a lição.",
-  "cena": "Dois personagens iguais levam o mesmo golpe: um cai, o outro fica com metade da barra e termina a sequência. Contador de segundos de luta em cada lado.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://pcgamer.com/elden-ring-vigor-soft-cap-explained-how-much-vigor",
-    "diz": "explica o ponto em que o vigor passa a render menos e quanto ter"
-   },
-   {
-    "url": "https://www.ginx.tv/en/soft-caps-stats-elden-ring",
-    "diz": "lista os limites de rendimento de cada atributo"
-   },
-   {
-    "url": "https://gamesradar.com/games/rpg/ahead-of-the-elden-ring-dlc-veteran-tarnished-advise-all-players-to-level-the-most-important-stat-in-the-whole-rpg-having-vigor-is-crucial",
-    "diz": "veteranos pedem que novatos invistam em vigor"
-   }
-  ],
-  "procura": "alta",
-  "confianca": "alta",
-  "cuidado": "As fontes citam 40 e 60 como pontos de queda; falar só do 40."
- },
- {
-  "id": "er-sangramento",
-  "jogo": "Elden Ring",
-  "grupo": "soulslike",
-  "titulo": "Por que o sangramento derrete chefes",
-  "gancho": "Sua espada tira cem. O sangue tira uma fatia inteira.",
-  "ideia": "Cada acerto enche um medidor escondido no inimigo. Quando enche, estoura um dano calculado sobre a vida máxima dele: quanto maior o chefe, maior o estouro. Por isso armas rápidas com sangramento brilham em luta longa, e chefes que não sangram anulam a tática.",
-  "cena": "Medidor vermelho enchendo a cada corte rápido; quando completa, jato de sangue e um pedaço da barra some. Comparação entre um soldado e um gigante.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://eldenring.wiki.gg/wiki/Bleed",
-    "diz": "o dano é uma porcentagem da vida máxima, menor em chefes"
-   },
-   {
-    "url": "https://vulkk.com/2024/06/21/elden-ring-bleed-build-guide-for-shadow-of-the-erdtree-pve/",
-    "diz": "explica o dano por porcentagem e o valor aproximado em chefes"
-   }
-  ],
-  "procura": "alta",
-  "confianca": "alta",
-  "cuidado": "Evitar cravar a porcentagem (15%, 10,5%, 7,5%): muda por alvo e atualização."
- },
- {
-  "id": "er-arma-antes",
-  "jogo": "Elden Ring",
-  "grupo": "soulslike",
-  "titulo": "Subiu dez níveis e não bate mais forte?",
-  "gancho": "Dez níveis depois, o soldado ainda aguenta os mesmos golpes.",
-  "ideia": "No começo, melhorar a arma costuma render mais dano que subir força ou destreza. Atinja o requisito mínimo, junte as pedras numa arma só e leve ao ferreiro. Espalhar melhoria por três armas é o erro clássico: uma +3 vale mais que três +1.",
-  "cena": "Contador de golpes para derrubar o mesmo soldado: antes, depois de subir atributo e depois de melhorar a arma na bigorna.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://www.windowscentral.com/elden-ring-how-upgrade-weapons",
-    "diz": "como melhorar armas com pedras e onde"
-   },
-   {
-    "url": "https://www.tomsguide.com/how-to/how-to-find-smithing-stones-upgrade-weapons-elden-ring",
-    "diz": "por que concentrar as pedras e onde achar"
-   }
-  ],
-  "procura": "alta",
-  "confianca": "media",
-  "cuidado": "Os resumos da busca não separam qual guia disse 'rende mais que atributo': abrir as páginas antes do roteiro."
- },
- {
-  "id": "nr-reviver",
-  "jogo": "Elden Ring Nightreign",
-  "grupo": "soulslike",
-  "titulo": "Reviva seu amigo batendo nele",
-  "gancho": "Ele caiu. Solta o botão de ajudar e bate nele.",
-  "ideia": "Em Nightreign, o aliado caído tem um círculo roxo, e você o levanta esvaziando esse círculo com ataques. Vale flecha, magia ou martelo, então dá para reviver de longe. Cada queda deixa o círculo mais cheio e muito mais difícil: na terceira, é melhor o grupo todo bater junto.",
-  "cena": "Aliado ajoelhado com o círculo roxo, flechas vindo de longe e gastando os pedaços. Na terceira queda, três pedaços e dois amigos batendo juntos.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://esports.gg/news/gaming/how-to-revive-allies-in-elden-ring-nightreign",
-    "diz": "como reviver aliados atacando"
-   },
-   {
-    "url": "https://www.pcgamer.com/games/rpg/you-arent-just-imagining-things-elden-ring-nightreign-player-confirms-its-6x-harder-to-revive-someone-at-3-bars-when-compared-to-1-because-fromsoftwares-ui-is-basically-lying-to-you",
-    "diz": "três pedaços é cerca de seis vezes mais difícil que um, segundo teste de jogador"
-   }
-  ],
-  "procura": "alta",
-  "confianca": "alta",
-  "cuidado": "'Seis vezes' é medição de jogador: dizer 'muito mais'."
- },
- {
-  "id": "nr-sem-queda",
-  "jogo": "Elden Ring Nightreign",
-  "grupo": "soulslike",
-  "titulo": "Pode pular do penhasco",
-  "gancho": "Seu grupo desceu a pé. Você pulou e chegou primeiro.",
-  "ideia": "Nightreign tirou o dano de queda, mas a mão de quem veio de Elden Ring ainda para na beirada. Pular reto do penhasco é o caminho mais curto, e o pulo na parede ajuda a subir de volta. Só não caia para fora do mapa: aí é morte e perda de nível.",
-  "cena": "Dois jogadores no alto: um contorna a trilha, o outro salta e aterrissa correndo. Relógio da partida no canto e o círculo de fogo fechando.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://beebom.com/does-elden-ring-nightreign-have-fall-damage",
-    "diz": "confirma que não há dano de queda"
-   },
-   {
-    "url": "https://www.videogamer.com/guides/elden-ring-nightreign-character-movement-surge-sprint-wall-jump-spectral-hawk-spiritstream",
-    "diz": "explica corrida rápida, pulo na parede e correntes de ar"
-   }
-  ],
-  "procura": "alta",
-  "confianca": "alta",
-  "cuidado": ""
- },
- {
-  "id": "bb-rally",
-  "jogo": "Bloodborne",
-  "grupo": "soulslike",
-  "titulo": "Apanhou? Bata de volta e recupere a vida",
-  "gancho": "Você levou o golpe e recuou. Acabou de jogar vida fora.",
-  "ideia": "Depois de apanhar, parte da barra fica laranja por um instante. Se você acertar o inimigo antes de ela sumir, recupera um pedaço. O jogo pune o recuo automático e ensina a avançar; mas avançar sem fôlego só aumenta o prejuízo.",
-  "cena": "Barra de vida gigante com a faixa laranja encolhendo. No primeiro caso o caçador recua e a faixa some; no segundo ele corta e ela volta a ficar vermelha.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://bloodborne.wiki.fextralife.com/Rally",
-    "diz": "descreve a vida recuperável e a variação por arma e golpe"
-   },
-   {
-    "url": "https://games.gg/bloodborne/",
-    "diz": "sem escudo, o sistema força a agressão e recuar costuma ser pior"
-   }
-  ],
-  "procura": "media",
-  "confianca": "alta",
-  "cuidado": "Não dar porcentagem: depende da arma e do golpe."
- },
- {
-  "id": "bb-tiro",
-  "jogo": "Bloodborne",
-  "grupo": "soulslike",
-  "titulo": "A pistola não é para matar. É para parar",
-  "gancho": "Seu tiro quase não machuca. Então para que serve a arma?",
-  "ideia": "O tiro na hora certa interrompe o golpe e deixa o inimigo de joelhos para o ataque visceral. Não atire quando ele levanta o braço: espere o golpe estar vindo. Guarde fôlego, porque se errar o tempo você ainda precisa sair do caminho.",
-  "cena": "Fera saltando em câmera lenta, com uma faixa de tempo: cedo, certo, tarde. No certo, som seco, ela cai de joelhos e o caçador entra.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://www.gamesradar.com/bloodborne-tips-guide",
-    "diz": "dicas de base, incluindo o uso da arma para atordoar"
-   },
-   {
-    "url": "https://bloodborne.fandom.com/wiki/Visceral_Attack",
-    "diz": "o ataque visceral pode vir do tiro no tempo certo, do acúmulo de desequilíbrio ou de golpe carregado nas costas"
-   }
-  ],
-  "procura": "media",
-  "confianca": "alta",
-  "cuidado": "As fontes divergem entre 'meio do preparo' e 'logo antes de acertar'. Dizer que muda por inimigo."
- },
- {
-  "id": "bb-passo",
-  "jogo": "Bloodborne",
-  "grupo": "soulslike",
-  "titulo": "Travou a mira? Seu rolamento virou outro",
-  "gancho": "O mesmo botão. Duas esquivas completamente diferentes.",
-  "ideia": "Com a mira solta, o caçador rola. Com a mira travada, ele dá um passo rápido e curto, feito para ficar colado no inimigo. Use o passo na diagonal para atravessar o golpe e sair do lado, e o rolamento quando precisar mesmo de distância.",
-  "cena": "Tela dividida: mesma fera e mesmo botão. À esquerda rolamento longo para fora; à direita passo curto que termina nas costas dela.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://bloodborne.wiki.fextralife.com/Dodge",
-    "diz": "explica o rolamento sem trava e o passo rápido com trava"
-   },
-   {
-    "url": "https://www.techbloat.com/bloodborne-beginner-settings-and-control-tips-for-faster-safer-combat.html",
-    "diz": "recomenda passo na diagonal através do ataque em vez de recuar reto"
-   }
-  ],
-  "procura": "media",
-  "confianca": "media",
-  "cuidado": ""
- },
- {
-  "id": "bb-insight",
-  "jogo": "Bloodborne",
-  "grupo": "soulslike",
-  "titulo": "O monstro sempre esteve ali. Você que não via",
-  "gancho": "Você passou dez vezes por essa igreja. Tinha algo no telhado.",
-  "ideia": "Bloodborne tem um número chamado discernimento, que sobe quando você encontra coisas estranhas. Quanto maior, mais o jogo mostra: criaturas invisíveis aparecem, inimigos ganham golpes novos e sons surgem. É um item de interface que muda o mundo, sem aviso.",
-  "cena": "Mesma igreja com o contador subindo no canto: 0, nada; alto, dedos enormes aparecem agarrados à fachada. Câmera sobe devagar.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://www.thegamer.com/bloodborne-insight-complete-guide/",
-    "diz": "efeitos por faixa de discernimento, incluindo criatura que passa a ser visível"
-   },
-   {
-    "url": "https://www.gamepressure.com/bloodborne/insight/z476e2",
-    "diz": "como ganha, como perde e o que muda no mundo"
-   }
-  ],
-  "procura": "media",
-  "confianca": "alta",
-  "cuidado": "Os números de corte variam por fonte. A criatura também aparece ao avançar a história."
- },
- {
-  "id": "sk-vida-postura",
-  "jogo": "Sekiro",
-  "grupo": "soulslike",
-  "titulo": "Vida cheia, postura não quebra",
-  "gancho": "Você encheu a barra dele. Respirou. E ela esvaziou inteira.",
-  "ideia": "Em Sekiro a postura do inimigo se recupera mais devagar quanto menos vida ele tem. Por isso só defender no começo não rende: primeiro machuque com cortes nas brechas, depois mantenha a pressão para a barra encher e ficar cheia. Vale para você também: vida baixa, postura lenta.",
-  "cena": "Duas barras do chefe em destaque. Com vida cheia, a de postura volta correndo; com metade da vida, quase não volta e o golpe final aparece.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://www.fromsoftware.jp/manual/sekiroshadowsdietwice/stadia/mechanics.html",
-    "diz": "o manual manda reduzir a vida primeiro e depois quebrar a postura"
-   },
-   {
-    "url": "https://support.activision.com/sekiro/articles/sekiro-shadows-die-twice-game-mechanics",
-    "diz": "página oficial explica vida e postura"
-   }
-  ],
-  "procura": "alta",
-  "confianca": "alta",
-  "cuidado": "Limites de 30% e 50% são de fórum: não usar."
- },
- {
-  "id": "sk-segurar-guarda",
-  "jogo": "Sekiro",
-  "grupo": "soulslike",
-  "titulo": "Descansar em Sekiro é ficar de guarda",
-  "gancho": "Você baixou a espada para descansar. Fez o contrário.",
-  "ideia": "Quem vem de Dark Souls solta o escudo para recuperar fôlego. Em Sekiro é o oposto: com a guarda levantada, a sua postura baixa mais rápido. Afaste-se, segure a guarda e ande; só não faça isso sem vida, porque vida baixa deixa a recuperação lenta.",
-  "cena": "Duas telas: em uma ele anda com a espada baixa, na outra com ela erguida. A barra de postura da segunda esvazia primeiro.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://www.gamespot.com/gallery/sekiro-guide-14-best-tips-to-help-you-survive/2900-2656/",
-    "diz": "baixar a guarda atrasa a recuperação; ficar em guarda acelera"
-   },
-   {
-    "url": "https://www.supercheats.com/sekiro-walkthrough-guide/what-is-posture",
-    "diz": "segurar o botão de guarda recupera mais postura"
-   }
-  ],
-  "procura": "alta",
-  "confianca": "alta",
-  "cuidado": ""
- },
- {
-  "id": "sk-apertar-demais",
-  "jogo": "Sekiro",
-  "grupo": "soulslike",
-  "titulo": "Apertar rápido demais te mata em Sekiro",
-  "gancho": "Tec, tec, tec, tec. Cada aperto deixou o próximo mais difícil.",
-  "ideia": "Martelar a defesa parece esperto, mas o jogo encolhe a janela do desvio perfeito quando você aperta em sequência. O resultado é bloqueio comum, que enche a sua postura. Um aperto por golpe, no ritmo da espada dele, funciona melhor que dez.",
-  "cena": "Botão grande na tela com uma faixa verde que encolhe a cada aperto seguido. Depois, um toque por golpe, faixa inteira, faíscas no ritmo.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://sekiroshadowsdietwice.wiki.fextralife.com/Deflection",
-    "diz": "mecânica do desvio e do tempo do botão"
-   },
-   {
-    "url": "https://steamcommunity.com/app/814380/discussions/0/3194740147271400313/",
-    "diz": "jogador descreve que a janela diminui muito quando você repete o botão"
-   }
-  ],
-  "procura": "alta",
-  "confianca": "media",
-  "cuidado": "Achar uma segunda fonte forte para 'a janela encolhe'. O link do Steam apareceu na busca com o final ?l=spanish."
- },
- {
-  "id": "sk-mikiri",
-  "jogo": "Sekiro",
-  "grupo": "soulslike",
-  "titulo": "A lança vem no peito. Vá na direção dela",
-  "gancho": "Símbolo vermelho, lança no peito. Tudo em você quer fugir.",
-  "ideia": "Contra estocada, o contra-ataque Mikiri pede o oposto do instinto: esquivar para a frente, na direção da ponta. Sekiro pisa na lança e a postura do inimigo despenca. O símbolo vermelho também avisa rasteira, que pede pulo, e agarrão, que pede sair do lugar: olhe a arma, não o símbolo.",
-  "cena": "Símbolo vermelho, lança vindo para a câmera, passo à frente e pisão. Depois três silhuetas rápidas: estocada, rasteira, agarrão, cada uma com a resposta.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://sekiroshadowsdietwice.wiki.fextralife.com/Mikiri+Counter",
-    "diz": "esquivar para a frente contra a estocada"
-   },
-   {
-    "url": "https://www.gamepressure.com/sekiro-shadows-die-twice/how-to-use-mikiri-counter/zec074",
-    "diz": "como liberar e como usar"
-   }
-  ],
-  "procura": "alta",
-  "confianca": "alta",
-  "cuidado": "É uma habilidade que precisa ser comprada: avisar."
- },
- {
-  "id": "sk-raio",
-  "jogo": "Sekiro",
-  "grupo": "soulslike",
-  "titulo": "Pegue o raio no ar e devolva",
-  "gancho": "O chefe joga um raio. Você pula, e ele se arrepende.",
-  "ideia": "O raio só te derruba se você levar no chão. No ar, Sekiro segura a eletricidade, e apertar ataque antes de pousar devolve o raio e atordoa o chefe. Pule para cima ou um pouco para a frente; para trás, o contra-ataque pode não alcançar.",
-  "cena": "Genichiro no alto com o arco brilhando. Linha do tempo: pulo, raio no corpo, botão, pouso. O raio volta pela mesma trilha.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://www.gamerevolution.com/guides/518653-sekiro-lightning-reversal-counter-lightning-attacks",
-    "diz": "estar no ar e apertar ataque quando o raio acerta"
-   },
-   {
-    "url": "https://twinfinite.net/guides/sekiro-lightning-reverse-how/",
-    "diz": "passo a passo e onde se aprende a técnica"
+    "url": "https://www.pushsquare.com/guides/the-witcher-3-combat-help-hints-and-advice",
+    "diz": "dicas de combate e esquiva"
    }
   ],
   "procura": "alta",
@@ -564,6 +403,988 @@
   "cuidado": ""
  },
  {
+  "id": "gta6-roupa",
+  "jogo": "GTA 6",
+  "grupo": "popular",
+  "titulo": "A polícia de GTA 6 lembra da sua camisa",
+  "gancho": "Você fugiu, a estrela sumiu. E o policial te reconheceu.",
+  "ideia": "Em GTA 6 a polícia guarda o que viu: roupa, carro, rosto, quem estava com você. Sair do cerco não apaga isso. Trocar de roupa e de carro longe dos olhos tira pedaços da descrição, e voltar ao lugar do crime pode acender tudo de novo.",
+  "cena": "Terceira pessoa na rua, com uma ficha policial se preenchendo na lateral: camisa, carro, parceiro. Ele troca a camisa e uma linha da ficha se apaga.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://beebom.com/gta-6-wanted-system-explained/",
+    "diz": "como a procura funciona e o que os ícones indicam"
+   },
+   {
+    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wanted-system-goes-up-to-6-stars-and-lets-police-track-your-face-your-clothes-and-your-car/",
+    "diz": "a polícia acompanha rosto, roupa e carro"
+   },
+   {
+    "url": "https://www.vice.com/en/article/gta-6-wanted-system-explained/",
+    "diz": "explicação do sistema de procurado"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Jogo recém-lançado: parte dos textos é anterior ao lançamento. Conferir no jogo."
+ },
+ {
+  "id": "mh-corte",
+  "jogo": "Monster Hunter Wilds",
+  "grupo": "rpg",
+  "titulo": "Sua espada quica porque está cega",
+  "gancho": "A lâmina bateu e voltou. O monstro nem piscou.",
+  "ideia": "Cada arma de corte tem um fio que gasta, mostrado por cores. O dano junta o fio com a dureza da parte acertada: lâmina gasta em parte dura quica. Ou você afia, ou mira numa parte mole. Afiar no meio da caça não é perda de tempo, é dano.",
+  "cena": "Martelada na carapaça com faísca e braço voltando. Barra de cor cai de verde para amarelo; ele afia e corta a barriga sem quicar.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://gamewith.net/monster-hunter-wilds/52570",
+    "diz": "cores do fio e multiplicadores"
+   },
+   {
+    "url": "https://mhworld.kiranico.com/guide/damage",
+    "diz": "conta do dano com fio e parte do corpo"
+   },
+   {
+    "url": "https://game8.co/games/Monster-Hunter-Wilds/archives/499631",
+    "diz": "quando o golpe quica"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Armas à distância não têm fio."
+ },
+ {
+  "id": "lop-guarda-recupera",
+  "jogo": "Lies of P",
+  "grupo": "soulslike",
+  "titulo": "Bloqueou e perdeu vida? Dá para pegar de volta",
+  "gancho": "Você bloqueou e a vida caiu assim mesmo. Ela ainda é sua.",
+  "ideia": "Em Lies of P, o bloqueio comum tira um pouco de vida, mas esse pedaço fica guardado. Acerte o inimigo logo em seguida e ele volta. Se bloquear e ficar parado, outro golpe leva embora. Por isso o jogo premia bloquear e responder, não só se esconder atrás da arma.",
+  "cena": "Barra de vida com pedaço claro depois do bloqueio. Pinóquio contra-ataca e o pedaço enche de novo; na outra tela ele espera e perde.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://www.gameskinny.com/tips/lies-of-p-how-to-block-and-guard/",
+    "diz": "bloqueio, vida recuperável e bloqueio perfeito"
+   },
+   {
+    "url": "https://segmentnext.com/lies-of-p-block-parry/",
+    "diz": "como funciona bloquear e aparar no jogo"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "kcd2-mestre",
+  "jogo": "Kingdom Come: Deliverance II",
+  "grupo": "rpg",
+  "titulo": "Não bloqueie. Ataque do lado contrário",
+  "gancho": "A espada vem da direita. A resposta está na esquerda.",
+  "ideia": "O golpe de mestre junta defesa e ataque. Mire do lado oposto ao golpe que está vindo e, quando o escudo verde aparecer, aperte atacar em vez de defender. Você apara e acerta ao mesmo tempo. Um aperto só: apertar várias vezes solta um golpe comum antes da hora.",
+  "cena": "Primeira pessoa, duelo de espada, setas de direção no centro. O golpe vem de um lado, a mira vai para o outro, o escudo verde pisca e sai a resposta.",
+  "camera": "primeira pessoa",
+  "fontes": [
+   {
+    "url": "https://beebom.com/how-to-master-strike-in-kingdom-come-deliverance-2",
+    "diz": "atacar do lado contrário quando o ícone aparece"
+   },
+   {
+    "url": "https://www.gamepressure.com/kingdom-come-deliverance-2/how-to-perform-a-master-strike/z71179e",
+    "diz": "o tempo do escudo verde e como liberar a técnica"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Só funciona com espada e depois do treino com o mestre Tomcat: conferir as duas condições."
+ },
+ {
+  "id": "sk-vida-postura",
+  "jogo": "Sekiro",
+  "grupo": "soulslike",
+  "titulo": "Vida cheia, postura não quebra",
+  "gancho": "Você encheu a barra dele. Respirou. E ela esvaziou inteira.",
+  "ideia": "Em Sekiro a postura do inimigo se recupera mais devagar quanto menos vida ele tem. Por isso só defender no começo não rende: primeiro machuque com cortes nas brechas, depois mantenha a pressão para a barra encher e ficar cheia. Vale para você também: vida baixa, postura lenta.",
+  "cena": "Duas barras do chefe em destaque. Com vida cheia, a de postura volta correndo; com metade da vida, quase não volta e o golpe final aparece.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://www.fromsoftware.jp/manual/sekiroshadowsdietwice/stadia/mechanics.html",
+    "diz": "o manual manda reduzir a vida primeiro e depois quebrar a postura"
+   },
+   {
+    "url": "https://support.activision.com/sekiro/articles/sekiro-shadows-die-twice-game-mechanics",
+    "diz": "página oficial explica vida e postura"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Limites de 30% e 50% são de fórum: não usar."
+ },
+ {
+  "id": "fc-zagueiro",
+  "jogo": "EA FC",
+  "grupo": "popular",
+  "titulo": "Largue o zagueiro",
+  "gancho": "Você puxou o zagueiro para roubar a bola. Gol deles.",
+  "ideia": "Tirar o zagueiro da linha abre exatamente o buraco que o adversário queria. Controle o volante, recue de frente para a bola e deixe a defesa montada. E, perto do atacante, contenha em vez de dar o bote: quem espera obriga o outro a errar.",
+  "cena": "Campo visto da câmera de TV. O zagueiro sai, uma área vermelha se abre atrás dele e o passe entra. Repete com o volante fechando e a linha intacta.",
+  "camera": "lateral",
+  "fontes": [
+   {
+    "url": "https://www.redbull.com/ng-en/ea-sports-fc-26-tips-tricks",
+    "diz": "tirar o zagueiro da linha é um dos maiores erros"
+   },
+   {
+    "url": "https://www.fourfourtwo.com/features/ea-sports-fc-26-10-defending-tips",
+    "diz": "conter em vez de dar o bote"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Fontes do FC 26; a edição atual é a 27. Regra de posição não deve mudar."
+ },
+ {
+  "id": "er-rolar-para-frente",
+  "jogo": "Elden Ring",
+  "grupo": "soulslike",
+  "titulo": "Pare de rolar para trás",
+  "gancho": "Você rolou para longe e o martelo te achou mesmo assim.",
+  "ideia": "Rolar para trás parece seguro, mas muitos golpes avançam e alcançam você quando a proteção já acabou. Rolando para dentro ou para o lado do golpe, a arma passa por você durante a proteção e você sai perto, pronto para bater. Não vale para tudo: há golpes à frente do chefe em que recuar é o certo.",
+  "cena": "Vista de trás e depois de cima: rastro do martelo em arco, com duas setas de rolamento. A de trás termina dentro do arco, a da frente termina nas costas do chefe.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://screenrant.com/dark-souls-remastered-advanced-tips-tricks/",
+    "diz": "rolar para trás é um dos piores usos do rolamento, porque muitos golpes avançam"
+   },
+   {
+    "url": "https://gamegrin.com/articles/elden-ring-margit-the-fell-omen-boss-guide",
+    "diz": "no golpe do martelo, manda correr na direção de Margit e rolar através dele"
+   },
+   {
+    "url": "https://www.pcgamer.com/uk/dark-souls-3-the-ringed-city-demon-prince-boss-guide/",
+    "diz": "contraexemplo: chefe em que alguns golpes pedem recuo e outros pedem lado"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Manter a exceção no texto: 'quase sempre', nunca 'sempre'."
+ },
+ {
+  "id": "ff7-pressao",
+  "jogo": "Final Fantasy VII Rebirth",
+  "grupo": "rpg",
+  "titulo": "Bater mais não atordoa. Pressionar, sim",
+  "gancho": "Você bateu dois minutos e a barra mal mexeu.",
+  "ideia": "A barra de atordoamento anda devagar até o inimigo ficar pressionado. Isso acontece quando você acerta a fraqueza dele ou reage do jeito certo, como esquivar ou bloquear um golpe forte. Só aí os golpes concentrados enchem a barra de verdade, e o dano grande fica para quando ele cair.",
+  "cena": "Barra amarela parada; acerta a fraqueza, aparece o aviso de pressionado e a barra dispara. Contador de tempo compara as duas lutas.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://rpgsite.net/guide/15533-final-fantasy-vii-rebirth-stagger-pressure-guide-quick-tips-for-weakening-foes-getting-them-staggered",
+    "diz": "ciclo de pressionar, atordoar e só então gastar o dano"
+   },
+   {
+    "url": "https://www.gamesradar.com/final-fantasy-7-rebirth-pressure-enemies",
+    "diz": "como pressionar e como achar a fraqueza"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Cada inimigo tem a sua condição; a matéria de análise mostra qual."
+ },
+ {
+  "id": "lop-vermelho",
+  "jogo": "Lies of P",
+  "grupo": "soulslike",
+  "titulo": "O golpe vermelho não quer que você role",
+  "gancho": "Ele brilhou em vermelho. Você rolou. Acertou você do mesmo jeito.",
+  "ideia": "O ataque de fúria, aquele que brilha em vermelho, atravessa rolamento e bloqueio comum. Só há duas saídas: bloquear no instante exato do impacto ou já estar longe quando ele sair. Decida no brilho, não no golpe: ficar no meio-termo é o que mata.",
+  "cena": "Chefe brilhando em vermelho e o chão marcado com o alcance. Três tentativas: rolar, sair do alcance e bloquear no impacto, com faísca.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://www.escapistmagazine.com/how-to-perfect-guard-in-lies-of-p/",
+    "diz": "o bloqueio perfeito como resposta ao ataque de fúria"
+   },
+   {
+    "url": "https://www.destructoid.com/how-to-parry-in-lies-of-p-parry-guide/",
+    "diz": "guia de bloqueio perfeito no jogo"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "media",
+  "cuidado": "Conferir se atualização ou a expansão mudou a regra do rolamento contra a fúria."
+ },
+ {
+  "id": "zelda-triangulo",
+  "jogo": "Zelda: Breath of the Wild",
+  "grupo": "popular",
+  "titulo": "A montanha está te enganando",
+  "gancho": "Você ia para a torre. Vinte minutos depois, está pescando.",
+  "ideia": "Não é falta de foco, é projeto. A equipe do jogo espalhou formas de triângulo no terreno: elas dão a escolha de subir ou dar a volta e escondem o que há atrás. Você contorna uma colina, algo aparece, e o caminho muda sozinho. O mapa te guia sem seta nenhuma.",
+  "cena": "Link andando com a câmera nas costas; contornos de triângulo se desenham sobre os morros. Ao dar a volta em cada um, uma torre ou acampamento surge.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://80.lv/articles/the-design-secrets-of-breath-of-the-wild/",
+    "diz": "a regra do triângulo contada pela equipe"
+   },
+   {
+    "url": "https://www.nintendolife.com/news/2017/10/zelda_breath_of_the_wilds_ingenious_design_is_all_about_triangles_apparently",
+    "diz": "resumo da palestra sobre os triângulos"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "A palestra foi na CEDEC 2017, no Japão."
+ },
+ {
+  "id": "d4-soma-multiplica",
+  "jogo": "Diablo 4",
+  "grupo": "rpg",
+  "titulo": "Seu item de mais 50% não dá mais 50%",
+  "gancho": "Mais 50% de dano. E o monstro nem sentiu.",
+  "ideia": "Existem dois tipos de bônus. Os marcados com [+] caem todos num mesmo saco e se somam; se o saco já está cheio, mais um pouco quase não aparece. Os marcados com [x] multiplicam tudo. Ligue as informações avançadas nas opções e compare o sinal antes do número.",
+  "cena": "Balde onde caem moedas [+] e mal sobe o nível; ao lado, uma alavanca [x] que dobra a pilha inteira. Depois, vista de cima com os números de dano.",
+  "camera": "de cima",
+  "fontes": [
+   {
+    "url": "https://maxroll.gg/d4/getting-started/damage-for-beginners",
+    "diz": "diferença entre somar e multiplicar, para iniciantes"
+   },
+   {
+    "url": "https://mobalytics.gg/blog/diablo-4/damage-buckets-deep-dive/",
+    "diz": "como os grupos de dano funcionam"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Quais atributos entram em cada grupo muda por temporada: explicar só a regra."
+ },
+ {
+  "id": "sk-mikiri",
+  "jogo": "Sekiro",
+  "grupo": "soulslike",
+  "titulo": "A lança vem no peito. Vá na direção dela",
+  "gancho": "Símbolo vermelho, lança no peito. Tudo em você quer fugir.",
+  "ideia": "Contra estocada, o contra-ataque Mikiri pede o oposto do instinto: esquivar para a frente, na direção da ponta. Sekiro pisa na lança e a postura do inimigo despenca. O símbolo vermelho também avisa rasteira, que pede pulo, e agarrão, que pede sair do lugar: olhe a arma, não o símbolo.",
+  "cena": "Símbolo vermelho, lança vindo para a câmera, passo à frente e pisão. Depois três silhuetas rápidas: estocada, rasteira, agarrão, cada uma com a resposta.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://sekiroshadowsdietwice.wiki.fextralife.com/Mikiri+Counter",
+    "diz": "esquivar para a frente contra a estocada"
+   },
+   {
+    "url": "https://www.gamepressure.com/sekiro-shadows-die-twice/how-to-use-mikiri-counter/zec074",
+    "diz": "como liberar e como usar"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "É uma habilidade que precisa ser comprada: avisar."
+ },
+ {
+  "id": "mario-1-1",
+  "jogo": "Super Mario Bros.",
+  "grupo": "popular",
+  "titulo": "A primeira fase é uma aula disfarçada",
+  "gancho": "Ninguém te ensinou a pular. Mas você aprendeu em dez segundos.",
+  "ideia": "A fase 1-1 foi desenhada para ensinar sem texto. Um inimigo sozinho vem na sua direção e obriga a pular. Mais à frente, há um buraco com fundo antes do buraco que mata: você treina sem risco e depois faz valendo. Cada peça está ali para uma lição.",
+  "cena": "Vista lateral da fase passando devagar, com um balão de lição sobre cada ponto: primeiro inimigo, bloco, buraco com fundo, buraco de verdade.",
+  "camera": "lateral",
+  "fontes": [
+   {
+    "url": "https://en.wikipedia.org/wiki/World_1-1",
+    "diz": "fase feita por Miyamoto para apresentar o jogo a novatos"
+   },
+   {
+    "url": "https://www.gamerevolution.com/features/362525-perfect-level-super-mario-bros-world-1-1-changed-everything",
+    "diz": "análise da fase e do primeiro inimigo"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "A ordem dos buracos veio de um site fraco: conferir no mapa da fase."
+ },
+ {
+  "id": "ss-cura",
+  "jogo": "Hollow Knight: Silksong",
+  "grupo": "soulslike",
+  "titulo": "Cure no ar, não no chão",
+  "gancho": "Você parou no chão para se curar. O chefe agradeceu.",
+  "ideia": "A cura de Silksong é tudo ou nada: gasta a seda e devolve três máscaras de uma vez. Se você apanha no meio, perde a seda e a cura. Só que ela também funciona no ar, então subir acima do chefe cria uma brecha que o chão não dá.",
+  "cena": "Vista lateral: no chão o chefe interrompe e o carretel de seda esvazia; depois ela pula, se enrola em seda acima dele e três máscaras voltam.",
+  "camera": "lateral",
+  "fontes": [
+   {
+    "url": "https://game8.co/games/Hollow-Knight-Silksong/archives/546412",
+    "diz": "a cura consome a seda e se perde se for interrompida"
+   },
+   {
+    "url": "https://www.sportskeeda.com/esports/how-heal-hollow-knight-silksong",
+    "diz": "como curar e uso no ar durante chefes"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "media",
+  "cuidado": "As fontes divergem sobre perder também uma máscara na interrupção. A crista usada muda a cura."
+ },
+ {
+  "id": "poe2-resistencia",
+  "jogo": "Path of Exile 2",
+  "grupo": "rpg",
+  "titulo": "De 50 para 75 é metade do dano",
+  "gancho": "25 pontos parecem pouco. É o dobro de vida.",
+  "ideia": "Com 50% de resistência, um golpe de fogo de mil machuca 500. Com 75%, 250. Os últimos pontos valem muito mais que os primeiros, porque o que conta é o que passa. E a campanha tira resistência com o avanço, então quem estava no limite deixa de estar sem perceber.",
+  "cena": "Vista de cima: a mesma bola de fogo em dois personagens, com mil saindo e 500 e 250 chegando. Escudo de porcentagem vai perdendo pedaços a cada ato.",
+  "camera": "de cima",
+  "fontes": [
+   {
+    "url": "https://mobalytics.gg/poe-2/guides/resistances",
+    "diz": "resistências, limite e perdas ao longo da campanha"
+   },
+   {
+    "url": "https://maxroll.gg/poe2/getting-started/defence-guide",
+    "diz": "guia de defesa para iniciantes"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "A conta é nossa e fecha. Conferir a penalidade por ato na versão atual."
+ },
+ {
+  "id": "er-postura",
+  "jogo": "Elden Ring",
+  "grupo": "soulslike",
+  "titulo": "O chefe tem uma barra que você não vê",
+  "gancho": "Do nada o chefe ajoelhou. Você sabe o que você fez?",
+  "ideia": "Além da vida, o inimigo tem uma barra de equilíbrio escondida. Golpes fortes carregados e ataques no pulo tiram muito dela; quando zera, ele cai e abre o golpe crítico. O detalhe é que ela se enche de novo se você passa alguns segundos sem acertar, então recuar demais joga o esforço fora.",
+  "cena": "Barra amarela inventada por nós aparece sobre o chefe e desce a cada golpe forte. O jogador foge, a barra sobe de volta. Na segunda tentativa ele mantém a pressão e o chefe ajoelha.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://eldenring.wiki.gg/wiki/Stance",
+    "diz": "descreve o equilíbrio escondido e o golpe crítico quando ele quebra"
+   },
+   {
+    "url": "https://steamcommunity.com/app/1245620/discussions/0/3729575042620520686/",
+    "diz": "jogadores descrevem que o equilíbrio volta rápido depois de alguns segundos sem levar dano"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "O tempo de 6 segundos vem de fórum: dizer 'alguns segundos'."
+ },
+ {
+  "id": "val-passos",
+  "jogo": "Valorant",
+  "grupo": "popular",
+  "titulo": "O círculo que te entrega",
+  "gancho": "Ninguém te viu. Mas eles ouviram você chegar.",
+  "ideia": "No Valorant, um círculo fino aparece em volta de você no mapa quando corre: é até onde os seus passos chegam. Inimigo dentro dele escuta. Longe, corra à vontade; quando a área em que ele pode estar entra no círculo, passe a andar. Andar sempre só te atrasa.",
+  "cena": "Mapa pequeno ampliado, círculo pulsando a cada passo. Ele toca o ponto vermelho e o inimigo vira. Na segunda vez, o jogador anda antes de tocar.",
+  "camera": "primeira pessoa",
+  "fontes": [
+   {
+    "url": "https://win.gg/news/the-mystery-behind-the-sound-circle-in-valorant-revealed/",
+    "diz": "o que é o círculo de som no mapa"
+   },
+   {
+    "url": "https://earlygame.com/which-sounds-can-your-enemies-hear-in-valorant",
+    "diz": "quais sons o inimigo escuta"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Não dizer metros."
+ },
+ {
+  "id": "lop-cabo",
+  "jogo": "Lies of P",
+  "grupo": "soulslike",
+  "titulo": "Troque o cabo e a arma vira outra",
+  "gancho": "A lâmina é a mesma. O golpe é outro. O segredo está na mão.",
+  "ideia": "Quase toda arma comum de Lies of P se desmonta. A lâmina traz o dano; o cabo decide os movimentos e com qual atributo ela cresce. Gostou de uma lâmina pesada, mas não do jeito lento? Teste em outro cabo antes de abandonar a arma.",
+  "cena": "Mesa de oficina com lâminas e cabos se encaixando como peças. A mesma lâmina em dois cabos faz dois golpes diferentes contra o boneco.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://kotaku.com/lies-of-p-weapon-customization-blade-handle-crank-1850854588",
+    "diz": "a lâmina define o dano; o cabo, os movimentos e o atributo"
+   },
+   {
+    "url": "https://www.ginx.tv/en/weapon-assembly",
+    "diz": "o cabo dita os movimentos e a escala; a lâmina, ataque e defesa"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "A Prima Games diz o contrário sobre os movimentos; Kotaku e GINX concordam entre si. Armas de chefe não desmontam: conferir."
+ },
+ {
+  "id": "rpg-pocao",
+  "jogo": "RPGs em geral",
+  "grupo": "rpg",
+  "titulo": "Você zerou o jogo com 99 poções",
+  "gancho": "Chefe final morto. E a mochila cheia de elixir guardado.",
+  "ideia": "Guardar o item bom para depois é medo de perder o que não volta. O nosso cérebro trata gastar como prejuízo, mesmo quando o prejuízo maior é morrer e repetir a luta. Alguns jogos resolvem com frasco que recarrega. Teste: use um item raro em todo chefe e veja quantos sobram.",
+  "cena": "Mochila em pixel art abarrotada com teia de aranha nos frascos. Ao lado, frasco que enche de novo na fogueira. Tela de fim com o contador de itens nunca usados.",
+  "camera": "turnos",
+  "fontes": [
+   {
+    "url": "https://bottomfeeder.substack.com/p/understanding-the-player-brain-pt",
+    "diz": "designer liga o acúmulo ao medo de perda e cita poções que recarregam"
+   },
+   {
+    "url": "https://www.rpgfan.com/feature/im-saving-it-for-later-and-other-tales-of-item-hoarding",
+    "diz": "relatos de quem guarda itens raros até o fim"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "É explicação de designers, não estudo controlado: não dizer 'a ciência provou'."
+ },
+ {
+  "id": "sk-raio",
+  "jogo": "Sekiro",
+  "grupo": "soulslike",
+  "titulo": "Pegue o raio no ar e devolva",
+  "gancho": "O chefe joga um raio. Você pula, e ele se arrepende.",
+  "ideia": "O raio só te derruba se você levar no chão. No ar, Sekiro segura a eletricidade, e apertar ataque antes de pousar devolve o raio e atordoa o chefe. Pule para cima ou um pouco para a frente; para trás, o contra-ataque pode não alcançar.",
+  "cena": "Genichiro no alto com o arco brilhando. Linha do tempo: pulo, raio no corpo, botão, pouso. O raio volta pela mesma trilha.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://www.gamerevolution.com/guides/518653-sekiro-lightning-reversal-counter-lightning-attacks",
+    "diz": "estar no ar e apertar ataque quando o raio acerta"
+   },
+   {
+    "url": "https://twinfinite.net/guides/sekiro-lightning-reverse-how/",
+    "diz": "passo a passo e onde se aprende a técnica"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "gi-ordem",
+  "jogo": "Genshin Impact",
+  "grupo": "popular",
+  "titulo": "Mesmos elementos, ordem errada, menos dano",
+  "gancho": "Fogo e água. Você usou os dois, e bateu menos.",
+  "ideia": "Quem dá o golpe final da reação manda no resultado. Água batendo em alvo com fogo dobra o dano; fogo batendo em alvo com água multiplica por um e meio. Com gelo e fogo, o dobro é do fogo. Então aplique primeiro o elemento fraco e termine com o personagem que bate forte.",
+  "cena": "Inimigo com um símbolo de elemento sobre a cabeça. Duas ordens lado a lado, a troca de personagem no meio, e os números de dano subindo em tamanhos diferentes.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://library.keqingmains.com/combat-mechanics/elemental-effects/amplifying-reactions",
+    "diz": "2 vezes e 1,5 vez conforme o elemento que dispara"
+   },
+   {
+    "url": "https://dotesports.com/genshin-impact/guides/elemental-reactions-explainer",
+    "diz": "tabela das reações e dos multiplicadores"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "A ordem de 1,5 pode ser mais fácil de repetir: não dizer que está sempre errada."
+ },
+ {
+  "id": "cd-bloqueio",
+  "jogo": "Crimson Desert",
+  "grupo": "rpg",
+  "titulo": "Segurar o bloqueio deixa você sem saída",
+  "gancho": "Você segurou o escudo. O chefe esperou seu fôlego acabar.",
+  "ideia": "Em Crimson Desert, segurar a defesa vai comendo o fôlego. Quando o golpe pesado chega, não sobra nada para esquivar. Bloqueie em toques curtos, descubra quantos golpes cabem na sua barra e deixe sempre o preço de uma esquiva guardado.",
+  "cena": "Barra de fôlego secando sob uma chuva de golpes leves; o golpe pesado vem e o botão de esquiva aparece apagado. Repete com bloqueios curtos.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://allthings.how/crimson-deserts-kailok-the-hornsplitter-a-block-and-punish-boss-fight/",
+    "diz": "luta em que bloquear e guardar fôlego é o centro"
+   },
+   {
+    "url": "https://www.gfinityesports.com/article/how-to-beat-hornsplitter-in-crimson-desert",
+    "diz": "guia do mesmo chefe, com o cuidado com o fôlego"
+   },
+   {
+    "url": "https://gamertagmythras.com/blog/crimson-desert/crimson-desert-combat-guide",
+    "diz": "guia de combate com fôlego, bloqueio e aparada"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "media",
+  "cuidado": "O fato apareceu em mais de um resultado, mas o resumo da busca não separa qual página diz o quê: abrir antes do roteiro."
+ },
+ {
+  "id": "er-contra-guarda",
+  "jogo": "Elden Ring",
+  "grupo": "soulslike",
+  "titulo": "O escudo também ataca, e quase ninguém usa",
+  "gancho": "Você bloqueia, recua e espera. E se bloquear já fosse o ataque?",
+  "ideia": "Logo depois de bloquear, aperte o ataque forte: sai um contra-ataque que machuca e desequilibra o inimigo. É mais fácil que aparar, porque não precisa acertar o instante exato do golpe. O preço é o fôlego: se ele acabar no bloqueio, você apanha, então use contra golpes leves e fuja dos pesados.",
+  "cena": "Close no escudo recebendo a pancada, faísca, e a espada saindo na resposta. Barra verde de fôlego grande embaixo, mostrando um caso com sobra e outro zerando.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://wccftech.com/elden-ring-guard-counters-and-how-to-use-them/",
+    "diz": "explica como fazer o contra-ataque de guarda"
+   },
+   {
+    "url": "https://www.nme.com/features/how-elden-rings-guard-counters-act-as-a-stepping-stone-to-parrying-3277906",
+    "diz": "mostra o contra-ataque como degrau para aprender a aparar"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "'Quase ninguém usa' é força de expressão: trocar se soar como dado."
+ },
+ {
+  "id": "bg3-altura",
+  "jogo": "Baldur's Gate 3",
+  "grupo": "rpg",
+  "titulo": "Suba na caixa antes de atirar",
+  "gancho": "Você errou de novo. O inimigo estava em cima, você embaixo.",
+  "ideia": "Atacar de cima soma pontos na rolagem do dado; de baixo, tira. Não é a mesma coisa que ter vantagem, que é rolar dois dados e ficar com o maior: dá para juntar os dois. Antes de gastar a magia boa, gaste o movimento para subir.",
+  "cena": "Vista de cima do campo em turnos, dado de vinte lados girando na tela. O mesmo arqueiro atira do chão e depois do telhado, com o bônus aparecendo ao lado do dado.",
+  "camera": "de cima",
+  "fontes": [
+   {
+    "url": "https://gamertagmythras.com/blog/baldurs-gate-3/baldurs-gate-3-high-ground-guide",
+    "diz": "terreno alto dá um bônus fixo e não é vantagem"
+   },
+   {
+    "url": "https://www.gamesradar.com/baldurs-gate-3-disadvantage-advantage",
+    "diz": "vantagem: rolar dois dados e usar o maior"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "media",
+  "cuidado": "Muitos guias tratam altura como vantagem. O valor de +2 tem uma fonte só: confirmar antes de falar o número."
+ },
+ {
+  "id": "cr-elixir",
+  "jogo": "Clash Royale",
+  "grupo": "popular",
+  "titulo": "Você perde antes de a carta cair",
+  "gancho": "Você gastou dez de elixir num ataque. Ele defendeu com quatro.",
+  "ideia": "Clash Royale é uma troca de moeda. Responder uma carta cara com uma barata deixa você com sobra, e a sobra vira o próximo ataque. Jogar tudo de uma vez dá a ele a mesma chance. Tente contar o elixir do outro: quando ele acabou de gastar muito, é a sua hora.",
+  "cena": "Arena vista de cima, duas barras roxas nas laterais. Cada carta desconta da barra; a diferença aparece no meio como placar e depois vira um ataque.",
+  "camera": "de cima",
+  "fontes": [
+   {
+    "url": "https://sportskeeda.com/esports/how-maintain-positive-elixir-trades-clash-royale",
+    "diz": "o que é a troca positiva de elixir"
+   },
+   {
+    "url": "https://dignitas.gg/articles/news/clash-royale/12507/top-5-mistakes-in-clash-royale-with-trainer-diputs",
+    "diz": "gastar demais num ataque é um dos principais erros"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Não citar custo de cartas específicas, que pode mudar."
+ },
+ {
+  "id": "lop-barra-branca",
+  "jogo": "Lies of P",
+  "grupo": "soulslike",
+  "titulo": "A barra ficou branca. Você tem segundos",
+  "gancho": "A vida dele brilhou em branco. E você continuou batendo fraco.",
+  "ideia": "O contorno branco na barra de vida quer dizer que o inimigo está a um golpe de cair. Mas ataque normal não serve: precisa de um golpe forte carregado antes que o branco suma. Já comece a carregar na brecha certa, porque se demorar, a barra volta ao normal.",
+  "cena": "Barra do chefe com borda branca piscando e um relógio. Primeiro o jogador dá golpes leves e a borda some; depois carrega, acerta e ele tomba.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://twinfinite.net/guides/how-to-stagger-enemies-for-fatal-strikes-in-lies-of-p/",
+    "diz": "como desequilibrar para o golpe fatal"
+   },
+   {
+    "url": "https://samurai-gamers.com/lies-of-p/fatal-attack-guide/",
+    "diz": "condições do golpe fatal e do estado atordoado"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "e33-esquiva-primeiro",
+  "jogo": "Clair Obscur: Expedition 33",
+  "grupo": "rpg",
+  "titulo": "Esquive primeiro. Apare depois",
+  "gancho": "Você tenta aparar tudo e morre no segundo golpe.",
+  "ideia": "Aparar paga melhor, mas a janela é apertada. A esquiva perdoa mais, e tem um segredo: quando aparece 'perfeito' na esquiva, aquele era também o tempo da aparada. Use a esquiva como treino; quando o perfeito vier sempre, troque o botão.",
+  "cena": "Tela de turno com a linha do tempo do golpe: faixa larga da esquiva, faixa fina no meio para a aparada. O aviso de perfeito acende na mesma faixa fina.",
+  "camera": "turnos",
+  "fontes": [
+   {
+    "url": "https://automaton-media.com/en/tips/clair-obscur-expedition-33-how-to-get-the-hang-of-dodges-parries-jumps-and-gradient-counters/",
+    "diz": "tempo da esquiva perfeita, da aparada e do contra-ataque"
+   },
+   {
+    "url": "https://wccftech.com/how-to/clair-obscur-expedition-33-how-to-parry-consistently/",
+    "diz": "aprender o ritmo pela esquiva, que é mais tolerante"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "bb-rally",
+  "jogo": "Bloodborne",
+  "grupo": "soulslike",
+  "titulo": "Apanhou? Bata de volta e recupere a vida",
+  "gancho": "Você levou o golpe e recuou. Acabou de jogar vida fora.",
+  "ideia": "Depois de apanhar, parte da barra fica laranja por um instante. Se você acertar o inimigo antes de ela sumir, recupera um pedaço. O jogo pune o recuo automático e ensina a avançar; mas avançar sem fôlego só aumenta o prejuízo.",
+  "cena": "Barra de vida gigante com a faixa laranja encolhendo. No primeiro caso o caçador recua e a faixa some; no segundo ele corta e ela volta a ficar vermelha.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://bloodborne.wiki.fextralife.com/Rally",
+    "diz": "descreve a vida recuperável e a variação por arma e golpe"
+   },
+   {
+    "url": "https://games.gg/bloodborne/",
+    "diz": "sem escudo, o sistema força a agressão e recuar costuma ser pior"
+   }
+  ],
+  "procura": "media",
+  "confianca": "alta",
+  "cuidado": "Não dar porcentagem: depende da arma e do golpe."
+ },
+ {
+  "id": "arc-ombro",
+  "jogo": "ARC Raiders",
+  "grupo": "popular",
+  "titulo": "Troque de ombro antes da esquina",
+  "gancho": "Você olhou a esquina sem aparecer. Ou achou que não.",
+  "ideia": "Em ARC Raiders a câmera pode ficar no ombro direito ou no esquerdo, e um botão troca. Use o ombro do lado aberto da parede: a câmera vê a esquina e o corpo fica atrás. Com o ombro errado, você sai inteiro para enxergar a mesma coisa.",
+  "cena": "Corredor em terceira pessoa: a câmera pula de um ombro para o outro e a área visível aparece pintada. Vista de cima mostra quanto do corpo ficou exposto.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://allthings.how/arc-raiders-shoulder-swap-keyboard-and-controller-controls",
+    "diz": "como trocar o ombro e o que muda na visão"
+   },
+   {
+    "url": "https://leprestore.com/guides/arc-raiders/combat-tactics-pvpve/",
+    "diz": "usar o ombro do lado da abertura para ver a esquina"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "media",
+  "cuidado": "O botão do controle só apareceu em um site: conferir nas opções. A segunda fonte é site de loja."
+ },
+ {
+  "id": "er-pular-onda",
+  "jogo": "Elden Ring",
+  "grupo": "soulslike",
+  "titulo": "Tem golpe que não se rola. Se pula",
+  "gancho": "Você rolou certinho no pisão do Godfrey. E morreu mesmo assim.",
+  "ideia": "Ondas de choque correm pelo chão e duram mais que a proteção do rolamento. A resposta é o pulo: no ar, a onda passa por baixo. Para o pisão do Godfrey, o momento é quando o pé toca o chão, e ainda dá para cair batendo.",
+  "cena": "Arena vista por trás do jogador, pé gigante descendo e anel de poeira se abrindo. Primeiro ele rola e o anel o pega; depois pula e o anel passa embaixo.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://gamespot.com/articles/elden-ring-how-to-beat-godfrey-first-elden-lord/1100-6503471/",
+    "diz": "rolar não evita o dano em área do pisão; é preciso pular quando o pé bate"
+   },
+   {
+    "url": "https://primagames.com/gaming/elden-ring-how-to-beat-godfrey-hoarah-loux",
+    "diz": "na segunda fase, pular o primeiro tremor e atacar no pulo durante o segundo"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Alguns jogadores conseguem rolar certas ondas: falar deste golpe, não de todos."
+ },
+ {
+  "id": "pk-mesmo-tipo",
+  "jogo": "Pokémon",
+  "grupo": "rpg",
+  "titulo": "O golpe fraco que bate mais que o forte",
+  "gancho": "O golpe tem número maior e tirou menos vida. Por quê?",
+  "ideia": "Quando o golpe é do mesmo tipo do Pokémon, ganha uma vez e meia de força. Se ainda for forte contra o alvo, dobra; e se o alvo tiver dois tipos com a mesma fraqueza, quadruplica. Por isso escolher pela tabela costuma ganhar de escolher pelo maior número.",
+  "cena": "Dois golpes na tela com números 90 e 70. Selos de 1,5 e 2 colam no menor e ele passa do maior. A barra do rival cai de uma vez.",
+  "camera": "turnos",
+  "fontes": [
+   {
+    "url": "https://bulbapedia.bulbagarden.net/wiki/Same-type_attack_bonus",
+    "diz": "bônus de mesmo tipo, 1,5 nos jogos principais"
+   },
+   {
+    "url": "https://gamerant.com/pokemon-everything-about-same-type-attack-bonus-stab/",
+    "diz": "explica o bônus e como combina com fraqueza"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Em GO o bônus é menor."
+ },
+ {
+  "id": "nioh-pulso",
+  "jogo": "Nioh 3",
+  "grupo": "soulslike",
+  "titulo": "O fôlego que você gastou ainda está no ar",
+  "gancho": "Você atacou e ficou sem fôlego. Ele ainda está em volta de você.",
+  "ideia": "Depois de cada golpe, luzes azuis se juntam no corpo do samurai. Apertar o botão nesse instante devolve boa parte do fôlego gasto: é o pulso de ki. Quem não usa luta sempre cansado; quem usa ataca, pulsa e ataca de novo.",
+  "cena": "Luzes azuis convergindo para o samurai com um anel de tempo. Aperta cedo, volta pouco; aperta no fechamento, a barra enche quase toda.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://gamesradar.com/nioh-2-ki-pulse-guard-dodge-explained",
+    "diz": "explica o pulso, a guarda e a esquiva"
+   },
+   {
+    "url": "https://www.pcgamer.com/games/action/i-hated-nioh-3s-samurai-style-until-i-discovered-one-easy-to-find-upgrade-that-helped-me-learn-to-love-the-art-of-the-ki-pulse",
+    "diz": "o pulso no estilo samurai de Nioh 3"
+   }
+  ],
+  "procura": "media",
+  "confianca": "alta",
+  "cuidado": "Em Nioh 3 o pulso é do estilo samurai; no ninja não existe."
+ },
+ {
+  "id": "mc-critico",
+  "jogo": "Minecraft",
+  "grupo": "popular",
+  "titulo": "Bata caindo, não subindo",
+  "gancho": "Dois jogadores, a mesma espada. Um bate bem mais forte.",
+  "ideia": "O golpe crítico sai quando você acerta na descida do pulo, e dá metade a mais de dano. Bater na subida não conta. Na versão Java, correr também cancela, e a barra de ataque precisa estar quase cheia: pule, espere cair, e bata uma vez.",
+  "cena": "Arco do pulo desenhado na tela, subida em cinza e descida em dourado. A mesma pancada em cada ponto, com as estrelinhas do crítico só na descida.",
+  "camera": "primeira pessoa",
+  "fontes": [
+   {
+    "url": "https://minecraft.fandom.com/wiki/Damage",
+    "diz": "acertar caindo causa 150% do dano"
+   },
+   {
+    "url": "https://www.mc-mod.net/how-to-calculate-critical-hit-damage-requirements/",
+    "diz": "condições: cair, não correr, barra de ataque carregada"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "As regras de correr e da barra são da Java; no celular e consoles muda."
+ },
+ {
+  "id": "wk-sem-escudo",
+  "jogo": "Black Myth: Wukong",
+  "grupo": "soulslike",
+  "titulo": "Este jogo não tem escudo. Tem coisa melhor",
+  "gancho": "Você procurou o botão de defesa. Ele não existe.",
+  "ideia": "Wukong começa sem bloqueio e sem aparar: a defesa é esquivar. O mais perto disso está na postura de esmagar: gastar um ponto de foco para soltar o golpe forte bem na hora em que o inimigo bate, atravessando o ataque dele. Precisa ser antes do impacto e no meio do combo leve.",
+  "cena": "Lista de botões com o espaço da defesa vazio. Depois o bastão girando no instante do golpe do chefe, que passa por dentro sem ferir.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://www.gamepressure.com/black-myth-wu-kong/combat-system/z211583",
+    "diz": "não há ação básica de bloquear ou aparar; o combate depende da esquiva"
+   },
+   {
+    "url": "https://dexerto.com/gaming/how-to-use-resolute-counterflow-skill-in-black-myth-wukong-2873198",
+    "diz": "como usar o golpe que atravessa o ataque inimigo"
+   }
+  ],
+  "procura": "media",
+  "confianca": "alta",
+  "cuidado": "Alguns jogadores dizem que falha contra certos chefes. Existem outras magias defensivas, como virar pedra."
+ },
+ {
+  "id": "mh-mergulho",
+  "jogo": "Monster Hunter Wilds",
+  "grupo": "rpg",
+  "titulo": "O mergulho ridículo que salva a caçada",
+  "gancho": "Ele se joga no chão como um super-herói. E sobrevive.",
+  "ideia": "Correndo para longe do monstro, com ele nas suas costas, o botão de rolar vira um mergulho. Ele tem uma proteção bem mais longa que o rolamento comum. O preço vem depois: você fica no chão, indefeso, até levantar. Guarde para o golpe enorme, não para qualquer patada.",
+  "cena": "Caçador correndo em direção à câmera, monstro cobrindo o céu atrás. Mergulho, explosão passa por cima, e o tempo que ele leva para levantar contado na tela.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://kotaku.com/monster-hunter-wilds-mhw-diving-defense-roll-1851785410",
+    "diz": "o mergulho como defesa e o seu custo"
+   },
+   {
+    "url": "https://automaton-media.com/en/tips/monster-hunter-wilds-how-to-do-a-superman-dive/",
+    "diz": "como fazer: correr para longe e esquivar"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "des-tendencia",
+  "jogo": "Demon's Souls",
+  "grupo": "soulslike",
+  "titulo": "Morrer aqui deixa o mundo mais difícil",
+  "gancho": "Cada vez que você morre inteiro, o mundo piora um pouco.",
+  "ideia": "Demon's Souls tem um humor escondido em cada mundo. Morrer com o corpo inteiro empurra aquele mundo para o escuro: inimigos mais fortes, embora paguem mais almas. Morrer em forma de alma não muda nada, então veteranos perdem o corpo de propósito no Nexus antes de explorar.",
+  "cena": "Portal com um medidor que vai do branco ao preto. A cada morte com corpo ele escurece e o cavaleiro do corredor cresce; em forma de alma, nada muda.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://gamespot.com/articles/demons-souls-remake----world-tendency-explained/1100-6484521/",
+    "diz": "morrer com corpo escurece o mundo; em alma, não"
+   },
+   {
+    "url": "https://www.pushsquare.com/guides/demons-souls-what-are-soul-form-and-human-form",
+    "diz": "explica forma de alma e forma humana"
+   }
+  ],
+  "procura": "media",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "lol-congelar",
+  "jogo": "League of Legends",
+  "grupo": "popular",
+  "titulo": "A rota que mais dói é a que não anda",
+  "gancho": "Ele não te matou nenhuma vez. E você está sem ouro.",
+  "ideia": "Congelar é segurar as tropas paradas perto da sua torre, sem deixá-las entrar. Você só dá o último golpe e mantém algumas a mais do lado inimigo. Aí o adversário precisa vir longe da torre dele para pegar ouro, exposto. O preço: você fica preso ali cuidando.",
+  "cena": "Rota vista de cima com as tropas empatadas num ponto. O inimigo entra na área vermelha para farmar e recua sem ouro. Contador de ouro dos dois.",
+  "camera": "de cima",
+  "fontes": [
+   {
+    "url": "https://dignitas.gg/articles/blogs/League-of-Legends/14269/wave-management-guide-for-lol",
+    "diz": "guia de controle de rota"
+   },
+   {
+    "url": "https://metabot.gg/en/league/guides/wave-management-freezing-slow-push",
+    "diz": "como congelar e quando empurrar devagar"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "sky-nivel",
+  "jogo": "Skyrim",
+  "grupo": "rpg",
+  "titulo": "Você ficou mais fraco subindo de nível",
+  "gancho": "Você passou o dia fazendo adaga. Agora o bandido te mata.",
+  "ideia": "Em Skyrim qualquer habilidade sobe o seu nível: ferraria, lábia, abrir fechadura. E boa parte dos inimigos cresce com o seu nível, não com a sua força. Subir só ofícios traz inimigos fortes para um herói que ainda bate fraco. Misture: para cada ofício, algo de combate.",
+  "cena": "Primeira pessoa na bigorna, nível subindo no canto. Corte: o bandido da estrada cresce a cada número enquanto a espada do jogador continua igual.",
+  "camera": "primeira pessoa",
+  "fontes": [
+   {
+    "url": "https://gamesradar.com/games/the-elder-scrolls/skyrim-player-shocked-to-find-theyve-spent-10-years-hating-the-rpgs-combat-all-because-theyve-been-accidentally-abusing-the-levelling-system-this-whole-time",
+    "diz": "habilidades fora do combate também aumentam a força dos inimigos"
+   },
+   {
+    "url": "https://steamcommunity.com/app/489830/discussions/0/3379410661788347423",
+    "diz": "discussão de jogadores sobre níveis e inimigos"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "media",
+  "cuidado": "Nem todo inimigo acompanha sem limite: áreas têm mínimo e máximo. Conferir na UESP."
+ },
+ {
+  "id": "nr-reviver",
+  "jogo": "Elden Ring Nightreign",
+  "grupo": "soulslike",
+  "titulo": "Reviva seu amigo batendo nele",
+  "gancho": "Ele caiu. Solta o botão de ajudar e bate nele.",
+  "ideia": "Em Nightreign, o aliado caído tem um círculo roxo, e você o levanta esvaziando esse círculo com ataques. Vale flecha, magia ou martelo, então dá para reviver de longe. Cada queda deixa o círculo mais cheio e muito mais difícil: na terceira, é melhor o grupo todo bater junto.",
+  "cena": "Aliado ajoelhado com o círculo roxo, flechas vindo de longe e gastando os pedaços. Na terceira queda, três pedaços e dois amigos batendo juntos.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://esports.gg/news/gaming/how-to-revive-allies-in-elden-ring-nightreign",
+    "diz": "como reviver aliados atacando"
+   },
+   {
+    "url": "https://www.pcgamer.com/games/rpg/you-arent-just-imagining-things-elden-ring-nightreign-player-confirms-its-6x-harder-to-revive-someone-at-3-bars-when-compared-to-1-because-fromsoftwares-ui-is-basically-lying-to-you",
+    "diz": "três pedaços é cerca de seis vezes mais difícil que um, segundo teste de jogador"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "'Seis vezes' é medição de jogador: dizer 'muito mais'."
+ },
+ {
+  "id": "gta5-cone",
+  "jogo": "GTA V",
+  "grupo": "popular",
+  "titulo": "A polícia só vê onde o cone aponta",
+  "gancho": "Você acelera, acelera, e a polícia continua ali.",
+  "ideia": "Fugir não é correr mais, é sair da vista. No mapa pequeno, cada policial tem um cone que mostra para onde ele olha. Com as estrelas piscando, você já sumiu: agora é não cruzar cone nenhum. Beco, túnel e mato costumam valer mais que avenida em alta velocidade.",
+  "cena": "Mapa pequeno ampliado na metade da tela, cones girando como lanternas. O carro para num beco, um cone passa raspando e as estrelas se apagam.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://game8.co/games/GTA-5/archives/377842",
+    "diz": "ficar fora do cone de visão até a procura acabar"
+   },
+   {
+    "url": "https://allthings.how/gta-5-how-to-lose-cops-without-cheats/",
+    "diz": "métodos para despistar sem trapaça"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "bb-tiro",
+  "jogo": "Bloodborne",
+  "grupo": "soulslike",
+  "titulo": "A pistola não é para matar. É para parar",
+  "gancho": "Seu tiro quase não machuca. Então para que serve a arma?",
+  "ideia": "O tiro na hora certa interrompe o golpe e deixa o inimigo de joelhos para o ataque visceral. Não atire quando ele levanta o braço: espere o golpe estar vindo. Guarde fôlego, porque se errar o tempo você ainda precisa sair do caminho.",
+  "cena": "Fera saltando em câmera lenta, com uma faixa de tempo: cedo, certo, tarde. No certo, som seco, ela cai de joelhos e o caçador entra.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://www.gamesradar.com/bloodborne-tips-guide",
+    "diz": "dicas de base, incluindo o uso da arma para atordoar"
+   },
+   {
+    "url": "https://bloodborne.fandom.com/wiki/Visceral_Attack",
+    "diz": "o ataque visceral pode vir do tiro no tempo certo, do acúmulo de desequilíbrio ou de golpe carregado nas costas"
+   }
+  ],
+  "procura": "media",
+  "confianca": "alta",
+  "cuidado": "As fontes divergem entre 'meio do preparo' e 'logo antes de acertar'. Dizer que muda por inimigo."
+ },
+ {
+  "id": "kcd2-cheiro",
+  "jogo": "Kingdom Come: Deliverance II",
+  "grupo": "rpg",
+  "titulo": "O guarda sentiu o seu cheiro",
+  "gancho": "Silêncio total, tudo escuro. E o guarda virou para você.",
+  "ideia": "Nesse jogo dá para ser pego pelo fedor. Sujeira e sangue acumulam, o cheiro se espalha em volta do Henry, e quem está perto percebe. Também derruba o seu carisma na conversa. Antes do roubo ou da negociação, tome banho e lave a roupa.",
+  "cena": "Primeira pessoa na escuridão, com uma nuvem verde saindo da roupa e chegando ao nariz do guarda. Corte: casa de banho, roupa limpa, guarda nem vira.",
+  "camera": "primeira pessoa",
+  "fontes": [
+   {
+    "url": "https://pcgamer.com/games/rpg/ugh-kingdom-come-deliverance-2-has-a-body-odour-broadcasting-system-where-your-stink-can-alert-nearby-npcs",
+    "diz": "o cheiro se espalha e alerta quem está perto"
+   },
+   {
+    "url": "https://bo3.gg/games/articles/how-to-wash-clothes-in-kingdom-come-deliverance-2",
+    "diz": "banho, lavagem e efeito no carisma"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
   "id": "ds3-poise",
   "jogo": "Dark Souls 3",
   "grupo": "soulslike",
@@ -587,27 +1408,234 @@
   "cuidado": "Dizer que é de Dark Souls 3; em Elden Ring e no primeiro funciona diferente."
  },
  {
-  "id": "ds-aparar",
-  "jogo": "Dark Souls 3",
-  "grupo": "soulslike",
-  "titulo": "Escudo grande é o pior para aparar",
-  "gancho": "Você treinou aparar com o escudo errado o tempo todo.",
-  "ideia": "Aparar tem uma janela, e ela muda com o escudo: os pequenos ficam ativos por mais tempo, os médios por bem menos. Escudo menor protege pior no bloqueio, mas perdoa mais na aparada. Se você nunca acerta, troque o escudo antes de culpar o reflexo.",
-  "cena": "Dois escudos na mesma linha do tempo, cada um com a faixa verde de tamanho diferente, e a espada do cavaleiro descendo sobre ela.",
+  "id": "bg3-concentracao",
+  "jogo": "Baldur's Gate 3",
+  "grupo": "rpg",
+  "titulo": "Sua magia sumiu, e foi você quem apagou",
+  "gancho": "Você lançou a segunda magia. A primeira morreu na hora.",
+  "ideia": "Muitas das melhores magias pedem concentração, e cada personagem segura só uma. Lançar outra desse tipo apaga a primeira sem perguntar. Levar dano também pode quebrar. Então divida: um personagem segura o efeito grande e fica protegido, os outros usam magias sem esse símbolo.",
+  "cena": "Mago com um fio de luz ligado aos aliados abençoados. Ele lança outra magia, o fio se parte e o brilho dos amigos apaga. Símbolo de concentração em destaque.",
+  "camera": "de cima",
+  "fontes": [
+   {
+    "url": "https://bg3.wiki/wiki/Concentration",
+    "diz": "uma por vez; a nova encerra a antiga; dano pede um teste"
+   },
+   {
+    "url": "https://mein-mmo.de/en/baldurs-gate-3-players-lose-powerful-spell-effects-wish-for-a-pop-up-warning,1033653",
+    "diz": "jogadores perdem efeitos sem perceber e pedem um aviso"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "fn-altura",
+  "jogo": "Fortnite",
+  "grupo": "popular",
+  "titulo": "Quem está embaixo só mostra a cabeça",
+  "gancho": "Você atirou no pé dele. Ele atirou na sua cabeça.",
+  "ideia": "De cima, a sua cabeça vira o alvo mais fácil para ele, e do inimigo no alto você mal vê o corpo. Além disso, quem está no alto escolhe a hora da briga: desce quando quiser, e o de baixo precisa gastar para subir. Perdeu a altura? Mude de lugar antes de trocar tiro.",
+  "cena": "Vista lateral de uma rampa com linhas de tiro dos dois lados: a de cima pega a cabeça, a de baixo bate na beirada. Depois a câmera do jogo confirma.",
   "camera": "terceira pessoa",
   "fontes": [
    {
-    "url": "https://darksouls3.wiki.fextralife.com/parry",
-    "diz": "tipos de aparada e proteção parcial antes e depois da janela"
+    "url": "https://medium.com/fortniteweekly/fortnite-thursdays-high-ground-advantages-1eb716d617ec",
+    "diz": "altura facilita o tiro na cabeça e dá controle da luta"
    },
    {
-    "url": "https://steamcommunity.com/app/374320/discussions/0/1488861734093515248",
-    "diz": "lista a janela por tipo: maior nos pequenos, menor nos médios"
+    "url": "https://gamewith.net/fortnite/article/show/172",
+    "diz": "quem está embaixo é acertado mesmo com cobertura"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Fontes antigas, mas a regra é de geometria."
+ },
+ {
+  "id": "nioh-posturas",
+  "jogo": "Nioh 2",
+  "grupo": "soulslike",
+  "titulo": "Mesma espada, três jeitos de lutar",
+  "gancho": "Sua esquiva é ruim? Talvez você só esteja na postura errada.",
+  "ideia": "Em Nioh a altura da arma muda tudo: a alta dá mais dano, mas a esquiva fica cara e limitada. A baixa bate fraco e rápido, com a melhor esquiva, e a média é o meio-termo para defender. Troque conforme o inimigo, em vez de sofrer com um grandalhão veloz na postura alta.",
+  "cena": "Samurai trocando a posição da espada: alto, meio, baixo. Ao lado, três barras simples mudam: dano, velocidade e esquiva.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://www.pushsquare.com/news/2020/03/guide_nioh_2_-_when_to_use_high_mid_and_low_stances",
+    "diz": "quando usar cada postura"
+   },
+   {
+    "url": "https://www.gamerevolution.com/guides/71561-nioh-difference-between-low-mid-and-high-stances",
+    "diz": "diferença entre as três posturas"
+   }
+  ],
+  "procura": "media",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "e33-quebra",
+  "jogo": "Clair Obscur: Expedition 33",
+  "grupo": "rpg",
+  "titulo": "Barra amarela cheia não faz nada sozinha",
+  "gancho": "A barra amarela encheu. E o inimigo continuou batendo.",
+  "ideia": "Encher a barra é só metade. Para quebrar o inimigo, você precisa usar uma habilidade cuja descrição diga que quebra. Aí ele perde o turno e apanha muito mais. Leve pelo menos uma no grupo e guarde pontos para ela: barra cheia sem essa habilidade fica parada.",
+  "cena": "Barra amarela piscando, três ataques comuns sem efeito. A carta da habilidade com a palavra 'quebra' brilha, o inimigo cai e o turno dele é pulado.",
+  "camera": "turnos",
+  "fontes": [
+   {
+    "url": "https://gameranx.com/features/id/536314/article/clair-obscur-expedition-33-how-to-break-enemies/",
+    "diz": "como quebrar inimigos com a barra cheia"
+   },
+   {
+    "url": "https://maxroll.gg/clair-obscur-expedition-33/guides/combat-guide",
+    "diz": "guia do combate, com a barra de quebra"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "er-duas-maos",
+  "jogo": "Elden Ring",
+  "grupo": "soulslike",
+  "titulo": "Segure com as duas mãos e fique mais forte",
+  "gancho": "A espada pede 40 de força. Você tem 27. Dá para usar.",
+  "ideia": "Ao segurar uma arma só com as duas mãos, o jogo conta a sua força como uma vez e meia. 27 vira 40, e a espada pesada passa a funcionar sem gastar mais nenhum nível. Vale só para força: destreza e magia continuam iguais, e duas armas, uma em cada mão, não ganham o bônus.",
+  "cena": "Personagem mal levanta o espadão com uma mão, número 27 na tela. Ele junta as duas mãos, o número sobe para 40 e o golpe sai inteiro.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://mobalytics.gg/gamebase/guides/elden-ring-strength-build",
+    "diz": "dá o exemplo de 27 de força valendo 40 com as duas mãos"
+   },
+   {
+    "url": "https://eldenring.wiki.gg/wiki/Strength",
+    "diz": "aumento de 50%, valendo para o requisito e para o dano"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Exceção: armas em par e a espada do Radahn."
+ },
+ {
+  "id": "ff-zona",
+  "jogo": "Free Fire",
+  "grupo": "popular",
+  "titulo": "A zona te mata antes do inimigo",
+  "gancho": "Bolsa cheia, colete bom. E você morreu correndo da zona.",
+  "ideia": "Quem sai em cima da hora corre por campo aberto e encontra gente já parada na beira, esperando. Assim que a nova zona aparecer, saia; andando cedo você escolhe o caminho com cobertura. O último item da casa quase nunca vale essa corrida.",
+  "cena": "Mapa visto de cima com o círculo fechando. Um ponto sai cedo e anda de pedra em pedra; o outro sai tarde e cruza o campo na mira de três.",
+  "camera": "de cima",
+  "fontes": [
+   {
+    "url": "https://www.bluestacks.com/blog/game-guides/free-fire-battlegrounds/ff-zone-shrink-system-guide-en.html",
+    "diz": "como a zona encolhe"
+   },
+   {
+    "url": "https://www.sportskeeda.com/free-fire/5-free-fire-tips-tricks-beginners-avoid-getting-trapped-outside-zone",
+    "diz": "acompanhar o relógio e se mover cedo"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "kz-bloqueio",
+  "jogo": "The First Berserker: Khazan",
+  "grupo": "soulslike",
+  "titulo": "Só esquivar deixa a luta mais longa",
+  "gancho": "Você não levou um golpe. E a luta nunca acaba.",
+  "ideia": "Em Khazan, bloquear no último instante gasta pouco fôlego e ainda tira fôlego do chefe. Esquivar te salva, mas deixa ele inteiro. Quando o fôlego do chefe acaba, ele para e abre a melhor janela de dano: por isso vale aprender o bloqueio nos golpes mais previsíveis.",
+  "cena": "Barra de fôlego do chefe em destaque nas duas telas: esquivando, ela fica parada; bloqueando no impacto, cai aos pedaços.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://primagames.com/tips/how-to-perform-a-brink-guard-in-the-first-berserker-khazan",
+    "diz": "como fazer o bloqueio no limite e o que ele causa"
+   },
+   {
+    "url": "https://www.pcgamer.com/games/action/the-first-berserker-khazan-tips",
+    "diz": "o bloqueio perfeito ainda custa um pouco de fôlego"
+   }
+  ],
+  "procura": "baixa",
+  "confianca": "alta",
+  "cuidado": "Alguns golpes só podem ser esquivados."
+ },
+ {
+  "id": "pk-za-distancia",
+  "jogo": "Pokémon Legends: Z-A",
+  "grupo": "rpg",
+  "titulo": "Aqui o seu lugar no chão também luta",
+  "gancho": "O golpe era forte. Mas o seu Pokémon ainda estava andando.",
+  "ideia": "Em Z-A a luta corre em tempo real, e cada golpe pede uma distância. Golpe de perto obriga o Pokémon a ir até o alvo, e nesse caminho ele apanha; golpe de longe sai na hora. Como ele acompanha você, andar para o lado certo já é meio ataque.",
+  "cena": "Vista atrás do treinador, com círculos de alcance no chão. Uma mordida gasta segundos correndo; um raio sai parado. O treinador anda e o Pokémon desvia do ataque em área.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://gamedesignskills.com/game-design/pokemon-legends-z-a-combat-system/",
+    "diz": "tipos de movimento dos golpes e o risco de se reposicionar"
+   },
+   {
+    "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_battle_(Legends:_Z-A)",
+    "diz": "o Pokémon segue o treinador, o que controla a posição"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "bb-passo",
+  "jogo": "Bloodborne",
+  "grupo": "soulslike",
+  "titulo": "Travou a mira? Seu rolamento virou outro",
+  "gancho": "O mesmo botão. Duas esquivas completamente diferentes.",
+  "ideia": "Com a mira solta, o caçador rola. Com a mira travada, ele dá um passo rápido e curto, feito para ficar colado no inimigo. Use o passo na diagonal para atravessar o golpe e sair do lado, e o rolamento quando precisar mesmo de distância.",
+  "cena": "Tela dividida: mesma fera e mesmo botão. À esquerda rolamento longo para fora; à direita passo curto que termina nas costas dela.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://bloodborne.wiki.fextralife.com/Dodge",
+    "diz": "explica o rolamento sem trava e o passo rápido com trava"
+   },
+   {
+    "url": "https://www.techbloat.com/bloodborne-beginner-settings-and-control-tips-for-faster-safer-combat.html",
+    "diz": "recomenda passo na diagonal através do ataque em vez de recuar reto"
    }
   ],
   "procura": "media",
   "confianca": "media",
-  "cuidado": "Conferir quais escudos médios aparam e que os grandes não aparam em DS3. Não dizer número de quadros."
+  "cuidado": ""
+ },
+ {
+  "id": "fc-correr",
+  "jogo": "EA FC",
+  "grupo": "popular",
+  "titulo": "Pare de segurar o botão de correr",
+  "gancho": "Seu atacante é o mais rápido. E perde toda bola.",
+  "ideia": "Correndo, o jogador empurra a bola para longe do pé, e o zagueiro só precisa esperar. O passe também sai pior. Ande com a bola colada, espere o espaço abrir e só então acelere. Corrida é para o buraco que já existe, não para inventar um.",
+  "cena": "Bola se afastando do pé na corrida, com a distância marcada, e o zagueiro tomando. Depois toque curto, espaço abre, arrancada e gol.",
+  "camera": "lateral",
+  "fontes": [
+   {
+    "url": "https://www.fourfourtwo.com/features/ea-sports-fc-26-10-attacking-tips",
+    "diz": "guardar a corrida para quando ela serve"
+   },
+   {
+    "url": "https://www.redbull.com/gb-en/ea-sports-fc-24-tips-tricks",
+    "diz": "bola perto do pé em espaço curto e calma"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": ""
  },
  {
   "id": "ds2-agilidade",
@@ -626,6 +1654,309 @@
    {
     "url": "https://darksouls.fandom.com/wiki/Adaptability",
     "diz": "adaptabilidade aumenta a agilidade"
+   }
+  ],
+  "procura": "media",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "mh-mancando",
+  "jogo": "Monster Hunter Wilds",
+  "grupo": "rpg",
+  "titulo": "O monstro não tem barra de vida. Ele manca",
+  "gancho": "Falta muito? O jogo não mostra. O monstro mostra.",
+  "ideia": "Monster Hunter esconde a vida de propósito, mas dá sinais: o monstro começa a mancar, foge para o ninho e um símbolo de caveira surge no mapa. É a hora de armar a armadilha, se quiser capturar. Bater sem olhar pode matar quem você queria vivo.",
+  "cena": "Monstro andando firme; depois, o mesmo caminho com a pata arrastando. Mapa pequeno no canto troca o ícone para a caveira.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://www.nme.com/guides/gaming-guides/monster-hunter-wilds-capture-monsters-3842610",
+    "diz": "caveira no mapa e passo a passo da captura"
+   },
+   {
+    "url": "https://www.gamepressure.com/monster-hunter-rise/monster-how-to-capture/z1e9c0",
+    "diz": "sinais de fraqueza, como mancar"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "zelda-esquiva",
+  "jogo": "Zelda: Tears of the Kingdom",
+  "grupo": "popular",
+  "titulo": "Para trás ou para o lado? Olhe a espada",
+  "gancho": "Você esquivou na hora certa. Para o lado errado.",
+  "ideia": "A esquiva perfeita do Link depende da direção do golpe. Espada que desce ou espeta pede pulo para o lado; espada que varre pede salto para trás. Acertou, o tempo quase para e você solta a sequência, então olhe o braço do inimigo antes de apertar.",
+  "cena": "Bokoblin com a arma no alto e depois na lateral. Seta do golpe em vermelho e seta da esquiva em azul. O mundo desacelera e a sequência sai.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://shacknews.com/article/135458/dodge-zelda-tears-of-the-kingdom",
+    "diz": "golpe vertical, lado; golpe horizontal, para trás"
+   },
+   {
+    "url": "https://www.ginx.tv/en/flurry-rush-how-to",
+    "diz": "a mesma divisão, com estocadas para o lado"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "er-vigor",
+  "jogo": "Elden Ring",
+  "grupo": "soulslike",
+  "titulo": "Você não está ruim. Está sem vida",
+  "gancho": "Um golpe e acabou. Será que o problema é a sua mão?",
+  "ideia": "Muita gente gasta tudo em dano e chega no meio do jogo morrendo com uma pancada. Até o nível 40, cada ponto de vigor rende bastante vida, e cada golpe a mais que você aguenta é mais tempo para aprender o chefe. Dano demais com vida de menos só encurta a lição.",
+  "cena": "Dois personagens iguais levam o mesmo golpe: um cai, o outro fica com metade da barra e termina a sequência. Contador de segundos de luta em cada lado.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://pcgamer.com/elden-ring-vigor-soft-cap-explained-how-much-vigor",
+    "diz": "explica o ponto em que o vigor passa a render menos e quanto ter"
+   },
+   {
+    "url": "https://www.ginx.tv/en/soft-caps-stats-elden-ring",
+    "diz": "lista os limites de rendimento de cada atributo"
+   },
+   {
+    "url": "https://gamesradar.com/games/rpg/ahead-of-the-elden-ring-dlc-veteran-tarnished-advise-all-players-to-level-the-most-important-stat-in-the-whole-rpg-having-vigor-is-crucial",
+    "diz": "veteranos pedem que novatos invistam em vigor"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "As fontes citam 40 e 60 como pontos de queda; falar só do 40."
+ },
+ {
+  "id": "bg3-descanso",
+  "jogo": "Baldur's Gate 3",
+  "grupo": "rpg",
+  "titulo": "Você está dormindo pouco em Baldur's Gate",
+  "gancho": "Você economizou descanso. E perdeu metade das conversas.",
+  "ideia": "Muita gente evita o descanso longo com medo de o tempo correr. Na maior parte do jogo não corre, e é no acampamento que os companheiros conversam, sonham e avançam as próprias histórias. Descanse depois de lutas grandes; só não enrole quando uma missão avisar que há pressa.",
+  "cena": "Acampamento visto de cima, fogueira acesa, pontos de exclamação surgindo sobre os companheiros a cada noite que passa. Ao lado, o grupo exausto que nunca dorme.",
+  "camera": "de cima",
+  "fontes": [
+   {
+    "url": "https://www.pcgamer.com/baldurs-gate-3-rest-time-limit/",
+    "diz": "não se preocupe em descansar demais, a não ser que a missão avise"
+   },
+   {
+    "url": "https://mein-mmo.de/en/baldurs-gate-3-lange-rast-story,1077783",
+    "diz": "quem descansa pouco perde cenas importantes"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "nioh3-estilo",
+  "jogo": "Nioh 3",
+  "grupo": "soulslike",
+  "titulo": "Em Nioh 3, trocar de roupa é o contra-ataque",
+  "gancho": "O chefe brilhou em vermelho. Você vira ninja.",
+  "ideia": "O golpe vermelho de Nioh 3 tem uma resposta própria: trocar de estilo, de samurai para ninja ou o contrário, no momento em que ele vem. A troca corta o ataque, tira muito fôlego do chefe e abre uns segundos para bater. O erro é guardar a troca só para mudar de arma.",
+  "cena": "Chefe vermelho avançando, fumaça da troca de estilo, golpe cortado e barra de fôlego do chefe despencando.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://www.pcgamer.com/games/action/i-still-cant-master-one-of-niohs-simplest-mechanics-even-after-10-years-with-the-games-and-20-hours-playing-nioh-3",
+    "diz": "o contra-ataque envolve trocar de classe durante o golpe forte"
+   },
+   {
+    "url": "https://insider-gaming.com/best-tips-tricks-nioh-3/",
+    "diz": "dicas do jogo, incluindo a quebra do golpe vermelho"
+   }
+  ],
+  "procura": "media",
+  "confianca": "alta",
+  "cuidado": "Não confundir com Nioh 2, em que o contra-ataque é outro."
+ },
+ {
+  "id": "mk-itens",
+  "jogo": "Mario Kart World",
+  "grupo": "popular",
+  "titulo": "Por que só vem banana quando você lidera",
+  "gancho": "Primeiro lugar, caixa de item. Banana. De novo.",
+  "ideia": "A caixa não é igual para todos: o sorteio olha a sua situação na corrida. Quem está na frente recebe coisas fracas, e quem está longe recebe as que viram o jogo. Por isso, liderando, trate cada item de defesa como o último: guarde, não jogue na primeira curva.",
+  "cena": "Pista vista de cima com todos os karts e uma caixa em cada um. As caixas da frente se abrem em banana e moeda; as de trás, em estrela e foguete.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://www.mariowiki.com/Mario_Kart_8_item_probability_distributions",
+    "diz": "em Mario Kart 8 o sorteio depende da distância até o líder"
+   },
+   {
+    "url": "https://kotaku.com/mario-kart-world-items-tweak-power-ups-new-routes-knockout-2000711989",
+    "diz": "na frente quase só vêm moedas e bananas"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "As tabelas citadas são do 8; em World a Nintendo já mexeu nos itens por atualização."
+ },
+ {
+  "id": "ms-pedra",
+  "jogo": "Mortal Shell",
+  "grupo": "soulslike",
+  "titulo": "Vire pedra no meio do golpe",
+  "gancho": "Você errou o tempo do ataque. Vire pedra e continue.",
+  "ideia": "Mortal Shell não tem bloqueio comum: você endurece o corpo e aguenta um golpe. O truque é que isso funciona durante o ataque. A animação congela, a espada do inimigo bate na pedra, e o seu golpe continua de onde parou. O limite: vale por um golpe e precisa recarregar.",
+  "cena": "Personagem no meio do balanço vira pedra, a espada inimiga ricocheteia, a cor volta e o golpe termina no alvo.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://www.pcgamer.com/au/mortal-shell-hands-on-the-best-and-worst-of-souls-likes/",
+    "diz": "endurecer durante o ataque para absorver o golpe"
+   },
+   {
+    "url": "https://primagames.com/gaming/mortal-shell-beginners-guide-combat-survival-healing",
+    "diz": "guia do combate e do endurecimento"
+   }
+  ],
+  "procura": "baixa",
+  "confianca": "alta",
+  "cuidado": "Vale para o primeiro jogo; em Mortal Shell 2 o sistema mudou."
+ },
+ {
+  "id": "dd2-peso",
+  "jogo": "Dragon's Dogma 2",
+  "grupo": "rpg",
+  "titulo": "Sua mochila está matando seu fôlego",
+  "gancho": "Você corre cinco passos e já está ofegante. Olha a mochila.",
+  "ideia": "O peso do que você leva decide quanto o fôlego dura e como volta. Subir uma faixa de peso já faz diferença na corrida, na escalada e na luta. Passe pedras, plantas e restos para os peões e fique só com arma, armadura e cura.",
+  "cena": "Herói curvado sob uma mochila enorme, barra de fôlego secando. Ele distribui os itens entre três peões, endireita o corpo e corre o dobro.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://www.escapistmagazine.com/dragons-dogma-2-stamina-and-weight-system-explained/",
+    "diz": "faixas de peso e efeito no fôlego"
+   },
+   {
+    "url": "https://www.windowscentral.com/gaming/dragons-dogma-2-how-to-increase-carry-weight",
+    "diz": "dividir carga com os peões e aumentar o limite"
+   }
+  ],
+  "procura": "media",
+  "confianca": "alta",
+  "cuidado": ""
+ },
+ {
+  "id": "er-sangramento",
+  "jogo": "Elden Ring",
+  "grupo": "soulslike",
+  "titulo": "Por que o sangramento derrete chefes",
+  "gancho": "Sua espada tira cem. O sangue tira uma fatia inteira.",
+  "ideia": "Cada acerto enche um medidor escondido no inimigo. Quando enche, estoura um dano calculado sobre a vida máxima dele: quanto maior o chefe, maior o estouro. Por isso armas rápidas com sangramento brilham em luta longa, e chefes que não sangram anulam a tática.",
+  "cena": "Medidor vermelho enchendo a cada corte rápido; quando completa, jato de sangue e um pedaço da barra some. Comparação entre um soldado e um gigante.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://eldenring.wiki.gg/wiki/Bleed",
+    "diz": "o dano é uma porcentagem da vida máxima, menor em chefes"
+   },
+   {
+    "url": "https://vulkk.com/2024/06/21/elden-ring-bleed-build-guide-for-shadow-of-the-erdtree-pve/",
+    "diz": "explica o dano por porcentagem e o valor aproximado em chefes"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "Evitar cravar a porcentagem (15%, 10,5%, 7,5%): muda por alvo e atualização."
+ },
+ {
+  "id": "mc-diamante",
+  "jogo": "Minecraft",
+  "grupo": "popular",
+  "titulo": "O diamante está onde você não vê",
+  "gancho": "Você explora caverna há uma hora. Os diamantes estão na parede.",
+  "ideia": "O jogo descarta parte dos diamantes que nasceriam encostados no ar. Por isso caverna aberta mostra menos do que existe, e um túnel cavado na rocha acha o que ninguém viu. Quanto mais fundo, melhor, e logo acima do chão indestrutível é o ponto preferido.",
+  "cena": "Corte lateral do subsolo: caverna vazia no meio e diamantes escondidos na rocha em volta. O túnel reto passa e revela um por um.",
+  "camera": "lateral",
+  "fontes": [
+   {
+    "url": "https://wisehosting.com/tools/ore-levels/diamond",
+    "diz": "mais comum no fundo e veios escondidos do ar"
+   },
+   {
+    "url": "https://beebom.com/best-minecraft-level-for-diamonds",
+    "diz": "camada recomendada e túneis em ramos"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": "A camada -59 aparece em todas as fontes, mas pode mudar com o jogo. Só falar de porcentagem se confirmar na wiki."
+ },
+ {
+  "id": "ff-morto-vivo",
+  "jogo": "Final Fantasy",
+  "grupo": "rpg",
+  "titulo": "Mate o morto-vivo com um item de cura",
+  "gancho": "O chefe é um zumbi. Jogue nele o item que ressuscita.",
+  "ideia": "Em boa parte da série, a cura funciona ao contrário nos mortos-vivos: magia de cura machuca, e o item que revive aliados pode matar de uma vez. É uma regra escondida que virou truque famoso contra certos chefes. O reverso também vale: tentar matar com magia de morte pode curar.",
+  "cena": "Tela de batalha em turnos, menu de itens, a pena cai sobre o trem-fantasma e o número de dano estoura. Depois um mago cura o zumbi e o número sai em vermelho.",
+  "camera": "turnos",
+  "fontes": [
+   {
+    "url": "https://finalfantasy.fandom.com/wiki/Instant_Death",
+    "diz": "comportamento dos mortos-vivos com morte e ressurreição"
+   },
+   {
+    "url": "https://giantbomb.com/wiki/Objects/Phoenix_Down",
+    "diz": "o item pode matar mortos-vivos, com exemplo de chefe em Final Fantasy VI"
+   }
+  ],
+  "procura": "media",
+  "confianca": "alta",
+  "cuidado": "Muda por jogo: citar em qual funciona (o trem de Final Fantasy VI é o exemplo seguro)."
+ },
+ {
+  "id": "bb-insight",
+  "jogo": "Bloodborne",
+  "grupo": "soulslike",
+  "titulo": "O monstro sempre esteve ali. Você que não via",
+  "gancho": "Você passou dez vezes por essa igreja. Tinha algo no telhado.",
+  "ideia": "Bloodborne tem um número chamado discernimento, que sobe quando você encontra coisas estranhas. Quanto maior, mais o jogo mostra: criaturas invisíveis aparecem, inimigos ganham golpes novos e sons surgem. É um item de interface que muda o mundo, sem aviso.",
+  "cena": "Mesma igreja com o contador subindo no canto: 0, nada; alto, dedos enormes aparecem agarrados à fachada. Câmera sobe devagar.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://www.thegamer.com/bloodborne-insight-complete-guide/",
+    "diz": "efeitos por faixa de discernimento, incluindo criatura que passa a ser visível"
+   },
+   {
+    "url": "https://www.gamepressure.com/bloodborne/insight/z476e2",
+    "diz": "como ganha, como perde e o que muda no mundo"
+   }
+  ],
+  "procura": "media",
+  "confianca": "alta",
+  "cuidado": "Os números de corte variam por fonte. A criatura também aparece ao avançar a história."
+ },
+ {
+  "id": "pac-fantasmas",
+  "jogo": "Pac-Man",
+  "grupo": "popular",
+  "titulo": "Os fantasmas não te perseguem do mesmo jeito",
+  "gancho": "Parece que eles combinaram te cercar. Quase isso.",
+  "ideia": "Cada fantasma mira num lugar diferente: o vermelho vai direto em você, e o rosa mira alguns passos à sua frente, por isso aparece no caminho. O azul depende da posição do vermelho, e o laranja vem, mas desiste quando chega perto. Juntos, parecem um plano.",
+  "cena": "Labirinto visto de cima com um alvo colorido no chão para cada fantasma, movendo junto com o Pac-Man. Linhas ligam cada um ao seu alvo.",
+  "camera": "de cima",
+  "fontes": [
+   {
+    "url": "https://www.gamedeveloper.com/game-platforms/feature-the-i-pac-man-i-dossier",
+    "diz": "estudo detalhado do alvo de cada fantasma"
+   },
+   {
+    "url": "https://www.mentalfloss.com/article/90874/your-pac-man-game-learning-different-strategies-each-ghost",
+    "diz": "a estratégia de cada fantasma e como usar isso"
    }
   ],
   "procura": "media",
@@ -656,257 +1987,31 @@
   "cuidado": ""
  },
  {
-  "id": "des-tendencia",
-  "jogo": "Demon's Souls",
-  "grupo": "soulslike",
-  "titulo": "Morrer aqui deixa o mundo mais difícil",
-  "gancho": "Cada vez que você morre inteiro, o mundo piora um pouco.",
-  "ideia": "Demon's Souls tem um humor escondido em cada mundo. Morrer com o corpo inteiro empurra aquele mundo para o escuro: inimigos mais fortes, embora paguem mais almas. Morrer em forma de alma não muda nada, então veteranos perdem o corpo de propósito no Nexus antes de explorar.",
-  "cena": "Portal com um medidor que vai do branco ao preto. A cada morte com corpo ele escurece e o cavaleiro do corredor cresce; em forma de alma, nada muda.",
-  "camera": "terceira pessoa",
+  "id": "p5-bastao",
+  "jogo": "Persona 5 Royal",
+  "grupo": "rpg",
+  "titulo": "Passe a vez. Fica mais forte e quase de graça",
+  "gancho": "Você ganhou outro turno e atacou de novo. Desperdício.",
+  "ideia": "Acertar a fraqueza derruba o inimigo e dá mais uma ação. Em vez de usar com o mesmo personagem, passe o bastão: o próximo bate mais forte e recupera um pouco. Na terceira passagem seguida, a habilidade sai sem custo. Então guarde o golpe mais caro para o último da corrente.",
+  "cena": "Grupo em fila, bastão brilhante passando de mão em mão, dano crescendo e custo de magia caindo até zero no último.",
+  "camera": "turnos",
   "fontes": [
    {
-    "url": "https://gamespot.com/articles/demons-souls-remake----world-tendency-explained/1100-6484521/",
-    "diz": "morrer com corpo escurece o mundo; em alma, não"
+    "url": "https://megatenwiki.com/wiki/Baton_Pass",
+    "diz": "regras do bastão em Royal: dano, vida e magia recuperadas em sequência"
    },
    {
-    "url": "https://www.pushsquare.com/guides/demons-souls-what-are-soul-form-and-human-form",
-    "diz": "explica forma de alma e forma humana"
+    "url": "https://samurai-gamers.com/persona-5/new-combat-features/",
+    "diz": "novidades do combate em Royal, incluindo o bastão"
+   },
+   {
+    "url": "https://gamespot.com/articles/latest-persona-5-royal-video-shows-all-new-combat-/1100-6468372/",
+    "diz": "mostra o bastão com recuperação e golpes sem custo"
    }
   ],
   "procura": "media",
   "confianca": "alta",
-  "cuidado": ""
- },
- {
-  "id": "lop-guarda-recupera",
-  "jogo": "Lies of P",
-  "grupo": "soulslike",
-  "titulo": "Bloqueou e perdeu vida? Dá para pegar de volta",
-  "gancho": "Você bloqueou e a vida caiu assim mesmo. Ela ainda é sua.",
-  "ideia": "Em Lies of P, o bloqueio comum tira um pouco de vida, mas esse pedaço fica guardado. Acerte o inimigo logo em seguida e ele volta. Se bloquear e ficar parado, outro golpe leva embora. Por isso o jogo premia bloquear e responder, não só se esconder atrás da arma.",
-  "cena": "Barra de vida com pedaço claro depois do bloqueio. Pinóquio contra-ataca e o pedaço enche de novo; na outra tela ele espera e perde.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://www.gameskinny.com/tips/lies-of-p-how-to-block-and-guard/",
-    "diz": "bloqueio, vida recuperável e bloqueio perfeito"
-   },
-   {
-    "url": "https://segmentnext.com/lies-of-p-block-parry/",
-    "diz": "como funciona bloquear e aparar no jogo"
-   }
-  ],
-  "procura": "alta",
-  "confianca": "alta",
-  "cuidado": ""
- },
- {
-  "id": "lop-vermelho",
-  "jogo": "Lies of P",
-  "grupo": "soulslike",
-  "titulo": "O golpe vermelho não quer que você role",
-  "gancho": "Ele brilhou em vermelho. Você rolou. Acertou você do mesmo jeito.",
-  "ideia": "O ataque de fúria, aquele que brilha em vermelho, atravessa rolamento e bloqueio comum. Só há duas saídas: bloquear no instante exato do impacto ou já estar longe quando ele sair. Decida no brilho, não no golpe: ficar no meio-termo é o que mata.",
-  "cena": "Chefe brilhando em vermelho e o chão marcado com o alcance. Três tentativas: rolar, sair do alcance e bloquear no impacto, com faísca.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://www.escapistmagazine.com/how-to-perfect-guard-in-lies-of-p/",
-    "diz": "o bloqueio perfeito como resposta ao ataque de fúria"
-   },
-   {
-    "url": "https://www.destructoid.com/how-to-parry-in-lies-of-p-parry-guide/",
-    "diz": "guia de bloqueio perfeito no jogo"
-   }
-  ],
-  "procura": "alta",
-  "confianca": "media",
-  "cuidado": "Conferir se atualização ou a expansão mudou a regra do rolamento contra a fúria."
- },
- {
-  "id": "lop-cabo",
-  "jogo": "Lies of P",
-  "grupo": "soulslike",
-  "titulo": "Troque o cabo e a arma vira outra",
-  "gancho": "A lâmina é a mesma. O golpe é outro. O segredo está na mão.",
-  "ideia": "Quase toda arma comum de Lies of P se desmonta. A lâmina traz o dano; o cabo decide os movimentos e com qual atributo ela cresce. Gostou de uma lâmina pesada, mas não do jeito lento? Teste em outro cabo antes de abandonar a arma.",
-  "cena": "Mesa de oficina com lâminas e cabos se encaixando como peças. A mesma lâmina em dois cabos faz dois golpes diferentes contra o boneco.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://kotaku.com/lies-of-p-weapon-customization-blade-handle-crank-1850854588",
-    "diz": "a lâmina define o dano; o cabo, os movimentos e o atributo"
-   },
-   {
-    "url": "https://www.ginx.tv/en/weapon-assembly",
-    "diz": "o cabo dita os movimentos e a escala; a lâmina, ataque e defesa"
-   }
-  ],
-  "procura": "alta",
-  "confianca": "alta",
-  "cuidado": "A Prima Games diz o contrário sobre os movimentos; Kotaku e GINX concordam entre si. Armas de chefe não desmontam: conferir."
- },
- {
-  "id": "lop-barra-branca",
-  "jogo": "Lies of P",
-  "grupo": "soulslike",
-  "titulo": "A barra ficou branca. Você tem segundos",
-  "gancho": "A vida dele brilhou em branco. E você continuou batendo fraco.",
-  "ideia": "O contorno branco na barra de vida quer dizer que o inimigo está a um golpe de cair. Mas ataque normal não serve: precisa de um golpe forte carregado antes que o branco suma. Já comece a carregar na brecha certa, porque se demorar, a barra volta ao normal.",
-  "cena": "Barra do chefe com borda branca piscando e um relógio. Primeiro o jogador dá golpes leves e a borda some; depois carrega, acerta e ele tomba.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://twinfinite.net/guides/how-to-stagger-enemies-for-fatal-strikes-in-lies-of-p/",
-    "diz": "como desequilibrar para o golpe fatal"
-   },
-   {
-    "url": "https://samurai-gamers.com/lies-of-p/fatal-attack-guide/",
-    "diz": "condições do golpe fatal e do estado atordoado"
-   }
-  ],
-  "procura": "alta",
-  "confianca": "alta",
-  "cuidado": ""
- },
- {
-  "id": "nioh-pulso",
-  "jogo": "Nioh 3",
-  "grupo": "soulslike",
-  "titulo": "O fôlego que você gastou ainda está no ar",
-  "gancho": "Você atacou e ficou sem fôlego. Ele ainda está em volta de você.",
-  "ideia": "Depois de cada golpe, luzes azuis se juntam no corpo do samurai. Apertar o botão nesse instante devolve boa parte do fôlego gasto: é o pulso de ki. Quem não usa luta sempre cansado; quem usa ataca, pulsa e ataca de novo.",
-  "cena": "Luzes azuis convergindo para o samurai com um anel de tempo. Aperta cedo, volta pouco; aperta no fechamento, a barra enche quase toda.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://gamesradar.com/nioh-2-ki-pulse-guard-dodge-explained",
-    "diz": "explica o pulso, a guarda e a esquiva"
-   },
-   {
-    "url": "https://www.pcgamer.com/games/action/i-hated-nioh-3s-samurai-style-until-i-discovered-one-easy-to-find-upgrade-that-helped-me-learn-to-love-the-art-of-the-ki-pulse",
-    "diz": "o pulso no estilo samurai de Nioh 3"
-   }
-  ],
-  "procura": "media",
-  "confianca": "alta",
-  "cuidado": "Em Nioh 3 o pulso é do estilo samurai; no ninja não existe."
- },
- {
-  "id": "nioh-posturas",
-  "jogo": "Nioh 2",
-  "grupo": "soulslike",
-  "titulo": "Mesma espada, três jeitos de lutar",
-  "gancho": "Sua esquiva é ruim? Talvez você só esteja na postura errada.",
-  "ideia": "Em Nioh a altura da arma muda tudo. Alta: mais dano, mas esquiva cara e limitada. Baixa: golpes fracos e rápidos, e a melhor esquiva. Média: o meio-termo para defender. Troque conforme o inimigo, em vez de sofrer com um grandalhão veloz na postura alta.",
-  "cena": "Samurai trocando a posição da espada: alto, meio, baixo. Ao lado, três barras simples mudam: dano, velocidade e esquiva.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://www.pushsquare.com/news/2020/03/guide_nioh_2_-_when_to_use_high_mid_and_low_stances",
-    "diz": "quando usar cada postura"
-   },
-   {
-    "url": "https://www.gamerevolution.com/guides/71561-nioh-difference-between-low-mid-and-high-stances",
-    "diz": "diferença entre as três posturas"
-   }
-  ],
-  "procura": "media",
-  "confianca": "alta",
-  "cuidado": ""
- },
- {
-  "id": "nioh3-estilo",
-  "jogo": "Nioh 3",
-  "grupo": "soulslike",
-  "titulo": "Em Nioh 3, trocar de roupa é o contra-ataque",
-  "gancho": "O chefe brilhou em vermelho. Você vira ninja.",
-  "ideia": "O golpe vermelho de Nioh 3 tem uma resposta própria: trocar de estilo, de samurai para ninja ou o contrário, no momento em que ele vem. A troca corta o ataque, tira muito fôlego do chefe e abre uns segundos para bater. O erro é guardar a troca só para mudar de arma.",
-  "cena": "Chefe vermelho avançando, fumaça da troca de estilo, golpe cortado e barra de fôlego do chefe despencando.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://www.pcgamer.com/games/action/i-still-cant-master-one-of-niohs-simplest-mechanics-even-after-10-years-with-the-games-and-20-hours-playing-nioh-3",
-    "diz": "o contra-ataque envolve trocar de classe durante o golpe forte"
-   },
-   {
-    "url": "https://insider-gaming.com/best-tips-tricks-nioh-3/",
-    "diz": "dicas do jogo, incluindo a quebra do golpe vermelho"
-   }
-  ],
-  "procura": "media",
-  "confianca": "media",
-  "cuidado": "Conferir na página do Insider Gaming a descrição da quebra."
- },
- {
-  "id": "wk-esquiva-combo",
-  "jogo": "Black Myth: Wukong",
-  "grupo": "soulslike",
-  "titulo": "Esquivar não zera o seu combo",
-  "gancho": "Você parou de bater para esquivar. Nem precisava parar.",
-  "ideia": "Em Wukong dá para esquivar no meio da sequência leve e continuar de onde estava, em vez de começar do primeiro golpe. E esquiva no último instante ainda enche o foco, que paga o golpe forte. Atacar e esquivar viram a mesma frase, não duas.",
-  "cena": "Contador de golpes no canto: 1, 2, esquiva com clone de fumaça, 3, 4, 5. O anel de foco enche junto.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://steamcommunity.com/app/2358720/discussions/0/4426562436924976568",
-    "diz": "jogador descreve atravessar o golpe e seguir o combo"
-   },
-   {
-    "url": "https://www.videogamer.com/guides/black-myth-wukongs-parry-like-mechanic-explained",
-    "diz": "esquiva perfeita: tempo e ganho de foco"
-   }
-  ],
-  "procura": "media",
-  "confianca": "media",
-  "cuidado": "A continuação do combo só apareceu em relato de fórum. Testar no jogo e achar outra fonte."
- },
- {
-  "id": "wk-sem-escudo",
-  "jogo": "Black Myth: Wukong",
-  "grupo": "soulslike",
-  "titulo": "Este jogo não tem escudo. Tem coisa melhor",
-  "gancho": "Você procurou o botão de defesa. Ele não existe.",
-  "ideia": "Wukong começa sem bloqueio e sem aparar: a defesa é esquivar. O mais perto disso está na postura de esmagar: gastar um ponto de foco para soltar o golpe forte bem na hora em que o inimigo bate, atravessando o ataque dele. Precisa ser antes do impacto e no meio do combo leve.",
-  "cena": "Lista de botões com o espaço da defesa vazio. Depois o bastão girando no instante do golpe do chefe, que passa por dentro sem ferir.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://www.gamepressure.com/black-myth-wu-kong/combat-system/z211583",
-    "diz": "não há ação básica de bloquear ou aparar; o combate depende da esquiva"
-   },
-   {
-    "url": "https://dexerto.com/gaming/how-to-use-resolute-counterflow-skill-in-black-myth-wukong-2873198",
-    "diz": "como usar o golpe que atravessa o ataque inimigo"
-   }
-  ],
-  "procura": "media",
-  "confianca": "alta",
-  "cuidado": "Alguns jogadores dizem que falha contra certos chefes. Existem outras magias defensivas, como virar pedra."
- },
- {
-  "id": "hk-quicar",
-  "jogo": "Hollow Knight",
-  "grupo": "soulslike",
-  "titulo": "Os espinhos também são chão",
-  "gancho": "Espinho mata. Menos quando você bate nele de cima.",
-  "ideia": "Bater para baixo no ar faz o Cavaleiro quicar em inimigos e também em espinhos. Cada quique ainda devolve o pulo duplo, então um corredor de espinhos vira uma escada. Treine em um inimigo lento: olhe a ponta do ferrão, não os pés.",
-  "cena": "Vista lateral de uma caverna: o Cavaleiro cruza um fosso de espinhos quicando, com marcas no ar em cada batida e o símbolo do pulo voltando.",
-  "camera": "lateral",
-  "fontes": [
-   {
-    "url": "https://hollowknight.wiki/w/Monarch_Wings?oldid=188096",
-    "diz": "as asas se renovam ao quicar com o ferrão"
-   },
-   {
-    "url": "https://steamcommunity.com/app/367520/discussions/0/2568690592363928014",
-    "diz": "jogadores explicam que o quique é automático quando o ferrão acerta"
-   }
-  ],
-  "procura": "alta",
-  "confianca": "alta",
-  "cuidado": "Não afirmar que devolve a investida: não foi confirmado."
+  "cuidado": "Os bônus crescem com o nível do bastão, que sobe no jogo de dardos."
  },
  {
   "id": "hk-sombra",
@@ -932,22 +2037,45 @@
   "cuidado": ""
  },
  {
-  "id": "ss-diagonal",
-  "jogo": "Hollow Knight: Silksong",
-  "grupo": "soulslike",
-  "titulo": "Por que você erra todo quique em Silksong",
-  "gancho": "Você bateu para baixo. Ela foi para o lado.",
-  "ideia": "A Hornet não bate reto para baixo como o Cavaleiro: no começo, o golpe sai na diagonal. Por isso mirar em cima do alvo erra; é preciso pular um pouco antes e deixar o mergulho te levar até ele. Se não combinar com você, uma das cristas do jogo traz de volta o golpe reto.",
-  "cena": "Vista lateral com linha tracejada de 45 graus saindo da Hornet. Primeiro ela pula em cima da flor e passa do ponto; depois recua um passo e acerta.",
-  "camera": "lateral",
+  "id": "meta-turnos",
+  "jogo": "Metaphor: ReFantazio",
+  "grupo": "rpg",
+  "titulo": "Um ataque errado e a rodada inteira acaba",
+  "gancho": "Você atacou primeiro. Ele devolveu o golpe. Acabou a sua rodada.",
+  "ideia": "Aqui o time divide um punhado de ícones de turno. Acertar a fraqueza gasta só metade de um, e você joga mais. Errar custa mais que o normal, e atacar algo que o inimigo devolve ou absorve queima todos. Ele segue a mesma regra: defender impede que a sua fraqueza dê turno extra a ele.",
+  "cena": "Fileira de ícones no topo da tela. Um acerto na fraqueza quebra meio ícone; um golpe devolvido apaga a fileira inteira. Depois a mesma fileira do lado do inimigo.",
+  "camera": "turnos",
   "fontes": [
    {
-    "url": "https://www.pcgamesn.com/hollow-knight-silksong/diagonal-dive-attack",
-    "diz": "o ataque diagonal é a maior novidade e a maior frustração"
+    "url": "https://game8.co/games/Metaphor-ReFantazio/archives/475379",
+    "diz": "como os ícones de turno são gastos"
    },
    {
-    "url": "https://www.nintendolife.com/guides/hollow-knight-silksong-crests-guide-all-crest-locations-and-effects",
-    "diz": "o golpe em 45 graus e as cristas que mudam isso"
+    "url": "https://finalweapon.net/2024/06/07/metaphor-refantazio-smt-press-turn-system/",
+    "diz": "o sistema herdado de Shin Megami Tensei"
+   }
+  ],
+  "procura": "media",
+  "confianca": "media",
+  "cuidado": "As fontes divergem sobre quantos ícones cada falha custa: conferir antes de dizer 'dois'."
+ },
+ {
+  "id": "lol-ultimo",
+  "jogo": "League of Legends",
+  "grupo": "popular",
+  "titulo": "Bater o tempo todo te deixa pobre",
+  "gancho": "Você atacou sem parar. E ele tem o dobro de ouro.",
+  "ideia": "O ouro da tropa vai para quem dá o último golpe. Atacar sem parar tira o tempo desse golpe e ainda empurra a rota para longe da sua torre, onde o caçador inimigo te pega. Espere a vida da tropa cair até um golpe seu, e bata uma vez.",
+  "cena": "Tropas em fila com a vida descendo. Um jogador bate em todas e as moedas somem; o outro espera e cada golpe solta uma moeda.",
+  "camera": "de cima",
+  "fontes": [
+   {
+    "url": "https://www.engadget.com/2012/06/14/the-summoners-guidebook-why-last-hitting-is-important/",
+    "diz": "por que o último golpe importa"
+   },
+   {
+    "url": "https://dotesports.com/league-of-legends/news/league-of-legends-csing-guide",
+    "diz": "como treinar o último golpe e não empurrar sem querer"
    }
   ],
   "procura": "alta",
@@ -955,27 +2083,50 @@
   "cuidado": ""
  },
  {
-  "id": "ss-cura",
-  "jogo": "Hollow Knight: Silksong",
+  "id": "er-arma-antes",
+  "jogo": "Elden Ring",
   "grupo": "soulslike",
-  "titulo": "Cure no ar, não no chão",
-  "gancho": "Você parou no chão para se curar. O chefe agradeceu.",
-  "ideia": "A cura de Silksong é tudo ou nada: gasta a seda e devolve três máscaras de uma vez. Se você apanha no meio, perde a seda e a cura. Só que ela também funciona no ar, então subir acima do chefe cria uma brecha que o chão não dá.",
-  "cena": "Vista lateral: no chão o chefe interrompe e o carretel de seda esvazia; depois ela pula, se enrola em seda acima dele e três máscaras voltam.",
-  "camera": "lateral",
+  "titulo": "Subiu dez níveis e não bate mais forte?",
+  "gancho": "Dez níveis depois, o soldado ainda aguenta os mesmos golpes.",
+  "ideia": "No começo, melhorar a arma costuma render mais dano que subir força ou destreza. Atinja o requisito mínimo, junte as pedras numa arma só e leve ao ferreiro. Espalhar melhoria por três armas é o erro clássico: uma +3 vale mais que três +1.",
+  "cena": "Contador de golpes para derrubar o mesmo soldado: antes, depois de subir atributo e depois de melhorar a arma na bigorna.",
+  "camera": "terceira pessoa",
   "fontes": [
    {
-    "url": "https://game8.co/games/Hollow-Knight-Silksong/archives/546412",
-    "diz": "a cura consome a seda e se perde se for interrompida"
+    "url": "https://www.windowscentral.com/elden-ring-how-upgrade-weapons",
+    "diz": "como melhorar armas com pedras e onde"
    },
    {
-    "url": "https://www.sportskeeda.com/esports/how-heal-hollow-knight-silksong",
-    "diz": "como curar e uso no ar durante chefes"
+    "url": "https://www.tomsguide.com/how-to/how-to-find-smithing-stones-upgrade-weapons-elden-ring",
+    "diz": "por que concentrar as pedras e onde achar"
    }
   ],
   "procura": "alta",
   "confianca": "media",
-  "cuidado": "As fontes divergem sobre perder também uma máscara na interrupção. A crista usada muda a cura."
+  "cuidado": "Os resumos da busca não separam qual guia disse 'rende mais que atributo': abrir as páginas antes do roteiro."
+ },
+ {
+  "id": "w3-bestiario",
+  "jogo": "The Witcher 3",
+  "grupo": "rpg",
+  "titulo": "O fantasma só apanha dentro do círculo",
+  "gancho": "Sua espada atravessa o fantasma. Falta uma coisa no chão.",
+  "ideia": "Aparições somem e voltam, e a luta vira um sofrimento sem preparo. O sinal Yrden cria um círculo no chão que prende e deixa a criatura sólida. O bestiário já conta isso antes: abra a página do monstro, passe o óleo certo e entre na luta com a resposta pronta.",
+  "cena": "Aparição meio transparente e golpes atravessando. Geralt põe o círculo roxo, ela entra, fica sólida e a espada acerta. Página do bestiário abre por cima.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://game8.co/games/Witcher3/archives/275706",
+    "diz": "fraquezas da aparição e uso do Yrden"
+   },
+   {
+    "url": "https://www.thegamer.com/witcher-3-complete-guide-monster-hunts/",
+    "diz": "caçadas: Yrden força a forma física da aparição"
+   }
+  ],
+  "procura": "media",
+  "confianca": "alta",
+  "cuidado": "Há aparições especiais em que Yrden ajuda pouco."
  },
  {
   "id": "lotf-murcha",
@@ -1001,72 +2152,187 @@
   "cuidado": ""
  },
  {
-  "id": "kz-bloqueio",
-  "jogo": "The First Berserker: Khazan",
-  "grupo": "soulslike",
-  "titulo": "Só esquivar deixa a luta mais longa",
-  "gancho": "Você não levou um golpe. E a luta nunca acaba.",
-  "ideia": "Em Khazan, bloquear no último instante gasta pouco fôlego e ainda tira fôlego do chefe. Esquivar te salva, mas deixa ele inteiro. Quando o fôlego do chefe acaba, ele para e abre a melhor janela de dano: por isso vale aprender o bloqueio nos golpes mais previsíveis.",
-  "cena": "Barra de fôlego do chefe em destaque nas duas telas: esquivando, ela fica parada; bloqueando no impacto, cai aos pedaços.",
-  "camera": "terceira pessoa",
+  "id": "mc-balde",
+  "jogo": "Minecraft",
+  "grupo": "popular",
+  "titulo": "Um balde de água salva qualquer queda",
+  "gancho": "Cem blocos de queda. Na sua mão, só um balde.",
+  "ideia": "Água anula o dano da queda, por mais alto que seja, e basta um bloco dela. O segredo é a mira: olhe reto para baixo, escolha um bloco e use o balde só quando ele estiver ao alcance da mão. Cedo demais, a água nem sai. No Nether não funciona, porque a água evapora.",
+  "cena": "Primeira pessoa olhando para baixo, chão crescendo rápido, contador de blocos. Cedo: nada acontece. Na hora certa: splash e os corações intactos.",
+  "camera": "primeira pessoa",
   "fontes": [
    {
-    "url": "https://primagames.com/tips/how-to-perform-a-brink-guard-in-the-first-berserker-khazan",
-    "diz": "como fazer o bloqueio no limite e o que ele causa"
+    "url": "https://progameguides.com/minecraft/how-to-water-bucket-clutch-in-minecraft/",
+    "diz": "como fazer, o que mirar e o limite no Nether"
    },
    {
-    "url": "https://www.pcgamer.com/games/action/the-first-berserker-khazan-tips",
-    "diz": "o bloqueio perfeito ainda custa um pouco de fôlego"
-   }
-  ],
-  "procura": "baixa",
-  "confianca": "alta",
-  "cuidado": "Alguns golpes só podem ser esquivados."
- },
- {
-  "id": "ms-pedra",
-  "jogo": "Mortal Shell",
-  "grupo": "soulslike",
-  "titulo": "Vire pedra no meio do golpe",
-  "gancho": "Você errou o tempo do ataque. Vire pedra e continue.",
-  "ideia": "Mortal Shell não tem bloqueio comum: você endurece o corpo e aguenta um golpe. O truque é que isso funciona durante o ataque. A animação congela, a espada do inimigo bate na pedra, e o seu golpe continua de onde parou. O limite: vale por um golpe e precisa recarregar.",
-  "cena": "Personagem no meio do balanço vira pedra, a espada inimiga ricocheteia, a cor volta e o golpe termina no alvo.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://www.pcgamer.com/au/mortal-shell-hands-on-the-best-and-worst-of-souls-likes/",
-    "diz": "endurecer durante o ataque para absorver o golpe"
-   },
-   {
-    "url": "https://primagames.com/gaming/mortal-shell-beginners-guide-combat-survival-healing",
-    "diz": "guia do combate e do endurecimento"
-   }
-  ],
-  "procura": "baixa",
-  "confianca": "alta",
-  "cuidado": "Vale para o primeiro jogo; em Mortal Shell 2 o sistema mudou."
- },
- {
-  "id": "pbz-cores",
-  "jogo": "Phantom Blade Zero",
-  "grupo": "soulslike",
-  "titulo": "Azul você apara, vermelho você foge",
-  "gancho": "A lâmina brilhou. Você tem um instante para saber a cor.",
-  "ideia": "Em Phantom Blade Zero o brilho do golpe já diz a resposta. Azul pode ser aparado, e aparar tira energia do inimigo; só bloquear custa caro. Vermelho não aceita bloqueio nem aparada: é sair. No tempo certo, os dois levam você para as costas dele.",
-  "cena": "Duelo com brilho azul e brilho vermelho alternando. Em cada um, a resposta certa em câmera lenta e o salto fantasma para as costas do inimigo.",
-  "camera": "terceira pessoa",
-  "fontes": [
-   {
-    "url": "https://mobalytics.gg/gamebase/guides/phantom-blade-zero-combat",
-    "diz": "guia do combate, com os avisos de golpe"
-   },
-   {
-    "url": "https://www.noobfeed.com/articles/phantom-blade-zero-parry-perfect-dodge",
-    "diz": "como aparar e esquivar no tempo certo"
+    "url": "https://sportskeeda.com/minecraft/how-perform-mlg-water-bucket-trick-minecraft",
+    "diz": "passo a passo do truque"
    }
   ],
   "procura": "alta",
   "confianca": "alta",
-  "cuidado": "Um guia cita um terceiro aviso, preto: conferir."
+  "cuidado": ""
+ },
+ {
+  "id": "sk-apertar-demais",
+  "jogo": "Sekiro",
+  "grupo": "soulslike",
+  "titulo": "Apertar rápido demais te mata em Sekiro",
+  "gancho": "Tec, tec, tec, tec. Cada aperto deixou o próximo mais difícil.",
+  "ideia": "Martelar a defesa parece esperto, mas o jogo encolhe a janela do desvio perfeito quando você aperta em sequência. O resultado é bloqueio comum, que enche a sua postura. Um aperto por golpe, no ritmo da espada dele, funciona melhor que dez.",
+  "cena": "Botão grande na tela com uma faixa verde que encolhe a cada aperto seguido. Depois, um toque por golpe, faixa inteira, faíscas no ritmo.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://sekiroshadowsdietwice.wiki.fextralife.com/Deflection",
+    "diz": "mecânica do desvio e do tempo do botão"
+   },
+   {
+    "url": "https://steamcommunity.com/app/814380/discussions/0/3194740147271400313/?l=spanish",
+    "diz": "jogador descreve que a janela diminui muito quando você repete o botão"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "baixa",
+  "cuidado": "Achar uma segunda fonte forte para 'a janela encolhe': a afirmação vem de jogadores."
+ },
+ {
+  "id": "dd2-perda",
+  "jogo": "Dragon's Dogma 2",
+  "grupo": "rpg",
+  "titulo": "A cura parou de funcionar. Não é defeito",
+  "gancho": "Você toma três poções e a vida não passa daqui.",
+  "ideia": "Cada golpe tira vida e também um pedaço do seu máximo, que fica preto na barra. Poção e magia não devolvem essa parte: só descanso. É o jeito do jogo dizer que a viagem tem limite, então leve acampamento e pare antes do chefe, não depois.",
+  "cena": "Barra de vida com a ponta preta crescendo a cada luta, poção batendo no limite. Fogueira, noite, e a barra amanhece inteira.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://shacknews.com/article/139300/loss-gauge-dragons-dogma-2?amphtml=1",
+    "diz": "como a perda reduz o máximo e como descansar resolve"
+   },
+   {
+    "url": "https://www.ggrecon.com/guides/dragons-dogma-2-what-is-loss-how-to-remove/",
+    "diz": "o que causa e como remover"
+   }
+  ],
+  "procura": "media",
+  "confianca": "alta",
+  "cuidado": "Um item raro também devolve: dizer 'quase só descanso' se for falar disso."
+ },
+ {
+  "id": "er-trava-mira",
+  "jogo": "Elden Ring",
+  "grupo": "soulslike",
+  "titulo": "Contra dragão, solte a mira travada",
+  "gancho": "O dragão levanta a cabeça e você só vê o céu.",
+  "ideia": "A mira travada gruda na cabeça ou no meio do corpo. Em bicho gigante, a câmera sobe junto e esconde justo o que vai te acertar: patas e cauda. Soltando a trava, você enquadra o chão e bate no que alcança; trave de novo só quando a cabeça descer.",
+  "cena": "Mesma luta em duas telas: com a trava, a câmera aponta para cima e o jogador some; sem ela, dá para ver a pata subindo.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://steamcommunity.com/app/1245620/discussions/0/4343240481093057874",
+    "diz": "jogadores reclamam da câmera travada em chefes grandes e recomendam não travar"
+   },
+   {
+    "url": "https://uxdesign.cc/improving-elden-rings-lock-on-experience-3207035bea28",
+    "diz": "análise de design sobre os problemas da trava de mira do jogo"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "media",
+  "cuidado": "Jogadores divergem: há quem prefira travar na cabeça. Apresentar como teste, não regra."
+ },
+ {
+  "id": "rbx-coiote",
+  "jogo": "Roblox",
+  "grupo": "popular",
+  "titulo": "Você pode pular depois de cair",
+  "gancho": "Você jura que apertou antes. O jogo diz que não.",
+  "ideia": "No Roblox existe uma folga curtinha: por um instante depois de sair da borda, o pulo ainda vale. É por isso que alguns pulos impossíveis saem. Em vez de pular meio bloco antes por medo, corra até a beirada. Mas a folga é mínima, e relatos dizem que ela encolheu em 2026.",
+  "cena": "Vista lateral de um obby. O boneco passa da borda, os pés no vazio, e uma faixa verde mostra a folga antes de o pulo sair. Em seguida, tarde demais.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://devforum.roblox.com/t/coyote-time-and-jump-buffer-for-platformer-games/2809273",
+    "diz": "desenvolvedores explicam a folga do pulo"
+   },
+   {
+    "url": "https://www.creation.dev/learn/roblox-coyote-time-reduction-obby-jumping-issues-2026",
+    "diz": "relata a redução da folga em 2026"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "baixa",
+  "cuidado": "A redução de 2026 tem uma fonte só, não oficial. Testar no jogo."
+ },
+ {
+  "id": "wk-esquiva-combo",
+  "jogo": "Black Myth: Wukong",
+  "grupo": "soulslike",
+  "titulo": "O talento que salva seu combo na esquiva",
+  "gancho": "Quatro golpes certos, uma esquiva, e o combo voltou do zero.",
+  "ideia": "No começo de Wukong, esquivar costuma quebrar a sequência leve e jogar fora o golpe final, que é o melhor. Um talento chamado Compostura muda isso: a esquiva deixa de interromper o combo, inclusive a perfeita. Pegue cedo e a luta deixa de ser bater ou fugir; você esquiva no meio e termina a sequência.",
+  "cena": "Contador de golpes no canto: 1, 2, 3, esquiva, volta para 1. Abre a árvore de talentos, acende o ponto, e na segunda luta o contador segue até o golpe final.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://deltiasgaming.com/how-to-dodge-in-black-myth-wukong-explained",
+    "diz": "com o talento, a esquiva não interrompe mais o combo leve"
+   },
+   {
+    "url": "https://steamcommunity.com/app/2358720/discussions/0/4426562436924976568",
+    "diz": "jogadores discutem esquivar no meio do combo e continuar"
+   }
+  ],
+  "procura": "media",
+  "confianca": "baixa",
+  "cuidado": "Só um guia descreve o talento; o resto é fórum, com relatos que divergem sobre quais golpes a esquiva corta. Conferir o nome em português e testar no jogo."
+ },
+ {
+  "id": "bg3-carma",
+  "jogo": "Baldur's Gate 3",
+  "grupo": "rpg",
+  "titulo": "O dado de Baldur's Gate não é bem sorte",
+  "gancho": "Errou três vezes seguidas? O jogo estava anotando.",
+  "ideia": "Existe uma opção ligada de fábrica, os dados cármicos, que evita sequências longas de azar e também de sorte. Vale para você e para os inimigos. Quem quer dado puro pode desligar nas opções; quem se irrita com azar em série deixa ligado.",
+  "cena": "Dados rolando em fila com os resultados pendurados. Com a opção ligada, uma mãozinha interrompe a fileira de números baixos; desligada, a fileira continua.",
+  "camera": "de cima",
+  "fontes": [
+   {
+    "url": "https://www.escapistmagazine.com/how-do-karmic-rolls-work-in-baldurs-gate-3/",
+    "diz": "como funcionam as rolagens cármicas"
+   },
+   {
+    "url": "https://gamepressure.com/baldurs-gate-iii/what-are-karmic-dice/zbd9f8",
+    "diz": "o que são e onde desligar"
+   }
+  ],
+  "procura": "media",
+  "confianca": "alta",
+  "cuidado": "O 'dano 400% maior' é relato de um jogador: não usar."
+ },
+ {
+  "id": "nr-sem-queda",
+  "jogo": "Elden Ring Nightreign",
+  "grupo": "soulslike",
+  "titulo": "Pode pular do penhasco",
+  "gancho": "Seu grupo desceu a pé. Você pulou e chegou primeiro.",
+  "ideia": "Nightreign tirou o dano de queda, mas a mão de quem veio de Elden Ring ainda para na beirada. Pular reto do penhasco é o caminho mais curto, e o pulo na parede ajuda a subir de volta. Só não caia para fora do mapa: aí é morte e perda de nível.",
+  "cena": "Dois jogadores no alto: um contorna a trilha, o outro salta e aterrissa correndo. Relógio da partida no canto e o círculo de fogo fechando.",
+  "camera": "terceira pessoa",
+  "fontes": [
+   {
+    "url": "https://beebom.com/does-elden-ring-nightreign-have-fall-damage",
+    "diz": "confirma que não há dano de queda"
+   },
+   {
+    "url": "https://www.videogamer.com/guides/elden-ring-nightreign-character-movement-surge-sprint-wall-jump-spectral-hawk-spiritstream",
+    "diz": "explica corrida rápida, pulo na parede e correntes de ar"
+   }
+  ],
+  "procura": "alta",
+  "confianca": "alta",
+  "cuidado": ""
  }
 ]
