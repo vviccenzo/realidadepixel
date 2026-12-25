@@ -1,0 +1,63 @@
+{
+ "titulo": "Matou um? Sai daí",
+ "ritmo": "+13%",
+ "saida": 0.5,
+ "falas": [
+  {
+   "t": "Matou! E daqui a dois segundos você morre.",
+   "pausa": 0.4
+  },
+  {
+   "t": "O amigo dele ouviu o tiro, viu o companheiro cair, e já sabe onde você está.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Olha pela visão dele: a mira já vem parada no seu lugar. Ele nem precisa procurar.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Se você fica, ele só aperta o botão.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Agora muda de lado. Ele mira no vazio, e você pega ele olhando pro lugar errado.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Não precisa ir longe. Outro lado da caixa, dois passos pra trás, qualquer lugar que ele não espera.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Por isso, antes de atirar, já escolhe pra onde vai depois. Sem saída, a posição é ruim.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Olha este mapa. Aqui você tem a caixa, a parede e a porta: três lugares pra trocar. Neste canto, nenhum. É bonito, mas é uma armadilha.",
+   "pausa": 0.4
+  },
+  {
+   "t": "E muda de um jeito diferente a cada vez. Se você sempre vai pra direita, ele aprende.",
+   "pausa": 0.4
+  },
+  {
+   "t": "E não fica olhando o corpo. Nem recarrega ali mesmo.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Primeiro sai, depois olha a munição, depois avisa o time onde estava o inimigo.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Tem uma exceção: se ainda tem gente na sua frente, termina a briga primeiro.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Na próxima partida, conta quantas vezes você morreu no mesmo lugar em que matou.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Matou? Sai daí.",
+   "pausa": 0.4
+  }
+ ]
+}

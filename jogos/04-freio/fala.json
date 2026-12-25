@@ -1,0 +1,55 @@
+{
+ "titulo": "Seu tiro sai torto porque você está andando",
+ "ritmo": "+13%",
+ "saida": 0.5,
+ "falas": [
+  {
+   "t": "Dois metros de distância, e você errou tudo.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Não foi a mira. Foi o pé.",
+   "pausa": 0.4
+  },
+  {
+   "t": "No Counter-Strike, quando você corre, o tiro se espalha. A mira aponta pra um lugar, e a bala vai pra outro.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Aí você solta a tecla e atira. Ainda erra, porque o boneco escorrega um pouco antes de parar.",
+   "pausa": 0.4
+  },
+  {
+   "t": "O truque é tocar a tecla contrária. Andou pra direita? Um toque na esquerda, e ele freia na hora.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Só um toque. Se segurar, você começa a correr pro outro lado.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Freou, atira. Dois ou três tiros, e anda de novo, pra não virar alvo parado.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Agachado também dá pra andar atirando, mas devagar, e com a cabeça num lugar fácil.",
+   "pausa": 0.4
+  },
+  {
+   "t": "E a faca na mão não ajuda a atirar, mas ajuda a chegar: com ela você corre mais. Só troca antes da esquina, não depois.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Treino: fica na frente de uma parede. Anda, freia, dá um tiro. Olha o buraco.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Se os buracos estão juntos, você freou certo. Se estão espalhados, atirou cedo demais.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Anda, freia, atira. Repete até virar música.",
+   "pausa": 0.4
+  }
+ ]
+}

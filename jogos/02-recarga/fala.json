@@ -1,0 +1,59 @@
+{
+ "titulo": "Recarregou? Jogou bala fora",
+ "ritmo": "+13%",
+ "saida": 0.5,
+ "falas": [
+  {
+   "t": "Você deu cinco tiros e recarregou. Acabou de jogar 25 balas no lixo.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Até março de 2026, a bala que sobrava no pente voltava pra reserva. Dava pra recarregar toda hora, de graça.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Agora o pente vai embora inteiro, com o que tiver dentro.",
+   "pausa": 0.4
+  },
+  {
+   "t": "E a reserva é contada em pentes. Na maioria das armas, são três.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Faz a conta: três recargas à toa, e acabou a sua munição no meio da rodada.",
+   "pausa": 0.4
+  },
+  {
+   "t": "E tem um preço pior. Enquanto recarrega, você não atira. É aí que o segundo inimigo aparece.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Então, matou um? Primeiro se esconde. Depois olha o contador.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Tem bala pra mais um? Não recarrega. Sobrou pouca, e ninguém por perto? Aí sim.",
+   "pausa": 0.4
+  },
+  {
+   "t": "E se acabar bem no meio da briga, puxa a pistola. É mais rápido que esperar o pente.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Outra saída é pegar a arma do inimigo que caiu. Ela vem com as balas que ele não gastou.",
+   "pausa": 0.4
+  },
+  {
+   "t": "O vício tem motivo: por mais de vinte anos, recarregar não custava nada. A mão aprendeu sozinha.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Joga uma partida contando quantas balas você joga fora. O número assusta.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Quantas você tinha na última vez que recarregou e morreu?",
+   "pausa": 0.4
+  }
+ ]
+}

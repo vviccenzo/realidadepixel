@@ -1,0 +1,63 @@
+{
+ "titulo": "Entrar primeiro não é o problema. Entrar sozinho é",
+ "ritmo": "+13%",
+ "saida": 0.5,
+ "falas": [
+  {
+   "t": "Seu amigo entrou e morreu. Você chegou três segundos depois, e morreu também.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Foram dois duelos de um contra um. E o inimigo estava pronto nos dois.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Volta a fita. Agora você entra colado nele.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Ele morre, mas quem matou está mirando nele, não em você.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Você atira na mesma hora. Ficou um por um, e o espaço é de vocês.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Isso se chama trade: a troca.",
+   "pausa": 0.4
+  },
+  {
+   "t": "O tempo é curto, mais ou menos um segundo. Demorou mais que isso, o inimigo já se escondeu.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Três segundos parecem pouco. Mas dá pra ele se esconder, recarregar e mirar de novo na entrada.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Só não cola demais. Se os dois estão na mesma linha, uma rajada leva os dois.",
+   "pausa": 0.4
+  },
+  {
+   "t": "O certo é perto, mas um pouco pro lado, vendo o mesmo lugar que ele vê.",
+   "pausa": 0.4
+  },
+  {
+   "t": "E quem vai na frente tem uma missão: não parar na porta. Se o primeiro trava, o segundo fica preso atrás, sem ver nada.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Na defesa é igual. Dois lugares diferentes, olhando a mesma entrada. Quem atirar em um, mostra as costas pro outro.",
+   "pausa": 0.4
+  },
+  {
+   "t": "E se você é o primeiro? Avisa antes de entrar. Um \"vou\" já resolve.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Marca aquele amigo que sempre entra sozinho.",
+   "pausa": 0.4
+  }
+ ]
+}

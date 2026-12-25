@@ -1,0 +1,55 @@
+{
+ "titulo": "Sua mira está no chão",
+ "ritmo": "+13%",
+ "saida": 0.5,
+ "falas": [
+  {
+   "t": "Congela. Onde está a sua mira agora?",
+   "pausa": 0.4
+  },
+  {
+   "t": "Se está no chão, você já começou perdendo.",
+   "pausa": 0.4
+  },
+  {
+   "t": "O inimigo aparece. Você sobe a mira, acerta o lado, e só então atira. Ele só atira.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Agora anda com a mira na altura da cabeça. Ele aparece, e metade do caminho já está feita.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Mas qual é a altura da cabeça? Usa o cenário: caixa, porta, marca na parede. Acha uma vez e segue essa linha.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Subiu escada, a linha sobe. Desceu rampa, a linha desce. É aí que quase todo mundo esquece.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Por que tanta gente olha pro chão? Porque a gente anda na vida real olhando o caminho. No jogo, o caminho não te mata. A cabeça dele, sim.",
+   "pausa": 0.4
+  },
+  {
+   "t": "E não cola a mira na parede. Deixa um espaço, porque ele vem andando, e a sua mão demora pra reagir.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Treino: entra num mapa vazio e anda dois minutos sem atirar. Só cuida da altura.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Se em cada esquina você precisa subir a mira, ela estava baixa.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Na próxima partida, toda vez que morrer, repara onde a mira parou.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Congela de novo. Onde está a sua mira?",
+   "pausa": 0.4
+  }
+ ]
+}

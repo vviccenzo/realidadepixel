@@ -14,7 +14,7 @@ async def um(i,tx):
                 elif x['type']=='WordBoundary': W.append((x['offset']/1e7,(x['offset']+x['duration'])/1e7,x['text']))
             if a: break
         except Exception: await asyncio.sleep(2)
-    open(f'/tmp/v{i}.mp3','wb').write(a); ds=tx.split()
+    open(f'{P}/v{i}.mp3','wb').write(a); ds=tx.split()
     if len(W)==len(ds): t=[w[0] for w in W]
     else: # casa as palavras iguais e reparte o resto pelo tamanho
         t=[None]*len(ds); k=0
@@ -30,7 +30,7 @@ async def main():
     fs=F['falas']; R=await asyncio.gather(*[um(i,f['t']) for i,f in enumerate(fs)]); T=F.get('entrada',.0);b=[];w=[];args=[];fl=[]
     for i,(ds,t,fim) in enumerate(R):
         s=max(0,t[0]-.04); pausa=fs[i].get('pausa',.25); ini=fs[i].get('antes',0); T+=ini; b.append(round(T-ini,3)); w+=[[round(T+x-s,3),d] for x,d in zip(t,ds)]
-        args+=['-i',f'/tmp/v{i}.mp3']; fl.append(f'[{i}]atrim={s}:{fim+.12},asetpts=PTS-STARTPTS,adelay={int(T*1000)}:all=1[a{i}]'); T+=fim-s+pausa
+        args+=['-i',f'{P}/v{i}.mp3']; fl.append(f'[{i}]atrim={s}:{fim+.12},asetpts=PTS-STARTPTS,adelay={int(T*1000)}:all=1[a{i}]'); T+=fim-s+pausa
     T+=F.get('saida',.3)
     subprocess.run(['ffmpeg','-y','-v','error',*args,'-filter_complex',';'.join(fl)+';'+''.join(f'[a{i}]' for i in range(len(R)))+f'amix=inputs={len(R)}:normalize=0:duration=longest,apad=whole_dur={T},atrim=0:{T}','-ar','48000','-ac','1',f'{P}/voz.wav'],check=True)
     json.dump(dict(d=round(T,3),b=b,w=w),open(f'{P}/tempos.json','w'),ensure_ascii=False); print(round(T,2),b)

@@ -1,0 +1,63 @@
+{
+ "titulo": "Desarme falso",
+ "ritmo": "+13%",
+ "saida": 0.5,
+ "falas": [
+  {
+   "t": "Um contra um. A bomba apitando, e você não sabe onde ele está.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Faz ele te contar.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Quando você começa a desarmar, o jogo toca um som. E ele escuta.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Então encosta na bomba, começa e solta. Já com a arma na mão, olhando pra onde ele pode vir.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Ele acha que você está preso ali, e aparece correndo.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Só que ele aparece onde você já está mirando. O susto, dessa vez, é dele.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Agora, o relógio. A bomba leva 40 segundos pra explodir. Desarmar leva 10. Com o kit, 5.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Sem kit, faltando 10, não tem blefe: ou desarma agora, ou foge.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Jogador bom não cai na primeira. Ele espera o segundo som.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Aí você inverte: finge uma vez, espera um pouco, e na segunda desarma de verdade.",
+   "pausa": 0.4
+  },
+  {
+   "t": "E se você é o terrorista? Conta na cabeça depois do som. Parou cedo demais, é mentira.",
+   "pausa": 0.4
+  },
+  {
+   "t": "E não precisa aparecer todo. Fica num lugar que vê a bomba de longe, e atira só se ele ficar parado.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Tem fumaça? Joga em cima da bomba. Ele escuta você desarmando, mas não sabe em que ponto atirar.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Já caiu nessa? Conta aí.",
+   "pausa": 0.4
+  }
+ ]
+}

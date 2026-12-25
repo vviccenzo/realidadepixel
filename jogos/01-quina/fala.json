@@ -1,8 +1,55 @@
-{"titulo":"Você morre na quina por causa disso","ritmo":"+13%","saida":0.5,"falas":[
-{"t":"Você morre na quina porque está colado nela.","pausa":0.35},
-{"t":"Olha o radar: você encostado na parede, o inimigo lá atrás.","pausa":0.3},
-{"t":"Os dois saem juntos. Ele já vê o seu ombro, e você só vê parede.","pausa":0.4},
-{"t":"Agora inverte. Você longe, ele perto: o primeiro ombro que aparece é o dele.","pausa":0.7},
-{"t":"Mesma quina, mesma hora. Quem está mais longe dela vê primeiro.","pausa":0.4},
-{"t":"Vale no Counter-Strike e no Valorant. No Free Fire é outra história: lá a câmera fica atrás de você.","pausa":0.35},
-{"t":"Na próxima quina, dá três passos pra trás e me conta se mudou.","pausa":0.2}]}
+{
+ "titulo": "Você morre na quina por causa disso",
+ "ritmo": "+13%",
+ "saida": 0.5,
+ "falas": [
+  {
+   "t": "Você morre na quina porque está colado nela.",
+   "pausa": 0.35
+  },
+  {
+   "t": "Olha o radar: você encostado na parede, o inimigo lá atrás.",
+   "pausa": 0.3
+  },
+  {
+   "t": "Os dois saem juntos. Ele já vê o seu ombro, e você só vê parede.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Agora inverte. Você longe, ele perto: o primeiro ombro que aparece é o dele.",
+   "pausa": 0.7
+  },
+  {
+   "t": "Mesma quina, mesma hora. Quem está mais longe dela vê primeiro.",
+   "pausa": 0.4
+  },
+  {
+   "t": "Só que longe demais também mata. Aqui a quina não te pega, mas a sacada pega.",
+   "pausa": 0.45
+  },
+  {
+   "t": "Um passo pro lado, e a sacada some. Você continua longe da quina, e só um lugar te vê.",
+   "pausa": 0.45
+  },
+  {
+   "t": "E quando é ele que está longe? Não sai devagar, mostrando o ombro. Joga uma luz primeiro, e sai rápido.",
+   "pausa": 1.15
+  },
+  {
+   "t": "Vale no Counter-Strike e no Valorant. No Free Fire é outra história: lá a câmera fica atrás de você.",
+   "pausa": 0.35
+  },
+  {
+   "t": "Treina assim: mapa vazio, qualquer quina. Colado nela, um passo pro lado abre tudo de uma vez.",
+   "pausa": 0.5
+  },
+  {
+   "t": "De longe, o mesmo passo abre só um pedacinho. Você olha um lugar de cada vez.",
+   "pausa": 0.5
+  },
+  {
+   "t": "Na próxima quina, dá três passos pra trás e me conta se mudou.",
+   "pausa": 0.2
+  }
+ ]
+}

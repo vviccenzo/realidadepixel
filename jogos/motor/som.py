@@ -35,6 +35,10 @@ def sfx(n,a=0):
     if n=='abate': return .2*np.concatenate([tom(660,.06,14),tom(990,.07,14),tom(1320,.22,12)])
     if n=='queda': return .4*(desce(90,40,.3,14)+.5*filt(rd(.3),120,1400)*ex(.3,20))
     if n=='conta': return .16*tom([392,494,659][int(a)],.22,12)
+    if n=='pino': return .14*np.concatenate([tom(2600,.04,50,'sin'),np.zeros(int(.03*SR)),tom(3400,.07,45,'sin')])
+    if n=='quica': return .22*(tom(900,.07,45,'tri')+.6*np.pad(filt(rd(.03),800)*ex(.03,80),(0,int(.04*SR)))[:int(.07*SR)])
+    if n=='luz': return .6*eco(filt(rd(.35),300,9000)*ex(.35,16)+.8*desce(260,60,.35,12),3,.1,.3)
+    if n=='alvo': return .14*tom(988,.12,16)
     raise SystemExit('efeito desconhecido '+n)
 def poe(B,t,x): i=int(t*SR); x=x[:max(0,N-i)]; B[i:i+len(x)]+=x
 voz=filt(le(f'{P}/voz.wav'),75); voz/=np.sqrt(np.mean(voz[abs(voz)>.02]**2)); voz*=.16
@@ -43,7 +47,7 @@ FX=np.zeros(N); [poe(FX,e[0],sfx(e[1],*e[2:])) for e in E]
 M=np.zeros(N); b=60/112; t=0; k=0; B=D['b']+[D['d']]; notas=[45,45,43,48,41,45,45]; 
 hz=lambda m:440*2**((m-69)/12)
 while t<D['d']-.05:
-    s=max(i for i in range(len(D['b'])) if D['b'][i]<=t+.01); n=notas[s%len(notas)]; forte=s in(0,3,6)
+    s=max(i for i in range(len(D['b'])) if D['b'][i]<=t+.01); n=notas[s%len(notas)]; forte=s%3==0 or s==len(D['b'])-1
     if k%2==0: poe(M,t,.55*desce(130,46,.2,17)*(1 if k%8 in(0,4) or forte else .6))
     if k%2==1 or forte: poe(M,t,.085*filt(rd(.05),6500)*ex(.05,80))
     if k%8==4: poe(M,t,.16*filt(rd(.14),900,6000)*ex(.14,28))
