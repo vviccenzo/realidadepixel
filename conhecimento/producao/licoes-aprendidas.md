@@ -131,3 +131,11 @@ A segunda pesquisa e a leitura crítica mudaram os roteiros de jogos já escrito
 - Troca em "um segundo" é regra de treino; os sites que medem usam até 3 s.
 - "Você" mudava de pessoa no meio do desarme falso. Trocar de lado só com aviso.
 - Relógio e placar da tela voltavam no tempo entre uma cena e outra: conferir a sequência na folha de quadros.
+
+## Jogos: lições dos vídeos 02 a 06 (25/12/2026)
+
+- **Definir o nome do canal antes de renderizar.** Os seis primeiros vídeos terão de ser gerados de novo só para receber o nome.
+- Título e aviso de abate disputam o topo da tela: o rótulo "o que ele vê" fica à esquerda (y 42) e o abate à direita (y 34).
+- Dois bonecos na mesma linha se escondem: deslocar o de trás uns 0,5 m para o público ver que são dois.
+- Palavra entre aspas na fala chega com aspas nos tempos: `armas.js` e `comum.js` já tiram; não buscar `"vou"` com aspas.
+- Planta de cima: usar escala que encha o quadro, senão os rótulos cobrem os bonecos.

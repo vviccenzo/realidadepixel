@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Central dos canais</title>
+<meta name="claude:search" content="Página principal que junta dois canais de vídeos curtos em pixel art: realidadepixel, de ficção científica na vida real, e um canal que ensina sobre jogos. Mostra os dois canais lado a lado, fileiras de capas por coleção, a fila de temas do canal de jogos e uma busca única; cada capa abre o vídeo no acervo dele. Também chamada de hub, índice ou painel dos canais. Visual de jogo antigo, metade grama e metade areia, com letras pixeladas.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10151f);--ink:light-dark(#14202e,#eef4f8);--mut:light-dark(#4c5a68,#a9b8c6);--line:light-dark(#d5d9d4,#333c4a);--soft:light-dark(#eef1ec,#1b2330);--hot:light-dark(#c92f2f,#ff7a68);--f:light-dark(#2f7a3c,#1d5230);--f2:light-dark(#235d2d,#143a22);--j:light-dark(#8a5320,#5e3a1a);--j2:light-dark(#663b14,#402711)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Pixelify Sans","Courier New",monospace;line-height:1.05;margin:0;font-weight:700;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,48px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size:22px}p{margin:0}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+header .in{padding-block:24px 20px;display:flex;flex-wrap:wrap;gap:6px 28px;align-items:baseline}header p{color:var(--mut)}
+#dois{display:grid;grid-template-columns:1fr 1fr;color:#fff}
+#dois section{padding:28px max(16px,3vw) 0;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+#dois section>*{width:100%;max-width:590px}#dois section:first-child{background:var(--f)}#dois section:first-child>*{margin-left:auto}#dois section:last-child{background:var(--j)}
+#dois .n b{font:700 28px/1 "Atkinson Hyperlegible",sans-serif;margin-right:6px}#dois .n{display:flex;flex-wrap:wrap;gap:4px 22px}
+.acoes{display:flex;flex-wrap:wrap;gap:10px}
+.pilha{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:auto;padding-top:10px;height:clamp(150px,25vw,300px);overflow:hidden;align-items:start}
+.pilha img{width:100%;aspect-ratio:9/16;object-fit:cover;image-rendering:pixelated;display:block}.pilha img:nth-child(even){margin-top:26px}
+a.b,button,input{font:inherit;min-height:44px;border-radius:0;border:2px solid var(--ink);background:var(--bg);color:var(--ink);padding:8px 14px}
+a.b,button{cursor:pointer;font-weight:700;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+#dois a.b{background:#fff;color:#14202e;border-color:#fff}#dois a.v{background:none;color:#fff}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}#dois :focus-visible{outline-color:#ffd24a}
+.busca{background:var(--ink)}.busca .in{display:flex;flex-wrap:wrap;gap:10px;padding-block:12px}.busca input{flex:1 1 230px;border-color:var(--bg)}.busca button{background:var(--ink);color:var(--bg);border-color:var(--bg)}.busca button[aria-pressed=true]{background:var(--bg);color:var(--ink)}
+.col{padding-top:30px}.top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-bottom:12px}.top h3{flex:1 1 200px}.num{font-family:"Atkinson Hyperlegible",sans-serif}.top small{font:400 15px "Atkinson Hyperlegible",sans-serif;color:var(--mut)}
+.top button{width:44px;padding:0}
+.fila{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;overscroll-behavior-x:contain}.fila .c{flex:0 0 146px;scroll-snap-align:start}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(138px,1fr));gap:22px 14px;padding-top:24px}
+.c{color:inherit;text-decoration:none;display:block}.c span{display:block;position:relative;aspect-ratio:9/16;background:var(--soft);overflow:hidden}
+.c img{width:100%;height:100%;object-fit:cover;image-rendering:pixelated;display:block}
+.c i{position:absolute;right:6px;bottom:6px;background:#120c1c;color:#fff;font:700 14px/1 "Atkinson Hyperlegible",sans-serif;padding:5px 6px}
+.c em{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:12px;background:var(--j2);color:#fff;font:700 19px/1.1 "Pixelify Sans",monospace}
+.c b{display:block;margin-top:8px;line-height:1.25}.c small{display:block;font-size:14px;line-height:1.35;color:var(--mut)}.c:hover b{color:var(--hot)}
+.temas{margin-top:38px;background:var(--j);color:#fff;padding-block:32px}.temas p{max-width:66ch;margin:8px 0 16px}
+.temas details{border-top:2px solid #ffffff40}.temas summary{cursor:pointer;min-height:48px;padding:12px 0;font:700 18px/1.3 "Atkinson Hyperlegible",sans-serif}
+.temas ol{list-style:none;margin:0;padding:0 0 18px;columns:300px 3;column-gap:32px}.temas li{break-inside:avoid;display:grid;grid-template-columns:38px 1fr;padding:7px 0;line-height:1.3}.temas li b{font:700 16px/1.3 "Atkinson Hyperlegible",sans-serif;color:#ffd24a}.temas li small{display:block;font-size:14px;opacity:.9}
+.temas a.b{background:#fff;color:#14202e;border-color:#fff;margin-top:14px}
+.mais{padding-block:34px}.mais .acoes{margin-top:14px}
+footer{background:var(--f2);color:#fff;padding-block:20px}footer p{max-width:80ch}
+[hidden]{display:none!important}
+@media(max-width:600px){#dois{grid-template-columns:1fr}.pilha{height:190px}.temas ol{columns:1}}
+</style></head><body>
+<header><div class="in"><h1>Central dos canais</h1><p>Um lugar só para achar qualquer vídeo dos dois.</p></div></header>
+<div id="dois">
+<section><h2>realidadepixel</h2><p>Ficção científica na vida real.</p><p class="n"><span><b>{NF}</b>vídeos</span><span><b>7</b>ondas</span></p><div class="acoes"><a class="b" href="{LA}" target="_blank" rel="noopener">Abrir o acervo</a><a class="b v" href="{LA}#temas" target="_blank" rel="noopener">Ver temas</a></div><div class="pilha" id="pf" aria-hidden="true"></div></section>
+<section><h2>{JOGOS}</h2><p>Dicas de jogos, com a visão do próprio jogo. {NOTA}</p><p class="n"><span><b>{NJ}</b>prévias</span><span><b>{RJ}</b>roteiros</span><span><b>{TJ}</b>temas na fila</span></p><div class="acoes"><a class="b" href="{LJ}" target="_blank" rel="noopener">Abrir o acervo</a><a class="b v" href="{LJ}#temas" target="_blank" rel="noopener">Ver temas</a></div><div class="pilha" id="pj" aria-hidden="true"></div></section>
+</div>
+<div class="busca"><div class="in"><input id="q" type="search" placeholder="Buscar nos dois canais" aria-label="Buscar nos dois canais"><button data-c="" aria-pressed="true">Os dois</button><button data-c="ficcao" aria-pressed="false">realidadepixel</button><button data-c="jogos" aria-pressed="false">Jogos</button></div></div>
+<main><div class="in" id="m"><p class="col">Carregando as capas…</p></div>
+<div class="temas" id="ft"><div class="in"><h2>Três meses de temas para o canal de jogos</h2><p>Um por dia, misturando soulslike, RPG e jogos populares, sem repetir o jogo em dias seguidos. Para aprovar, recusar ou mudar um tema, abra a aba Temas do acervo.</p><div id="tl"></div><a class="b" href="{LJ}#temas" target="_blank" rel="noopener">Decidir os temas no acervo</a></div></div>
+<div class="in mais"><h2>Outras páginas</h2><div class="acoes"><a class="b" href="{LP}" target="_blank" rel="noopener">Plano de 3 meses</a><a class="b" href="{LC}" target="_blank" rel="noopener">Como os vídeos são feitos</a><a class="b" href="{LE}" target="_blank" rel="noopener">Esboços do canal de jogos</a></div></div></main>
+<footer><div class="in"><p>Os vídeos ficam nos acervos; aqui ficam as capas e os links. O que foi publicado ou programado é marcado no acervo, não aqui.</p></div></footer>
+<script>{
+const $=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),mm=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0'),lim=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+let D=[],T=[],canal='';const C={},src=d=>C[d.k]?.[d.id]||'',img=d=>`<img data-k="${e(d.k)}" data-i="${e(d.id)}" ${src(d)?`src="${e(src(d))}"`:''} alt="">`;
+const cap=d=>`<a class="c" href="${e(d.u)}" target="_blank" rel="noopener"><span>${d.k?img(d):'<em>Só roteiro, por enquanto</em>'}<i>${mm(d.s)}</i></span><b>${e(d.t)}</b><small>${e(d.p)}</small></a>`;
+const lista=r=>{let h='';for(let i=0;i<r.length;i+=30)h+=`<details ${i?'':'open'}><summary>${r===T?`Dias ${r[i].n} a ${r[Math.min(i+29,r.length-1)].n}`:'Temas encontrados'}</summary><ol>${r.slice(i,i+30).map(t=>`<li><b>${t.n}</b><span>${e(t.t)}<small>${e(t.o)}</small></span></li>`).join('')}</ol></details>`;return h};
+function mostra(){const q=lim($('q').value.trim()),r=D.filter(d=>(!canal||d.c===canal)&&(!q||d.b.includes(q)));
+ if(q)$('m').innerHTML=`<div class="col"><h3><span class="num">${r.length}</span> ${r.length===1?'vídeo encontrado':'vídeos encontrados'}</h3></div><div class="grade">${r.map(cap).join('')}</div>`;
+ else $('m').innerHTML=[...new Set(r.map(d=>d.c+'|'+d.col))].map((k,i)=>{const f=r.filter(d=>d.c+'|'+d.col===k),n=k.split('|')[1];return `<section class="col"><div class="top"><h3>${e(n).replace(/\d+/,'<span class="num">$&</span>')} <small>${f.length} de ${f[0].c==='jogos'?'jogos':'realidadepixel'}</small></h3><button data-p="-1" aria-label="Voltar em ${e(n)}">&lt;</button><button data-p="1" aria-label="Avançar em ${e(n)}">&gt;</button></div><div class="fila" tabindex="0" role="group" aria-label="${e(n)}">${f.map(cap).join('')}</div></section>`}).join('');
+ const t=q?T.filter(x=>x.b.includes(q)):T;$('ft').hidden=canal==='ficcao'||!t.length;$('tl').innerHTML=lista(t)}
+const anda=(f,s)=>f.scrollBy({left:s*f.clientWidth*.85,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+$('q').oninput=mostra;document.querySelector('.busca').onclick=x=>{const b=x.target.closest('button');if(!b)return;canal=b.dataset.c;document.querySelectorAll('.busca button').forEach(k=>k.setAttribute('aria-pressed',String(k===b)));mostra()};
+$('m').onclick=x=>{const b=x.target.closest('[data-p]');if(b)anda(b.closest('section').querySelector('.fila'),+b.dataset.p)};
+$('m').onkeydown=x=>{if(x.target.matches('.fila')&&/^Arrow(Left|Right)$/.test(x.key)){x.preventDefault();anda(x.target,x.key==='ArrowRight'?1:-1)}};
+const pega=f=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()});
+Promise.all([pega('itens.json'),pega('temas.json')]).then(([a,b])=>{D=a;T=b;D.forEach(d=>d.b=lim([d.t,d.p,d.g,d.col].join(' ')));T.forEach(t=>t.b=lim([t.t,t.o,t.m,t.g].join(' ')));
+ const f=(c,ids)=>ids.map(i=>D.find(d=>d.c===c&&d.id===i)).filter(d=>d&&d.k).map(img).join('');
+ $('pf').innerHTML=f('ficcao',['homem-aranha','titanic','gta','interestelar']);$('pj').innerHTML=f('jogos',['quina','freio','recarga','troca']);mostra();
+ [...new Set(D.map(d=>d.k).filter(Boolean))].forEach(k=>pega(`capas-${k}.json`).then(c=>{C[k]=c;document.querySelectorAll('img[data-k]').forEach(i=>{if(i.dataset.k===k&&c[i.dataset.i])i.src=c[i.dataset.i]})}).catch(()=>{}))}).catch(()=>{$('m').innerHTML='<p class="col">Não deu para carregar a lista. Recarregue a página.</p>'});
+}</script></body></html>
