@@ -23,3 +23,9 @@ Quadro à parte da série de ficção científica: 22 a 28 s, uma regra por víd
 - As cenas são disparadas pela palavra falada (`quando('ombro')`), então mudar a voz não desalinha nada.
 - Roteiros do lote 1: `jogos/roteiros.md`. O nome do canal novo não foi decidido; nenhum @ aparece no vídeo.
 - Clarão de tiro na tela inteira só no primeiro tiro: piscar mais de 3 vezes por segundo pode fazer mal a quem é sensível a luz.
+
+## Duração e monetização (conferido em 25/12/2026, por resumos de busca)
+- **TikTok:** o Programa de Recompensas só paga vídeo original de **1 minuto ou mais** ([ajuda oficial](https://support.tiktok.com/pt_BR/business-and-creator/creator-rewards-program/creator-rewards-program.)). Conta: 18 anos, 10 mil seguidores e 100 mil visualizações em 30 dias (guias de terceiros; o Brasil está na lista). Dueto, costura e modo foto não contam.
+- **YouTube Shorts:** nenhum mínimo de duração encontrado; máximo de 3 minutos ([ajuda oficial](https://support.google.com/youtube/answer/15424877)). Acima de 1 minuto, conteúdo com reivindicação de direito autoral é bloqueado: usar só trilha nossa.
+- **YouTube em 1º/2/2027** (vários blogs citam anúncio de 10/08/2026; confirmar no Studio): entrada só por Shorts sobe de 10 para 20 milhões de visualizações em 90 dias, com mil inscritos, e o canal precisa manter 10 milhões em 90 dias para receber por Shorts.
+- **Regra do quadro:** mirar 65 a 75 s, nunca menos de 62 s. Alongar com conteúdo (mais um caso, exceção, treino), nunca com enrolação. Os 182 vídeos da série passam todos de 61,5 s.

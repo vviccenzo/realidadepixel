@@ -1,6 +1,8 @@
 # Roteiros: jogos de tiro, lote 1
 
-Cada vídeo: uma dica, 28 a 35 s, câmera do próprio jogo, final que emenda no começo. A abertura muda de vídeo para vídeo, para o canal não parecer feito de um molde só. As fontes estão em `conhecimento/dicas-jogos-de-tiro.md`.
+Duração a rever: os textos abaixo têm cerca de 30 s, e o TikTok só paga a partir de 1 minuto (ver `conhecimento/formatos-jogos.md`).
+
+Cada vídeo: uma dica, câmera do próprio jogo, final que emenda no começo. A abertura muda de vídeo para vídeo, para o canal não parecer feito de um molde só. As fontes estão em `conhecimento/dicas-jogos-de-tiro.md`.
 
 ## 1. Você morre na quina por causa disso (pronto)
 CS e Valorant. Abre com a morte.
