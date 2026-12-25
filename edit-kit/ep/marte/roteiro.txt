@@ -1,0 +1,33 @@
+# Perdido em Marte: fatos em conhecimento/episodios/perdido-em-marte.md (roteiro aprovado, so encurtado)
+sem brilho: prato lavar
+~Em Perdido em Marte, um astronauta fica sozinho... e planta batata pra não morrer de fome! :: marte plantacao!@planta :: SOZINHO / *EM MARTE ; PLANTOU / *BATATA! @planta
+Dá pra viver de batata em Marte? :: rosto :: *FUNCIONA?
+Já plantaram numa imitação de lá... e nasceu! :: brota! ::
+= O TESTE verde
+Foi no Peru. Cientistas pegaram terra de deserto, uma das mais parecidas com a de Marte. :: deserto :: PARTE 1 / *O TESTE ; TERRA DE / *DESERTO @terra
+Era salgada demais! Muita batata morreu. :: brota+9 :: *SALGADA!
+Mas algumas aguentaram... e deram batata de verdade! :: brota+1 brota+3!@deram :: ALGUMAS / *DERAM BATATA @deram
+Só que isso foi aqui na Terra. :: orbita :: NA TERRA, / *NÃO EM MARTE
+= O FRIO azul
+Em Marte, faz uns [60|sessenta] graus negativos, em média. :: marte+4 :: PARTE 2 / *O FRIO ; -{60} °C / EM MÉDIA @sessenta
+E o ar? Quase nada: menos de [1%|um por cento] do nosso. :: ar :: barras: TERRA=100=100%, MARTE=1=1%
+Na rua, a planta congela. :: congela! :: *CONGELA
+Então, igual no filme: só dentro de uma estufa fechada. :: plantacao+2 :: SÓ EM / *ESTUFA @estufa
+= O VENENO roxo
+E tem outro problema: a terra de Marte tem veneno! :: veneno :: PARTE 3 / *O VENENO
+É um sal chamado perclorato. :: veneno+3! :: *PERCLORATO / É UM SAL
+Dá pra lavar com água... mas, num teste, nem lavando saiu tudo. :: lavar lavar+3@mas :: *DÁ PRA LAVAR ; MAS SOBROU / *VENENO @nem
+E água, lá, vale ouro. :: lavar+5 :: ÁGUA = / *OURO
+= A FOME laranja
+Resolveu a terra? Agora, a fome. :: rosto ::
+Um americano passou [60|sessenta] dias só de batata. :: prato :: {60} DIAS / SÓ DE BATATA
+Comia [20|vinte] por dia! :: prato+3 :: {20} / BATATAS POR DIA
+Em um ano, seriam mais de [7|sete] mil batatas. :: monte! :: +{7.000} / BATATAS POR ANO
+E falta coisa no prato: cálcio, vitamina, gordura. :: prato+6 :: SÓ BATATA / *NÃO BASTA
+Por uns meses, segura. Pra sempre, não. :: rosto+1 :: UNS MESES: / *SEGURA ; PRA SEMPRE: / *NÃO @sempre
+= EM PARTE amarelo
+Então, dá pra viver disso? Em parte. :: marte+2 :: *EM PARTE @Em
+Plantar na estufa, dá. Viver só disso, não. :: plantacao+3 prato+8@Viver :: PLANTAR: / *DÁ ; VIVER SÓ DISSO: / *NÃO @Viver
+E o Remo? Colheu a primeira batata de Marte... :: colheu :: A PRIMEIRA / *BATATA @primeira
+e comeu o estoque inteiro no mesmo dia! :: comeu! &carimbo@inteiro :: ESTOQUE: / *0
+E você: batata frita, cozida ou purê? Comenta aí. :: rosto marte~@Comenta %1 :: FRITA, COZIDA / *OU PURÊ? @frita ; *COMENTA AÍ @Comenta

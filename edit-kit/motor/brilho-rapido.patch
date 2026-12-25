@@ -1,0 +1,111 @@
+diff --git a/crates/effects/src/misc.rs b/crates/effects/src/misc.rs
+index 57872f7..8e09dee 100644
+--- a/crates/effects/src/misc.rs
++++ b/crates/effects/src/misc.rs
+@@ -239,6 +239,73 @@ fn glow_map(s: &str) -> Vec<Option<crate::Curve>> {
+     (0..3).map(|_| parts.next().and_then(crate::Curve::parse)).collect()
+ }
+ 
++/// Opt-in (`EFFECTCRAFT_FAST_GLOW=1`): an adjustment layer's wide Glow is blurred at a quarter
++/// or half of the resolution. Off by default, so the reference renders do not move.
++fn fast_glow() -> bool {
++    static ON: std::sync::OnceLock<bool> = std::sync::OnceLock::new();
++    *ON.get_or_init(|| std::env::var("EFFECTCRAFT_FAST_GLOW").is_ok_and(|v| v == "1"))
++}
++
++/// How much coarser the grid of a blur of these sigmas can be: at least two grid cells per sigma.
++fn glow_step(sx: f64, sy: f64) -> usize {
++    match sx.min(sy) {
++        m if m >= 8.0 => 4,
++        m if m >= 4.0 => 2,
++        _ => 1,
++    }
++}
++
++/// Adds the glow of an adjustment layer in place: the bright pass averaged over `step` x `step`
++/// cells, a Gaussian there, and a bilinear enlargement. Its sigma leaves out the variance that
++/// the averaging and the enlargement add.
++fn glow_coarse(img: &mut effectcraft_raster::Image, bright: &(impl Fn(&mut effectcraft_raster::Px) + Sync), step: usize, sigma: f64, intensity: f32) {
++    let (w, h) = (img.width as usize, img.height as usize);
++    if w == 0 || h == 0 {
++        return;
++    }
++    let (cw, ch) = (w.div_ceil(step), h.div_ceil(step));
++    let mut small = effectcraft_raster::Image::new(cw as u32, ch as u32);
++    small.data.par_chunks_mut(cw).zip(img.data.par_chunks(w * step)).for_each(|(o, rows)| {
++        for row in rows.chunks(w) {
++            for (o, cell) in o.iter_mut().zip(row.chunks(step)) {
++                for p in cell {
++                    let mut p = *p;
++                    bright(&mut p);
++                    for c in 0..4 {
++                        o[c] += p[c];
++                    }
++                }
++            }
++        }
++        let n = rows.len() / w;
++        for (x, o) in o.iter_mut().enumerate() {
++            let k = 1.0 / (n * step.min(w - x * step)) as f32;
++            *o = o.map(|v| v * k);
++        }
++    });
++    let d = step as f64;
++    let s = (sigma * sigma - (d * d - 1.0) / 12.0 - d * d / 6.0).max(0.25).sqrt() / d;
++    let small = gaussian_blur(&small, s, s, false);
++    let at = |i: usize, n: usize| -> (usize, usize, f32) {
++        let f = ((i as f32 + 0.5) / step as f32 - 0.5).max(0.0);
++        let a = (f as usize).min(n - 1);
++        (a, (a + 1).min(n - 1), f - a as f32)
++    };
++    let xs: Vec<(usize, usize, f32)> = (0..w).map(|x| at(x, cw)).collect();
++    img.data.par_chunks_mut(w).enumerate().for_each(|(y, row)| {
++        let (a, b, f) = at(y, ch);
++        let line: Vec<effectcraft_raster::Px> =
++            small.data[a * cw..(a + 1) * cw].iter().zip(&small.data[b * cw..(b + 1) * cw]).map(|(p, q)| std::array::from_fn(|c| p[c] + (q[c] - p[c]) * f)).collect();
++        for (o, &(i, j, f)) in row.iter_mut().zip(&xs) {
++            let (p, q) = (&line[i], &line[j]);
++            for c in 0..3 {
++                o[c] += (p[c] + (q[c] - p[c]) * f) * intensity;
++            }
++            o[3] = (o[3] + (p[3] + (q[3] - p[3]) * f) * (1.0 - o[3])).clamp(0.0, 1.0);
++        }
++    });
++}
++
+ fn glow(ctx: &EffectCtx, mut b: Buf) -> Buf {
+     let thr = ctx.params.f("threshold") as f32 / 100.0;
+     let radius = ctx.params.f("radius") * b.scale;
+@@ -258,8 +325,7 @@ fn glow(ctx: &EffectCtx, mut b: Buf) -> Buf {
+         b.pad((radius * 1.5).ceil() as u32 + 2);
+     }
+     // Bright pass.
+-    let mut bright = b.img.clone();
+-    bright.data.par_iter_mut().for_each(|px| {
++    let bright_pass = |px: &mut effectcraft_raster::Px| {
+         let a = px[3];
+         if a <= 0.0 {
+             *px = [0.0; 4];
+@@ -286,10 +352,20 @@ fn glow(ctx: &EffectCtx, mut b: Buf) -> Buf {
+             let c = [px[0] / a, px[1] / a, px[2] / a].map(|v| glow_bright_channel(v, thr) * a);
+             *px = [c[0], c[1], c[2], ga];
+         }
+-    });
++    };
+     let s = glow_sigma(radius);
+-    let blurred = gaussian_blur(&bright, s * kx, s * ky, false);
+     let mode = ctx.params.e("operation");
++    let step = if fast_glow() && ctx.adjustment { glow_step(s * kx, s * ky) } else { 1 };
++    if step > 1 && glow_op == effectcraft_color::BlendMode::Add && mode != 1 && mode != 2 && !alpha_based {
++        // The glow is far wider than `step` pixels: blur it on a grid `step` times coarser.
++        if intensity != 0.0 {
++            glow_coarse(&mut b.img, &bright_pass, step, s, intensity);
++        }
++        return b;
++    }
++    let mut bright = b.img.clone();
++    bright.data.par_iter_mut().for_each(bright_pass);
++    let blurred = gaussian_blur(&bright, s * kx, s * ky, false);
+     b.img.data.par_iter_mut().zip(blurred.data.par_iter()).for_each(|(o, g)| {
+         // Intensity scales the glow's colour; with the colour channels its coverage stays.
+         let g = [g[0] * intensity, g[1] * intensity, g[2] * intensity, if alpha_based { g[3] * intensity } else { g[3] }];

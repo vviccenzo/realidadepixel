@@ -26,6 +26,10 @@ Os episódios desde o supersoldado usam o **motor 2D em Python** (`motor2d/`), e
 - Voz (ElevenLabs), legenda e mixagem: `tools/voz/voz.py` (guia em `tools/voz/README.md`).
 - Código de cada episódio já feito: `episodes-2d/<ep>/` e os `.tar.gz` em `_novos/`.
 
+## Vídeos em estilo edit
+
+Para vídeo em **estilo edit**, use `edit-kit/`: leia só `edit-kit/LEIA.md` e olhe o catálogo (`python3 edit.py cenas cat.png`). Não precisa ler o código do kit. O Remo desse estilo é `edit-kit/base/remo3.py`, aprovado pelo usuário em 25/12/2026.
+
 ## Fluxo de trabalho
 
 1. Para episódio novo: roteiro primeiro (ver `docs/roteiros/` como exemplo) e aprovação do usuário antes do vídeo.

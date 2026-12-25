@@ -85,3 +85,11 @@ Duração: o Instagram aceita Reels de até 3 minutos, então 100 a 120 s não �
 - Contagem na tela deve bater com o número falado (800 carros = 800 desenhos).
 - `line()` grossa e inclinada vira polígono: para cápsula ou lâmina, usar máscara de distância ao segmento.
 - "dois metros e quarenta" vira "2 M / E 40" na legenda: juntar em `2,4 M` no `words.json`.
+
+## Estilo edit (25/12/2026, `edit-kit/`)
+
+- Texto fica fora da câmera: tremida, zoom e brilho só na imagem. Cartão entra com efeito em 0,1 s e depois para.
+- Transição lateral rápida sem borrão forte piscava (6 flashes por segundo). Borrar mais resolveu.
+- Render em partes: juntar com a mesma compressão em todas e conferir o ritmo dos quadros. Antes o corte escorregava 2 a 3 quadros.
+- Medir o render de verdade, não só um quadro isolado: os números ficaram bem diferentes.
+- Cabelo do Remo: volume largo atrás parece cogumelo e tufo curto no topo parece gominho. Lados curtos, nuca rente, topo liso.
