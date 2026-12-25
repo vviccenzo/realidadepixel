@@ -123,3 +123,11 @@ Duração: o Instagram aceita Reels de até 3 minutos, então 100 a 120 s não �
 - `xis` e `ok` tampam o rótulo da direita em gráficos: não usar em `barras`, `osso-tempo`, `baco-bajau`.
 - Objeto genérico (veia, peixe, régua) no lugar do certo confunde: se a fala é específica, desenhar a peça.
 - Mudança em arquivo do motor com fila rodando: testar numa cópia e trocar de uma vez, porque o próximo vídeo já carrega o arquivo novo.
+
+## Portões de verificação (25/12/2026)
+A segunda pesquisa e a leitura crítica mudaram os roteiros de jogos já escritos:
+- "Três recargas e acabou a munição" era falso: sobra o pente que está na arma. Conta simples também precisa ser refeita.
+- "Correndo o tiro se espalha" vale para fuzil; quase toda pistola perdoa. Dizer o limite na fala.
+- Troca em "um segundo" é regra de treino; os sites que medem usam até 3 s.
+- "Você" mudava de pessoa no meio do desarme falso. Trocar de lado só com aviso.
+- Relógio e placar da tela voltavam no tempo entre uma cena e outra: conferir a sequência na folha de quadros.

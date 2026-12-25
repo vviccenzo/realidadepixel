@@ -34,6 +34,11 @@ Os episódios desde o supersoldado usam o **motor 2D em Python** (`motor2d/`), e
 4. Registre erros novos e soluções em `conhecimento/producao/licoes-aprendidas.md`.
 5. Publicar: commit e push para `origin main` (github.com/vviccenzo/realidadepixel), ou `publicar-no-github.bat "mensagem"`.
 
+## Portões de verificação (pedido do usuário em 25/12/2026)
+
+- Todo fato de roteiro é pesquisado **duas vezes na internet, com sites diferentes na segunda passada**. Vale para qualquer vídeo novo.
+- No quadro de jogos (`jogos/`) isso é obrigatório pelo programa: leia `tools/portoes/README.md`. Só enviar `pronto.mp4`, que nasce depois dos seis portões. Não afrouxar `regras.json` para um vídeo passar.
+
 ## Mapa
 
 - `common/`: motor compartilhado (quadro, paleta, materiais, personagem, HUD, fonte, áudio).

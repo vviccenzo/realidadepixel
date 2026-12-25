@@ -1,0 +1,249 @@
+{
+ "fatos": [
+  {
+   "afirmacao": "Compra misturada quase sempre perde; guardar juntos permite comprar juntos depois",
+   "trechos": [
+    "Dois de fuzil, três de pistola.",
+    "Vocês já entraram perdendo essa rodada.",
+    "Gastaram o dinheiro, e não têm força pra ganhar.",
+    "Agora o time inteiro guarda.",
+    "Só que, na próxima, dá pra comprar junto: cinco fuzis, cinco coletes e granada."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "save together eco teammates money guide",
+    "fontes": [
+     {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3372498391",
+      "diz": "Não compre se o time todo não pode; guardar uma rodada paga a compra completa da próxima"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "three eco players two riflers against full team",
+    "fontes": [
+     {
+      "url": "https://www.switchbladegaming.com/cs2/economy-guide/",
+      "diz": "Dois de fuzil e três guardando contra time completo perde quase sempre; alinhe a compra com o time"
+     }
+    ]
+   },
+   "veredito": "confirmado"
+  },
+  {
+   "afirmacao": "Cada derrota seguida paga mais, até um teto",
+   "trechos": [
+    "E o jogo ajuda quem está perdendo: cada derrota seguida paga um pouco mais, até um limite."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "loss bonus 1400 3400",
+    "fontes": [
+     {
+      "url": "https://csdb.gg/guides/economy-guide/",
+      "diz": "De 1.400 a 3.400, subindo 500 por derrota seguida"
+     },
+     {
+      "url": "https://csrabbits.com/en/blog/cs2-economy-guide",
+      "diz": "Mesma escada; vitória desce só um degrau"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "economy loss streak competitive half",
+    "fontes": [
+     {
+      "url": "https://counterstrike.fandom.com/wiki/Money",
+      "diz": "A perda seguinte paga mais que a anterior: 1.900 e depois 2.400 no começo do tempo"
+     }
+    ]
+   },
+   "veredito": "confirmado"
+  },
+  {
+   "afirmacao": "Conferir o dinheiro do time no Tab e comprar arma para quem não tem",
+   "trechos": [
+    "Compra a arma do amigo que não tem.",
+    "Antes de comprar, aperta Tab e olha o dinheiro de todo mundo."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "economy guide drop weapon teammates low on money",
+    "fontes": [
+     {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3541979311",
+      "diz": "Dê arma a quem está sem dinheiro quando você pode"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "Tab check team money drop rifle",
+    "fontes": [
+     {
+      "url": "https://www.switchbladegaming.com/cs2/cheat-sheet/",
+      "diz": "Veja o seu dinheiro e o do time (Tab); com sobra, compre um fuzil para quem falta"
+     }
+    ]
+   },
+   "veredito": "confirmado"
+  },
+  {
+   "afirmacao": "Contra time de pistola, manter distância e não entregar o fuzil",
+   "trechos": [
+    "Se o outro time está sem dinheiro, ele vem de pistola.",
+    "Fica longe, e não dá o seu fuzil de presente."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "anti-eco keep distance against pistols",
+    "fontes": [
+     {
+      "url": "https://dignitas.gg/articles/blogs/CSGO/12129/a-guide-to-winning-anti-ecos",
+      "diz": "Jogue passivo e troque tiros de longe"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "anti-eco against full saves",
+    "fontes": [
+     {
+      "url": "https://bo3.gg/articles/cs2-anti-eco-strategy-how-to-play-against-full-saves-without-dying",
+      "diz": "Pistolas perdem força de longe; morrer entrega uma arma melhor ao outro time"
+     }
+    ]
+   },
+   "veredito": "confirmado"
+  },
+  {
+   "afirmacao": "Na troca de lado o dinheiro volta ao valor inicial",
+   "trechos": [
+    "Tem: na última rodada antes da troca de lado, porque o dinheiro volta pro começo."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "halftime money resets",
+    "fontes": [
+     {
+      "url": "https://csdb.gg/guides/economy-guide/",
+      "diz": "No intervalo tudo zera: dinheiro volta a 800"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "mp_halftime money reset second half",
+    "fontes": [
+     {
+      "url": "https://slashplay.gg/commands/cs2/mp_halftime",
+      "diz": "Com intervalo ligado, o dinheiro volta ao inicial no segundo tempo"
+     }
+    ]
+   },
+   "veredito": "ajustado",
+   "contra": "O Gamesense registra que um dos sites diz que o saldo continua",
+   "por_que_vale": "A documentação do comando confirma a volta ao valor inicial; o texto troca \"zera\" por \"volta pro começo\""
+  }
+ ],
+ "calculos": [
+  {
+   "trechos": [
+    "Uma compra errada estraga duas rodadas."
+   ],
+   "prova": "Rodada perdida agora mais rodada seguinte sem dinheiro para compra completa = 2"
+  }
+ ],
+ "livres": [
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Pior: na próxima, pode faltar de novo."
+   ]
+  },
+  {
+   "tipo": "opiniao",
+   "trechos": [
+    "Essa rodada provavelmente vai embora, e tudo bem."
+   ]
+  },
+  {
+   "tipo": "opiniao",
+   "trechos": [
+    "Por isso, uma rodada perdida não é o fim."
+   ]
+  },
+  {
+   "tipo": "opiniao",
+   "trechos": [
+    "O problema é gastar tudo toda vez e não chegar no fuzil."
+   ]
+  },
+  {
+   "tipo": "opiniao",
+   "trechos": [
+    "Guardar não é desistir."
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "De pistola, joga junto e de perto."
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Se matar um, pega o fuzil dele."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Sobrou dinheiro?"
+   ]
+  },
+  {
+   "tipo": "opiniao",
+   "trechos": [
+    "Um time armado vale mais que um rico."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "E o contrário também vale."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Tem hora de gastar tudo?"
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "E escreve uma palavra no chat: compra, ou guarda."
+   ]
+  },
+  {
+   "tipo": "chamada",
+   "trechos": [
+    "Quem é o seu amigo que sempre compra sozinho?"
+   ],
+   "absoluto_ok": true,
+   "numero_ok": true
+  }
+ ],
+ "leitura": {
+  "promessa": "Título: dinheiro ganha partida; falas 1 a 5 comparam a compra misturada com a compra junta",
+  "conta": "2 + 3 = 5 jogadores; 5 fuzis e 5 coletes para 5; duas rodadas estragadas = esta e a próxima",
+  "quem": "Vocês é o seu time; \"ele\" na fala 10 é o outro time, dito na mesma frase; \"dele\" na fala 8 é do inimigo morto",
+  "contradicao": "Falas 7 e 11: não gastar tudo sempre, mas gastar na última antes da troca; a 11 explica o porquê",
+  "excecao": "Fala 11: a última rodada antes da troca de lado",
+  "texto": "0eda37980ad9"
+ }
+}

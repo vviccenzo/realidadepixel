@@ -4,7 +4,7 @@
  "saida": 0.5,
  "falas": [
   {
-   "t": "Seu amigo entrou e morreu. Você chegou três segundos depois, e morreu também.",
+   "t": "Seu amigo entrou e morreu. Você chegou cinco segundos depois, e morreu também.",
    "pausa": 0.4
   },
   {
@@ -12,11 +12,11 @@
    "pausa": 0.4
   },
   {
-   "t": "Volta a fita. Agora você entra colado nele.",
+   "t": "Volta a fita. Agora você entra perto dele.",
    "pausa": 0.4
   },
   {
-   "t": "Ele morre, mas quem matou está mirando nele, não em você.",
+   "t": "Seu amigo morre, mas quem matou está mirando nele, não em você.",
    "pausa": 0.4
   },
   {
@@ -28,11 +28,11 @@
    "pausa": 0.4
   },
   {
-   "t": "O tempo é curto, mais ou menos um segundo. Demorou mais que isso, o inimigo já se escondeu.",
+   "t": "O tempo é curto: até três segundos, e quanto antes, melhor.",
    "pausa": 0.4
   },
   {
-   "t": "Três segundos parecem pouco. Mas dá pra ele se esconder, recarregar e mirar de novo na entrada.",
+   "t": "Cinco segundos parecem pouco. Mas dá pra ele recarregar e mirar de novo na entrada.",
    "pausa": 0.4
   },
   {
@@ -48,7 +48,7 @@
    "pausa": 0.4
   },
   {
-   "t": "Na defesa é igual. Dois lugares diferentes, olhando a mesma entrada. Quem atirar em um, mostra as costas pro outro.",
+   "t": "Na defesa é igual. Dois lugares diferentes, olhando a mesma entrada. Quem mirar em um, mostra o lado pro outro.",
    "pausa": 0.4
   },
   {

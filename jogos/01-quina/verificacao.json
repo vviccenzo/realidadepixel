@@ -1,0 +1,181 @@
+{
+ "fatos": [
+  {
+   "afirmacao": "Quem está mais longe da quina enxerga o outro antes",
+   "trechos": [
+    "Ele já vê o seu ombro, e você só vê parede.",
+    "Você longe, ele perto: o primeiro ombro que aparece é o dele.",
+    "Quem está mais longe dela vê primeiro.",
+    "Vale no Counter-Strike e no Valorant."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "angle advantage stand back from corner see enemy shoulder first",
+    "fontes": [
+     {
+      "url": "https://metabot.gg/en/valorant/guides/valorant-crosshair-placement-fundamentals",
+      "diz": "Com o ombro raspando na quina, quem segura o ângulo te vê antes de você reagir"
+     },
+     {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3351762852",
+      "diz": "Guia alemão da vantagem da distância: ficar metros atrás da quina reduz o ângulo em que você aparece"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "player farther from corner sees enemy first, Counter-Strike Valorant",
+    "fontes": [
+     {
+      "url": "https://www.twoaveragegamers.com/peeking-demystified-the-ultimate-guide-to-dominating-valorant-with-perfect-peeks/",
+      "diz": "Longe da parede, o ombro do inimigo aparece e o seu não"
+     },
+     {
+      "url": "https://bo3.gg/valorant/articles/how-to-peek-angles-in-valorant-without-getting-one-tapped",
+      "diz": "Perto da quina a visão estreita e quem segura de mais longe leva vantagem; afaste um ou dois passos"
+     }
+    ]
+   },
+   "veredito": "confirmado",
+   "contra": "https://steamcommunity.com/sharedfiles/filedetails/?id=313351628 diz que a faixa de dentro vê o ombro primeiro",
+   "por_que_vale": "O guia antigo fala de quem corre, não de quem segura; o cálculo de linha de visão do motor confirma o ombro do mais perto aparecendo antes"
+  },
+  {
+   "afirmacao": "Contra quem segura de longe: luz primeiro, sair depois do clarão",
+   "trechos": [
+    "Não sai devagar, mostrando o ombro.",
+    "Joga uma luz primeiro, e sai rápido."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "flashbang then peek enemy holding angle",
+    "fontes": [
+     {
+      "url": "https://dignitas.gg/articles/cs2-how-to-use-the-flashbangs-properly",
+      "diz": "A luz que estoura na hora impede a reação de quem segura; demorar para sair perde a chance"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "flashbang before peeking, peek after flash pops",
+    "fontes": [
+     {
+      "url": "https://www.strafe.com/articles/read/cs2-flashbang-guide/",
+      "diz": "Jogar a luz, esperar estourar e só então sair; sair antes é erro comum"
+     }
+    ]
+   },
+   "veredito": "confirmado"
+  },
+  {
+   "afirmacao": "Free Fire é em terceira pessoa",
+   "trechos": [
+    "No Free Fire é outra história: lá a câmera fica atrás de você."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "Free Fire third-person shooter perspective",
+    "fontes": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Garena_Free_Fire",
+      "diz": "O jogador controla o personagem em terceira pessoa"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "Free Fire played in third-person perspective beginner guide",
+    "fontes": [
+     {
+      "url": "https://www.sportskeeda.com/free-fire/freefire-beginner",
+      "diz": "Battle royale jogado em perspectiva de terceira pessoa"
+     }
+    ]
+   },
+   "veredito": "confirmado"
+  }
+ ],
+ "calculos": [
+  {
+   "trechos": [
+    "Você morre na quina porque está colado nela."
+   ],
+   "prova": "Simulação do motor (função contato): a 0,95 m e a 5 m da quina, andando igual, o ombro do mais perto aparece antes"
+  },
+  {
+   "trechos": [
+    "Só que longe demais também mata.",
+    "Aqui a quina não te pega, mas a sacada pega.",
+    "Um passo pro lado, e a sacada some.",
+    "Você continua longe da quina, e só um lugar te vê."
+   ],
+   "prova": "Linha de visão no nosso mapa: a sacada enxerga (-0,55, -5) e não enxerga (-2,75, -5)"
+  },
+  {
+   "trechos": [
+    "Colado nela, um passo pro lado abre tudo de uma vez.",
+    "De longe, o mesmo passo abre só um pedacinho.",
+    "Você olha um lugar de cada vez."
+   ],
+   "prova": "Contagem de alvos no nosso mapa: colado, 3 aparecem num passo; de longe, um a cada passo de 0,42 m"
+  }
+ ],
+ "livres": [
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Olha o radar: você encostado na parede, o inimigo lá atrás."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Os dois saem juntos."
+   ],
+   "absoluto_ok": true,
+   "numero_ok": true
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Agora inverte."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Mesma quina, mesma hora."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "E quando é ele que está longe?"
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Treina assim: mapa vazio, qualquer quina."
+   ]
+  },
+  {
+   "tipo": "chamada",
+   "trechos": [
+    "Na próxima quina, dá três passos pra trás e me conta se mudou."
+   ],
+   "absoluto_ok": true,
+   "numero_ok": true
+  }
+ ],
+ "leitura": {
+  "promessa": "O título fala da quina que mata; falas 1 a 5 mostram a causa e a fala 4 mostra o conserto",
+  "conta": "Relógio, vida (100 para 22) e balas conferidos nos quadros; distâncias de 0,95 m e 5 m saem do cálculo",
+  "quem": "Você é sempre o jogador da câmera; ele é sempre o inimigo de vermelho",
+  "contradicao": "Longe é melhor (fala 5) e longe demais mata (fala 6): a fala 6 abre com \"só que\" e a 7 resolve",
+  "excecao": "Sacada (falas 6 e 7), inimigo mais longe (8) e Free Fire (9)",
+  "texto": "c25c89e12cff"
+ },
+ "final_emenda": "Pede para testar três passos e comentar; a câmera termina na mesma quina em que o vídeo abre"
+}

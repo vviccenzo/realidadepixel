@@ -1,0 +1,225 @@
+{
+ "fatos": [
+  {
+   "afirmacao": "Mira na altura da cabeça elimina a correção para cima e para baixo",
+   "trechos": [
+    "O inimigo aparece.",
+    "Você sobe a mira, acerta o lado, e só então atira.",
+    "Agora anda com a mira na altura da cabeça.",
+    "Ele aparece, e só falta acertar o lado."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "crosshair placement head level",
+    "fontes": [
+     {
+      "url": "https://dignitas.gg/articles/blogs/CSGO/9248/crosshair-placement-the-key-to-winning-gunfights",
+      "diz": "Na altura da cabeça, só falta corrigir para os lados"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "crosshair placement head height CS2",
+    "fontes": [
+     {
+      "url": "https://cs2.eu/guides/crosshair-placement",
+      "diz": "A regra número um: mira na altura da cabeça o tempo todo, onde o inimigo vai surgir"
+     }
+    ]
+   },
+   "veredito": "confirmado"
+  },
+  {
+   "afirmacao": "Deixar um espaço entre a mira e a parede dá tempo de reagir",
+   "trechos": [
+    "E não cola a mira na parede.",
+    "Deixa um espaço, porque ele vem andando, e a sua mão demora pra reagir."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "crosshair gap from corner reaction",
+    "fontes": [
+     {
+      "url": "https://dignitas.gg/articles/1-using-the-map-to-help-your-crosshair-placement",
+      "diz": "A alguns centímetros da parede, o inimigo entra na mira e sobra mais tempo de reação"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "leave space from wall edge corner enemy swings",
+    "fontes": [
+     {
+      "url": "https://fpsing.com/articles/cs2-crosshair-placement-drills",
+      "diz": "Não fique sempre na borda exata: ele pode abrir mais, e a sua reação conta"
+     }
+    ]
+   },
+   "veredito": "confirmado",
+   "contra": "Um guia antigo do Dignitas manda colar a mira na parede",
+   "por_que_vale": "É de CS:GO e fala de quem espia rápido; os guias novos pedem espaço, que varia com a reação de cada um"
+  },
+  {
+   "afirmacao": "Caixas, portas e marcas servem de régua para a altura da cabeça",
+   "trechos": [
+    "Usa o cenário: caixa, porta, marca na parede."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "boxes doors walls as reference for head level",
+    "fontes": [
+     {
+      "url": "https://dignitas.gg/articles/1-using-the-map-to-help-your-crosshair-placement",
+      "diz": "O topo das caixas, as linhas das portas e fitas na parede alinham com a cabeça"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "maps have lines at head height crate edges door frames",
+    "fontes": [
+     {
+      "url": "https://fpsperformancelab.pl/en/guides/crosshair-placement-cs2.html",
+      "diz": "Quase todo mapa tem linhas perto da altura da cabeça: borda de caixa, batente, faixa na parede"
+     }
+    ]
+   },
+   "veredito": "confirmado"
+  },
+  {
+   "afirmacao": "Escada e rampa mudam a altura certa da mira",
+   "trechos": [
+    "Subiu escada, a linha sobe.",
+    "Desceu rampa, a linha desce."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "crosshair stairs ramps elevation",
+    "fontes": [
+     {
+      "url": "https://dignitas.gg/articles/1-using-the-map-to-help-your-crosshair-placement",
+      "diz": "As marcas valem no plano; é preciso ajustar quando há diferença de altura"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "head height ramps stairs elevation fps fundamentals",
+    "fontes": [
+     {
+      "url": "https://fpsing.com/articles/fps-fundamentals-aim-movement-and-positioning",
+      "diz": "A altura certa muda com rampas, escadas e elevação"
+     }
+    ]
+   },
+   "veredito": "confirmado"
+  }
+ ],
+ "calculos": [
+  {
+   "trechos": [
+    "Se em cada esquina você precisa subir a mira, ela estava baixa."
+   ],
+   "prova": "Lógica: se a correção é sempre para cima, o ponto de partida estava abaixo da cabeça"
+  }
+ ],
+ "livres": [
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Congela."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Onde está a sua mira agora?"
+   ]
+  },
+  {
+   "tipo": "opiniao",
+   "trechos": [
+    "Se está no chão, você já começou perdendo."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Ele só atira."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Mas qual é a altura da cabeça?"
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Acha uma vez e segue essa linha."
+   ]
+  },
+  {
+   "tipo": "opiniao",
+   "trechos": [
+    "É aí que muita gente esquece."
+   ]
+  },
+  {
+   "tipo": "opiniao",
+   "trechos": [
+    "Na rua, você olha o chão pra não tropeçar."
+   ]
+  },
+  {
+   "tipo": "opiniao",
+   "trechos": [
+    "No jogo ninguém tropeça: o perigo está na altura dos olhos."
+   ],
+   "absoluto_ok": true,
+   "numero_ok": true
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Treino: entra num mapa vazio e anda dois minutos sem atirar."
+   ],
+   "absoluto_ok": true,
+   "numero_ok": true
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Só cuida da altura."
+   ]
+  },
+  {
+   "tipo": "chamada",
+   "trechos": [
+    "Na próxima partida, toda vez que morrer, repara onde a mira parou."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Congela de novo."
+   ]
+  },
+  {
+   "tipo": "chamada",
+   "trechos": [
+    "Onde está a sua mira?"
+   ]
+  }
+ ],
+ "leitura": {
+  "promessa": "O título acusa a mira no chão; falas 3 e 4 comparam os dois casos lado a lado",
+  "conta": "Não há conta no texto; os dois minutos são sugestão de treino, não dado",
+  "quem": "Você é o jogador; ele é o inimigo da esquina, nas falas 3, 4 e 8",
+  "contradicao": "A versão anterior dizia \"metade do caminho\", número sem base; trocado por \"só falta acertar o lado\"",
+  "excecao": "Escada e rampa (fala 6) e o espaço da parede (fala 8)",
+  "texto": "ada5cec0bb63"
+ }
+}

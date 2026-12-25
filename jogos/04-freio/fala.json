@@ -12,7 +12,7 @@
    "pausa": 0.4
   },
   {
-   "t": "No Counter-Strike, quando você corre, o tiro se espalha. A mira aponta pra um lugar, e a bala vai pra outro.",
+   "t": "No Counter-Strike, quando você corre de fuzil, o tiro se espalha. A mira aponta pra um lugar, e a bala vai pra outro.",
    "pausa": 0.4
   },
   {
@@ -32,11 +32,11 @@
    "pausa": 0.4
   },
   {
-   "t": "Agachado também dá pra andar atirando, mas devagar, e com a cabeça num lugar fácil.",
+   "t": "Agachar deixa o tiro mais certeiro, mas você fica lento. E a cabeça fica num lugar fácil.",
    "pausa": 0.4
   },
   {
-   "t": "E a faca na mão não ajuda a atirar, mas ajuda a chegar: com ela você corre mais. Só troca antes da esquina, não depois.",
+   "t": "Com a faca na mão você corre mais. Serve pra chegar, não pra brigar: troca antes da esquina, não depois.",
    "pausa": 0.4
   },
   {

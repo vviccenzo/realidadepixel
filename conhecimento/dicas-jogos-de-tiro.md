@@ -4,7 +4,7 @@ Para o canal novo, de público diferente da série de ficção. Uma dica por ví
 
 **Como foi lido.** Páginas abertas: tópicos do fórum do Steam e o começo de três guias de lá. O resto veio de resumos da busca, sem abrir a página. Do YouTube, só títulos e capítulos: as transcrições foram recusadas para este servidor. Reddit não pode ser liberado; HLTV recusa acesso automático.
 
-**Regra:** só entra em vídeo o que tem duas fontes independentes, ou uma fonte e um teste no jogo. Números de comunidade não viram fala.
+**Regra:** só entra em vídeo o que passou por duas pesquisas com sites diferentes (`tools/portoes/README.md`). As fontes atualizadas de cada roteiro estão em `jogos/roteiros.md`. Números de comunidade não viram fala.
 
 ## Prontas para roteiro (duas fontes ou mais)
 

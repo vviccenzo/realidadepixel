@@ -4,7 +4,7 @@
  "saida": 0.5,
  "falas": [
   {
-   "t": "Dois de fuzil, três de pistola. Vocês já perderam essa rodada.",
+   "t": "Dois de fuzil, três de pistola. Vocês já entraram perdendo essa rodada.",
    "pausa": 0.4
   },
   {
@@ -12,7 +12,7 @@
    "pausa": 0.4
   },
   {
-   "t": "Pior: na próxima, também não vai ter. São duas rodadas perdidas pela metade.",
+   "t": "Pior: na próxima, pode faltar de novo. Uma compra errada estraga duas rodadas.",
    "pausa": 0.4
   },
   {
@@ -20,7 +20,7 @@
    "pausa": 0.4
   },
   {
-   "t": "Só que, na próxima, são cinco fuzis, cinco coletes, e granada pra todo mundo.",
+   "t": "Só que, na próxima, dá pra comprar junto: cinco fuzis, cinco coletes e granada.",
    "pausa": 0.4
   },
   {
@@ -28,7 +28,7 @@
    "pausa": 0.4
   },
   {
-   "t": "Por isso, uma rodada perdida não é o fim. O problema é gastar tudo toda vez e nunca chegar no fuzil.",
+   "t": "Por isso, uma rodada perdida não é o fim. O problema é gastar tudo toda vez e não chegar no fuzil.",
    "pausa": 0.4
   },
   {
@@ -36,15 +36,15 @@
    "pausa": 0.4
   },
   {
-   "t": "Sobrou dinheiro? Compra a arma do amigo que não tem. Um time de cinco armas vale mais que um rico.",
+   "t": "Sobrou dinheiro? Compra a arma do amigo que não tem. Um time armado vale mais que um rico.",
    "pausa": 0.4
   },
   {
-   "t": "E o contrário também vale. Se o outro time está sem dinheiro, ele vem de pistola e de perto. Fica longe, e não dá o seu fuzil de presente.",
+   "t": "E o contrário também vale. Se o outro time está sem dinheiro, ele vem de pistola. Fica longe, e não dá o seu fuzil de presente.",
    "pausa": 0.4
   },
   {
-   "t": "Tem hora de gastar tudo? Tem: na última rodada antes da troca de lado, porque o dinheiro zera.",
+   "t": "Tem hora de gastar tudo? Tem: na última rodada antes da troca de lado, porque o dinheiro volta pro começo.",
    "pausa": 0.4
   },
   {

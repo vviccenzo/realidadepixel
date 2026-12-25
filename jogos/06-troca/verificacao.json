@@ -1,0 +1,229 @@
+{
+ "fatos": [
+  {
+   "afirmacao": "Trade é matar logo quem acabou de matar o colega; a conta usual vai até 3 segundos",
+   "trechos": [
+    "Seu amigo morre, mas quem matou está mirando nele, não em você.",
+    "Isso se chama trade: a troca.",
+    "O tempo é curto: até três segundos, e quanto antes, melhor."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "trade killing CS2 seconds",
+    "fontes": [
+     {
+      "url": "https://csskill.com/blog/the-complete-guide-to-improving-in-cs2-using-match-analytics-stats-demo-review-actionable-fixes",
+      "diz": "Conta trocas perdidas numa janela de 3 segundos"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "trade kill window seconds",
+    "fontes": [
+     {
+      "url": "https://riptidestats.com/guides/valorant-trade-kills-explained",
+      "diz": "Troca: matar quem te matou em até 3 s; até 2 s conta como rápida"
+     },
+     {
+      "url": "https://alviran.net/blog/valorant-trading-guide-2026/",
+      "diz": "Regra de treino: conseguir entrar na briga em cerca de 1 s"
+     }
+    ]
+   },
+   "veredito": "ajustado",
+   "obs": "A versão anterior dizia \"mais ou menos um segundo\", que é só regra de treino"
+  },
+  {
+   "afirmacao": "Perto o bastante para trocar, longe o bastante para uma rajada não levar os dois",
+   "trechos": [
+    "Só não cola demais.",
+    "Se os dois estão na mesma linha, uma rajada leva os dois.",
+    "O certo é perto, mas um pouco pro lado, vendo o mesmo lugar que ele vê."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "buddy system spacing trade",
+    "fontes": [
+     {
+      "url": "https://dignitas.gg/articles/blogs/CSGO/14294/csgo-concepts-the-buddy-system",
+      "diz": "Perto para trocar, mas não tanto que um fuzil pegue os dois"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "spacing too close one spray hits two players",
+    "fontes": [
+     {
+      "url": "https://alviran.net/blog/valorant-trading-guide-2026/",
+      "diz": "Se os dois morrem numa rajada, abra o espaço"
+     }
+    ]
+   },
+   "veredito": "confirmado"
+  },
+  {
+   "afirmacao": "Quem entra e para na porta trava os colegas",
+   "trechos": [
+    "E quem vai na frente tem uma missão: não parar na porta.",
+    "Se o primeiro trava, o segundo fica preso atrás, sem ver nada."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "entry stops in doorway blocks teammates",
+    "fontes": [
+     {
+      "url": "https://dignitas.gg/articles/blogs/CSGO/14294/csgo-concepts-the-buddy-system",
+      "diz": "Quem para na porta impede a troca de quem vem atrás"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "body blocking the entry spacing",
+    "fontes": [
+     {
+      "url": "https://alviran.net/blog/valorant-trading-guide-2026/",
+      "diz": "Corpo bloqueando a entrada é sinal de espaço errado"
+     }
+    ]
+   },
+   "veredito": "confirmado"
+  },
+  {
+   "afirmacao": "Fogo cruzado: dois ângulos na mesma entrada, e o atacante só encara um",
+   "trechos": [
+    "Na defesa é igual.",
+    "Dois lugares diferentes, olhando a mesma entrada.",
+    "Quem mirar em um, mostra o lado pro outro."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "crossfire two defenders same entrance",
+    "fontes": [
+     {
+      "url": "https://liquipedia.net/counterstrike/Tactics",
+      "diz": "Pelo menos dois jogadores, em pontos diferentes, olhando a mesma área"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "what is a crossfire CS2 Valorant",
+    "fontes": [
+     {
+      "url": "https://refrag.gg/blog/what-is-a-crossfire-cs2-teamplay-fundamentals/",
+      "diz": "O inimigo não consegue conferir as duas posições ao mesmo tempo"
+     },
+     {
+      "url": "https://mobalytics.gg/blog/valorant/valorant-crossfires-bait-and-switch/",
+      "diz": "Dois jogadores cobrindo a mesma entrada de direções opostas"
+     }
+    ]
+   },
+   "veredito": "ajustado",
+   "obs": "Antes o texto dizia \"mostra as costas\"; com dois ângulos, mostra o lado"
+  }
+ ],
+ "calculos": [
+  {
+   "trechos": [
+    "Cinco segundos parecem pouco.",
+    "Mas dá pra ele recarregar e mirar de novo na entrada."
+   ],
+   "prova": "Recarga do AK leva cerca de 2,4 s (vídeo 2), menos que os 5 s da cena"
+  }
+ ],
+ "livres": [
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Seu amigo entrou e morreu."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Você chegou cinco segundos depois, e morreu também."
+   ],
+   "absoluto_ok": true,
+   "numero_ok": true
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Foram dois duelos de um contra um."
+   ],
+   "absoluto_ok": true,
+   "numero_ok": true
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "E o inimigo estava pronto nos dois."
+   ],
+   "absoluto_ok": true,
+   "numero_ok": true
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Volta a fita."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Agora você entra perto dele."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Você atira na mesma hora."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Ficou um por um, e o espaço é de vocês."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "E se você é o primeiro?"
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Avisa antes de entrar."
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Um \"vou\" já resolve."
+   ]
+  },
+  {
+   "tipo": "chamada",
+   "trechos": [
+    "Marca aquele amigo que sempre entra sozinho."
+   ],
+   "absoluto_ok": true,
+   "numero_ok": true
+  }
+ ],
+ "leitura": {
+  "promessa": "O título separa entrar primeiro de entrar sozinho; falas 1 e 4 comparam os dois",
+  "conta": "5 s da cena é maior que a janela de 3 s; recarga de 2,4 s cabe em 5 s; 1 por 1 no placar",
+  "quem": "Fala 4 usava \"ele\" para o amigo e o inimigo; agora diz \"seu amigo\". Na fala 8, ele é o inimigo, pois vem depois de \"mirar na entrada\"",
+  "contradicao": "Antes a abertura usava 3 s como tarde demais, e 3 s ainda conta como troca; virou 5 s",
+  "excecao": "Falas 9 e 10: colar demais também perde",
+  "texto": "932390e6266f"
+ },
+ "final_emenda": "Pede para marcar o amigo que entra sozinho; corta para ele entrando"
+}

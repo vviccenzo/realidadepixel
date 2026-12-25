@@ -1,0 +1,220 @@
+{
+ "fatos": [
+  {
+   "afirmacao": "Tocar na bomba e soltar faz o som do desarme, que o inimigo ouve e tende a ir parar",
+   "trechos": [
+    "Quando você começa a desarmar, o jogo toca um som.",
+    "E ele escuta.",
+    "Então encosta na bomba, começa e solta.",
+    "Já com a arma na mão, olhando pra onde ele pode vir.",
+    "Ele acha que você está preso ali, e aparece pra te parar."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "fake defuse sound tap bomb terrorist hears",
+    "fontes": [
+     {
+      "url": "https://csdb.gg/how-to-defuse-a-bomb-in-counter-strike",
+      "diz": "Um toque no botão faz o som do início; finja só com o ângulo já mirado"
+     },
+     {
+      "url": "https://csstatlab.com/academy/gameplay/sound-cues",
+      "diz": "O som do início do desarme é uma pista para os dois lados"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "fake defuse sound CS2",
+    "fontes": [
+     {
+      "url": "https://nodecs.net/en/wiki/cs2-bomb-plant-defuse",
+      "diz": "Comece e solte na hora: ele ouve, aparece, e você está pronto"
+     },
+     {
+      "url": "https://totalcsgo.com/guides/how-to-defuse-the-bomb",
+      "diz": "Apertar e soltar faz o desarme falso"
+     }
+    ]
+   },
+   "veredito": "confirmado",
+   "contra": "Dot Esports: na fase de testes, havia lugares de onde o som não chegava",
+   "por_que_vale": "O relato é da fase de testes; quatro guias atuais descrevem o som funcionando"
+  },
+  {
+   "afirmacao": "Bomba 40 s, desarme 10 s, com kit 5 s",
+   "trechos": [
+    "A bomba leva 40 segundos pra explodir.",
+    "Desarmar leva 10.",
+    "Com o kit, 5."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "defuse 10 seconds 5 kit 40 seconds",
+    "fontes": [
+     {
+      "url": "https://csdb.gg/how-to-defuse-a-bomb-in-counter-strike",
+      "diz": "10 s sem kit, 5 s com kit, bomba de 40 s"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "planting and defusing the bomb times",
+    "fontes": [
+     {
+      "url": "https://nodecs.net/en/wiki/cs2-bomb-plant-defuse",
+      "diz": "40 s depois de armada; 10 s sem kit e 5 s com kit"
+     }
+    ]
+   },
+   "veredito": "confirmado"
+  },
+  {
+   "afirmacao": "Jogadores experientes tratam o primeiro som como possível mentira",
+   "trechos": [
+    "Jogador bom desconfia do primeiro som.",
+    "Ouviu o som?",
+    "Pode ser mentira, então não corre de peito aberto."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "good terrorists ignore the first tap",
+    "fontes": [
+     {
+      "url": "https://csdb.gg/how-to-defuse-a-bomb-in-counter-strike",
+      "diz": "Terroristas bons aprendem a ignorar o primeiro toque"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "terrorist defuse sound CT start and stop bait",
+    "fontes": [
+     {
+      "url": "https://nodecs.net/en/wiki/how-to-play-t-side-cs2",
+      "diz": "Lembre do desarme falso: ele pode começar e parar para te atrair"
+     }
+    ]
+   },
+   "veredito": "confirmado",
+   "contra": "O mesmo NodeCS manda agir logo ao ouvir o som",
+   "por_que_vale": "O texto diz as duas coisas: não correr de peito aberto e não esperar demais"
+  },
+  {
+   "afirmacao": "Fumaça na bomba esconde quem desarma, mas não o som",
+   "trechos": [
+    "Joga em cima da bomba.",
+    "Ele escuta você, mas não te vê, e vai ter que atirar no escuro."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "smoke the bomb to defuse",
+    "fontes": [
+     {
+      "url": "https://hellcase.com/blog/guides/how-to-defuse-in-cs2/",
+      "diz": "Fumaça direto na bomba dificulta acertar quem desarma"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "defuse bomb throw smoke mask position",
+    "fontes": [
+     {
+      "url": "https://totalcsgo.com/guides/how-to-defuse-the-bomb",
+      "diz": "Fumaça mascara a sua posição ao desarmar"
+     }
+    ]
+   },
+   "veredito": "confirmado",
+   "obs": "Balas abrem buracos na fumaça por instantes: mostrar isso na cena"
+  }
+ ],
+ "calculos": [
+  {
+   "trechos": [
+    "Sem kit, faltando pouco mais de 10, não tem blefe: ou desarma agora, ou foge.",
+    "Mas também não espera demais: com kit, o desarme acaba em 5 segundos."
+   ],
+   "prova": "Desarme sem kit exige 10 s inteiros; com kit, 5 s contados do som"
+  }
+ ],
+ "livres": [
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Um contra um."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "A bomba apitando, e você não sabe onde ele está."
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Faz ele te contar."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Só que aí você já está mirando."
+   ]
+  },
+  {
+   "tipo": "opiniao",
+   "trechos": [
+    "O susto, dessa vez, é dele."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Agora, o relógio."
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Aí você inverte: finge uma vez, espera um pouco, e na segunda desarma de verdade."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Tem fumaça?"
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Agora troca de lado: o terrorista é você."
+   ]
+  },
+  {
+   "tipo": "chamada",
+   "trechos": [
+    "Já caiu nessa?"
+   ]
+  },
+  {
+   "tipo": "chamada",
+   "trechos": [
+    "Conta aí."
+   ]
+  }
+ ],
+ "leitura": {
+  "promessa": "Título é o truque; falas 3 a 6 mostram o truque completo",
+  "conta": "40, 10 e 5 conferidos; faltando pouco mais de 10 sem kit não sobra tempo para fingir",
+  "quem": "Você desarma até a fala 10; a fala 11 avisa \"agora troca de lado: o terrorista é você\"",
+  "contradicao": "Antes a dica da fumaça vinha depois da troca de lado e \"você\" mudava de pessoa sem aviso; reordenado",
+  "excecao": "Fala 8: sem tempo não tem blefe; fala 9: jogador bom desconfia",
+  "texto": "f69917129562"
+ },
+ "final_emenda": "Pede história nos comentários; a bomba volta a apitar como na abertura"
+}

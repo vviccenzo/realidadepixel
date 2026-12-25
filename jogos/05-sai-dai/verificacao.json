@@ -1,0 +1,174 @@
+{
+ "fatos": [
+  {
+   "afirmacao": "Depois de matar, o próximo inimigo já mira no seu lugar; mudar de posição tira essa vantagem",
+   "trechos": [
+    "O amigo dele ouviu o tiro, viu o companheiro cair, e já sabe onde você está.",
+    "Olha pela visão dele: a mira já vem parada no seu lugar.",
+    "Ele nem precisa procurar.",
+    "Agora muda de lado.",
+    "Ele mira no vazio, e você pega ele olhando pro lugar errado.",
+    "Não precisa ir longe."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "reposition after kill enemy knows your position",
+    "fontes": [
+     {
+      "url": "https://hard2kill.gg/guides/cs2-positioning-guide-2026",
+      "diz": "Depois do abate, recue e mude de ângulo; ficar costuma dar a troca de graça"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "reposition after kill next enemy pre-aim",
+    "fontes": [
+     {
+      "url": "https://www.steamanalyst.com/guides/cs2-shooting-peeking-movement-guide",
+      "diz": "O próximo já vem com a mira no seu ponto exato"
+     },
+     {
+      "url": "https://boosteria.org/guides/cs2-demo-review-guide-2026-analyze-gameplay-step-step",
+      "diz": "Mudar de lugar pode ser só meio passo ou outra altura"
+     }
+    ]
+   },
+   "veredito": "confirmado"
+  }
+ ],
+ "calculos": [],
+ "livres": [
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Matou!"
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "E daqui a dois segundos você morre."
+   ],
+   "absoluto_ok": true,
+   "numero_ok": true
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Se você fica, ele só aperta o botão."
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Outro lado da caixa, dois passos pra trás, qualquer lugar que ele não espera."
+   ],
+   "absoluto_ok": true,
+   "numero_ok": true
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Por isso, antes de atirar, já escolhe pra onde vai depois."
+   ]
+  },
+  {
+   "tipo": "opiniao",
+   "trechos": [
+    "Sem saída, a posição é ruim."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Olha este mapa."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Aqui você tem a caixa, a parede e a porta: três lugares pra trocar."
+   ],
+   "absoluto_ok": true,
+   "numero_ok": true
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Neste canto, nenhum."
+   ]
+  },
+  {
+   "tipo": "opiniao",
+   "trechos": [
+    "É bonito, mas é uma armadilha."
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "E muda de um jeito diferente a cada vez."
+   ]
+  },
+  {
+   "tipo": "opiniao",
+   "trechos": [
+    "Se você sempre vai pra direita, ele aprende."
+   ],
+   "absoluto_ok": true,
+   "numero_ok": true
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "E não fica olhando o corpo."
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Nem recarrega ali mesmo."
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Primeiro sai, depois olha a munição, depois avisa o time onde estava o inimigo."
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Tem uma exceção: se ainda tem gente na sua frente, termina a briga primeiro."
+   ]
+  },
+  {
+   "tipo": "chamada",
+   "trechos": [
+    "Na próxima partida, conta quantas vezes você morreu no mesmo lugar em que matou."
+   ]
+  },
+  {
+   "tipo": "chamada",
+   "trechos": [
+    "Matou?"
+   ]
+  },
+  {
+   "tipo": "chamada",
+   "trechos": [
+    "Sai daí."
+   ]
+  }
+ ],
+ "leitura": {
+  "promessa": "O título manda sair; falas 5 e 6 mostram o ganho de sair",
+  "conta": "Sem conta; dois segundos e três lugares são medidas da nossa cena e precisam bater com ela",
+  "quem": "Você é quem matou; ele é o segundo inimigo a partir da fala 2; o morto é \"o companheiro\" e \"o corpo\"",
+  "contradicao": "Combina com o vídeo da recarga: esconder antes de recarregar, nas duas",
+  "excecao": "Fala 12: com inimigo ainda na frente, termina a briga",
+  "texto": "9738bf9d5019"
+ },
+ "final_emenda": "\"Sai daí\" corta para o \"Matou!\" da abertura"
+}

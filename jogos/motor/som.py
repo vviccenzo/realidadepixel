@@ -67,3 +67,4 @@ m=med(f'{P}/mix.wav'); ln=f"loudnorm=I=-14:TP=-1.6:LRA=11:measured_I={m['input_i
 subprocess.run(['ffmpeg','-y','-v','error','-i',f'{P}/mudo.mp4','-i',f'{P}/mix.wav','-af',ln,'-ar','48000','-ac','2','-c:v','copy','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',f'{P}/final.mp4'],check=True)
 subprocess.run(['ffmpeg','-y','-v','error','-i',f'{P}/final.mp4','-c:v','libx264','-preset','medium','-crf','21','-c:a','copy','-movflags','+faststart',f'{P}/leve.mp4'],check=True)
 q=med(f'{P}/leve.mp4'); print('LUFS',q['input_i'],'pico',q['input_tp'],'voz-trilha',round(rms(voz)-rms(M*duck),1),'dB')
+import os; sys.exit(subprocess.run([sys.executable,os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../tools/portoes/portao.py'),P,'final']).returncode)

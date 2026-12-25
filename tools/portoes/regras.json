@@ -1,0 +1,34 @@
+{
+ "duracao": [62, 76],
+ "validade_dias": 45,
+ "max_site_na_2a_passada": 0.25,
+ "max_palavras_abertura": 16,
+ "max_palavras_fala": 34,
+ "max_palavras_frase": 22,
+ "max_pausa": 1.8,
+ "ritmo": [2.0, 3.6],
+ "max_parado": 2.5,
+ "min_notas_olhar": 8,
+ "sem_glifo": "[$♪≈✓—–%&@#*_]",
+ "absolutos": "\\b(sempre|nunca|jamais|todo mundo|ninguém|qualquer um|impossível|garantido|único|única|a maioria|quase todo)\\b",
+ "canone": [
+  {"nome": "tempo da bomba", "frase": "bomba leva (\\d+)", "valores": ["40"]},
+  {"nome": "desarme sem kit", "frase": "desarmar leva (\\d+)", "valores": ["10"]},
+  {"nome": "desarme com kit", "frase": "com o? ?kit,? (?:são )?(\\d+)", "valores": ["5"]},
+  {"nome": "mês da recarga nova", "frase": "até (\\w+) de 2026", "valores": ["março"]}
+ ],
+ "leitura": {
+  "promessa": "em que fala o vídeo entrega o que o título promete?",
+  "conta": "refiz cada conta e cada tempo do texto; quais são?",
+  "quem": "em cada fala, 'você' e 'ele' são sempre a mesma pessoa?",
+  "contradicao": "alguma fala desmente outra, deste ou de outro roteiro?",
+  "excecao": "quando a dica não vale, e onde isso é dito?"
+ },
+ "olhar": {
+  "fala_e_imagem": "a imagem mostra o que a voz diz na mesma hora?",
+  "legivel": "algum texto cortado, coberto ou fora da tela?",
+  "numeros": "números na tela batem com a voz e entre si (relógio, vida, balas)?",
+  "detalhe": "há fundo vazio, objeto liso ou cenário que não reage?",
+  "emenda": "o último quadro emenda no primeiro?"
+ }
+}

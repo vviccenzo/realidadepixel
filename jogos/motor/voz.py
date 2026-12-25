@@ -1,6 +1,8 @@
 """voz.py PASTA: lê PASTA/fala.json, grava PASTA/voz.wav e PASTA/tempos.json (início de cada fala e de cada palavra)."""
 import asyncio,edge_tts,json,os,re,subprocess,sys
-P=sys.argv[1]; F=json.load(open(f'{P}/fala.json')); px=os.environ.get('HTTPS_PROXY')
+P=sys.argv[1]
+if subprocess.run([sys.executable,os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../tools/portoes/portao.py'),P,'fatos,roteiro']).returncode: sys.exit('voz não gerada: portão fechado')
+F=json.load(open(f'{P}/fala.json')); px=os.environ.get('HTTPS_PROXY')
 SOM={'Counter-Strike':'Cáunter-istráique','CS':'cê-ésse','Valorant':'Válorant','Free Fire':'Fri Fáier','AK':'á-cá'}; SOM.update(F.get('som',{}))
 so=lambda s:re.sub(r'\W','',s.lower())
 async def um(i,tx):

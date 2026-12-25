@@ -1,0 +1,25 @@
+{
+ "video": "71788f71b60d",
+ "vi": [
+  "0:01 abertura e morte na quina",
+  "0:03 radar com 1 m e 5 m",
+  "0:10 quadro do inimigo mostra o seu ombro, e na sua tela só parede",
+  "0:15 ombro dele aparece e cai",
+  "0:19 mapa com as duas linhas de visão",
+  "0:26 sacada acerta, vida de 100 para 22",
+  "0:29 passo para o lado e a sacada some",
+  "0:38 clarão, CEGO e saída rápida",
+  "0:45 câmera de fora do Free Fire",
+  "0:53 três alvos de uma vez",
+  "0:58 um alvo por vez",
+  "1:03 três passos e volta à abertura"
+ ],
+ "respostas": {
+  "fala_e_imagem": "Sim: cada cena dispara na palavra falada; conferido em folha de quadros a cada 0,8 s",
+  "legivel": "Títulos subiram para não encostar no quadro do inimigo; o rótulo O QUE ELE VÊ é pequeno, mas lê",
+  "numeros": "Relógio só desce de 1:58 a 1:15 e emenda em 1:13; placar fixo em 7 a 6; vida e balas batem",
+  "detalhe": "Metade de baixo do mapa de treino estava vazia: ganhou a visão em primeira pessoa",
+  "emenda": "Último e primeiro quadro na mesma posição, lado a lado"
+ },
+ "corrigir": []
+}

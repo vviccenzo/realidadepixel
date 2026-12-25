@@ -20,11 +20,11 @@
    "pausa": 0.4
   },
   {
-   "t": "Ele acha que você está preso ali, e aparece correndo.",
+   "t": "Ele acha que você está preso ali, e aparece pra te parar.",
    "pausa": 0.4
   },
   {
-   "t": "Só que ele aparece onde você já está mirando. O susto, dessa vez, é dele.",
+   "t": "Só que aí você já está mirando. O susto, dessa vez, é dele.",
    "pausa": 0.4
   },
   {
@@ -32,27 +32,23 @@
    "pausa": 0.4
   },
   {
-   "t": "Sem kit, faltando 10, não tem blefe: ou desarma agora, ou foge.",
+   "t": "Sem kit, faltando pouco mais de 10, não tem blefe: ou desarma agora, ou foge.",
    "pausa": 0.4
   },
   {
-   "t": "Jogador bom não cai na primeira. Ele espera o segundo som.",
+   "t": "Jogador bom desconfia do primeiro som. Aí você inverte: finge uma vez, espera um pouco, e na segunda desarma de verdade.",
    "pausa": 0.4
   },
   {
-   "t": "Aí você inverte: finge uma vez, espera um pouco, e na segunda desarma de verdade.",
+   "t": "Tem fumaça? Joga em cima da bomba. Ele escuta você, mas não te vê, e vai ter que atirar no escuro.",
    "pausa": 0.4
   },
   {
-   "t": "E se você é o terrorista? Conta na cabeça depois do som. Parou cedo demais, é mentira.",
+   "t": "Agora troca de lado: o terrorista é você. Ouviu o som? Pode ser mentira, então não corre de peito aberto.",
    "pausa": 0.4
   },
   {
-   "t": "E não precisa aparecer todo. Fica num lugar que vê a bomba de longe, e atira só se ele ficar parado.",
-   "pausa": 0.4
-  },
-  {
-   "t": "Tem fumaça? Joga em cima da bomba. Ele escuta você desarmando, mas não sabe em que ponto atirar.",
+   "t": "Mas também não espera demais: com kit, o desarme acaba em 5 segundos.",
    "pausa": 0.4
   },
   {

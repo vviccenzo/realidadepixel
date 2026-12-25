@@ -1,0 +1,276 @@
+{
+ "fatos": [
+  {
+   "afirmacao": "Desde março de 2026, recarregar joga fora as balas que sobram no pente",
+   "trechos": [
+    "Até março de 2026, a bala que sobrava no pente voltava pra reserva.",
+    "Dava pra recarregar toda hora, de graça.",
+    "Agora o pente vai embora inteiro, com o que tiver dentro."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "CS2 reload overhaul March 2026 dropped magazine",
+    "fontes": [
+     {
+      "url": "https://www.pcgamer.com/games/fps/counter-strike-2-introduces-the-games-biggest-shake-up-in-years-now-when-reloading-you-lose-all-the-mags-remaining-ammo/",
+      "diz": "Ao recarregar, o pente usado cai e as balas restantes são perdidas"
+     },
+     {
+      "url": "https://www.dust2.us/news/71819/breaking-valve-roll-out-massive-change-to-how-reloading-ammo-works-in-latest-update",
+      "diz": "Mudança da Valve na recarga e na munição, em março de 2026"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "reload update reserve ammo three full magazines discarded",
+    "fontes": [
+     {
+      "url": "https://www.gosugamers.net/counterstrike/news/78148-valve-overhauls-counter-strike-2-reloading-system-raising-the-stakes-for-every-reload",
+      "diz": "A munição restante no pente agora é descartada"
+     },
+     {
+      "url": "https://insider-gaming.com/counter-strike-2-reloading-drastic-change-update/",
+      "diz": "Cada recarga pega um pente cheio da reserva"
+     }
+    ]
+   },
+   "veredito": "confirmado"
+  },
+  {
+   "afirmacao": "A maioria das armas tem cerca de três pentes de reserva",
+   "trechos": [
+    "E a reserva é contada em pentes.",
+    "Na maioria das armas, são três."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "reserve magazines per weapon",
+    "fontes": [
+     {
+      "url": "https://www.dust2.us/news/71819/breaking-valve-roll-out-massive-change-to-how-reloading-ammo-works-in-latest-update",
+      "diz": "A maioria ficou com três pentes; algumas têm menos ou mais"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "most weapons three magazines fewer AWP",
+    "fontes": [
+     {
+      "url": "https://www.gosugamers.net/counterstrike/news/78148-valve-overhauls-counter-strike-2-reloading-system-raising-the-stakes-for-every-reload",
+      "diz": "A maioria leva reserva para cerca de três pentes cheios"
+     }
+    ]
+   },
+   "veredito": "confirmado",
+   "obs": "AK: 3. M4A4: 4 e AWP: 2, segundo o SkinPulse. A cena usa o AK"
+  },
+  {
+   "afirmacao": "Sacar a pistola (perto de 1 s) é mais rápido que recarregar o AK (cerca de 2,4 s)",
+   "trechos": [
+    "Sacar leva perto de 1 segundo.",
+    "Recarregar o fuzil, mais de 2."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "AK-47 reload time USP-S Glock draw deploy time",
+    "fontes": [
+     {
+      "url": "https://www.csweapons.com/articles/Glock-18-vs-USP-S",
+      "diz": "Tempo de saque das duas pistolas: perto de 1 segundo"
+     },
+     {
+      "url": "https://counterstrike.fandom.com/wiki/AK-47",
+      "diz": "Recarga do AK: 2,4 s; em silêncio, 4,6 s"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "pistol deploy time Glock USP-S seconds",
+    "fontes": [
+     {
+      "url": "https://csdb.gg/compare/glock-18-vs-usp-s/",
+      "diz": "Glock e USP-S: saque em 1 s"
+     },
+     {
+      "url": "https://csguess.com/blog/cs2-silent-reload-explained-how-it-works-what-it-changes",
+      "diz": "Teste com o AK: cerca de 2,47 s na recarga normal"
+     }
+    ]
+   },
+   "veredito": "confirmado",
+   "obs": "São tabelas de fãs; a Valve não publica. Por isso o texto diz \"perto de\" e \"mais de\""
+  },
+  {
+   "afirmacao": "Segurar o botão recarrega em silêncio, levando quase o dobro",
+   "trechos": [
+    "Desde setembro, dá pra recarregar em silêncio: é só segurar o botão.",
+    "Mas demora quase o dobro, então só faz isso bem escondido."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "silent reload hold R takes longer update",
+    "fontes": [
+     {
+      "url": "https://www.dust2.us/news/78121/breaking-cs2-september-22nd-update-brings-silent-reloads-new-gamemode-changes-to-premier-in-rush-hour-patch",
+      "diz": "Recarga silenciosa chegou em 22/09/2026"
+     },
+     {
+      "url": "https://www.counter-strike.net/newsentry/711161056325533826",
+      "diz": "Nota da Valve: segurar o botão recarrega sem som e demora bem mais"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "silent reload AK-47 seconds normal vs silent",
+    "fontes": [
+     {
+      "url": "https://csguess.com/blog/cs2-silent-reload-explained-how-it-works-what-it-changes",
+      "diz": "AK: 2,47 s normal e 4,73 s em silêncio"
+     },
+     {
+      "url": "https://swap.gg/blog/cs2-silent-reload-when-worth-it",
+      "diz": "Custa uns 2,3 s a mais com a arma vazia"
+     }
+    ]
+   },
+   "veredito": "confirmado"
+  },
+  {
+   "afirmacao": "Antes disso, recarregar não custava bala por mais de vinte anos",
+   "trechos": [
+    "O vício tem motivo: por mais de vinte anos, recarregar não custava nada."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "CS2 reload update breaks 20 years of muscle memory",
+    "fontes": [
+     {
+      "url": "https://biggo.com/news/202603191321_CS2_reload_update_breaks_20_years_of_muscle_memory",
+      "diz": "A mudança quebra 20 anos de costume"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "Valve reload change years of magic ammo",
+    "fontes": [
+     {
+      "url": "https://hothardware.com/news/cs2-reloading-update-controversy",
+      "diz": "Fim de 25 anos de munição mágica"
+     }
+    ]
+   },
+   "veredito": "confirmado"
+  }
+ ],
+ "calculos": [
+  {
+   "trechos": [
+    "Você deu cinco tiros e recarregou.",
+    "Acabou de jogar 25 balas no lixo."
+   ],
+   "prova": "Pente do AK: 30 balas; 30 - 5 = 25"
+  },
+  {
+   "trechos": [
+    "Faz a conta: três recargas à toa, e a reserva acabou.",
+    "Só sobra o pente que está na arma."
+   ],
+   "prova": "Reserva de 3 pentes; cada recarga usa 1; depois de 3 recargas sobra só o que está na arma"
+  }
+ ],
+ "livres": [
+  {
+   "tipo": "opiniao",
+   "trechos": [
+    "E tem um preço pior."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Enquanto recarrega, você não atira."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "É aí que o segundo inimigo aparece."
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Então, matou um?"
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Primeiro se esconde."
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Depois olha o contador."
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Tem bala pra mais um?"
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Não recarrega."
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Sobrou pouca, e ninguém por perto?"
+   ],
+   "absoluto_ok": true,
+   "numero_ok": true
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Aí sim."
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "E se acabar bem no meio da briga, puxa a pistola."
+   ]
+  },
+  {
+   "tipo": "chamada",
+   "trechos": [
+    "Joga uma partida contando quantas balas você joga fora."
+   ]
+  },
+  {
+   "tipo": "chamada",
+   "trechos": [
+    "Quantas você tinha na última vez que recarregou e morreu?"
+   ]
+  }
+ ],
+ "leitura": {
+  "promessa": "O título diz que recarregar joga bala fora; falas 1 a 3 mostram as 25 balas perdidas",
+  "conta": "30-5=25; 3 pentes menos 3 recargas = 0 de reserva, com 1 pente na arma; 1 s de saque contra 2,4 s; 4,73/2,47 = 1,9",
+  "quem": "Você é quem recarrega em todas as falas; o segundo inimigo só aparece na fala 6",
+  "contradicao": "A versão anterior dizia que a munição acabava em 3 recargas, o que era falso; agora só a reserva acaba",
+  "excecao": "Fala 8 diz quando recarregar; fala 10 dá a recarga silenciosa escondido",
+  "texto": "9891dbd6e33a"
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "fatos": [
+  {
+   "afirmacao": "Correndo o tiro do fuzil se espalha, e tocar a tecla contrária para o boneco mais rápido que soltar",
+   "trechos": [
+    "No Counter-Strike, quando você corre de fuzil, o tiro se espalha.",
+    "A mira aponta pra um lugar, e a bala vai pra outro.",
+    "Ainda erra, porque o boneco escorrega um pouco antes de parar.",
+    "O truque é tocar a tecla contrária.",
+    "Andou pra direita?",
+    "Um toque na esquerda, e ele freia na hora.",
+    "Se os buracos estão juntos, você freou certo.",
+    "Se estão espalhados, atirou cedo demais."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "counter-strafing tap opposite key stop shoot accurate",
+    "fontes": [
+     {
+      "url": "https://refrag.gg/blog/counter-strafing-the-key-to-precision-aim-in-counter-strike-2/",
+      "diz": "Tocar a tecla oposta para o boneco; andar tira precisão, principalmente dos fuzis"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "counter-strafing tap opposite key shooting accurate",
+    "fontes": [
+     {
+      "url": "https://csstatlab.com/academy/gameplay/movement-and-accuracy",
+      "diz": "A tecla oposta cancela o embalo quase na hora; soltando, a parada demora mais"
+     }
+    ]
+   },
+   "veredito": "ajustado",
+   "obs": "O Refrag diz que quase toda pistola atira bem andando: por isso o texto diz \"de fuzil\""
+  },
+  {
+   "afirmacao": "Agachar melhora a precisão e reduz a velocidade",
+   "trechos": [
+    "Agachar deixa o tiro mais certeiro, mas você fica lento."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "crouch accuracy weapon guide",
+    "fontes": [
+     {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=512214321",
+      "diz": "Agachar troca a precisão em pé por uma melhor"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "should you crouch when shooting CS2",
+    "fontes": [
+     {
+      "url": "https://csdb.gg/crouch-when-shooting/",
+      "diz": "Agachado, o AK erra cerca de 25% menos no primeiro tiro"
+     },
+     {
+      "url": "https://csguess.com/blog/cs2-counter-strafing-explained-how-stopping-works-and-what-guides-claim",
+      "diz": "Agachado, o fuzil anda a cerca de 74 de velocidade, um terço do normal"
+     }
+    ]
+   },
+   "veredito": "ajustado",
+   "obs": "A versão anterior dizia que dá para andar agachado atirando; só uma fonte recente sustenta, então saiu"
+  },
+  {
+   "afirmacao": "Com a faca na mão o boneco corre mais que com fuzil",
+   "trechos": [
+    "Com a faca na mão você corre mais."
+   ],
+   "v1": {
+    "data": "2026-12-25",
+    "busca": "knife movement speed 250 rifle 215",
+    "fontes": [
+     {
+      "url": "https://liquipedia.net/counterstrike/Knife",
+      "diz": "Faca: 250 de velocidade"
+     },
+     {
+      "url": "https://blog.cs.money/en/games/knife-speedrunning/",
+      "diz": "Com o AK, só 215"
+     }
+    ]
+   },
+   "v2": {
+    "data": "2026-12-25",
+    "busca": "knife out move faster than rifle CS2",
+    "fontes": [
+     {
+      "url": "https://csstatlab.com/academy/gameplay/movement-and-accuracy",
+      "diz": "Faca: 250, a maior velocidade do jogo"
+     }
+    ]
+   },
+   "veredito": "confirmado"
+  }
+ ],
+ "calculos": [
+  {
+   "trechos": [
+    "Se segurar, você começa a correr pro outro lado."
+   ],
+   "prova": "A tecla contrária segurada é o comando de andar para o outro lado"
+  }
+ ],
+ "livres": [
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Dois metros de distância, e você errou tudo."
+   ],
+   "absoluto_ok": true,
+   "numero_ok": true
+  },
+  {
+   "tipo": "opiniao",
+   "trechos": [
+    "Não foi a mira."
+   ]
+  },
+  {
+   "tipo": "opiniao",
+   "trechos": [
+    "Foi o pé."
+   ]
+  },
+  {
+   "tipo": "cena",
+   "trechos": [
+    "Aí você solta a tecla e atira."
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Só um toque."
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Freou, atira."
+   ],
+   "absoluto_ok": true,
+   "numero_ok": true
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Dois ou três tiros, e anda de novo, pra não virar alvo parado."
+   ],
+   "absoluto_ok": true,
+   "numero_ok": true
+  },
+  {
+   "tipo": "opiniao",
+   "trechos": [
+    "E a cabeça fica num lugar fácil."
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Serve pra chegar, não pra brigar: troca antes da esquina, não depois."
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Treino: fica na frente de uma parede."
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Anda, freia, dá um tiro."
+   ]
+  },
+  {
+   "tipo": "conselho",
+   "trechos": [
+    "Olha o buraco."
+   ]
+  },
+  {
+   "tipo": "chamada",
+   "trechos": [
+    "Anda, freia, atira."
+   ]
+  },
+  {
+   "tipo": "chamada",
+   "trechos": [
+    "Repete até virar música."
+   ]
+  }
+ ],
+ "leitura": {
+  "promessa": "O título diz que andar entorta o tiro; falas 3 a 5 mostram a causa e o freio",
+  "conta": "Os números do texto (dois metros, dois ou três tiros) são de cena e conselho, não dados",
+  "quem": "Você é o jogador em todas; ele, na fala 4 e 5, é o boneco do jogador, chamado de boneco antes",
+  "contradicao": "Agachar ajuda na precisão mas não vira conselho de andar agachado; combina com o resto",
+  "excecao": "Fala 3 limita a fuzil; fala 8 fala do agachado; fala 9 da faca",
+  "texto": "b32d85a5ad75"
+ },
+ "final_emenda": "Os golpes entram no ritmo e a última rajada erra tudo, que é a cena de abertura"
+}
