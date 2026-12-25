@@ -1,0 +1,4 @@
+const TB=Uint32Array.from({length:256},(_,n)=>{for(let k=0;k<8;k++)n=n&1?0xEDB88320^(n>>>1):n>>>1;return n>>>0});
+function zip(L){const P=[],C=[],E=new TextEncoder();let o=0,cs=0;const h=(sig,v)=>{const b=new DataView(new ArrayBuffer(4+v.reduce((a,x)=>a+x[0],0)));b.setUint32(0,sig,true);let p=4;for(const [s,x] of v){s===4?b.setUint32(p,x,true):b.setUint16(p,x,true);p+=s}return new Uint8Array(b.buffer)};
+for(const [nome,d] of L){const n=E.encode(nome);let c=~0;for(let i=0;i<d.length;i++)c=TB[(c^d[i])&255]^(c>>>8);c=~c>>>0;const m=[[2,2048],[2,0],[2,0],[2,23585],[4,c],[4,d.length],[4,d.length],[2,n.length],[2,0]];P.push(h(0x04034b50,[[2,20],...m]),n,d);const k=h(0x02014b50,[[2,20],[2,20],...m,[2,0],[2,0],[2,0],[4,0],[4,o]]);C.push(k,n);cs+=k.length+n.length;o+=30+n.length+d.length}
+return new Blob([...P,...C,h(0x06054b50,[[2,0],[2,0],[2,L.length],[2,L.length],[4,cs],[4,o],[2,0]])],{type:'application/zip'})}
