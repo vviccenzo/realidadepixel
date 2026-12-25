@@ -1,6 +1,6 @@
 # Formatos curtos para ensinar sobre jogos (estudo de 24/12/2026)
 
-Quadro à parte da série de ficção científica: 22 a 28 s, uma regra por vídeo, cena na tela inteira, final que vira teste e emenda no começo. Esboços animados: `docs/roteiros/jogos/` (`fala.py` roteiros, `voz.py` narração, `spr.py` sprites, `cenas.js` animação). Os áudios e o `remo.png` são gerados e não ficam no Git.
+Quadro à parte da série de ficção científica: 22 a 28 s, uma regra por vídeo, cena na tela inteira, final que vira teste e emenda no começo. Esboços animados: `docs/roteiros/jogos/` (`fala.py` roteiros, `voz.py` narração, `cenas.js` animação, `fps.js` visão em primeira pessoa). Os áudios são gerados e não ficam no Git.
 
 | Formato | Esboço | Fato e fonte |
 |---|---|---|
@@ -14,3 +14,5 @@ Quadro à parte da série de ficção científica: 22 a 28 s, uma regra por víd
 - Fora o código do Celeste, as fontes foram lidas só pelos trechos da busca. Reler as páginas antes da versão final.
 - O YouTube pode tirar a monetização de canal com vídeos que parecem feitos de um molde com pouca variação ([regra](https://support.google.com/youtube/answer/1311392)). Vale também para a série atual: variar abertura, estrutura e final.
 - Não há dado confiável sobre duração ideal. Medir retenção, envios e comentários de um lote de 6.
+- **Câmera do próprio jogo (pedido do usuário em 25/12/2026):** cada vídeo imita a visão do jogo de que fala: Counter-Strike em primeira pessoa (mira, arma, radar, vida), Mario em 8 bits de lado, Pac-Man no labirinto. O boneco com cara de 3D do motor não entra neste quadro.
+- `fps.js` traça raios contra caixas com altura e corta o boneco coluna a coluna, então o ombro que aparece antes na quina sai do cálculo, não de desenho.

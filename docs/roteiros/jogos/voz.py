@@ -1,5 +1,7 @@
 import asyncio,edge_tts,json,os,re,subprocess
+import sys
 from fala import *
+Q=sys.argv[1:] or list(FALA); FALA={k:FALA[k] for k in Q}
 px=os.environ.get('HTTPS_PROXY')
 async def um(k,i,tx,sem):
     async with sem:
@@ -31,5 +33,5 @@ async def main():
         T+=.25
         subprocess.run(['ffmpeg','-y','-v','error',*args,'-filter_complex',';'.join(f)+';'+''.join(f'[a{i}]' for i in range(len(v)))+f'concat=n={len(v)}:v=0:a=1,loudnorm=I=-15:TP=-1.5,apad=whole_dur={T}','-ar','44100','-ac','1','-b:a','64k',f'site/a/{k}.mp3'],check=True)
         D[k]=dict(d=round(T,2),b=beats,w=pal); print(k,round(T,1),beats,len(pal))
-    json.dump(D,open('tempos.json','w'),ensure_ascii=False)
+    A=json.load(open('tempos.json')) if os.path.exists('tempos.json') else {}; A.update(D); json.dump(A,open('tempos.json','w'),ensure_ascii=False)
 asyncio.run(main())
