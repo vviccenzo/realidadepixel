@@ -121,7 +121,7 @@ def monte(u):
     img=estufa(u); k=ease(cl(u/1.5)); r=noise(4); L=[(r.uniform(-1,1),r.random()) for _ in range(300)]
     for y in range(350-int(136*k),352): w=112-(350-y)*.72; rect(img,150-w,y,2*w,1,hx('#4a2c1c'))
     for i,(a,b) in enumerate(sorted(L,key=lambda p:-p[1])):
-        if i/300<k: h=b*142; batata(img,int(150+a*(112-h*.72)),int(350-h),10,i)
+        if b<=k: h=b*142; batata(img,int(150+a*(112-h*.72)),int(350-h),10,i)
     remo(img,breathe(IDLE,q12(u)),44,352,1.15); return img
 @cena('#ffe28a',(135,256,114))
 def colheu(u):

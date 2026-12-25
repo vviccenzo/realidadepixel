@@ -34,3 +34,20 @@ O que pesa agora é desenhar cena: em Marte, `cenas.py` tem 12,4 KB e o roteiro 
 - **Memória:** o programa pedia e devolvia blocos de 33 MB a cada quadro. Bastou configurar, sem mexer no código.
 - **Brilho rápido:** o borrão largo é calculado em 1/4 do tamanho. Diferença média de até 0,09 em 255 nos 4 quadros comparados (máximo 10).
 - Medida isolada enganou: sozinho, um quadro caiu de 185 para 76 ms com o ajuste de memória, mas no render real o ganho foi de 20%.
+
+## Produção em massa: três vídeos do zero, um comando
+
+`python3 edit.py lote interestelar marte delorean`, sem nada em cache:
+
+| Vídeo | Duração | Voz e trilha | Quadros | Render | Conferência | Total |
+|---|---|---|---|---|---|---|
+| Interestelar | 84,0 s | 13,5 s | 50 s | 301 s | 6 s | 6 min 11 s |
+| Marte | 86,5 s | 17,6 s | 95 s | 323 s | 6 s | 7 min 22 s |
+| DeLorean | 93,0 s | 14,3 s | 63 s | 339 s | 9 s | 7 min 05 s |
+| **Lote** | **263,5 s** | | | | | **20 min 38 s, 3 de 3 aprovados** |
+
+- Dá uns 8 vídeos por hora nesta máquina, sem gastar token durante o render.
+- O mesmo DeLorean levava 10 min 13 s antes da otimização, mesmo com a maior parte dos quadros já desenhada. Agora leva 7 min 05 s do zero.
+- **Ajuste pequeno** (uma cena de Marte): 1 min 03 s, contra 7 min 22 s do zero, porque só refaz a cena e o trecho dela.
+- **Rascunho** (um quadro de cada plano): cerca de 5 s.
+- O lote achou um erro que os testes de um vídeo só não mostravam: as cenas de um vídeo vazavam para o seguinte. Corrigido.
