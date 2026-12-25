@@ -112,5 +112,5 @@ $('som').onclick=()=>{som=!som;if(som){rod=true;t=0}toca()};$('pausa').onclick=(
 function passo(a){const dt=Math.min(.1,(a-ult)/1000);ult=a;if(rod&&!document.hidden){if(som&&!au.paused)t=au.currentTime;else if(!som)t+=dt;if(t>=TEMPO[k].d-.03||au.ended){t=0;if(som)toca()}pinta()}requestAnimationFrame(passo)}
 function fitas(){for(const s of S){const f=el('section',null,{className:'fita'}),h=el('header'),q=el('div',null,{className:'qs'}),T=TEMPO[s[0]];h.append(el('h3',s[1]),el('span',s[3]+'. '+Math.round(T.d)+' segundos'));T.b.forEach((b,i)=>{const L=(T.b[i+1]??T.d)-b,v=el('canvas',null,{width:270,height:480}),p=b+L*(s[0]=='coiote'&&i==0?.42:.72),bo=el('button');bo.setAttribute('aria-label',s[1]+', cena '+(i+1)+': '+FALAS[s[0]][i]);desenha(v.getContext('2d'),s[0],p);bo.append(v);bo.onclick=()=>{abre(s[0],b+.01);$('abas').scrollIntoView({behavior:'smooth'})};q.append(bo)});f.append(h,q);$('fitas').append(f)}}
 $('temas').append(...TEMAS.map(([n,l])=>{const d=el('div'),u=el('ul');u.append(...l.map(x=>el('li',x)));d.append(el('h3',n),u);return d}));
-const vai=()=>{fitas();abre('coiote',0);rot();requestAnimationFrame(passo)};vai();
+const vai=()=>{fitas();abre('quina',0);rot();requestAnimationFrame(passo)};vai();
 }</script></body></html>
