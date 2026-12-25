@@ -275,7 +275,8 @@ if __name__=='__main__':
         d=f'{K}/ep/{a[1]}'; os.makedirs(d); open(d+'/roteiro.txt','w').write(EXEMPLO); open(d+'/cenas.py','w').write(open(K+'/base/cenas_modelo.py').read()); print('criado',d); sys.exit()
     def _erro(t,x,b): import_=__import__('traceback').extract_tb(b)[-1]; print(f'ERRO {t.__name__}: {x} ({os.path.basename(import_.filename)}:{import_.lineno})',file=sys.stderr)      # erro em 1 linha
     if not os.environ.get('DETALHE'): sys.excepthook=_erro
-    if a[0]=='lote': r=[(n,video(n,'--previa' not in a)) for n in a[1:] if n[0]!='-']; print(f'{sum(o for _,o in r)} de {len(r)} aprovados'); sys.exit(0 if all(o for _,o in r) else 2)
+    if a[0]=='lote':                                              # um processo por video: cenas nao se misturam e um erro nao para os outros
+        r=[subprocess.run([sys.executable,K+'/edit.py',n,'previa' if '--previa' in a else 'final']).returncode==0 for n in a[1:] if n[0]!='-']; print(f'{sum(r)} de {len(r)} aprovados'); sys.exit(0 if all(r) else 2)
     e=Ep(a[0]); m=a[1]
     if m=='_faz': e._faz(a[2])
     elif m=='_ras': e._ras(a[2])

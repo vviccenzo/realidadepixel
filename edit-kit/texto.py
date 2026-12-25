@@ -9,7 +9,7 @@ def auto(txt):
     for i,p in enumerate(P):
         if largo(li[-1]+[p]):
             sobra=[]
-            while len(li[-1])>1 and re.sub(r'\W','',li[-1][-1]).lower() in SOLTA: sobra.insert(0,li[-1].pop())
+            while len(li[-1])>1 and (re.sub(r'\W','',li[-1][-1]).lower() in SOLTA or re.fullmatch(r'[\d.,]+(\{\d+\})?',li[-1][-1])): sobra.insert(0,li[-1].pop())      # nem preposicao nem numero solto no fim
             if len(li)==2: bl.append(li); li=[sobra+[p]]
             else: li.append(sobra+[p])
         else: li[-1].append(p)
