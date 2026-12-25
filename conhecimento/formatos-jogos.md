@@ -16,3 +16,10 @@ Quadro à parte da série de ficção científica: 22 a 28 s, uma regra por víd
 - Não há dado confiável sobre duração ideal. Medir retenção, envios e comentários de um lote de 6.
 - **Câmera do próprio jogo (pedido do usuário em 25/12/2026):** cada vídeo imita a visão do jogo de que fala: Counter-Strike em primeira pessoa (mira, arma, radar, vida), Mario em 8 bits de lado, Pac-Man no labirinto. O boneco com cara de 3D do motor não entra neste quadro.
 - `fps.js` traça raios contra caixas com altura e corta o boneco coluna a coluna, então o ombro que aparece antes na quina sai do cálculo, não de desenho.
+
+## Produção (25/12/2026)
+- Motor em `jogos/motor/`: `mundo.js` (primeira pessoa com sombra de sol, profundidade por ponto, fuzil, painel e radar), `voz.py`, `render.cjs`, `som.py`. Um vídeo de 32 s renderiza em menos de 1 minuto.
+- Ordem: `python3 motor/voz.py PASTA`, `node motor/render.cjs PASTA folha 1,5,9`, `node motor/render.cjs PASTA video`, `python3 motor/som.py PASTA`.
+- As cenas são disparadas pela palavra falada (`quando('ombro')`), então mudar a voz não desalinha nada.
+- Roteiros do lote 1: `jogos/roteiros.md`. O nome do canal novo não foi decidido; nenhum @ aparece no vídeo.
+- Clarão de tiro na tela inteira só no primeiro tiro: piscar mais de 3 vezes por segundo pode fazer mal a quem é sensível a luz.

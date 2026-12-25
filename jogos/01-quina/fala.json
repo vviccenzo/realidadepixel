@@ -1,0 +1,8 @@
+{"titulo":"Você morre na quina por causa disso","ritmo":"+13%","saida":0.5,"falas":[
+{"t":"Você morre na quina porque está colado nela.","pausa":0.35},
+{"t":"Olha o radar: você encostado na parede, o inimigo lá atrás.","pausa":0.3},
+{"t":"Os dois saem juntos. Ele já vê o seu ombro, e você só vê parede.","pausa":0.4},
+{"t":"Agora inverte. Você longe, ele perto: o primeiro ombro que aparece é o dele.","pausa":0.7},
+{"t":"Mesma quina, mesma hora. Quem está mais longe dela vê primeiro.","pausa":0.4},
+{"t":"Vale no Counter-Strike e no Valorant. No Free Fire é outra história: lá a câmera fica atrás de você.","pausa":0.35},
+{"t":"Na próxima quina, dá três passos pra trás e me conta se mudou.","pausa":0.2}]}
