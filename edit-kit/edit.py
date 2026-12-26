@@ -7,6 +7,7 @@
   python3 edit.py NOME previa            video pequeno + conferencia (rapido)
   python3 edit.py NOME final             video 1080x1920 + conferencia
   python3 edit.py lote A B C [--previa]  varios videos seguidos, com resumo
+  python3 edit.py marca @nome v.mp4..    poe o @ em videos prontos, sem refazer (ou: marca CANAL)
   python3 edit.py cenas f.png            catalogo das cenas prontas
 So refaz o que mudou: fala (texto), plano (codigo da cena), trecho de render (hash)."""
 import sys,os,re,shutil,json,glob,hashlib,subprocess,types,wave,asyncio,importlib,inspect
@@ -245,7 +246,7 @@ class Ep:
     # ---------- render direto: cena -> efeitos -> ffmpeg, sem arquivo no meio (direto.py)
     def pedacos(s):
         """[(plano, quadro inicial, quadro final, chave)]: cada um so e refeito se algo dele mudar"""
-        import direto,texto; Q=[]; src=h_(*[open(f'{K}/{x}').read() for x in('direto.py','texto.py')],inspect.getsource(Ep.base)); LG=texto.legendas(s); CT=[(s.t(c[0]),s.t(c[1]),repr(c[2]),[s.t(l[3][k]) for l in c[2] if isinstance(l,tuple) and len(l)>3 and isinstance(l[3],dict) for k in('de','ate','apos') if k in l[3]] if isinstance(c[2],list) else 0) for c in s.R.CARTOES]; H=direto.Cena(s).H
+        import direto,texto; Q=[]; src=h_(*[open(f'{K}/{x}').read() for x in('direto.py','texto.py')],inspect.getsource(Ep.base),direto.canal(getattr(s.R,'CANAL','realidadepixel'))); LG=texto.legendas(s); CT=[(s.t(c[0]),s.t(c[1]),repr(c[2]),[s.t(l[3][k]) for l in c[2] if isinstance(l,tuple) and len(l)>3 and isinstance(l[3],dict) for k in('de','ate','apos') if k in l[3]] if isinstance(c[2],list) else 0) for c in s.R.CARTOES]; H=direto.Cena(s).H
         for i,p in enumerate(s.P):
             fs=s.fr(p); n=max(1,round(len(fs)/120)); hp=s.hplano(i)
             for j in range(n):
@@ -289,7 +290,8 @@ class Ep:
         for x in m: k=k+1 if x<.12 else 0; r=max(r,k)
         o=subprocess.run(['ffmpeg','-hide_banner','-i',s.out,'-af','ebur128=peak=true','-vn','-f','null','-'],capture_output=True,text=True).stderr[-900:]; I=float(re.search(r'I:\s+(-?[\d.]+)',o)[1]); pk=float(re.search(r'Peak:\s+(-?[\d.]+)',o)[1]); esc=int((g.mean(1)*255<6).sum())
         ts=np.array([float(x.strip(',')) for x in subprocess.run(['ffprobe','-v','error','-select_streams','v','-show_entries','packet=pts_time','-of','csv=p=0',s.out],capture_output=True,text=True).stdout.split()]); ts.sort(); j=float(np.abs(np.diff(ts)-1/FPS).max())
-        R=[('ritmo dos quadros',j<.002,f'{j*1000:.1f} ms'),('quadros',n==int(round(s.D*FPS)),f'{n} ({n/FPS:.1f} s)'),('flashes em 1 s (ate 3)',fl[0]<=3,f'{fl[0]} em {fl[1]} s'),('area piscando (<25%)',A.max()<=.25,f'{A.max()*100:.0f}% em {A.argmax()/30:.1f} s'),('volume -14 LUFS (+-0,5)',abs(I+14)<=.5,f'{I}'),('pico abaixo de -1 dB',pk<-1,f'{pk}'),('tela preta',esc==0,f'{esc} quadros'),('trecho parado (<1,5 s)',r<45,f'{r/30:.1f} s'),('loop: fim parecido com o comeco',np.abs(g[-1]-g[0]).mean()*255<16,f'{np.abs(g[-1]-g[0]).mean()*255:.1f}')]
+        h=g.shape[1]; q=np.arange(h)*480/h; q=~(((q>80)&(q<136))|((q>330)&(q<392))); LP=np.abs(g[-1]-g[0])[q].mean()*255   # so a imagem: cartao e legenda mudam mesmo
+        R=[('ritmo dos quadros',j<.002,f'{j*1000:.1f} ms'),('quadros',n==int(round(s.D*FPS)),f'{n} ({n/FPS:.1f} s)'),('flashes em 1 s (ate 3)',fl[0]<=3,f'{fl[0]} em {fl[1]} s'),('area piscando (<25%)',A.max()<=.25,f'{A.max()*100:.0f}% em {A.argmax()/30:.1f} s'),('volume -14 LUFS (+-0,5)',abs(I+14)<=.5,f'{I}'),('pico abaixo de -1 dB',pk<-1,f'{pk}'),('tela preta',esc==0,f'{esc} quadros'),('trecho parado (<1,5 s)',r<45,f'{r/30:.1f} s'),('loop: fim parecido com o comeco',LP<16,f'{LP:.1f}')]
         for a,ok,v in R: print(('OK   ' if ok else 'ERRO ')+a+': '+v)
         X=s.confere_texto(); [print(('' if a.startswith('ERRO') else 'aviso ')+a) for a in X]
         return all(x[1] for x in R) and not any(a.startswith('ERRO') for a in X)
@@ -299,6 +301,12 @@ class Ep:
 def liga(a,b):
     try: os.link(a,b)
     except OSError: import shutil; shutil.copyfile(a,b)          # disco sem ligacao (pendrive, rede)
+def carimba(v,n,out):
+    """poe o @ num video pronto, sem refazer nada; o som e copiado como esta"""
+    import direto,cv2; t=time.time(); sys.path.insert(0,BASE); c,al,x,y=direto.marca(n); a=(1-al)*255; f=out+'.marca.png'; cv2.imwrite(f,np.dstack([(c/np.maximum(1-al,1e-3)).clip(0,255)[...,::-1],a]).round().astype(np.uint8)); e=codificador()
+    if os.path.abspath(v)==os.path.abspath(out): raise SystemExit('saida igual a entrada')
+    q=['-c:v',e]+(['-preset','p5','-rc','vbr','-cq','19','-b:v','0'] if 'nvenc' in e else ['-preset','fast','-crf','17'])
+    sh(['ffmpeg','-v','error','-y','-i',v,'-i',f,'-filter_complex',f'[1:v]scale=out_color_matrix=bt709:out_range=tv,format=yuva420p[m];[0:v][m]overlay={x}:{y}:format=yuv420',*q,'-g','60','-bf','2','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv','-c:a','copy','-movflags','+faststart',out]); os.remove(f); return round(time.time()-t,1)
 def codificador():
     """placa NVIDIA se o ffmpeg conseguir usar; senao o processador"""
     if os.environ.get('CODIFICADOR'): return os.environ['CODIFICADOR']
@@ -346,6 +354,11 @@ if __name__=='__main__':
         d=f'{K}/ep/{a[1]}'; os.makedirs(d); open(d+'/roteiro.txt','w').write(EXEMPLO); open(d+'/cenas.py','w').write(open(K+'/base/cenas_modelo.py').read()); print('criado',d); sys.exit()
     def _erro(t,x,b): import_=__import__('traceback').extract_tb(b)[-1]; print(f'ERRO {t.__name__}: {x} ({os.path.basename(import_.filename)}:{import_.lineno})',file=sys.stderr)      # erro em 1 linha
     if not os.environ.get('DETALHE'): sys.excepthook=_erro
+    if a[0]=='marca':                                             # marca @nome videos.. | marca CANAL (todos os prontos dele)
+        import direto; n=a[1] if a[1][0]=='@' else direto.canal(a[1]); V=[(v,os.path.basename(v)) for v in a[2:]]
+        if not n: raise SystemExit('escreva o @ desse canal em canais.json')
+        if not V: V=[(x,os.path.basename(x)) for x in sorted(glob.glob(K+'/ep/*/*.mp4')) if not x.endswith('-previa.mp4') and re.search(r'(?m)^canal:\s*'+a[1]+r'\s*$',open(os.path.dirname(x)+'/roteiro.txt',encoding='utf-8').read())]
+        d=K+'/prontos'; os.makedirs(d,exist_ok=True); [print(f'{o}: {carimba(v,n,d+"/"+o)} s') for v,o in V]; sys.exit()
     if a[0]=='lote':                                              # um processo por video: cenas nao se misturam e um erro nao para os outros
         r=[subprocess.run([sys.executable,K+'/edit.py',n,'previa' if '--previa' in a else 'final']).returncode==0 for n in a[1:] if n[0]!='-']; print(f'{sum(r)} de {len(r)} aprovados'); sys.exit(0 if all(r) else 2)
     sys.path.insert(0,BASE); import texto; e=Ep(a[0]); m=a[1]

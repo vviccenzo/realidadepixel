@@ -19,6 +19,7 @@ def le(f):
         l=l.strip()
         if not l or l[0]=='#': continue
         if l.startswith('voz:'): v=l[4:].split(); R.VOZ=(v[0],v[1] if len(v)>1 else '+15%','+0Hz'); continue
+        if l.startswith('canal:'): R.CANAL=l[6:].strip(); continue
         if l.startswith('usa:'): R.USA=tuple(l[4:].split()); continue
         if l.startswith('sem brilho:'): R.SEM_BRILHO+=tuple(l[11:].split()); continue
         if l[0]=='=':

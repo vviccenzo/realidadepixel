@@ -8,10 +8,23 @@ class Cena:
     """tudo que nao muda por quadro"""
     def __init__(s,ep):
         s.ep=ep; s.H=[(p[0],{'i':22}.get(p[6],0)) for p in ep.P if p[0]]+[(ep.t(r),16) for k,r in ep.R.EFEITOS if k=='carimbo']
-        s.escuro=getattr(ep.R,'SEM_BRILHO',()); m=cv2.imread(os.path.dirname(os.path.abspath(__file__))+'/base/marca.png',-1); h,w=m.shape[:2]; s.mx,s.my=540-w//2,232-h//2; a=m[...,3:].astype(np.float32)/255; s.mc=m[...,2::-1].astype(np.float32)*a; s.ma=1-a
+        s.escuro=getattr(ep.R,'SEM_BRILHO',()); s.m=marca(canal(getattr(ep.R,'CANAL','realidadepixel')))
         g=np.zeros((60,1),np.float32); s.cam={}
     def camera(s,f):
         t=f/FPS; a=max([v*np.exp(-(t-h)*10) for h,v in s.H if -.001<=t-h<.6] or [0]); r=np.random.default_rng(f).uniform(-1,1,2); return SX+round(r[0]*a/4)*4,SY+round(r[1]*a/4)*4
+def canal(n):
+    c=json.load(open(os.path.dirname(os.path.abspath(__file__))+'/canais.json',encoding='utf-8'))
+    if n not in c: raise SystemExit(f'canal {n} nao esta em canais.json')
+    return c[n]
+def marca(n):
+    """o @ do canal na letra do kit; vazio = video limpo, para carimbar depois com 'edit.py marca'"""
+    if not n: return None
+    import texto; o=texto.T(); from ep import tw; o.tx(n,(270-tw(n,2))//2,51,'#c2cad2',2,1); y,x=np.nonzero(o.a); a0,a1,b0,b1=y.min(),y.max()+1,x.min(),x.max()+1
+    if b1-b0>256: raise SystemExit(f'o nome {n} nao cabe na largura')
+    up=lambda v:v[a0:a1,b0:b1].repeat(4,0).repeat(4,1); a=up(o.a)[...,None].astype(np.float32)/255; return up(o.c).astype(np.float32)*a,1-a,b0*4,a0*4
+def poe(im,m):
+    if m: c,a,x,y=m; r=im[y:y+c.shape[0],x:x+c.shape[1]]; r[:]=cv2.add(r*a,c,dtype=cv2.CV_8U)
+    return im
 def zoom(im,am):
     """borrao em direcao ao centro: media de copias escaladas, dobrando a cada passada"""
     z=am/100*.5; n=6
@@ -52,4 +65,4 @@ def quadro(C,i,f,art,txt=None):
         if len(ys):
             a0,a1=ys[0],ys[-1]+1; xs=np.nonzero(txt[a0:a1,:,3].any(0))[0]; b0,b1=xs[0],xs[-1]+1; q=txt[a0:a1,b0:b1]; al=q[...,3:].astype(np.float32)/255; up=lambda v:cv2.resize(v,None,fx=4,fy=4,interpolation=cv2.INTER_NEAREST)
             r=im[a0*4:a1*4,b0*4:b1*4]; r[:]=cv2.add(cv2.multiply(r,up((1-al).repeat(3,2)),dtype=cv2.CV_32F),up(q[...,:3]*al),dtype=cv2.CV_8U)
-    r=im[C.my:C.my+C.mc.shape[0],C.mx:C.mx+C.mc.shape[1]]; r[:]=cv2.add(r*C.ma,C.mc,dtype=cv2.CV_8U); return im
+    return poe(im,C.m)

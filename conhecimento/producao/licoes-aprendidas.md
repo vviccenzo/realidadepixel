@@ -101,3 +101,11 @@ Duração: o Instagram aceita Reels de até 3 minutos, então 100 a 120 s não �
 - O gargalo do render não era só o EffectCraft: ir e voltar de arquivo PNG e desenhar o mesmo boneco de novo também pesavam. `direto.py` faz tudo na memória e o boneco pronto fica guardado em `_cache/bonecos`.
 - Roteiro trocado por outro com menos falas quebrava ao ler a narração antiga. A leitura antiga agora é descartada.
 - Cena que recebe o relógio das palavras precisa ter `m` como segundo argumento. Decidir pela quantidade de argumentos quebrou cenas antigas.
+
+## Refazer vídeos e canal de jogos (26/12/2026, `edit-kit/`)
+
+- Os roteiros de antes da regra de checar duas vezes têm erro: o da rampa culpava o motor pelo bico. Refazer inclui checar de novo, em outros sites.
+- `~` esconde a legenda da primeira frase. Só usar se o cartão já estiver na tela desde o começo: sem som, o gancho some.
+- Conferir quadros no meio de cada plano, não só o primeiro: o martelo batia de baixo para cima e o prato estourava de branco.
+- Número ou rótulo dentro da cena fica entre y 160 e 330. Acima o cartão cobre, abaixo a legenda cobre.
+- A conferência do fim com o começo contava cartão e legenda, e reprovava emenda certa em fundo claro. Agora olha só a imagem.

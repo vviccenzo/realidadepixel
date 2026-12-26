@@ -1,0 +1,19 @@
+# GTA: saltar de rampa. Fatos em conhecimento/episodios/gta-rampa.md
+sem brilho: picape pouso ponteiro
+No GTA, você acha uma rampa e voa por cima do prédio. :: voo ::
+Na vida real, um piloto já saltou [115|cento e quinze] metros de picape! :: picape :: {115} METROS / DE PICAPE @cento
+E dá pra fazer isso com um carro comum? :: pronto :: *COM O SEU?
+= O VOO azul
+Isso é mais que um campo de futebol inteiro. :: campo ::
+Pela conta, a picape chegou na ponta da rampa a uns [140|cento e quarenta] por hora. :: ponteiro ::
+= A DESCIDA vermelho
+Só que o carro também cai. De [10|dez] andares, ele bate no chão a quase [90|noventa] por hora! :: queda ::
+Por isso, o piloto pousa em outra rampa: a pancada vem aos poucos. :: pouso :: *POUSO / NA RAMPA @pousa
+Sem ela, o carro para de uma vez. E a coluna do motorista também. :: coluna_ :: *A COLUNA / PAGA A CONTA @coluna
+= O BICO laranja
+E tem mais: as rodas da frente saem da rampa primeiro, e já começam a cair. Aí o carro mergulha de bico. :: bico ::
+Por isso, em filme, o dublê põe peso no porta-malas. :: mala :: *PESO ATRÁS @peso
+= EM PARTE verde
+Então, em parte: de rampa a rampa, com profissional, sim. Na rua, nunca. :: pouso+.3 rua_!@rua :: NA RUA, / *NUNCA @nunca
+E o Remo? Pulou uma lombada a [20|vinte] por hora... e comemorou. :: lombada ::
+E você: o que faz primeiro quando abre o GTA? Comenta aí. :: voo voo~@Comenta %1 :: *COMENTA AÍ @Comenta

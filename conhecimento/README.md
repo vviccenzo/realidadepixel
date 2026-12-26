@@ -24,6 +24,8 @@ Tudo o que já foi pesquisado e aprendido para produzir a série, num lugar só.
 | [episodios/bruxo.md](episodios/bruxo.md) | Virar bruxo mutante: fatos, números e fontes |
 | [episodios/ler-mentes.md](episodios/ler-mentes.md) | Ler mentes: fatos, números, contas e fontes |
 | [episodios/dragao.md](episodios/dragao.md) | Virar dragão: textos e contas usadas |
+| [episodios/minecraft.md](episodios/minecraft.md), [episodios/gta-rampa.md](episodios/gta-rampa.md) | Picareta de diamante e salto de rampa: fatos, contas e fontes |
+| [jogos/](jogos/) | Canal de jogos: fatos e fontes de cada vídeo |
 | [episodios/fisica-pulo-unity.md](episodios/fisica-pulo-unity.md) | Gamedev: física do pulo na Unity |
 
 ## Episódios publicados ou prontos

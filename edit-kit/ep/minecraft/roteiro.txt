@@ -1,0 +1,22 @@
+# Minecraft: fatos em conhecimento/episodios/minecraft.md
+sem brilho: vulcao mao prato
+~No Minecraft, a picareta de diamante quebra quase tudo! :: mina :: PICARETA DE / *DIAMANTE
+Na vida real, um martelo comum esfarela um diamante. :: martelo! :: UM MARTELO / *ESFARELA @esfarela
+Ué... diamante é forte ou não é? :: joia :: *É FORTE?
+= DURO azul
+Ele é a coisa natural mais dura que existe. :: joia+3 ::
+Duro quer dizer isto: risca tudo, e quase nada risca ele. :: risca@risca :: *RISCA TUDO @tudo
+Mas duro não é forte. Um prato também é duro... caiu, já era! :: prato :: DURO NÃO É / *FORTE @forte
+= A FERRAMENTA laranja
+Então, como usam diamante? Em pedacinhos, presos num metal. :: disco ::
+O metal aguenta a pancada, e o diamante vai ralando. :: disco+4#borda :: *RALA / EM VEZ DE BATER @aguenta
+Assim cortam concreto e furam rocha atrás de petróleo. :: corte broca@furam :: *CONCRETO ; *PETRÓLEO @petróleo
+= A MINA vermelho
+E dá pra achar cavando, como no jogo? :: mina+1.4#veio ::
+Ele nasce a uns [150|cento e cinquenta] quilômetros de fundura. O buraco mais fundo do mundo tem só [12|doze]. :: fundura :: {150} KM / DE FUNDURA @cento ; *12 KM / FOI O MÁXIMO @doze
+Quem traz ele pra cima são vulcões muito antigos. :: vulcao :: *CARONA / DE VULCÃO @vulcões
+= EM PARTE verde
+E uma picareta inteira de diamante? O maior já achado cabia na mão. :: mao :: O MAIOR / *CABE NA MÃO @maior
+Então, em parte. O disco corta quase tudo... e a picareta quebra na primeira. :: corte+1 primeira!@picareta :: O DISCO / *CORTA @disco ; A PICARETA / *QUEBRA @quebra
+E o Remo? Cavou bem embaixo do próprio pé... e esqueceu a regra número um. :: cavou :: *REGRA Nº 1? @regra
+E você: qual foi o seu primeiro item de diamante? Comenta aí. :: bau mina~@Comenta %1 :: *COMENTA AÍ @Comenta

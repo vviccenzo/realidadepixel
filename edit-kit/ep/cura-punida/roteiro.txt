@@ -1,0 +1,14 @@
+# Elden Ring: o chefe ataca quando voce bebe. Fatos em conhecimento/jogos/cura-punida.md
+canal: jogos
+sem brilho: arquivos ordem gole
+Você bebe a cura em Elden Ring... e o chefe te acerta na mesma hora. Coincidência? :: luta :: BEBEU, / *APANHOU @acerta
+Não é. Teve jogador que abriu os arquivos do jogo e achou a resposta. :: arquivos :: *NÃO É AZAR
+O inimigo não lê o seu botão. Alguns reagem quando o gole começa. :: botao gole!@Alguns :: ELE NÃO LÊ / *O BOTÃO ; ELE VÊ / *O GOLE @gole
+= O ERRO vermelho
+O erro é beber no susto: tomou o golpe, apertou a cura. :: erro ::
+Aí o frasco tá na boca, você tá parado, e ele pune outra vez. :: gole+1 pune!@pune :: *PUNIDO / DE NOVO @pune
+= QUANDO BEBER verde
+Então espere o golpe dele acabar. Enquanto ele se recompõe, beba. :: espera ::
+Tem pilar na sala? Deixe ele entre vocês dois: muito ataque bate na pedra. E beba ali. :: pilar :: *USE O PILAR @entre
+Guarde a ordem: esquiva, espera, e só depois bebe. :: ordem ::
+E você: qual chefe mais te puniu no meio do gole? Comenta aí. :: pune+1 luta~@Comenta %1 :: *QUAL CHEFE? @qual

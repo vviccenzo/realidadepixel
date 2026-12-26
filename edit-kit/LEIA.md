@@ -20,6 +20,12 @@ python3 edit.py marte folha s.png 3.5 12      # quadros prontos nesses segundos,
 python3 edit.py lote marte outro              # finais 1080x1920, um depois do outro
 ```
 
+## Pôr o @ depois
+`python3 edit.py marca jogos` põe o @ em todos os finais daquele canal, sem refazer cena, voz ou legenda, e grava em `prontos/`. O original limpo fica guardado. Também aceita arquivos: `edit.py marca @nome video.mp4`. Medido: 35 s para um vídeo de 86 s.
+
+## Fila
+O que já foi refeito e o que falta: [FILA.md](FILA.md).
+
 ## roteiro.txt
 Uma linha por frase: `fala :: cenas :: cartão`
 ```
@@ -36,6 +42,7 @@ Na rua, a planta congela. :: congela! :: *CONGELA
 | cartão | ` / ` separa linhas; `*` marca a grande; `{60}` conta até o número; `@palavra` entra nela; ` ; ` separa cartões; `barras: A=100=100%, B=1=1%`; `tabela: AQUI=1={} ANO, LÁ=30={} ANOS \| rodapé` |
 | `= TÍTULO cor` | abre capítulo: transição, cor, respiro na música e cartão "PARTE N" |
 | `usa: marte interestelar` | libera as cenas desses episódios |
+| `canal: jogos` | usa o @ desse canal em `canais.json`; vazio = vídeo limpo |
 | `sem brilho: cena` | desliga o brilho em cenas muito claras |
 
 ## Cena nova
@@ -48,6 +55,8 @@ def minha(u,m):
     return img
 ```
 `@cena(cor de destaque, (centro x, y, zoom mínimo 110), palavras que ela mostra, pontos para a câmera)`. `m` é opcional: segundos desde que a voz disse a palavra, negativo antes. `u` é o tempo em segundos e a arte tem 270x480. Assunto entre y 165 e 330 e x 25 a 245: acima fica o cartão, abaixo a legenda. Fora de estufa ou nave, o personagem precisa de capacete.
+
+Peças prontas (`from pecas import *`): pedra, bloco, gema, picareta, martelo, estilhaço, fagulha, girar desenho. Para o canal de jogos: `from jogo import *` (visão de trás: pátio, cavaleiro, chefe, placar) e `from jogo2d import *` (visão de lado: caverna, espinhos, escudeiro, placar).
 
 ## Direção
 Regras e fontes: [direcao-de-cena.md](../conhecimento/producao/direcao-de-cena.md). Em resumo: a imagem mostra o que a frase diz, pergunta mostra a coisa perguntada, câmera parada é o normal, rosto só com emoção. O rascunho e o final reprovam o que fugir disso, com a linha do roteiro.
