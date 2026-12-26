@@ -1,6 +1,6 @@
 # Hollow Knight: quicar no espinho. Fatos em conhecimento/jogos/espinhos-hollow-knight.md
 canal: jogos
-Em Hollow Knight, espinho machuca. Menos quando você bate nele de cima! :: espinho :: ESPINHO / *VIRA CHÃO @cima
+Em Hollow Knight, espinho machuca. Menos quando você bate nele de cima! :: capa> espinho@espinho :: ESPINHO / *VIRA CHÃO @cima
 Como assim? No ar, o golpe pra baixo faz você quicar. :: quique :: GOLPE / *PRA BAIXO @golpe
 Quica em inimigo, em caixa... e em espinho também. :: tres ::
 = PULO DE VOLTA laranja
@@ -13,4 +13,4 @@ Bateu cedo? A ponta não alcança, e você cai. :: cedo :: *CEDO DEMAIS @cedo
 Então treine num espinho só, sem sair do lugar, até dar cinco seguidos. :: treino ::
 Deu? Agora ande um pouquinho pro lado a cada quique. :: corredor+.4 :: *UM POUQUINHO / PRO LADO @pouquinho
 E calma: quase sempre esse caminho é só um atalho. :: corredor+2 ::
-E você: qual espinho mais te derrubou? Comenta aí. :: cedo espinho~@Comenta %1 :: *QUAL ESPINHO? @qual
+E você: qual espinho mais te derrubou? Comenta aí. :: cedo capa~@Comenta %1 :: *QUAL ESPINHO? @qual

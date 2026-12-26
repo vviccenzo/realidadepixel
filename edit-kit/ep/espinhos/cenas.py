@@ -71,3 +71,14 @@ def treino(u,m):
     img=gruta(u); espinhos(img,96,178,YE,u); pedra2(img,-4,88,326,2); pedra2(img,188,274,326,5); rect(img,90,YE+3,96,AH,I_); textura(img,90,YE+5,96,AH-YE,('#141824','#1a1f2c','#10131c'),3,5); c=m('cinco'); t=.62; n=int(np.clip(5+np.floor(c/t),0,5)); v=(c%t); pog(img,137,v+max(0,n)*t,YE-62,u,52,t)
     for i in range(5): x=55+i*40; on=i<n; disc(img,x,420,14,I_); disc(img,x,420,12,hx('#3f9a5a' if on else '#1c2c38')); txt(img,str(i+1),x,414,'#fff8e7' if on else '#5a7080',2)
     return img
+_IM=[]
+@cena('#8ac0ff',(135,262,110),'hollow knight jogo comenta')
+def capa(u):
+    """imagem enviada pelo usuario, inteira e sem redesenho; fica fora do repositorio"""
+    if not _IM:
+        from PIL import Image; f=os.path.join(os.path.dirname(os.path.abspath(__file__)),'imagem.jpg')
+        if not os.path.exists(f): return gruta(u)
+        a=Image.open(f).convert('RGB'); w=int(a.height*AW/AH); x=(a.width-w)//2; _IM.append(np.asarray(a.crop((x,0,x+w,a.height)).resize((AW,AH),Image.LANCZOS)))
+    img=_IM[0].copy(); r=noise(4)
+    for i in range(22): t=(u*.06+r.random())%1; rect(img,int((r.uniform(0,AW)+9*sin(u+i))%AW),int(460-t*400),2,2,hx('#c8f0ff'))
+    return img
