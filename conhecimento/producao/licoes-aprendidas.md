@@ -109,3 +109,4 @@ Duração: o Instagram aceita Reels de até 3 minutos, então 100 a 120 s não �
 - Conferir quadros no meio de cada plano, não só o primeiro: o martelo batia de baixo para cima e o prato estourava de branco.
 - Número ou rótulo dentro da cena fica entre y 160 e 330. Acima o cartão cobre, abaixo a legenda cobre.
 - A conferência do fim com o começo contava cartão e legenda, e reprovava emenda certa em fundo claro. Agora olha só a imagem.
+- Vídeo sobre jogo: o clima tem que lembrar o jogo citado (cor, luz, câmera, tipo de golpe, lugar do placar). A primeira caverna de Hollow Knight saiu azul e alegre demais e foi recusada. Personagem e cenário continuam desenho nosso.
