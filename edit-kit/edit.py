@@ -17,7 +17,7 @@ K=os.path.dirname(os.path.abspath(__file__)); BASE=K+'/base'; SR=48000; FPS=30; 
 EC=os.environ.get('EFFECTCRAFT') or next(iter(sorted(glob.glob(K+'/bin/rapido/effectcraft-cli')+glob.glob(K+'/bin/*/bin/effectcraft-cli'),key=lambda x:'rapido' not in x)),'effectcraft-cli')
 # o EffectCraft pede e devolve blocos de 33 MB a cada quadro: guardar a memoria no processo rende ~20%
 MEM=dict(MALLOC_MMAP_THRESHOLD_='4294967296',MALLOC_TRIM_THRESHOLD_='17179869184',MALLOC_TOP_PAD_='268435456',GLIBC_TUNABLES='glibc.malloc.hugetlb=1')
-PROC=min(4,os.cpu_count() or 2)
+PROC=int(os.environ.get('PROCESSOS',0)) or min(12,os.cpu_count() or 2)
 h_=lambda *a:hashlib.sha1(repr(a).encode()).hexdigest()[:16]
 sh=lambda c,**k:subprocess.run(c,check=True,**k)
 def grava_wav(f,x): 
@@ -31,16 +31,22 @@ def de_ep(n):
 class Ep:
     def __init__(s,nome):
         s.nome=nome; s.dir=f'{K}/ep/{nome}'; s.c=s.dir+'/_cache'; os.makedirs(s.c,exist_ok=True); sys.path[:0]=[s.dir,BASE]; s.R=auto.le(s.dir+'/roteiro.txt') if os.path.exists(s.dir+'/roteiro.txt') else importlib.import_module('roteiro'); s.bpm=getattr(s.R,'BPM',120); s.bat=60/s.bpm; s.F={}; s.D=0
-        if os.path.exists(s.c+'/falas.json'): s._le()
+        if os.path.exists(s.c+'/falas.json'):
+            try: s._le()
+            except (Exception,SystemExit): s.F={}               # roteiro mudou: a etapa da voz refaz as falas e le de novo
     def _le(s): j=json.load(open(s.c+'/falas.json')); s.D=j['D']; s.F={f['id']:f for f in j['falas']}; s._planos()
     # ---------- tempo: 'c2' = comeco da fala | 'c2+1.5' | 'c2.inox' = quando diz a palavra | numero = segundos
     def t(s,r):
         if isinstance(r,(int,float)): return float(r)
         if isinstance(r,tuple): a,b=s.t(r[1]),s.t(r[2]); return a+min(1.3,(b-a)*.55)                       # contador: chega ao numero em ate 1,3 s
         if r[-1]=='>': ids=list(s.F); i=ids.index(r[:-1])+1; return s.F[ids[i]]['t0'] if i<len(ids) else s.D      # 'f3>' = fim da fala (comeco da proxima)
+        if '?' in r:                                            # divide a frase no comeco de palavra mais perto; de preferencia depois de pausa
+            a,x=r.split('?'); n,d=map(int,x.split('/')); f=s.F[a]; W=f['w']; al=f['t0']+(f['t1']-f['t0'])*n/d; k=min(range(1,len(W)),key=lambda k:abs(W[k]['t0']-al)-(.6 if re.search(r'[,.:;!?]$',W[k-1]['w']) else 0)); return W[k]['t0']-.07
         if '%' in r: a,x=r.split('%'); n,d=map(int,x.split('/')); b0,b1=s.t(a),s.t(a+'>'); return b0+round((b1-b0)*n/d/(s.bat/2))*s.bat/2           # 'f3%1/2' = metade da fala, na batida
         m=re.fullmatch(r'(\w+?)(?:\.([^+\-]+))?([+\-][\d.]+)?',r); f=s.F[m[1]]; t=f['t0']
-        if m[2]: t=next(w['t0'] for w in f['w'] if re.sub(r'\W','',w['w'].lower())==m[2].lower())
+        if m[2]:
+            t=next((w['t0'] for w in f['w'] if re.sub(r'\W','',w['w'].lower())==m[2].lower()),None)
+            if t is None: raise SystemExit(f'"@{m[2]}" nao esta nessa fala. Palavras que a voz diz: '+' '.join(w['w'] for w in f['w']))
         return round(t+float(m[3] or 0),4)
     def _planos(s):
         P=s.R.PLANOS; ini=[int(s.t(p[0])*FPS+.501)/FPS for p in P];      # corte sempre em quadro inteiro
@@ -48,6 +54,16 @@ class Ep:
         for i,p in enumerate(P):
             a=ini[i]; b=ini[i+1] if i+1<len(P) else s.D; d=b-a; tm,z=p[2],p[3]
             tm=[(a,0),(b,d)] if tm is None else [(a,-d),(b,0)] if tm=='loop' else [(a,tm),(b,tm+d)] if isinstance(tm,(int,float)) else [(a+x,y) for x,y in tm]
+            if isinstance(z,str):                                  # camera parada, a nao ser que o roteiro peca movimento
+                c3=s.cenas().CENTRO.get(p[1],(135,250,118)); A=s.Z.ALVOS.get(p[1],{}); q=z[1:] if z[0:1] in('<','>') else z; al=re.search(r'#(\w+)(?:>(\w+))?',q); pt=lambda n:A[n] if n in A else (_ for _ in ()).throw(SystemExit(f'cena {p[1]} nao tem o ponto "{n}"; tem: {" ".join(A) or "nenhum"}'))
+                c0=pt(al[1]) if al else c3; c1=pt(al[2]) if al and al[2] else c0; e=lambda x:x*x*(3-2*x); dz=min(d,4.); N=8; k0,k1=c0[2],c1[2]
+                if z[0:1]=='>': k1=k1*1.16
+                if z[0:1]=='<': k0=k0*1.22
+                mv=k0!=k1 or c0!=c1; ts=[(a+d*.12+(d*.76)*j/N,e(j/N)) for j in range(N+1)] if mv else []
+                zz=[(a,k0)]+[(t,k0+(k1-k0)*v) for t,v in ts]+[(b,k1)]
+                if z.endswith('!'): zz=[(a,k0*1.12),(a+.14,k0)]+[x for x in zz if x[0]>a+.14]
+                cc=[(a,c0[:2])]+[(t,tuple(c0[i_]+(c1[i_]-c0[i_])*v for i_ in(0,1))) for t,v in ts]+[(b,c1[:2])] if c0[:2]!=c1[:2] else c0[:2]
+                s.P.append((a,b,p[1],tm,[(t,max(110.,v)) for t,v in zz],cc,p[5])); continue
             if isinstance(z,(int,float)):                          # zoom automatico: soco na entrada, aproximacao lenta e outro soco a cada ~2 s
                 k=max(1,round(d/2.2)); L=[(a,z*1.16)]
                 for q in range(k): x=a+round(d*q/k/s.bat)*s.bat if q else a; L+=[(x,z*(1.03+.06*((q-1)%2))),(x+.1,z*(1+.09*(q%2)))] if q else [(a+.14,z)]
@@ -133,9 +149,16 @@ class Ep:
                 elif isinstance(g,np.ndarray): o.append(hashlib.sha1(g.tobytes()).hexdigest())
                 elif isinstance(g,(int,float,str,tuple)): o.append(repr(g))
         return '|'.join(o)
-    def hplano(s,i): p=s.P[i]; z=s.cenas(); f=z.CENAS.get(p[2]) or z.C.CENAS[p[2]][0]; prox=s.P[i+1][6] if i+1<len(s.P) else ''; return h_(s.fonte(f),z.ACC.get(p[2]),p[0],p[1],p[3],p[6],prox,i%2,inspect.getsource(Ep.base))
+    def hplano(s,i): p=s.P[i]; z=s.cenas(); f=z.CENAS.get(p[2]) or z.C.CENAS[p[2]][0]; prox=s.P[i+1][6] if i+1<len(s.P) else ''; I=getattr(s.R,'DIRECAO',None); return h_(s.fonte(f),json.dumps(s.F) if f.__code__.co_varnames[1:2]==('m',) else '',I[i]['motivo'] if I else '',z.ACC.get(p[2]),p[0],p[1],p[3],p[6],prox,i%2,inspect.getsource(Ep.base))
+    def palavra(s,fala,w):
+        """instante em que a voz diz w (comeco da palavra serve: 'vitamin'), a partir dessa fala; antes da hora = negativo"""
+        import direcao; ids=list(s.F); w=direcao.limpa(w).strip()
+        for i in ids[ids.index(fala):]+ids[:ids.index(fala)]:
+            for q in s.F[i]['w']:
+                if direcao.limpa(q['w']).strip().startswith(w): return q['t0']
+        raise SystemExit(f'cena usa m("{w}"), mas a voz nao diz isso')
     def base(s,i,f):
-        p=s.P[i]; t=f/FPS; img=s.cenas().fr2(p[2],float(np.interp(t,[a for a,_ in p[3]],[b for _,b in p[3]]))); d=0; lado=lambda j:1 if j%2 else -1
+        p=s.P[i]; t=f/FPS; I=getattr(s.R,'DIRECAO',None); img=s.cenas().fr2(p[2],float(np.interp(t,[a for a,_ in p[3]],[b for _,b in p[3]])),(lambda w:t-s.palavra(I[i]['fala'],w)) if I else None,I[i]['motivo'] if I else None); d=0; lado=lambda j:1 if j%2 else -1
         if p[6]=='w' and t-p[0]<5/FPS-1e-6: d=lado(i)*150*(1-(t-p[0]+1/FPS)*6)**2
         if i+1<len(s.P) and s.P[i+1][6]=='w' and p[1]-t<=5/FPS+1e-6: d=-lado(i+1)*150*max(0,1-(p[1]-t-1/FPS)*6)**2
         if abs(d)>=1:                                          # chicote: rola em passos de pixel; borrao forte para nao piscar
@@ -160,7 +183,7 @@ class Ep:
             if a[0]=='t':
                 k=texto.chave(s,f/FPS)
                 if os.path.exists(n): os.remove(n)                 # solta a copia antiga antes de ligar a nova
-                if k in ja: os.link(ja[k],n); continue
+                if k in ja: liga(ja[k],n); continue
                 ja[k]=n; im=Image.fromarray(texto.quadro(s,f/FPS),'RGBA')
             else: im=Image.fromarray(s.base(int(a[1:]),f))
             im.resize((1080,1920),0).save(n,compress_level=1)
@@ -175,8 +198,9 @@ class Ep:
         from PIL import Image; sys.path.insert(0,K); import texto,traceback
         for i in map(int,l.split(',')):
             p=s.P[i]; t=int((p[0]*.35+p[1]*.65)*FPS)/FPS
+            if isinstance(p[5],list): p=list(p); p[5]=tuple(float(np.interp(t,[k for k,_ in p[5]],[v[j] for _,v in p[5]])) for j in(0,1))
             try: a=s.base(i,int(t*FPS))
-            except Exception as x: q=traceback.extract_tb(x.__traceback__)[-1]; print(f'CENA {p[2]} (plano {i+1}): {type(x).__name__}: {x} em {os.path.basename(q.filename)}:{q.lineno}',file=sys.stderr); continue
+            except (Exception,SystemExit) as x: q=traceback.extract_tb(x.__traceback__)[-1]; print(f'CENA {p[2]} (plano {i+1}): {type(x).__name__}: {x} em {os.path.basename(q.filename)}:{q.lineno}',file=sys.stderr); continue
             z=float(np.interp(t,[k for k,_ in p[4]],[v for _,v in p[4]]))/100; ox=min(max(p[5][0]*z-SX/4,0),AW*z-AW); oy=min(max(p[5][1]*z-SY/4,0),AH*z-AH); im=Image.fromarray(a).resize((int(AW*z),int(AH*z)),0).crop((int(ox),int(oy),int(ox)+AW,int(oy)+AH)); x=Image.fromarray(texto.quadro(s,t),'RGBA'); im.paste(x,(0,0),x); im.save(f'{s.c}/ras{i}.png')
     # ---------- EffectCraft
     def monta(s):
@@ -188,13 +212,12 @@ class Ep:
         c("comp.new",name="Edit",width=1080,height=1920,frameRate=FPS,duration=D,open=True,background="#000000")
         for n in("base/b","texto/t"): c("file.import",paths=[f"{s.c}/{n}_0000.png"],sequence=True,frameRate=FPS)
         c("file.import",paths=[BASE+"/marca.png",s.c+"/mix.wav"]); c("layer.newNull",name="CAMERA"); st("CAMERA","transform/anchor",[0,0])
-        H=[[p[0],{'i':26,'c':8,'w':10}.get(p[6],0)] for p in P if p[0]]+[[s.t(r),16] for k,r in s.R.EFEITOS if k=='carimbo']
+        H=[[p[0],{'i':22}.get(p[6],0)] for p in P if p[0]]+[[s.t(r),16] for k,r in s.R.EFEITOS if k=='carimbo']
         ex("CAMERA","transform/position",f"var h={json.dumps(H)},a=0; for(var i=0;i<h.length;i++){{var d=time-h[i][0]; if(d>=-0.001&&d<0.6) a=Math.max(a,h[i][1]*Math.exp(-d*10));}} var f=Math.round(time*30); seedRandom(f,true); var x=random(-1,1),y=random(-1,1); [{SX}+Math.round(x*a/4)*4,{SY}+Math.round(y*a/4)*4]")
-        M=[(s.t(a),e) for a,e in s.R.MUSICA]+[(D,0)]; PU=[(a,M[i+1][0]) for i,(a,e) in enumerate(M[:-1]) if e==3] or [(D,D)]
-        ex("CAMERA","transform/scale","var s=100; if("+"||".join(f"(time>={a}&&time<{b})" for a,b in PU)+f") s+=3*Math.exp(-(time%{s.bat})*11); [s,s]")
+        M=[(s.t(a),e) for a,e in s.R.MUSICA]+[(D,0)]
         def cobre(p,an,tam,sc,m=40): q=min(v for _,v in sc)/100; assert q>=1.1,'zoom minimo e 110'; return min(max(p,tam+m-(tam-an)*q),an*q-m)      # nunca mostra a borda
         for i,(a,b,n,_,sc,ce,tr) in enumerate(P):
-            nome=f"{i+1:02d} {n}"; ps=(cobre(SX,ce[0]*4,1080,sc),cobre(SY,ce[1]*4,1920,sc)); c("layer.addItem",item=f"b_[0000-{N:04d}].png",time=0,index=1,**{"in":a,"out":b}); c("layer.rename",layer="#1",name=nome); st(nome,"transform/anchor",[ce[0]*4,ce[1]*4]); key(nome,"transform/scale",[(t,[v,v]) for t,v in sc])
+            ce=ce[0][1] if isinstance(ce,list) else ce; nome=f"{i+1:02d} {n}"; ps=(cobre(SX,ce[0]*4,1080,sc),cobre(SY,ce[1]*4,1920,sc)); c("layer.addItem",item=f"b_[0000-{N:04d}].png",time=0,index=1,**{"in":a,"out":b}); c("layer.rename",layer="#1",name=nome); st(nome,"transform/anchor",[ce[0]*4,ce[1]*4]); key(nome,"transform/scale",[(t,[v,v]) for t,v in sc])
             c("layer.setParent",layers=[nome],parent="CAMERA",compensate=False); st(nome,"transform/position",[ps[0]-SX,ps[1]-SY])
         def adj(n,a=0,b=D): c("layer.newAdjustment",name=n); c("layer.arrange",layers=[n],to="front"); c("layer.timing",layers=[n],**{"in":a,"out":b})
         def fx(l,e,**v): c("effect.apply",effect=e,layers=[l]); [st(l,"effects/#1/"+p,x) for p,x in v.items()]; return "effects/#1/"
@@ -218,6 +241,27 @@ class Ep:
             return f+'.mp4'
         with ThreadPoolExecutor(max(1,PROC-1)) as ex: fs=list(ex.map(um,tr))
         open(d+'/lista.txt','w').write(''.join(f"file '{f}'\n" for f in fs)); s.out=f"{s.dir}/{s.nome}{'' if final else '-previa'}.mp4"
+        sh(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',d+'/lista.txt','-i',s.c+'/mix.wav','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','256k','-ar',str(SR),'-t',str(s.D),'-movflags','+faststart',s.out])
+    # ---------- render direto: cena -> efeitos -> ffmpeg, sem arquivo no meio (direto.py)
+    def pedacos(s):
+        """[(plano, quadro inicial, quadro final, chave)]: cada um so e refeito se algo dele mudar"""
+        import direto,texto; Q=[]; src=h_(*[open(f'{K}/{x}').read() for x in('direto.py','texto.py')],inspect.getsource(Ep.base)); LG=texto.legendas(s); CT=[(s.t(c[0]),s.t(c[1]),repr(c[2]),[s.t(l[3][k]) for l in c[2] if isinstance(l,tuple) and len(l)>3 and isinstance(l[3],dict) for k in('de','ate','apos') if k in l[3]] if isinstance(c[2],list) else 0) for c in s.R.CARTOES]; H=direto.Cena(s).H
+        for i,p in enumerate(s.P):
+            fs=s.fr(p); n=max(1,round(len(fs)/120)); hp=s.hplano(i)
+            for j in range(n):
+                a,b=fs[0]+len(fs)*j//n,fs[0]+len(fs)*(j+1)//n; t0,t1=a/FPS-.7,b/FPS+.2; viz=[(q[0],q[6]) for q in s.P if t0<q[0]<t1 and q[6] in('i','w')]
+                Q.append((i,a,b,h_(src,hp,p[4],p[5],p[2] in getattr(s.R,'SEM_BRILHO',()),viz,[h for h in H if t0<h[0]<t1],[c for c in CT if c[1]>t0 and c[0]<t1],[l for l in LG if l[1]>t0 and l[0]<t1],a)))
+        return Q
+    def direto(s,final):
+        import multiprocessing as mp; enc=codificador() if final else 'libx264'; d=f"{s.c}/direto-{enc if final else 'previa'}"; os.makedirs(d,exist_ok=True); Q=s.pedacos(); fs=[f'{d}/{a:05d}_{k}.mp4' for _,a,_,k in Q]; falta=[(i,a,b,f,enc,final) for (i,a,b,_),f in zip(Q,fs) if not os.path.exists(f)]; s.refeitos=(sum(x[2]-x[1] for x in falta),int(round(s.D*FPS)))
+        if falta:
+            falta.sort(key=lambda x:x[1]-x[2])
+            with mp.get_context('spawn').Pool(min(PROC,len(falta),6 if 'nvenc' in enc else 99),_abre,(s.nome,)) as P: list(P.imap_unordered(_pedaco,falta))
+        for x in {os.path.normpath(x) for x in glob.glob(d+'/*.mp4')}-{os.path.normpath(f) for f in fs}:
+            if time.time()-os.path.getmtime(x)>7*86400: os.remove(x)
+        s.junta(d,fs,final)
+    def junta(s,d,fs,final):
+        open(d+'/lista.txt','w',encoding='utf-8').write(''.join(f"file '{f}'\n" for f in fs)); s.out=f"{s.dir}/{s.nome}{'' if final else '-previa'}.mp4"
         sh(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',d+'/lista.txt','-i',s.c+'/mix.wav','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','256k','-ar',str(SR),'-t',str(s.D),'-movflags','+faststart',s.out])
     # ---------- conferencia automatica
     def confere_texto(s):
@@ -251,16 +295,43 @@ class Ep:
         return all(x[1] for x in R) and not any(a.startswith('ERRO') for a in X)
     def etapa(s,n,f,*a): t=time.time(); r=f(*a); s.T[n]=round(time.time()-t,1); return r
     def prepara(s): s.T={}; [s.etapa(n,getattr(s,n)) for n in('voz','som','quadros','monta')]
+    def dirige(s): import direcao; return direcao.confere(s)
+def liga(a,b):
+    try: os.link(a,b)
+    except OSError: import shutil; shutil.copyfile(a,b)          # disco sem ligacao (pendrive, rede)
+def codificador():
+    """placa NVIDIA se o ffmpeg conseguir usar; senao o processador"""
+    if os.environ.get('CODIFICADOR'): return os.environ['CODIFICADOR']
+    r=subprocess.run(['ffmpeg','-v','error','-f','lavfi','-i','color=s=1080x1920:d=0.2:r=30','-c:v','h264_nvenc','-f','null','-'],capture_output=True); return 'h264_nvenc' if not r.returncode else 'libx264'
+_E=None
+def _abre(nome):
+    global _E,_C; sys.path.insert(0,K); import direto; _E=Ep(nome); _C=direto.Cena(_E); _E.cenas()
+def _pedaco(x):
+    import direto,texto; i,a,b,f,enc,final=x; q=['-c:v',enc]+(['-preset','p5','-rc','vbr','-cq','19','-b:v','0'] if enc=='h264_nvenc' else ['-preset','fast' if final else 'veryfast','-crf','17' if final else '24','-threads','2'])
+    P=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r',str(FPS),'-i','-','-vf',('' if final else 'scale=540:960,')+'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p',*q,'-g','60','-bf','2','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv','-video_track_timescale','15360',f+'.parte.mp4'],stdin=subprocess.PIPE); tx={}
+    try:
+        for n in range(a,b):
+            k=texto.chave(_E,n/FPS)
+            if k not in tx: tx={k:texto.quadro(_E,n/FPS)}
+            P.stdin.write(direto.quadro(_C,i,n,_E.base(i,n),tx[k]).tobytes())
+    finally: P.stdin.close(); r=P.wait()
+    if r: raise RuntimeError(f'ffmpeg falhou no trecho {a}'+(' - tente de novo com CODIFICADOR=libx264' if 'nvenc' in enc else ''))
+    os.replace(f+'.parte.mp4',f)
 EXEMPLO='''# exemplo: apague e escreva o seu (formato no LEIA.md)
 ~E se isso fosse real? :: aberto :: E SE ISSO / *FOSSE REAL?
 Olha o que acontece a [142|cento e quarenta e dois] por hora! :: lateral! :: {142} KM/H
 = FIM
 Comenta aí o que você faria. :: aberto~ :: COMENTA AÍ
 '''
-def video(nome,final):
-    e=Ep(nome); e.prepara(); e.etapa('render',e.render,final); b=__import__('io').StringIO(); t=time.time()
+def video(nome,final,ec=False):
+    e=Ep(nome)
+    if ec: e.prepara(); e.etapa('render',e.render,final)         # caminho antigo, pelo EffectCraft
+    else: e.T={}; e.etapa('voz',e.voz); D=e.dirige(); [print('  '+x) for x in D if x.startswith('ERRO')]; e.etapa('som',e.som); e.etapa('render',e.direto,final); print('  refeitos %d de %d quadros'%e.refeitos)
+    if ec: D=[]
+    b=__import__('io').StringIO(); t=time.time()
     with __import__('contextlib').redirect_stdout(b): ok=e.confere(final)
     e.T['confere']=round(time.time()-t,1); e.T['total']=round(sum(e.T.values()),1); json.dump(e.T,open(f"{e.c}/tempos-{'final' if final else 'previa'}.json",'w')); L=b.getvalue().split('\n')
+    L+=[x for x in D if x.startswith('aviso')]; ok=ok and not any(x.startswith('ERRO') for x in D)
     print(f"{nome}: {'APROVADO' if ok else 'REPROVADO'} {e.D:.1f} s em {e.T['total']} s "+' '.join(f'{k}={v}' for k,v in e.T.items() if k!='total')+f"\n  {e.out}"); [print('  '+x) for x in L if x.startswith(('ERRO','aviso'))]; return ok
 if __name__=='__main__':
     a=sys.argv[1:]
@@ -277,14 +348,16 @@ if __name__=='__main__':
     if not os.environ.get('DETALHE'): sys.excepthook=_erro
     if a[0]=='lote':                                              # um processo por video: cenas nao se misturam e um erro nao para os outros
         r=[subprocess.run([sys.executable,K+'/edit.py',n,'previa' if '--previa' in a else 'final']).returncode==0 for n in a[1:] if n[0]!='-']; print(f'{sum(r)} de {len(r)} aprovados'); sys.exit(0 if all(r) else 2)
-    e=Ep(a[0]); m=a[1]
+    sys.path.insert(0,BASE); import texto; e=Ep(a[0]); m=a[1]
     if m=='_faz': e._faz(a[2])
     elif m=='_ras': e._ras(a[2])
-    elif m=='rascunho': e.voz(); e.rascunho(a[2],a[3:]); [print(x) for x in e.confere_texto()]
+    elif m=='rascunho': e.voz(); e.rascunho(a[2],a[3:]); [print(x) for x in e.dirige()+e.confere_texto()]
+    elif m=='editor': e.prepara(); print('abra no EffectCraft:',e.proj)
     elif m=='voz': e.voz(); print('duracao',e.D); [print(f"{f['id']:4} {f['t0']:6.2f}  "+' '.join(f"{w['w']}@{w['t0']-f['t0']:.2f}" for w in f['w'])) for f in e.F.values()]; [print(x) for x in e.confere_texto()]
     elif m=='folha':
-        e.prepara(); import tempfile; d=tempfile.mkdtemp(dir=e.c); T=[e.t(float(x) if re.fullmatch(r'[\d.]+',x) else x) for x in a[3:]]
-        with ThreadPoolExecutor(PROC) as ex: list(ex.map(lambda x:sh([EC,'render-frame','--comp','Edit','--time',str(x),'--max-side','640','--out',f'{d}/{x:08.3f}.png',e.proj],stdout=subprocess.DEVNULL),T))
-        sh(['ffmpeg','-v','error','-y','-pattern_type','glob','-i',d+'/*.png','-vf',f'scale=225:-1,tile=8x{(len(T)+7)//8}','-frames:v','1',a[2]])
-    elif m in('previa','final'): sys.exit(0 if video(a[0],m=='final') else 2)
+        e.voz(); import direto; from PIL import Image,ImageDraw; e.cenas(); C=direto.Cena(e); T=[e.t(float(x) if re.fullmatch(r'[\d.]+',x) else x) for x in a[3:]]; im=Image.new('RGB',(8*228,(len(T)+7)//8*416))      # quadros prontos, com texto e efeitos, sem renderizar o video
+        for j,x in enumerate(T):
+            f=min(int(x*FPS+.5),int(e.D*FPS)-1); i=max(k for k,p in enumerate(e.P) if p[0]<=f/FPS+1e-6); q=Image.fromarray(direto.quadro(C,i,f,e.base(i,f),texto.quadro(e,f/FPS))).resize((225,400)); im.paste(q,(j%8*228,j//8*416+14)); ImageDraw.Draw(im).text((j%8*228+4,j//8*416+1),f'{x:.1f}s {e.P[i][2]}',fill='white')
+        im.save(a[2])
+    elif m in('previa','final'): sys.exit(0 if video(a[0],m=='final','--effectcraft' in a) else 2)
     else: raise SystemExit(__doc__)

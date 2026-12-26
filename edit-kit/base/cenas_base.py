@@ -1,6 +1,6 @@
 """Planos de EDIT (sem texto) feitos no motor 2D da serie: rua molhada, lua, neon, closes do Remo oficial.
 python3 cenas.py folha saida.png | python3 cenas.py seq NOME pasta"""
-import sys,os,math,numpy as np
+import sys,os,math,functools,hashlib,numpy as np
 from PIL import Image
 import limpo, remo2, rig, remo3
 import ep_delorean as D
@@ -8,13 +8,18 @@ from ep_delorean import E,ep,rect,line,disc,hx,K,CR,ease,cl,lerp,P,IDLE,breathe
 AW,AH,G=270,480,340; yy,xx=np.mgrid[0:AH,0:AW]; REMO=remo3.corpo(); YR=float(os.environ.get('YR','.3'))
 B4=np.array([[0,8,2,10],[12,4,14,6],[3,11,1,9],[15,7,13,5]])/16.; BAY=np.tile(B4,(AH//4+1,AW//4+1))[:AH,:AW]
 H=lambda s:hx(s).astype(float)
-def grad(cols,y0,y1):
+@functools.lru_cache(256)
+def _grad(cols,y0,y1):
     q=np.clip((yy-y0)/(y1-y0),0,.9999)*(len(cols)-1); i=q.astype(int); f=q-i
     band=(f>.72+.28*BAY).astype(int)          # faixas chapadas, pontilhado so na emenda
     return np.array([hx(c) for c in cols])[np.minimum(i+band,len(cols)-1)]
+def grad(cols,y0,y1): return _grad(tuple(cols),y0,y1).copy()
+def caixa(cx,cy,rx,ry):
+    """recorte da tela que contem a elipse: desenha so onde ha o que pintar"""
+    x0,x1,y0,y1=max(0,int(cx-rx)-1),min(AW,int(cx+rx)+3),max(0,int(cy-ry)-1),min(AH,int(cy+ry)+3); return (slice(y0,max(y0,y1)),slice(x0,max(x0,x1)))
 def light(img,cx,cy,r,col,k=1.,sy=1.):
-    d=np.hypot(xx-cx,(yy-cy)/sy)/r; v=np.floor(np.clip(1-d,0,1)*5+BAY*.8)/5*k
-    img[:]=np.clip(img+v[...,None]*H(col),0,255).astype(np.uint8)
+    q=caixa(cx,cy,r,r*sy); d=np.hypot(xx[q]-cx,(yy[q]-cy)/sy)/r; v=np.floor(np.clip(1-d,0,1)*5+BAY[q]*.8)/5*k
+    img[q]=np.clip(img[q]+v[...,None]*H(col),0,255).astype(np.uint8)
 def noise(seed): return np.random.default_rng(seed)
 def skyline(seed,base,hmin,hmax,wmin,wmax,body,edge,win,p,W=540):
     r=noise(seed); a=np.zeros((AH,W,4),np.uint8); x=0
@@ -68,10 +73,16 @@ def chao(img,t,d=0.):
     g=((u*7+j*13)%61==0); o[g]=H('#4a4a56'); m=(j>52)&(j<58)&(u%54<30); o[m]=H('#ffe28a')*.85
     img[G:]=np.clip(o,0,255).astype(np.uint8); img[G:G+1]=hx('#98a2ae')
 _C={}
+BONECOS=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'_cache','bonecos')
+_FONTE=hashlib.sha1(b''.join(open(m.__file__,'rb').read() for m in(rig,remo2,remo3))).hexdigest()
 def remo(img,pose,x,ground,scale=.7,yaw=None,size=None,hair='#5a7ad0',rim=True):
     yaw=E.YAW if yaw is None else yaw; W=size or (int(110*scale)+30,int(130*scale)+30); key=(repr(sorted(pose.items(),key=str)),scale,yaw,W,hair)
-    if key not in _C:
-        im,info=rig.render(pose,yaw,size=W,origin=(W[0]//2,4),scale=scale,build=REMO); _C[key]=remo2.rim(im,hair=hair) if rim else im
+    if key not in _C:                      # boneco pronto fica guardado em disco e serve a todos os videos
+        f=f'{BONECOS}/{hashlib.sha1((repr(key)+str(rim)+_FONTE).encode()).hexdigest()[:20]}.npy'
+        try: _C[key]=np.load(f)
+        except (OSError,ValueError,EOFError):
+            im,info=rig.render(pose,yaw,size=W,origin=(W[0]//2,4),scale=scale,build=REMO); _C[key]=remo2.rim(im,hair=hair) if rim else im
+            os.makedirs(BONECOS,exist_ok=True); g=f'{f}.{os.getpid()}.npy'; np.save(g,_C[key]); os.replace(g,f)
     im=_C[key]; a=im[...,3]>0; bot=np.nonzero(a.any(1))[0].max(); X=int(round(x-im.shape[1]/2)); Y=int(round(ground-bot))
     ys,xs=np.nonzero(a); ok=(ys+Y>=0)&(ys+Y<AH)&(xs+X>=0)&(xs+X<AW); img[ys[ok]+Y,xs[ok]+X]=im[ys[ok],xs[ok],:3]
 def raio(img,a,b,seed,w=1,col='#c8f0ff'):
@@ -109,11 +120,12 @@ def close(img,p):                      # so a janela visivel (x 10-260, y 140-48
     k=('close',repr(sorted(p.items(),key=str)),YR)
     if k not in _C: _C[k]=remo2.rim(rig.render(p,YR,size=(250,340),origin=(122,-470),scale=7.4,build=REMO)[0],hair='#58b8ff')
     im=_C[k]; m=im[...,3]>0; img[140:480,10:260][m]=im[m][:,:3]
-def rosto(u,az=1.):
+ROSTO=dict(duvida=(2.4,3,0.),surpresa=(0,6,.15),riso=(1.,2,1.),serio=(0,-1,0.))     # olhar para o lado, sobrancelha, sorriso
+def rosto(u,az=1.,modo=None):
     img=rua(u,30,moon=(214,110)); b=img.astype(float)*.42; img[:]=b.astype(np.uint8)
     f=.6+.4*(int(u*15)%4!=0); light(img,40,250,190,'#2a6ad8',.75*f*az)
     q=q12(u); p=P(head=(.10-.22*ease(cl(u/.9)),.05,.04),chest=(.05,0,0),blink=1. if .55<q<.68 else 0.,hips_y=.4*math.sin(q*3))
-    light(img,96,300,120,'#58b8ff',.3*f*az); img[:]=ep.quantize(img,'#58b8ff'); a=ease(cl((u-.15)/.5)); remo3.retrato(img,q,luz=f*az,pisca=[.6,1.,.5][min(2,int((q-.75)*12+.01))] if .749<=q<.99 else 0.,olhar=int(round(2.4*a)),cej=int(round(2*a)),dx=int(round(math.sin(q*3))),dy=9+int(round(1.4*math.sin(q*4.4))),expr=.7*ease(cl((u-.95)/.3)))
+    light(img,96,300,120,'#58b8ff',.3*f*az); img[:]=ep.quantize(img,'#58b8ff'); a=ease(cl((u-.15)/.5)); remo3.retrato(img,q,luz=f*az,pisca=[.6,1.,.5][min(2,int((q-.75)*12+.01))] if .749<=q<.99 else 0.,olhar=int(round(ROSTO[modo][0]*a if modo else 2.4*a)),cej=int(round((ROSTO[modo][1] if modo else 2)*a)),dx=int(round(math.sin(q*3))),dy=9+int(round(1.4*math.sin(q*4.4))),expr=(ROSTO[modo][2] if modo else .7)*ease(cl((u-(.2 if modo else .95))/.3)))
     for i in range(3):
         if int(u*15+i*3)%5==0: raio(img,(0,150+i*70),(60+i*16,190+i*60),int(u*15)*5+i)
     return img

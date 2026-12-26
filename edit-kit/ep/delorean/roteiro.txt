@@ -1,0 +1,33 @@
+# DeLorean: fatos em conhecimento/episodios/delorean.md (roteiro aprovado, so encurtado)
+~E se o [DeLorean|Delórean] viajasse no tempo de verdade? :: aberto :: E SE O DELOREAN / *VIAJASSE / NO TEMPO?
+Acelerar até [142|cento e quarenta e dois] por hora... :: roda painel@por :: {142} KM/H @cento
+e sumir, deixando só fogo no asfalto. :: rastro! &fogo@fogo :: *SUMIU!
+= O CARRO laranja
+Primeiro, o carro. O [DeLorean|Delórean] existe: :: oficina ::
+lataria de aço inox, portas que abrem pra cima e só [130|cento e trinta] cavalos. :: inox portas@portas motor@cento :: AÇO INOX ; ASA DE / *GAIVOTA @portas ; {130} CV / MOTOR V6 @cento
+Ele chega nos [142|cento e quarenta e dois], sim. :: dino &motor :: {142} KM/H
+O engraçado é que o velocímetro de fábrica parava antes, em [137|cento e trinta e sete]. :: painel137 &carimbo@trinta :: TRAVA EM 137 / PAINEL DE FÁBRICA @trinta
+= A ENERGIA amarelo
+E a energia? :: capac ::
+No filme, a máquina pede [1,21|um vírgula vinte e um] gigawatts. :: capac+1 &raio@um :: {1,21} GW / 1.210.000.000 WATTS @um
+Isso é mais que um reator nuclear inteiro, desses de usina. :: usina :: barras: CARRO=1.21=1,21 GW, REATOR=1=1 GW
+Pra juntar isso só com motor de [DeLorean|Delórean], você precisaria de mais de [12|doze] mil carros acelerando ao mesmo tempo. :: motor fila<@precisaria :: +{12.000} / CARROS DE 130 CV @doze
+= O FUTURO verde
+E viajar pro futuro? Isso já existe! :: aberto+3 orbita@Isso :: PARTE 3 / *O FUTURO ; *JÁ EXISTE! @Isso
+Quanto mais rápido você anda, mais devagar o seu tempo passa. :: relogios :: ANDOU MAIS RÁPIDO? / *TEMPO + LENTO
+Um cosmonauta ficou [879|oitocentos e setenta e nove] dias em órbita... :: orbita+2 :: DIA {879} / EM ÓRBITA DA TERRA @oitocentos
+e voltou [2|dois] centésimos de segundo no futuro. :: orbita+5 &certo@futuro :: *+0,02 S / NO FUTURO
+Pra pular [30|trinta] anos, o [DeLorean|Delórean] teria que rodar um ano inteiro quase na velocidade da luz. :: lateral luz!@quase &motor :: tabela: NO CARRO=1={} ANO, NA TERRA=30={} ANOS | A 99,94% DA LUZ @ano
+= O PASSADO roxo
+E voltar pro passado? Aí complica. :: re_ ::
+A matemática até desenha um atalho, o buraco de minhoca. :: atalho :: CAMINHO NORMAL ; *ATALHO / BURACO DE MINHOCA @atalho
+Só que, pra ficar aberto, ele precisa de energia negativa... :: negativa :: PRA FICAR ABERTO: / *ENERGIA / NEGATIVA @precisa
+numa quantidade que ninguém sabe produzir. :: fechando :: COMO PRODUZIR? / *NINGUÉM SABE
+E o físico Stephen Hawking apostava que a natureza proíbe essa viagem. :: barreira :: *HAWKING, 1992 ; *É UMA APOSTA, / NÃO UMA PROVA @natureza
+= EM PARTE azul
+Então, dá pra viajar no tempo? Em parte. :: aberto+6 :: DÁ PRA VIAJAR / *NO TEMPO? ; *EM PARTE @Em
+Pro futuro, um tiquinho. :: relogios+3 :: *FUTURO: SIM / SÓ UM TIQUINHO
+Pro passado, ninguém sabe como. :: fechando+1 :: *PASSADO: ? / NINGUÉM SABE COMO
+E o Remo? Dirigiu uma hora a [142|cento e quarenta e dois]... :: chega+1 lateral@Dirigiu :: *1 HORA / A 142 KM/H @Dirigiu
+e chegou [30|trinta] trilionésimos de segundo no futuro. Junto com uma multa. :: chega! multa@Junto &carimbo@multa :: +0,00000000003 S / *NO FUTURO
+E você: iria pro passado ou pro futuro? Comenta aí. :: rosto(duvida) aberto~@futuro %1 :: PASSADO / *OU FUTURO? ; *COMENTA AÍ @Comenta

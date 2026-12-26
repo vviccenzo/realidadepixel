@@ -28,7 +28,7 @@ Os episódios desde o supersoldado usam o **motor 2D em Python** (`motor2d/`), e
 
 ## Vídeos em estilo edit
 
-Para vídeo em **estilo edit**, use `edit-kit/`: leia só `edit-kit/LEIA.md` e olhe o catálogo (`python3 edit.py cenas cat.png`). Não precisa ler o código do kit. O Remo desse estilo é `edit-kit/base/remo3.py`, aprovado pelo usuário em 25/12/2026.
+Para vídeo em **estilo edit**, use `edit-kit/`: leia só `edit-kit/LEIA.md` e olhe o catálogo (`python3 edit.py cenas cat.png`). Não precisa ler o código do kit. O Remo desse estilo é `edit-kit/base/remo3.py`, aprovado pelo usuário em 25/12/2026. Antes de escolher cenas, cortes e zoom, leia `conhecimento/producao/direcao-de-cena.md`.
 
 ## Fluxo de trabalho
 

@@ -1,5 +1,5 @@
 diff --git a/crates/effects/src/misc.rs b/crates/effects/src/misc.rs
-index 57872f7..8e09dee 100644
+index 57872f7..5e37deb 100644
 --- a/crates/effects/src/misc.rs
 +++ b/crates/effects/src/misc.rs
 @@ -239,6 +239,73 @@ fn glow_map(s: &str) -> Vec<Option<crate::Curve>> {
@@ -8,7 +8,7 @@ index 57872f7..8e09dee 100644
  
 +/// Opt-in (`EFFECTCRAFT_FAST_GLOW=1`): an adjustment layer's wide Glow is blurred at a quarter
 +/// or half of the resolution. Off by default, so the reference renders do not move.
-+fn fast_glow() -> bool {
++pub(crate) fn fast_glow() -> bool {
 +    static ON: std::sync::OnceLock<bool> = std::sync::OnceLock::new();
 +    *ON.get_or_init(|| std::env::var("EFFECTCRAFT_FAST_GLOW").is_ok_and(|v| v == "1"))
 +}
@@ -109,3 +109,87 @@ index 57872f7..8e09dee 100644
      b.img.data.par_iter_mut().zip(blurred.data.par_iter()).for_each(|(o, g)| {
          // Intensity scales the glow's colour; with the colour channels its coverage stays.
          let g = [g[0] * intensity, g[1] * intensity, g[2] * intensity, if alpha_based { g[3] * intensity } else { g[3] }];
+diff --git a/crates/effects/src/vr.rs b/crates/effects/src/vr.rs
+index 571a51e..ce753a0 100644
+--- a/crates/effects/src/vr.rs
++++ b/crates/effects/src/vr.rs
+@@ -1084,6 +1084,69 @@ fn angle(a: V3, b: V3) -> f64 {
+     dot(a, b).clamp(-1.0, 1.0).acos()
+ }
+ 
++/// `vr_chromatic` with the sphere geometry on a coarse grid (opt-in, `EFFECTCRAFT_FAST_GLOW=1`):
++/// the displacement of each channel is smooth, so it is computed every `STEP` pixels and
++/// interpolated; only the picture is sampled at every pixel.
++fn chromatic_coarse(e: &Image, center: V3, k: [f64; 3], falloff: f64, invert: bool) -> Image {
++    const STEP: usize = 8;
++    let (w, h) = (e.width as usize, e.height as usize);
++    let (wf, hf) = (w as f64, h as f64);
++    let (gw, gh) = (w / STEP + 2, h / STEP + 2);
++    let shift = |x: f64, y: f64| -> [[f32; 2]; 3] {
++        let d = equi_dir(x, y, wf, hf);
++        let th = angle(d, center);
++        let (st, ct) = th.sin_cos();
++        if st.abs() < 1e-9 {
++            return [[0.0; 2]; 3];
++        }
++        let weight = (th / PI).powf(1.0 + falloff * 3.0);
++        let weight = if invert { 1.0 - weight } else { weight };
++        let perp = norm([d[0] - center[0] * ct, d[1] - center[1] * ct, d[2] - center[2] * ct]);
++        k.map(|k| {
++            if k == 0.0 {
++                return [0.0; 2];
++            }
++            let (sn, cn) = (th * (1.0 - k * weight)).sin_cos();
++            let nd = [center[0] * cn + perp[0] * sn, center[1] * cn + perp[1] * sn, center[2] * cn + perp[2] * sn];
++            let (sx, sy) = equi_px(nd, wf, hf);
++            let dx = sx - x;
++            [(dx - (dx / wf).round() * wf) as f32, (sy - y) as f32]
++        })
++    };
++    // Grid nodes stay inside the picture: the last row and column sit on its edge.
++    let at = |i: usize, n: f64| ((i * STEP) as f64 + 0.5).min(n - 0.5);
++    let grid: Vec<[[f32; 2]; 3]> = (0..gw * gh).into_par_iter().map(|i| shift(at(i % gw, wf), at(i / gw, hf))).collect();
++    let mut o = Image::new(e.width, e.height);
++    o.rows_mut().for_each(|(y, row)| {
++        let gy = y / STEP;
++        let ty = (y % STEP) as f32 / STEP as f32;
++        let line: Vec<[[f32; 2]; 3]> = (0..gw)
++            .map(|i| {
++                let (a, b) = (grid[gy * gw + i], grid[(gy + 1) * gw + i]);
++                std::array::from_fn(|c| std::array::from_fn(|j| a[c][j] + (b[c][j] - a[c][j]) * ty))
++            })
++            .collect();
++        for (x, px) in row.iter_mut().enumerate() {
++            let gx = x / STEP;
++            let tx = (x % STEP) as f32 / STEP as f32;
++            let mut out = [0.0f32; 4];
++            for c in 0..3 {
++                let s = if k[c] == 0.0 {
++                    e.data[y * w + x]
++                } else {
++                    let (a, b) = (line[gx][c], line[gx + 1][c]);
++                    let (dx, dy) = (a[0] + (b[0] - a[0]) * tx, a[1] + (b[1] - a[1]) * tx);
++                    sample_equi(e, x as f64 + 0.5 + dx as f64, y as f64 + 0.5 + dy as f64)
++                };
++                out[c] = s[c];
++                out[3] = out[3].max(s[3]);
++            }
++            *px = out;
++        }
++    });
++    o
++}
++
+ fn vr_chromatic(ctx: &EffectCtx, mut b: Buf) -> Buf {
+     let k = [ctx.params.f("aberrationRed"), ctx.params.f("aberrationGreen"), ctx.params.f("aberrationBlue")].map(|v| v / 100.0 * 0.1);
+     if k.iter().all(|v| *v == 0.0) {
+@@ -1095,6 +1158,9 @@ fn vr_chromatic(ctx: &EffectCtx, mut b: Buf) -> Buf {
+     let invert = ctx.params.b("falloffInvert");
+     b.img = per_eye_fov(ctx, &b.img, |e, _, _| {
+         let (w, h) = (e.width as f64, e.height as f64);
++        if crate::misc::fast_glow() {
++            return chromatic_coarse(e, center, k, falloff, invert);
++        }
+         let mut o = Image::new(e.width, e.height);
+         o.rows_mut().for_each(|(y, row)| {
+             for (x, px) in row.iter_mut().enumerate() {

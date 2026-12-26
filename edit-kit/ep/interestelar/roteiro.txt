@@ -1,31 +1,31 @@
 # Interestelar: fatos em conhecimento/episodios/interestelar.md (roteiro aprovado, so encurtado)
-sem brilho: boletos prateleira
-~No filme Interestelar, uma hora num planeta custa sete anos na Terra! :: planeta planeta+3!@custa :: 1 HORA LÁ / INTERESTELAR ; {7} ANOS / NA TERRA @custa
+sem brilho: boletos prateleira envelheceu lousa
+~No filme Interestelar, uma hora num planeta custa sete anos na Terra! :: planeta dois_relogios@custa :: 1 HORA LÁ / INTERESTELAR ; {7} ANOS / NA TERRA @custa
 Você desce, corre de uma onda gigante... :: onda! :: *CORRE!
-e quando volta, todo mundo envelheceu. :: rosto :: 
-Isso existe? :: buraco_negro! :: *ISSO EXISTE?
+e quando volta, todo mundo envelheceu. :: envelheceu ::
+Isso existe? :: planeta+4> :: *ISSO EXISTE?
 = O CELULAR verde
-E na vida real? Já acontece no seu celular. :: rosto gps@Já ::
+E na vida real? Já acontece no seu celular. :: celular ::
 Os relógios dos satélites de [GPS|gê pê ésse] adiantam [38|trinta e oito] milionésimos de segundo por dia. :: gps+2 :: +{38} / MILIONÉSIMOS DE S @adiantam
-Parece nada... mas, sem correção, o mapa erraria uns [10|dez] quilômetros por dia! :: mapa mapa+2!@erraria :: ERRO NO MAPA / *{10} KM/DIA @erraria
+Parece nada... mas, sem correção, o mapa erraria uns [10|dez] quilômetros por dia! :: gps+7 mapa+1.2@mas :: ERRO NO MAPA / *{10} KM/DIA @erraria
 Por que eles adiantam? Porque lá em cima a gravidade é mais fraca. :: gps+5 malha@Porque ::
 A regra é essa: quanto mais forte a gravidade, mais devagar o tempo passa. :: malha+3 :: *MAIS GRAVIDADE / TEMPO MAIS LENTO @quanto
-Pesou, atrasou. :: malha+6! :: PESOU, / *ATRASOU
+Pesou, atrasou. :: malha+6 :: PESOU, / *ATRASOU
 = A SUA CABEÇA amarelo
-E isso vale pra você. :: rosto ::
+E isso vale pra você. :: corpo ::
 Em [2010|dois mil e dez], cientistas puseram um relógio atômico só [33|trinta e três] centímetros acima do outro... :: prateleira :: {33} CM / DE DIFERENÇA @trinta
-e o de cima andou mais rápido. :: prateleira+4 :: O DE CIMA / *ADIANTOU @andou
+e o de cima andou mais rápido. :: prateleira+4#cima :: O DE CIMA / *ADIANTOU @andou
 Ou seja: sua cabeça envelhece antes dos seus pés! :: cabeca! :: A CABEÇA / *VAI NA FRENTE
 Uns [90|noventa] bilionésimos de segundo na vida inteira. :: cabeca+3 :: +{90} / BILIONÉSIMOS DE S
 = O PLANETA laranja
-E pra uma hora valer sete anos? :: planeta ::
-Sete anos têm umas [60|sessenta] mil horas. :: planeta+3 :: {60.000} / HORAS EM 7 ANOS
-Então, lá, o tempo teria que andar [60|sessenta] mil vezes mais devagar. :: dois_relogios :: *60.000 X / MAIS DEVAGAR @sessenta
-Só colado num buraco negro gigante, girando quase no limite do possível. :: buraco_negro buraco_negro+3!@girando :: *BURACO NEGRO / GIGANTE ; GIRANDO / *NO LIMITE @girando
-Um físico fez essa conta pro filme... e ela fecha! :: buraco_negro+6 &certo@fecha :: KIP THORNE ; A CONTA / *FECHA! @ela
+E pra uma hora valer sete anos? :: dois_relogios ::
+Sete anos têm umas [60|sessenta] mil horas. :: dois_relogios+3 :: {60.000} / HORAS EM 7 ANOS
+Então, lá, o tempo teria que andar [60|sessenta] mil vezes mais devagar. :: planeta(lugar) dois_relogios+6@sessenta :: *60.000 X / MAIS DEVAGAR @sessenta
+Só colado num buraco negro gigante, girando quase no limite do possível. :: planeta+3#nave>buraco buraco_negro+3!@girando :: *BURACO NEGRO / GIGANTE ; GIRANDO / *NO LIMITE @girando
+Um físico fez essa conta pro filme... e ela fecha! :: lousa &certo@fecha :: KIP THORNE ; A CONTA / *FECHA! @fecha
 = EM PARTE azul
-Então, isso existe? Em parte. :: rosto :: *EM PARTE @Em
-O tempo estica, sim... mas esse planeta, ninguém achou. :: dois_relogios planeta+5@mas :: O TEMPO / *ESTICA: SIM ; O PLANETA / *NINGUÉM ACHOU @mas
+Então, isso existe? Em parte. :: dois_relogios :: *EM PARTE @Em
+O tempo estica, sim... mas esse planeta, ninguém achou. :: malha+2 telescopio@mas :: O TEMPO / *ESTICA: SIM ; O PLANETA / *NINGUÉM ACHOU @ninguém
 E o Remo? Ficou uma horinha no planeta... :: onda+1 :: *1 HORINHA @Ficou
 e voltou com sete anos de boleto atrasado. Com juros! :: boletos! &carimbo@juros :: {7} ANOS / DE BOLETO ; *COM JUROS! @juros
-E você: ficaria uma hora lá pra ver o futuro? Comenta aí. :: planeta planeta~@Comenta %1 :: *VOCÊ FICARIA? ; *COMENTA AÍ @Comenta
+E você: ficaria uma hora lá pra ver o futuro? Comenta aí. :: rosto(duvida) planeta~@hora %1 :: *VOCÊ FICARIA? ; *COMENTA AÍ @Comenta

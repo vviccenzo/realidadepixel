@@ -236,17 +236,20 @@ def fechando(u): return negativa(u+3.5,4.0)      # a boca do buraco fecha sem en
 CENAS=dict(fechando=fechando,oficina=oficina,inox=inox,portas=portas,motor=motor,dino=dino,painel137=painel137,usina=usina,fila=fila,relogios=relogios,orbita=orbita,luz=luz,re_=re_,atalho=atalho,negativa=negativa,barreira=barreira,multa=multa)
 # (centro x, centro y, zoom): enquadramento padrao quando o roteiro nao diz
 CENTRO=dict(aberto=(126,270,122),rosto=(136,246,148),capac=(135,236,118),painel=(140,240,116),lateral=(136,290,132),roda=(110,280,120),espaco=(135,270,132),rastro=(112,280,132),chega=(116,280,132),oficina=(126,260,122),inox=(150,290,160),portas=(150,282,158),motor=(135,240,118),dino=(132,282,130),painel137=(135,244,114),usina=(140,258,118),fila=(135,250,120),relogios=(135,226,113),orbita=(135,236,115),luz=(140,250,122),re_=(130,262,124),atalho=(135,222,115),negativa=(135,232,117),fechando=(135,236,124),barreira=(134,266,122),multa=(135,230,114))
-def cena(cor='#58b8ff',centro=None):
-    """@cena(cor de destaque, (cx,cy,zoom)) em cima de def nome(u): registra a cena nova"""
+ALVOS={}; MOSTRA_EP={}
+def cena(cor='#58b8ff',centro=None,mostra='',**alvos):
+    """@cena(cor de destaque, (cx,cy,zoom)) em cima de def nome(u): registra a cena nova. mostra='palavras da fala que ela ilustra'; nome=(cx,cy,zoom) = pontos para nome#ponto.
+    def nome(u,m): m('palavra') = segundos desde que a voz disse a palavra (negativo antes): use para fazer algo aparecer na hora certa"""
     def d(f):
         CENAS[f.__name__]=f; ACC[f.__name__]=cor
+        MOSTRA_EP[f.__name__]=mostra; ALVOS[f.__name__]=alvos
         if centro: CENTRO[f.__name__]=centro
         return f
     return d
-def fr2(n,u):
+def fr2(n,u,m=None,modo=None):
     f=CENAS.get(n) or C.CENAS[n][0]
-    if n=='rosto': return f(u)
-    return ep.quantize(f(u),ACC.get(n,'#58b8ff'))
+    if n=='rosto': return f(round(u*12)/12,modo=modo)                # rosto anda em passos de 12 por segundo
+    return ep.quantize(f(u,m or (lambda w:9.)) if f.__code__.co_varnames[1:2]==('m',) else f(u),ACC.get(n,'#58b8ff'))
 ACC=dict(fechando='#58e0d0',motor='#ffb040',usina='#58e070',negativa='#58e0d0',atalho='#c77dff',barreira='#c77dff',re_='#c77dff')
 if __name__=='__main__':
     L=[a.split(':') for a in sys.argv[2:]]; n=8; c=Image.new('RGB',(n*225,-(-len(L)//n)*400))

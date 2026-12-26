@@ -93,3 +93,11 @@ Duração: o Instagram aceita Reels de até 3 minutos, então 100 a 120 s não �
 - Render em partes: juntar com a mesma compressão em todas e conferir o ritmo dos quadros. Antes o corte escorregava 2 a 3 quadros.
 - Medir o render de verdade, não só um quadro isolado: os números ficaram bem diferentes.
 - Cabelo do Remo: volume largo atrás parece cogumelo e tufo curto no topo parece gominho. Lados curtos, nuca rente, topo liso.
+
+## Direção e velocidade (26/12/2026, `edit-kit/`)
+
+- Cena sem relação com a fala, rosto de tapa-buraco e zoom automático passam despercebidos por quem monta. Agora o kit confere: ver `direcao-de-cena.md`.
+- O corte tem que cair na palavra em que o assunto muda, não na metade do tempo da frase.
+- O gargalo do render não era só o EffectCraft: ir e voltar de arquivo PNG e desenhar o mesmo boneco de novo também pesavam. `direto.py` faz tudo na memória e o boneco pronto fica guardado em `_cache/bonecos`.
+- Roteiro trocado por outro com menos falas quebrava ao ler a narração antiga. A leitura antiga agora é descartada.
+- Cena que recebe o relógio das palavras precisa ter `m` como segundo argumento. Decidir pela quantidade de argumentos quebrou cenas antigas.
