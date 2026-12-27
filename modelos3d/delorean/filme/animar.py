@@ -139,8 +139,9 @@ def corte(ic, out, larg, sm, passo, faixa_q=None):
     r = sc.render; r.engine = 'CYCLES'; cy = sc.cycles; cy.device = 'CPU'; r.use_persistent_data = True; cy.samples = sm; cy.use_denoising = True; cy.max_bounces = 6; cy.transparent_max_bounces = 40; cy.sample_clamp_indirect = 6; cy.caustics_reflective = cy.caustics_refractive = False
     if os.environ.get('GPU'):
         pr = bpy.context.preferences.addons['cycles'].preferences; pr.compute_device_type = os.environ['GPU']; pr.get_devices()
-        for d in pr.devices: d.use = d.type != 'CPU'
-        cy.device = 'GPU'
+        for d in pr.devices: d.use = d.type == os.environ['GPU']
+        if not any(d.use for d in pr.devices): raise SystemExit('A placa nao apareceu para o Blender em modo ' + os.environ['GPU'])
+        cy.device = 'GPU'; import vigia
     r.use_motion_blur = True; r.motion_blur_shutter = .5; r.motion_blur_position = 'START'; r.resolution_x = larg; r.resolution_y = larg * 16 // 9 // 2 * 2; r.resolution_percentage = 100; sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'
     # trajetória quadro a quadro (quadro do Blender = f + 10)
     xs, gt, gd = [0.], [0.], [0.]
@@ -165,9 +166,10 @@ def corte(ic, out, larg, sm, passo, faixa_q=None):
         if ch: ch.location = (-1.2 * u, 0, -9 * u); ch.keyframe_insert('location', frame=F)
     if p.get('balanco', 1) and not dentro: pass
     for f in quad:
+        if os.environ.get('GPU'): vigia.cuida(os.path.dirname(os.path.abspath(out)))
         t0 = time.time(); u = f / FPS; k = u / dur; sc.frame_set(f + 10); cam, foco, lente = CAM[f]; c.data.lens = lente; c.data.dof.focus_distance = foco; branco = escuro = 0; fr = INI[ic] + f; rd = random.Random(fr // 2); tira('Espirro', 'Nevoa', 'Vapor', 'Arcos', 'Fogo', 'Fumaca', 'Halo', 'Escorre')
         v = vel(pl, u, dur, ex)
-        if pl == '1': agua(R, raiz, cam, [(-1.16, .80, 1.0, .82)], u, v); escuro = 1 - rampa(u, 0, .45)
+        if pl == '1': agua(R, raiz, cam, [(-1.16, .80, .72, .82)], u, v); escuro = 1 - rampa(u, 0, .45)
         if pl == '2':
             on = rampa(u, .16, .22) * (.35 if .24 < u < .30 else 1); brilho('L_verm', .15 + 9 * on); brilho('farol', 9 * on, (1, .93, .8)); curva_luz('fr', on); curva_luz('cin', .30 + .70 * on); agua(R, raiz, cam, [(-1.16, .80, .5, .1), (-1.16, -.80, .5, .1)], u, v)
         if pl == '3': escorre(R, corpo, u)

@@ -110,3 +110,10 @@ Duração: o Instagram aceita Reels de até 3 minutos, então 100 a 120 s não �
 - Número ou rótulo dentro da cena fica entre y 160 e 330. Acima o cartão cobre, abaixo a legenda cobre.
 - A conferência do fim com o começo contava cartão e legenda, e reprovava emenda certa em fundo claro. Agora olha só a imagem.
 - Vídeo sobre jogo: o clima tem que lembrar o jogo citado (cor, luz, câmera, tipo de golpe, lugar do placar). A primeira caverna de Hollow Knight saiu azul e alegre demais e foi recusada. Personagem e cenário continuam desenho nosso.
+
+## Curta 3D "88" (DeLorean, 27/12/2026)
+
+- **Prévia em 270x480 antes do render final:** 600 quadros em cerca de 25 min na nuvem. Em 1080x1920 com 40 amostras, um quadro levou de 4 a 7 min no processador: final só com placa de vídeo.
+- **Água batendo na roda pisca:** muitas gotas claras trocando de lugar a cada quadro reprovaram no teste de flashes (`filme/flashes.py`). Reduzir a quantidade de gotas resolve; medir sempre no vídeo editado.
+- **Render na placa do usuário:** um quadro por vez, retomável, com `filme/vigia.py` lendo a temperatura entre os quadros e durante eles.
+- **`start /b` em arquivo .bat desliga o Ctrl+C:** chamar o programa direto e baixar a prioridade por dentro dele.

@@ -1,0 +1,14 @@
+DeLorean "88": versao final (1080x1920, 25 s)
+
+1. Descompacte tudo numa pasta e feche jogos, Blender e programas pesados.
+2. Dois cliques em RENDERIZAR.bat. Se o Windows avisar que o arquivo e desconhecido: Mais informacoes > Executar assim mesmo.
+3. Ele instala o que falta (so na primeira vez), renderiza 12 quadros de teste e mostra o tempo total. So continua se voce responder S.
+4. No fim aparece delorean-88.mp4 nesta pasta, com o projeto delorean-88.ecproj para mexer no EffectCraft.
+
+Parar: Ctrl+C ou fechar a janela. Abrir de novo continua de onde parou.
+Pausar sem fechar: crie um arquivo PAUSAR.txt nesta pasta; apague para continuar.
+
+Placa: um quadro por vez. Espera esfriar ao chegar em 76 graus, volta em 66 e para tudo em 84.
+O historico de temperatura e memoria fica em placa.csv.
+
+O modelo do carro foi recriado a partir de "A Certain DeLorean", de ChrisKuhn (blendswap.com/blend/9273), CC-BY 4.0. Mantenha o credito ao publicar.

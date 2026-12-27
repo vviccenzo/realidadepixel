@@ -3,7 +3,7 @@ Gera <saida>.ecproj (abre no editor, com uma camada por corte) e renderiza. Prec
 import sys, os, glob, json, subprocess
 AQ = os.path.dirname(os.path.abspath(__file__)); K = os.path.join(AQ, '..', '..', '..', 'edit-kit')
 Q, SOM, OUT = map(os.path.abspath, sys.argv[1:4]); L = int(sys.argv[4]) if len(sys.argv) > 4 else 1080
-EC = os.environ.get('EFFECTCRAFT') or sorted(glob.glob(K + '/bin/*/bin/effectcraft-cli'))[0]
+EC = os.environ.get('EFFECTCRAFT') or sorted(glob.glob(K + '/bin/*/bin/effectcraft-cli') + glob.glob(AQ + '/effectcraft-*/effectcraft-cli.exe'))[0]
 f = lambda n: n / 24
 DUR = [('Roda', 60), ('Lanternas', 36), ('Lateral', 36), ('Frente', 36), ('Mostradores', 48), ('Velocimetro 55', 24), ('Capacitor', 72), ('Turbina', 60), ('Carro', 60), ('Corte roda', 11), ('Corte capacitor', 8), ('Corte 86', 8), ('Corte turbina', 7), ('Corte raios', 7), ('Corte 87', 7), ('OITENTA E OITO', 12), ('Clarao', 24), ('Fogo', 84)]
 CT = []; a = 0
@@ -31,6 +31,6 @@ c.layers.add(som); c.openInViewer();
 writeLn(c.numLayers+" camadas, "+seq.width+"x"+seq.height+", "+seq.duration+" s");
 """
 prim = sorted(glob.glob(Q + '/q?????.png'))[0]; proj = os.path.splitext(OUT)[0] + '.ecproj'; js = proj + '.jsx'
-open(js, 'w').write(JS % (json.dumps(CT), D, 1080 / L * 100 * B, json.dumps(prim), json.dumps(SOM), 45 if L < 1080 else 20, json.dumps('Amount'), json.dumps('Amount')))
-r = subprocess.run([EC, 'script', js, '--empty', '--save-as', proj], capture_output=True, text=True); print(r.stdout, r.stderr); r.check_returncode(); os.remove(js)
+open(js, 'w', encoding='utf-8').write(JS % (json.dumps(CT), D, 1080 / L * 100 * B, json.dumps(prim.replace(os.sep, '/')), json.dumps(SOM.replace(os.sep, '/')), 45 if L < 1080 else 20, json.dumps('Amount'), json.dumps('Amount')))
+r = subprocess.run([EC, 'script', js, '--empty', '--save-as', proj], capture_output=True, text=True, encoding='utf-8', errors='replace'); print(r.stdout, r.stderr); r.check_returncode(); os.remove(js)
 subprocess.run([EC, 'render', '--project', proj, '--comp', 'Curta 88', '--format', 'h264', '--bitrate', '14000', '--resolution', 'full', '--out', OUT], check=True)

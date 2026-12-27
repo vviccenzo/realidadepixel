@@ -25,3 +25,10 @@ _novos/
 motor2d/stills/
 episodes-2d/*/stills/
 *.blend1
+
+# render final do DeLorean 88
+modelos3d/delorean/quadros/
+modelos3d/delorean/tempos.txt
+modelos3d/delorean/placa.csv
+modelos3d/delorean/filme/effectcraft-*/
+*.ecproj

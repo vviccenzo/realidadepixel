@@ -3,7 +3,7 @@
 - **Pedido (27/12/2026):** noite, chuva, roda acelerando, partes do carro, capacitor, turbina, chegada à velocidade do salto. Final escolhido pelo usuário: **clarão e rastro de fogo**.
 - **Formato:** vertical, 24 quadros por segundo, cerca de 25 s, sem narração. Música original, nunca a do filme.
 - **Visual:** 3D sem o filtro pixel (se for para o @realidadepixel, decidir o filtro antes).
-- **Status:** quadros aprovados pelo usuário em 27/12/2026; prévia animada em produção.
+- **Status:** prévia aprovada pelo usuário em 27/12/2026; versão final (1080x1920) preparada para renderizar na placa dele com `modelos3d/delorean/RENDERIZAR.bat`.
 - **Código** (`modelos3d/delorean/filme/`): `animar.py <pasta> todos 1080 64` (quadros; retoma de onde parou), `som.py bruto.wav` (som), `editar.py <pasta> som.wav saida.mp4 1080` (edição no EffectCraft, pedido do usuário; também grava o `.ecproj` editável).
 
 | Plano | Tempo | Imagem | Som |
