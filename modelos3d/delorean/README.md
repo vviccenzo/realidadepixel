@@ -10,7 +10,7 @@ Nenhum arquivo dele foi baixado. Ao publicar, vale creditar: *referência: "A Ce
 | `delorean.glb` | o carro para outros programas (portas fechadas, rodas no chão; os controles não vão junto) |
 | `montar.py` | gera os dois: `python montar.py glb` |
 | `render.py` | `python render.py <pasta> tras,frente,baixo,painel,fluxo,lado,chao,costas 1200 48` |
-| `filme/filme.py` | curta "88": estrada, chuva e efeitos (roteiro em `docs/roteiros/delorean-88.md`) |
+| `filme/` | curta "88": cenário, animação, som e edição no EffectCraft (roteiro em `docs/roteiros/delorean-88.md`) |
 | `carroceria.py`, `exterior.py`, `interior.py`, `embaixo.py`, `base.py` | as peças e as ferramentas de modelagem |
 
 **Controles:** selecione o vazio `DeLorean` → Object Properties → Custom Properties: `portas` (0 a 1) e `hover` (0 a 1). Dá para animar os dois.

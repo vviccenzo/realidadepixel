@@ -71,7 +71,8 @@ def materiais():
     R['poste'] = shader('f_poste', simples((1, .55, .2), .3, 0, 60)); R['bokeh1'] = shader('f_b1', simples((1, .5, .18), .3, 0, 14)); R['bokeh2'] = shader('f_b2', simples((.6, .8, 1), .3, 0, 10)); R['bokeh3'] = shader('f_b3', simples((1, .1, .05), .3, 0, 10))
     R['arco'] = shader('f_arco', simples((.14, .38, 1), .3, 0, 26)); R['branco'] = shader('f_branco', simples((.8, .9, 1), .3, 0, 60))
     def agua(nt):
-        b = no(nt, 'BsdfPrincipled'); b.inputs['Base Color'].default_value = (1, 1, 1, 1); b.inputs['Roughness'].default_value = .0; b.inputs['Transmission Weight'].default_value = 1; b.inputs['IOR'].default_value = 1.33; return b.outputs[0]
+        fr = no(nt, 'Fresnel'); fr.inputs[0].default_value = 1.7; g = no(nt, 'BsdfGlossy'); g.inputs['Roughness'].default_value = .04; tr = no(nt, 'BsdfTransparent'); tr.inputs[0].default_value = (.93, .95, 1, 1); mx = no(nt, 'MixShader')
+        nt.links.new(fr.outputs[0], mx.inputs[0]); nt.links.new(tr.outputs[0], mx.inputs[1]); nt.links.new(g.outputs[0], mx.inputs[2]); return mx.outputs[0]
     R['agua'] = shader('f_agua', agua)
     def chuva(nt):
         t = no(nt, 'BsdfTranslucent'); d = no(nt, 'BsdfDiffuse'); t.inputs[0].default_value = d.inputs[0].default_value = (.85, .92, 1, 1); a = no(nt, 'AddShader'); nt.links.new(t.outputs[0], a.inputs[0]); nt.links.new(d.outputs[0], a.inputs[1])
@@ -102,7 +103,7 @@ def materiais():
         larg = conta(nt, 'MULTIPLY', conta(nt, 'POWER', conta(nt, 'SUBTRACT', 1, v, lim=True), .9), .62); f_ = conta(nt, 'MULTIPLY', conta(nt, 'SUBTRACT', larg, uu), 2.2, lim=True)
         rp = no(nt, 'ValToRGB'); nt.links.new(f_, rp.inputs[0]); e = rp.color_ramp.elements; e[0].position = 0; e[0].color = (.6, .03, .0, 1); e[1].position = .9; e[1].color = (1, .62, .22, 1); k = e.new(.35); k.color = (1, .17, .015, 1)
         em = no(nt, 'Emission'); nt.links.new(rp.outputs[0], em.inputs[0]); nt.links.new(conta(nt, 'MULTIPLY_ADD', f_, 3.6, .9), em.inputs[1]); tr = no(nt, 'BsdfTransparent'); mx = no(nt, 'MixShader')
-        nt.links.new(conta(nt, 'MULTIPLY', f_, 3.2, lim=True), mx.inputs[0]); nt.links.new(tr.outputs[0], mx.inputs[1]); nt.links.new(em.outputs[0], mx.inputs[2]); return mx.outputs[0]
+        nt.links.new(conta(nt, 'MULTIPLY', conta(nt, 'MULTIPLY', f_, 3.2, lim=True), conta(nt, 'MULTIPLY', v, 5, lim=True)), mx.inputs[0]); nt.links.new(tr.outputs[0], mx.inputs[1]); nt.links.new(em.outputs[0], mx.inputs[2]); return mx.outputs[0]
     R['fogo'] = shader('f_fogo', fogo)
     return R
 
@@ -161,7 +162,7 @@ def gotas_lataria(R, corpo, n, foco=None, raio=1.2):
     """gotas paradas em cima do aço e dos vidros; concentra onde a câmera olha"""
     rd = random.Random(5); T = []; tot = 0
     for nome in ('Carroceria', 'Porta_E', 'Porta_D', 'Saidas_de_ar', 'Motor_e_Mr_Fusion', 'Traseira', 'Frente'):
-        o = bpy.data.objects[nome]; W = o.matrix_world; me = o.data; ok = {i for i, m in enumerate(me.materials) if m.name in ('aco', 'vidro', 'aco2', 'chapa', 'plastico', 'branco', 'preto')}
+        o = bpy.data.objects[nome]; W = o.matrix_world; me = o.data; ok = {i for i, m in enumerate(me.materials) if m.name in ('aco', 'vidro', 'aco2', 'chapa', 'plastico', 'preto')}
         for p in me.polygons:
             if p.material_index not in ok or p.area < 2e-6: continue
             c = W @ p.center; nn = (W.to_3x3() @ p.normal).normalized()
@@ -234,7 +235,8 @@ def fogo(R, cam, x0=-5.0, x1=42, seed=4):
     cartas('Fumaca', [((x, rd.uniform(-1.3, 1.3), rd.uniform(.5, 1.6)), 1.8, 1.5, rd.random(), .30) for x in range(-1, 40, 2)], cam, R['nevoa'])
 
 # ------------------------------------------------ um plano
-def monta(nome, u=.5):
+def monta(nome, u=.5, anima=False):
+    """anima=True deixa água, raios, fogo, câmera e chuva para o animar.py"""
     p = P[nome]; bpy.ops.wm.open_mainfile(filepath=os.path.join(MOD, 'delorean.blend')); sc = bpy.context.scene; base.Grupo.todos.clear()
     for o in list(bpy.data.collections['Palco'].objects): bpy.data.objects.remove(o)
     R = materiais(); raiz = bpy.data.objects['DeLorean']; corpo = bpy.data.objects['Corpo']; sc.render.fps = FPS; bpy.context.view_layer.update()
@@ -247,36 +249,38 @@ def monta(nome, u=.5):
     if dentro: brilho('C_verm', 4); brilho('C_verde', 3); brilho('C_amb', 3); brilho('D_branco', .7)
     if fora:
         for o in list(bpy.data.collections['DeLorean'].objects): o.hide_render = True
-        fogo(R, cam_l)
+        if not anima: fogo(R, cam_l)
     else:
         if nome != '1':
             for s in (1, -1):
                 l = bpy.data.lights.new('fr', 'SPOT'); l.energy = 420; l.color = (1, .92, .78); l.spot_size = .85; l.spot_blend = .7; l.shadow_soft_size = .06; o = bpy.data.objects.new('fr', l); o.visible_glossy = False; sc.collection.objects.link(o); o.parent = raiz; o.location = (2.24, s * .62, .56); o.rotation_euler = V((1, 0, -.07)).to_track_quat('-Z', 'Y').to_euler()
         foco = {'1': None, '3': (0, .9, .7), '4': (1.8, 0, .6), '8': (-1.8, .5, 1), '9': (.8, .6, .7), '10': (1.4, .9, .6), '2': (-2, 0, .7)}.get(nome)
         if not dentro and nome != '11a': gotas_lataria(R, corpo, 16000 if foco else 9000, foco, 1.1)
-        if p.get('spray'):
+        if p.get('spray') and not anima:
             vv = p['v']
             espirro(R, raiz, cam_l, -1.16, .80, p['spray'], vv, 1)
             if nome != '1': espirro(R, raiz, cam_l, -1.16, -.80, p['spray'], vv, 2); espirro(R, raiz, cam_l, 1.25, .80, p['spray'] * .5, vv, 3)
-        if p.get('arco'): arcos(R, raiz, p['arco'], grosso=2.4 if nome == '11a' else 1)
+        if p.get('arco') and not anima: arcos(R, raiz, p['arco'], grosso=2.4 if nome == '11a' else 1)
         rd = random.Random(8)
         if p.get('tb'):
             for s in (1, -1):
-                l = bpy.data.lights.new('tb', 'AREA'); l.energy = 9; l.size = .28; l.color = (.25, .52, 1); o = bpy.data.objects.new('tb', l); sc.collection.objects.link(o); o.parent = raiz; o.location = (-2.16, s * .485, .95); o.rotation_euler = V((-1, 0, -.1)).to_track_quat('-Z', 'Y').to_euler(); o.visible_camera = False
-        if p.get('vapor'): cartas('Vapor', [((-2.12 - k * .055, s * .485 + rd.gauss(0, .03 + k * .010), .93 + rd.gauss(0, .10) + k * .010), .22 + k * .03, .20 + k * .028, rd.random(), max(.05, .75 - k * .03)) for s in (1, -1) for k in range(24)], cam_l, R['vapor'], raiz)
+                l = bpy.data.lights.new('tb', 'AREA'); l.energy = 5; l.size = .28; l.color = (.10, .34, 1); o = bpy.data.objects.new('tb', l); sc.collection.objects.link(o); o.parent = raiz; o.location = (-2.16, s * .485, .95); o.rotation_euler = V((-1, 0, -.1)).to_track_quat('-Z', 'Y').to_euler(); o.visible_camera = False
+        if p.get('vapor') and not anima: cartas('Vapor', [((-2.12 - k * .055, s * .485 + rd.gauss(0, .03 + k * .010), .93 + rd.gauss(0, .10) + k * .010), .22 + k * .03, .20 + k * .028, rd.random(), max(.05, .75 - k * .03)) for s in (1, -1) for k in range(24)], cam_l, R['vapor'], raiz)
         if p.get('g', 0) > 10:
             for s in (1, -1):
                 for x in (1.25, -1.16): l = bpy.data.lights.new('gl', 'POINT'); l.energy = p['g'] * 1.6; l.color = (.2, .5, 1); l.shadow_soft_size = .3; o = bpy.data.objects.new('gl', l); sc.collection.objects.link(o); o.parent = raiz; o.location = (x, s * 1.25, .55)
             l = bpy.data.lights.new('gf', 'POINT'); l.energy = p['g'] * 5; l.color = (.3, .58, 1); l.shadow_soft_size = .3; o = bpy.data.objects.new('gf', l); o.visible_glossy = False; sc.collection.objects.link(o); o.parent = raiz; o.location = (2.6, 0, .35)
         if p.get('clarao'):
-            cartas('Halo', [((2.5, 0, .62), 2.6, 2.0, .3, 1), ((2.45, 0, .62), 1.5, 1.2, .6, 1), ((2.4, 0, .62), 6.5, 4.5, .1, .35)], cam_l, R['halo'], raiz); l = bpy.data.lights.new('cl', 'POINT'); l.energy = 420; l.color = (.6, .78, 1); l.shadow_soft_size = .5; o = bpy.data.objects.new('cl', l); o.visible_glossy = False; sc.collection.objects.link(o); o.parent = raiz; o.location = (3.0, 0, .8)
-        if p.get('mph'): digitos(str(p['mph']))
+            if not anima: cartas('Halo', [((2.5, 0, .62), 2.6, 2.0, .3, 1), ((2.45, 0, .62), 1.5, 1.2, .6, 1), ((2.4, 0, .62), 6.5, 4.5, .1, .35)], cam_l, R['halo'], raiz)
+            l = bpy.data.lights.new('cl', 'POINT'); l.energy = 420; l.color = (.6, .78, 1); l.shadow_soft_size = .5; o = bpy.data.objects.new('cl', l); o.visible_glossy = False; sc.collection.objects.link(o); o.parent = raiz; o.location = (3.0, 0, .8)
+        if p.get('mph') and not anima: digitos(str(p['mph']))
     if p.get('poste'): postes(R, 0)
     # luzes de cinema presas ao carro
     for loc, al, tam, w, cor in p['luz']:
         l = bpy.data.lights.new('cin', 'AREA'); l.energy = w; l.size = tam; l.color = cor; o = bpy.data.objects.new('cin', l); sc.collection.objects.link(o); o.parent = raiz; o.location = loc; o.rotation_euler = (V(al) - V(loc)).to_track_quat('-Z', 'Y').to_euler(); o.visible_glossy = not dentro
         o.visible_camera = False
     ce = bpy.data.lights.new('ceu', 'AREA'); ce.energy = 95 if not fora else 40; ce.size = 9; ce.color = (.45, .62, 1); o = bpy.data.objects.new('ceu', ce); sc.collection.objects.link(o); o.parent = raiz; o.location = (-2, 0, 8); o.visible_camera = False
+    if anima: return sc, R, raiz, corpo
     c = bpy.data.objects.new('cam', bpy.data.cameras.new('cam')); sc.collection.objects.link(c); sc.camera = c; c.parent = raiz; c.location = cam_l; al = V(p['alvo']); c.rotation_euler = (al - cam_l).to_track_quat('-Z', 'Y').to_euler(); c.data.lens = p['lente']; c.data.clip_start = .02; c.data.dof.use_dof = True; c.data.dof.focus_distance = (al - cam_l).length * (1 if nome != '11b' else .5); c.data.dof.aperture_fstop = p['f']; c.data.clip_end = 900
     if not dentro: ch = chuva(R, cam_l, p['v'], u)
     # movimento: três quadros em volta do instante, para o borrão sair certo
@@ -289,12 +293,12 @@ def monta(nome, u=.5):
         if not dentro: ch.location.z = -9 * dt; ch.location.x = -1.2 * dt; ch.keyframe_insert('location', frame=f)
     sc.frame_set(1); return sc
 
-def pos(arq, forca=1.):
+def pos(arq, forca=1., branco=0., escuro=0., gr=1):
     """brilho em volta das luzes, vinheta e um pouco de grão"""
     import numpy as np; from PIL import Image, ImageFilter
     im = Image.open(arq).convert('RGB'); a = np.asarray(im, float) / 255; lum = a.max(2, keepdims=True); q = Image.fromarray((np.clip(a * np.clip((lum - .62) / .38, 0, 1), 0, 1) * 255).astype('uint8')); w, h = im.size; b = 0
     for r, k in ((.006, .5), (.02, .42), (.06, .38)): b = b + np.asarray(q.filter(ImageFilter.GaussianBlur(w * r)), float) / 255 * k * forca
-    a = 1 - (1 - a) * (1 - np.clip(b, 0, 1)); y, x = np.mgrid[-1:1:h * 1j, -1:1:w * 1j]; a *= (1 - .28 * np.clip(x * x * .6 + y * y * .7 - .25, 0, 1))[..., None]; a += np.random.default_rng(1).normal(0, .010, (h, w, 1)); Image.fromarray((np.clip(a, 0, 1) * 255).astype('uint8')).save(arq)
+    a = 1 - (1 - a) * (1 - np.clip(b, 0, 1)); y, x = np.mgrid[-1:1:h * 1j, -1:1:w * 1j]; a *= (1 - .28 * np.clip(x * x * .6 + y * y * .7 - .25, 0, 1))[..., None]; a = (a + (np.array([.93, .97, 1.]) - a) * branco) * (1 - escuro); a += np.random.default_rng(gr).normal(0, .010, (h, w, 1)); Image.fromarray((np.clip(a, 0, 1) * 255).astype('uint8')).save(arq)
 
 if __name__ == '__main__':
     out, pl = sys.argv[1], sys.argv[2].split(','); w = int(sys.argv[3]) if len(sys.argv) > 3 else 360; sm = int(sys.argv[4]) if len(sys.argv) > 4 else 24

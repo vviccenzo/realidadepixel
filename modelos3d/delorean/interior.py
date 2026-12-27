@@ -64,7 +64,7 @@ def faz(G, corpo, pes):
         ct.rebites([(a, b, 0) for a in (-.125, .125) for b in (-.025, .025)], (0, 0, 1), 'cromo', .003, T=T)
     Tr = TR(.34, 0, .79, .05); ct.caixa((0, 0, -.05), (.215, .052, .11), 'preto', T=Tr)
     for x in (-.085, .085): ct.cil((x, 0, 0), (x, 0, .02), .015, 'plastico', T=Tr, n=24); ct.torno([(.019, .004), (.021, .006), (.019, .008)], (x, 0, 0), (0, 0, 1), 'cromo', n=24, T=Tr)
-    ct.caixa((0, .008, .005), (.10, .018, .004), 'D_off', T=Tr, b=.001); ct.texto('88.0', .013, 'D_verde', Tr @ M.Translation((0, .008, .0075)), .0002)
+    ct.caixa((0, .008, .005), (.10, .018, .004), 'D_off', T=Tr, b=.001); ct.texto('101.5', .013, 'D_verde', Tr @ M.Translation((0, .008, .0075)), .0002)
     for k in range(6): ct.caixa((-.04 + k * .016, -.012, .005), (.011, .006, .006), 'aco2', T=Tr, b=.001)
     # teclado e comandos do ar
     Tk = TR(.345, 0, .505, .10); ct.caixa((0, 0, -.05), (.25, .085, .11), 'plastico', T=Tk); ct.caixa((-.075, 0, .008), (.085, .082, .012), 'chapa', T=Tk); ct.caixa((-.062, 0, .015), (.050, .068, .004), 'branco', T=Tk, b=.002)
