@@ -52,7 +52,7 @@ def faz(G, corpo, pes):
     vo.cil(q @ V((0, 0, -.02)), q @ V((0, 0, -.14)), .028, 'plastico'); vo.cil(q @ V((.03, .0, -.07)), q @ V((.18, .02, -.07)), .007, 'plastico')
     # ---- pilha central: rádio, circuitos do tempo, teclado, ar
     I = .10; Tc = TR(.325, 0, .655, I); ct.caixa((0, 0, -.06), (.268, .205, .12), 'chapa', T=Tc, b=.006)
-    linhas = (('D_verm', 'OCT', '26', '1985', '09', '00', 'DESTINATION TIME'), ('D_verde', 'OCT', '26', '2015', '09', '00', 'PRESENT TIME'), ('D_amb', 'NOV', '05', '1955', '09', '00', 'LAST TIME DEPARTED'))
+    linhas = (('C_verm', 'OCT', '26', '1985', '09', '00', 'DESTINATION TIME'), ('C_verde', 'OCT', '26', '2015', '09', '00', 'PRESENT TIME'), ('C_amb', 'NOV', '05', '1955', '09', '00', 'LAST TIME DEPARTED'))
     for i, (m, me_, di, an, ho, mi, nome) in enumerate(linhas):
         T = Tc @ M.Translation((0, .067 - i * .067, .001)); ct.caixa((0, 0, 0), (.260, .063, .010), 'aco2', T=T, b=.003); T = T @ M.Translation((0, 0, .005))
         for tx, x, rot in ((me_, -.097, 'MONTH'), (di, -.046, 'DAY'), (an, .015, 'YEAR'), (ho, .070, 'HOUR'), (mi, .108, 'MIN')):
@@ -75,8 +75,8 @@ def faz(G, corpo, pes):
         ct.cil((x, -.006, .004), (x, -.006, .024), r, 'plastico', T=Tk, n=28); ct.caixa((x, -.006, .026), (.007, r * 1.8, .012), 'preto', T=Tk)
         for i in range(9): a = -.6 + i * .54; ct.caixa((x + math.cos(a) * (r + .008), -.006 + math.sin(a) * (r + .008), .0055), (.003, .003, .001), 'D_branco', T=Tk, b=0)
     # ---- em cima do painel: relógio digital, despertador, bobinas vermelhas, bússola
-    T = TR(.42, .245, .832); pn.caixa((0, 0, 0), (.085, .028, .05), 'branco', T=T, b=.003); pn.caixa((.008, 0, .0252), (.055, .021, .001), 'preto', T=T, b=0)
-    for k, c in enumerate('88'): digito(pn, T @ M.Translation((0, 0, .0262)), .0 + k * .017, 0, .009, .015, c, 'D_verm')
+    vl = G('Velocimetro', corpo); T = TR(.42, .245, .832); pn.caixa((0, 0, 0), (.085, .028, .05), 'branco', T=T, b=.003); pn.caixa((.008, 0, .0252), (.055, .021, .001), 'preto', T=T, b=0)
+    for k, c in enumerate('88'): digito(vl, T @ M.Translation((0, 0, .0262)), .0 + k * .017, 0, .009, .015, c, 'D_verm')
     T = TR(.42, .150, .855); g = pn; g.torno([(0, -.018), (.030, -.018), (.036, -.012), (.036, .010), (.033, .014), (.030, .012)], (0, 0, 0), (0, 0, 1), 'ouro', n=36, T=T); g.cil((0, 0, .008), (0, 0, .0095), .031, 'creme', T=T, n=36)
     for i in range(12): a = i * math.pi / 6; g.caixa((0, 0, 0), (.006, .002, .001), 'preto', b=0, T=T @ M.Rotation(a, 4, 'Z') @ M.Translation((.025, 0, .0102)))
     for a, l in ((2.3, .018), (.6, .024)): g.caixa((0, 0, 0), (l, .002, .001), 'preto', b=0, T=T @ M.Rotation(a, 4, 'Z') @ M.Translation((l / 2, 0, .011)))

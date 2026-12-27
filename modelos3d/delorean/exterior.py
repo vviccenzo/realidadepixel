@@ -17,7 +17,7 @@ def faixa(g, lado, pts, s, larg, r):
         for _ in range(2): P = [P[0]] + [(P[i-1] + P[i] * 2 + P[i+1]) / 4 for i in range(1, len(P) - 1)] + [P[-1]]
         return P
     A, B, Mm = liso(A), liso(B), liso(Mm)
-    g.tubo(A, r, 'aco2', n=10, suave=False); g.tubo(B, r, 'aco2', n=10, suave=False); g.tubo(Mm, r * .95, 'preto', n=8, suave=False)
+    g.tubo(A, r, 'aco2', n=10, suave=False); g.tubo(B, r, 'aco2', n=10, suave=False); g.tubo(Mm, r * .95, 'faixa', n=8, suave=False)
     for i in range(4, len(C) - 2, 9):
         a, b = A[i], B[i]; d = (b - a).normalized(); t = (A[i + 1] - A[i - 1]).normalized(); T = quadro((a + b) / 2 + t.cross(d) * 0, d, t)
         g.caixa((0, 0, 0), (larg + r * 2.6, .022, r * 2.7), 'chapa', T=T, b=.004)
@@ -197,7 +197,7 @@ def faz(G, corpo, lado, pes):
         for y in (y0, y1): sd.prisma(per, y - w / 2, y + w / 2, 'aco2', b=.003)
         def chapa(a, b, m='aco2', e=.010): c = V(((a[0] + b[0]) / 2, (y0 + y1) / 2, (a[1] + b[1]) / 2)); d = V((b[0] - a[0], 0, b[1] - a[1])); sd.caixa((0, 0, 0), (d.length, y1 - y0, e), m, b=.002, T=quadro(c, d, (0, 1, 0)))
         for a, b in zip(per[:3], per[1:4]): chapa(a, b)
-        chapa((-1.90, 1.17), (-1.97, .66), 'preto'); chapa(per[5], per[4]); chapa((-1.37, .925), (-1.40, .87))
+        chapa((-1.90, 1.17), (-1.97, .66), 'turbina'); chapa(per[5], per[4]); chapa((-1.37, .925), (-1.40, .87))
         A, B = V((-2.03, 0, 1.205)), V((-2.135, 0, .64)); t = (B - A).normalized()
         for k in range(5):      # prateleiras saindo para trás
             p = A.lerp(B, k / 4); a = p + V((.12, 0, .02)); b = p + V((-.075 if 0 < k else -.02, 0, -.022 if k else 0)); chapa((a.x, a.z), (b.x, b.z), e=.008)
