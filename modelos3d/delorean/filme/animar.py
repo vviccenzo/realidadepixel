@@ -89,7 +89,7 @@ def raios(R, raiz, cam, q, sem, grosso=1.):
         if rd.random() < .55: a = ponto(); b = a + V((rd.uniform(-.1, .2), rd.gauss(0, .28), rd.gauss(0, .16)))
         else: s = rd.choice((1, 1, -1)); a = V((rd.uniform(-1.8, 1.9), s * .97, rd.uniform(.3, .8))); b = a + V((-rd.uniform(.3, .9), s * rd.uniform(0, .12), rd.gauss(0, .15)))
         L = raio(rd, a, b, .13, 6)
-        if min((p - cam).length for p in L) < 1.0: continue
+        if min((p - cam).length for p in L) < 1.5: continue
         e = .0013 * grosso * rd.uniform(.5, 1.3); g.varre(L, [(math.cos(k * 1.571) * e, math.sin(k * 1.571) * e) for k in range(4)], 'x')
     if g.f: o = objeto('Arcos', g.v, g.f, R['arco'], raiz); o.visible_shadow = False
     del base.Grupo.todos['arcos_tmp']
